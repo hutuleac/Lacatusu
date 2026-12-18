@@ -46,7 +46,7 @@ section{padding:clamp(56px,9vw,110px) 0;border-bottom:1px solid var(--line)}
 /* hero */
 .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center;padding:40px 0 64px}
 .hero h1{font-size:clamp(2.8rem,7vw,5.2rem);margin:.1em 0 .25em}
-.hero .stage{position:relative;aspect-ratio:1;border-radius:24px;background:radial-gradient(circle at 50% 50%,#1b2747,var(--bg) 70%);overflow:hidden;touch-action:none;cursor:grab}
+.hero .stage{position:relative;aspect-ratio:1;border-radius:24px;background:radial-gradient(circle at 50% 50%,#1b2747,var(--bg) 70%);overflow:hidden;touch-action:pan-y;cursor:grab}
 .hero .stage:active{cursor:grabbing}
 .hero canvas{display:block;width:100%!important;height:100%!important}
 .stage .tag{position:absolute;left:16px;top:14px;font:700 15px var(--disp);color:var(--mute)}
@@ -233,7 +233,7 @@ footer li{margin-bottom:6px}
 .seg button[aria-pressed=true]{background:var(--s2);color:var(--tx)}
 .formula{font:800 clamp(2.2rem,6vw,3.6rem)/1.1 var(--disp);letter-spacing:-.02em}
 .formula sub{font-size:.55em}
-.big3d{position:relative;aspect-ratio:4/3;border-radius:20px;background:radial-gradient(circle at 50% 45%,#1b2747,var(--bg) 75%);overflow:hidden;touch-action:none;cursor:grab}
+.big3d{position:relative;aspect-ratio:4/3;border-radius:20px;background:radial-gradient(circle at 50% 45%,#1b2747,var(--bg) 75%);overflow:hidden;touch-action:pan-y;cursor:grab}
 .big3d canvas{display:block;width:100%!important;height:100%!important}
 .big3d .hint{position:absolute;right:14px;bottom:12px;font-size:13px;color:var(--dim)}
 .try{margin-top:22px}
@@ -382,3 +382,8 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.25)}
 @media (prefers-reduced-motion:reduce){.orbs{display:none}.g-idle::before{animation:none}}
 section{scroll-margin-top:64px}
 @media (max-width:760px){section{scroll-margin-top:100px}}
+
+/* fără zoom la dublu-tap: butoanele răspund imediat la apăsări repetate */
+*{touch-action:manipulation}
+.hero .stage,.big3d,.stage canvas,.big3d canvas{touch-action:pan-y}
+:is(.opt,.tile,.pt-c,.tcard,.flip,.blank),.match .tile{touch-action:manipulation}

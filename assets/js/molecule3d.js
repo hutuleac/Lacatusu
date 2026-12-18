@@ -28,6 +28,8 @@ export function mountMolecule(host, { mol = 'H2O' } = {}) {
   const key = new THREE.DirectionalLight(0xffffff, 2.2); key.position.set(4, 6, 5); scene.add(key);
   const controls = new OrbitControls(cam, renderer.domElement);
   controls.enableDamping = true; controls.enablePan = false; controls.autoRotate = !reduce; controls.autoRotateSpeed = 2;
+  // pe telefon: swipe vertical derulează pagina, swipe orizontal rotește; rotița nu mai blochează derularea
+  controls.enableZoom = false; renderer.domElement.style.touchAction = 'pan-y';
   const sphere = new THREE.SphereGeometry(1, 40, 24), stick = new THREE.CylinderGeometry(.07, .07, 1, 16);
   const mats = {}; const mat = s => mats[s] ??= new THREE.MeshStandardMaterial({ color: COLOR[s], roughness: .35 });
   const stickMat = new THREE.MeshStandardMaterial({ color: 0xc9d2e3, roughness: .5 });

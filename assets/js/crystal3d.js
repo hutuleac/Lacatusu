@@ -12,6 +12,8 @@ export function mountCrystal(host, { onPick } = {}) {
   const key = new THREE.DirectionalLight(0xffffff, 2.4); key.position.set(5, 8, 6); scene.add(key);
   const controls = new OrbitControls(cam, renderer.domElement);
   controls.enableDamping = true; controls.enablePan = false; controls.autoRotate = !reduce; controls.autoRotateSpeed = 1;
+  // pe telefon: swipe vertical derulează pagina, swipe orizontal rotește; rotița nu mai blochează derularea
+  controls.enableZoom = false; renderer.domElement.style.touchAction = 'pan-y';
   const geo = new THREE.SphereGeometry(1, 32, 20);
   const mNa = new THREE.MeshStandardMaterial({ color: 0xb48cff, roughness: .35 }), mCl = new THREE.MeshStandardMaterial({ color: 0x4ade9b, roughness: .35 });
   const mHi = new THREE.MeshStandardMaterial({ color: 0xffd23f, emissive: 0xffd23f, emissiveIntensity: .5 });

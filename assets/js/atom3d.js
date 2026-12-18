@@ -19,7 +19,9 @@ export function mountAtom(host, { z = 6, onChange } = {}) {
   const key = new THREE.DirectionalLight(0xffffff, 2.2); key.position.set(4, 6, 8); scene.add(key);
 
   const controls = new OrbitControls(cam, renderer.domElement);
-  controls.enableDamping = true; controls.enablePan = false; controls.minDistance = 7; controls.maxDistance = 20;
+  controls.enableDamping = true; controls.enablePan = false;
+  // pe telefon: swipe vertical derulează pagina, swipe orizontal rotește; rotița nu mai blochează derularea
+  controls.enableZoom = false; renderer.domElement.style.touchAction = 'pan-y';
   controls.autoRotate = !reduce; controls.autoRotateSpeed = 1.2;
 
   const ball = new THREE.SphereGeometry(1, 32, 20);

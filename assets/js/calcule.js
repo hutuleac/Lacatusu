@@ -25,8 +25,8 @@ $$('#subSeg button')[2].setAttribute('aria-pressed', true);
 function comp() {
   const parts = parseFormula(cur), M = molarMass(cur), m = +$('#mass').value;
   $('#massV').textContent = `${m} g`;
-  $('#bar').innerHTML = `<div style="display:flex;height:56px;border-radius:12px;overflow:hidden">${parts.map(([e, n]) => { const p = MASS[e] * n / M * 100;
-    return `<div style="width:${p}%;background:${COLORS[e]};color:${ink(e)};display:grid;place-items:center;font:800 15px var(--disp);transition:width .6s var(--ease);white-space:nowrap;overflow:hidden" title="${e}: ${fmt(p, 1)}%">${p > 8 ? `${e} ${fmt(p, 1)}%` : ''}</div>`; }).join('')}</div>`;
+  $('#compBar').innerHTML = `<div style="display:flex;height:56px;border-radius:12px;overflow:hidden">${parts.map(([e, n]) => { const p = MASS[e] * n / M * 100;
+    return `<div style="width:${p}%;background:${COLORS[e]};color:${ink(e)};display:grid;place-items:center;font:800 15px var(--disp);transition:width .6s var(--ease);white-space:nowrap;overflow:hidden" data-tip="${e}: ${fmt(p, 1)}% din masa substanței, adică ${fmt(MASS[e] * n)} g din ${fmt(M)} g într-un mol.">${p > 8 ? `${e} ${fmt(p, 1)}%` : ''}</div>`; }).join('')}</div>`;
   $('#compTbl').innerHTML = `<tr><th>Element</th><th>În 1 mol (${fmt(M)} g)</th><th>Procent</th><th>În ${m} g de probă</th></tr>` +
     parts.map(([e, n]) => { const g = MASS[e] * n; return `<tr><td><b>${e}</b></td><td>${n > 1 ? `${n} · ${MASS[e]} = ` : ''}${fmt(g)} g</td><td>${fmt(g / M * 100, 1)}%</td><td><b>${fmt(m * g / M, 2)} g</b></td></tr>`; }).join('');
 }

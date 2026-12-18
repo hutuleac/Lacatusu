@@ -395,3 +395,5 @@ section{scroll-margin-top:64px}
 svg circle[fill="#ff6b5e"],svg circle[fill="#a9b4c9"],svg circle[fill="#ffd23f"]{cursor:help;transform-box:fill-box;transform-origin:center;transition:transform .2s var(--ease)}
 @media (hover:hover){svg circle[fill="#ff6b5e"]:hover,svg circle[fill="#a9b4c9"]:hover,svg circle[fill="#ffd23f"]:hover{transform:scale(1.5)}}
 @media (max-width:600px){.tip{font-size:16px}}
+svg[data-tip],svg [data-tip],[data-tip]:not(.term){cursor:help}
+@media (hover:hover){svg [data-tip]:hover{filter:brightness(1.3)}}

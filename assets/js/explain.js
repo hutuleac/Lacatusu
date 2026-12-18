@@ -1,5 +1,6 @@
 // Explicații la cerere: termenii-cheie din text, particulele din desene și orice [data-tip]
 // arată o definiție scurtă la hover (calculator) sau la atingere (telefon).
+import { TIPS } from '../data/tips.js';
 // Tot aici: textul din desenele SVG nu coboară sub 12 px pe ecrane mici.
 
 const GLOSSAR = [
@@ -73,7 +74,14 @@ function show(target, text, x, y) {
   tip.style.top = (top < 60 ? (y ?? r.bottom) + 14 : top) + 'px';
 }
 function hide() { tip?.classList.remove('on'); cur = null; }
-const textOf = el => el.closest?.('[data-tip]')?.dataset.tip || partTip(el);
+const textOf = el => partTip(el) || el.closest?.('[data-tip]')?.dataset.tip;
+
+// Explicațiile desenelor din tips.js, plus <title> din SVG transformat în explicație
+const PAGE = TIPS[location.pathname.split('/').pop().replace('.html', '')] || {};
+function applyTips() {
+  Object.entries(PAGE).forEach(([sel, t]) => document.querySelectorAll(sel).forEach(el => { if (el.dataset.tip !== t) el.dataset.tip = t; }));
+  document.querySelectorAll('svg title').forEach(t => { const p = t.parentElement; p.dataset.tip = t.textContent; p.setAttribute('aria-label', t.textContent); t.remove(); });
+}
 const holder = el => el.closest?.('[data-tip]') || el;
 
 /* ---------- text SVG lizibil pe telefon ---------- */
@@ -108,7 +116,7 @@ export function initExplain() {
   addEventListener('scroll', () => { if (cur && Math.abs(scrollY - y0) > 60) hide(); }, { passive: true });
   addEventListener('keydown', e => e.key === 'Escape' && hide());
 
-  fitSvgText(); let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(fitSvgText, 150); });
+  applyTips(); fitSvgText(); let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(fitSvgText, 150); });
   new MutationObserver(ms => { const s = new Set(); ms.forEach(m => { const v = m.target.closest?.('svg') || m.target.querySelector?.('svg') && m.target; v && s.add(v); });
-    s.forEach(v => fitSvgText(v.tagName === 'svg' ? v.parentElement : v)); }).observe(document.body, { subtree: true, childList: true });
+    s.forEach(v => fitSvgText(v.tagName === 'svg' ? v.parentElement : v)); if (s.size) applyTips(); }).observe(document.body, { subtree: true, childList: true });
 }

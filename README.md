@@ -29,7 +29,7 @@ Site static: HTML, JavaScript fără framework și Three.js de pe CDN. Generator
 - `tools/build.py`: lista lecțiilor (`UNITS`), antetul, navigarea, butonul spre lecția următoare și cuprinsul.
 - `assets/js/<lecție>.js`: interacțiunile fiecărei lecții.
 - `assets/js/` module comune: `common.js` (pași, predicții, verificări, carduri, misiunea), `fx.js` (indicii proactive, confetti, animații de intrare, efect la apăsare), `explain.js` (explicații pentru termeni și particule, text SVG lizibil pe mobil), `elements.js` (date și calcule chimice), `draw.js` (SVG), `atom3d.js`, `crystal3d.js`, `molecule3d.js`, `ptable.js`, `ionlab.js`, `teste.js`.
-- `assets/data/`: `bank.js` (întrebările misiunilor), `teste-u3.js`, `teste-u4.js`.
+- `assets/data/`: `bank.js` (întrebările misiunilor), `teste-u3.js`, `teste-u4.js`, `tips.js` (explicațiile desenelor și graficelor, pe lecții).
 - `assets/css/app.css`: sistemul de design. `PRODUCT.md`: publicul și principiile.
 - Pagina salvată a site-ului vechi e păstrată doar ca referință.
 
@@ -37,7 +37,7 @@ Site static: HTML, JavaScript fără framework și Three.js de pe CDN. Generator
 
 - Butoanele nu fac zoom la dublu-tap (`touch-action: manipulation`).
 - Modelele 3D se rotesc cu swipe orizontal; swipe-ul vertical și rotița derulează pagina.
-- Termenii subliniați punctat și particulele din desene arată o explicație la atingere.
+- Termenii subliniați punctat, particulele, desenele și graficele arată o explicație la atingere.
 - Textul din desene nu coboară sub 12 px.
 
 Progresul elevului (scoruri, note) se salvează doar în browser (`localStorage`, cheia `ia-chimie7`).

@@ -10,9 +10,10 @@ Lecții interactive statice pentru clasa a VII-a. Publicul: copii de 12–13 ani
 - Refolosește ce există înainte să scrii cod nou: `data-predict`, `data-steps`, `data-check`, `.flip`, `mountQuest`, `pickQuestions`, `parseFormula`, `molarMass`, `crossFormula`, `fmt` sau `sci`.
 - Masele atomice sunt rotunjite ca în manual (Cl 35,5). Numerele afișate folosesc virgula zecimală (`fmt`), iar intrările acceptă și virgula (`parseNum`).
 - Design: temă închisă, culori pentru particule p `#ff6b5e`, n `#a9b4c9`, e `#ffd23f`, accent `#5ad1ff`. Fără etichete mici deasupra titlurilor. Animațiile respectă `prefers-reduced-motion`. Nu pune link sau buton în interiorul unui `<button>`.
-- Mișcarea și explicațiile vin din `fx.js` și `explain.js`, pornite de `initPage()`. Un grup interactiv nou primește indiciu automat dacă folosește clasele existente (`.opts`, `.picker`, `.seg`, `[data-check]` etc.). Pentru o explicație pe un element, pune `data-tip="..."`; termenii noi de glosar intră în `GLOSSAR` din `explain.js`.
+- Mișcarea și explicațiile vin din `fx.js` și `explain.js`, pornite de `initPage()`. Un grup interactiv nou primește indiciu automat dacă folosește clasele existente (`.opts`, `.picker`, `.seg`, `[data-check]` etc.). Pentru o explicație pe un element, pune `data-tip="..."` (pentru desenele redesenate din JS, adaugă selectorul în `assets/data/tips.js`). Nu pune explicații pe SVG-urile din laboratoare unde copilul atinge des, și nici pe linii subțiri pe care degetul nu le nimerește; termenii noi de glosar intră în `GLOSSAR` din `explain.js`.
 - Handler de tastă: nu scrie `onkeydown = e => cond && f()`. Întoarce false și blochează tastarea. Folosește `if (e.key === 'Enter') { e.preventDefault(); f(); }`.
 - Nu folosi text cu gradient și nici umbre colorate (le semnalează hook-ul de design). Culorile tari se folosesc pline.
+- Id-urile din `content/` nu pot fi `bar` (e bara de progres din antet) și nu se pot repeta pe pagină.
 - Orice element pus direct în `<body>` cu `position: fixed` trebuie adăugat la excepțiile din `body>:not(...)` din `app.css`.
 - Afirmațiile științifice și istorice trebuie să poată fi verificate. Dacă un număr se poate calcula, calculează-l în cod.
 

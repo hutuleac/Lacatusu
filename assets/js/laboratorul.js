@@ -79,10 +79,10 @@ function drawCyl() {
   const y = v => 330 - v * 3.1, top = y(vol);
   let marks = '';
   for (let v = 0; v <= 100; v += 2) marks += `<line x1="${v % 10 ? 86 : 80}" x2="104" y1="${y(v)}" y2="${y(v)}" stroke="#cfe8ff" stroke-width="${v % 10 ? 1 : 2}"/>${v % 10 ? '' : `<text x="74" y="${y(v) + 5}" text-anchor="end" fill="#a7b1c9" font-size="14">${v}</text>`}`;
-  $('#cyl').innerHTML = `<path d="M80 ${top + 6} q30 10 60 0 V330 H80z" fill="#5ad1ff" opacity=".55"/>
+  $('#cyl').innerHTML = `<path d="M80 ${top - 5} q30 10 60 0 V330 H80z" fill="#5ad1ff" opacity=".55"/>
     <rect x="80" y="${y(100) - 14}" width="60" height="${330 - y(100) + 14}" fill="rgb(90 209 255 / .05)" stroke="#cfe8ff" stroke-width="3" rx="4"/>
     <path d="M60 345 h100" stroke="#cfe8ff" stroke-width="5"/>${marks}
-    <line x1="150" x2="230" y1="${top + 11}" y2="${top + 11}" stroke="#ffd23f" stroke-dasharray="4 4"/><text x="232" y="${top + 6}" text-anchor="end" fill="#ffd23f" font-size="13">ochiul aici</text>`;
+    <line x1="150" x2="230" y1="${top}" y2="${top}" stroke="#ffd23f" stroke-dasharray="4 4"/><text x="232" y="${top - 5}" text-anchor="end" fill="#ffd23f" font-size="13">ochiul aici</text>`;
   $('#cylIn').value = ''; $('#cylFb').textContent = '';
 }
 const cylCheck = () => {

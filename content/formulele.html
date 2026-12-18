@@ -1,0 +1,136 @@
+<!--{"short":"Formule chimice","desc":"Lecție interactivă de chimie, clasa a VII-a: formula chimică, indici, formula din valențe (în cruce), valența din formulă, formule cu ioni. Cu laborator și jocuri.","nav":[["ce","Ce este"],["cruce","În cruce"],["lab","Laborator"],["invers","Invers"],["numara","Numără atomii"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum scrii o substanță cu doar câteva litere?</h1>
+      <p class="lead">Simbolurile îți spun <b>ce</b> atomi sunt. Cifrele mici de jos îți spun <b>câți</b>. Iar valențele, puse „în cruce”, îți dau cifrele singure.</p>
+      <button class="btn" id="crossReplay">Arată-mi din nou</button>
+    </div>
+    <div class="panel"><svg id="crossHero" viewBox="0 0 560 300" role="img" aria-label="Al cu valența III și O cu valența II; valențele se încrucișează și devin indicii: Al2O3"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Formula sulfurii de aluminiu e <b>Al₂S₃</b>. Ce îți spune ea?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>2 grame de aluminiu și 3 grame de sulf</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>2 atomi de aluminiu la 3 atomi de sulf</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Aluminiul are valența 2, iar sulful valența 3</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Cifrele mici de jos se numesc <b>indici</b> și arată numărul de atomi. Valențele sunt exact invers: Al are III, S are II, iar „în cruce” ele devin indicii.</p></div></div>
+  </div>
+</div></section>
+
+<section id="ce"><div class="wrap">
+  <h2 class="in-view">Ce este o formulă chimică</h2>
+  <div class="def">Scrierea unei substanțe cu ajutorul <b>simbolurilor chimice</b> și al <b>indicilor numerici</b> se numește formulă chimică.</div>
+  <div class="duo">
+    <div class="panel" style="text-align:center">
+      <p class="formula" style="font-size:clamp(3rem,10vw,5rem)" id="anat"><span data-p="s1" tabindex="0">C</span><span data-p="s2" tabindex="0">H</span><sub data-p="i" tabindex="0">4</sub></p>
+      <p class="mute" id="anatTxt" aria-live="polite">Treci peste fiecare parte a formulei.</p>
+    </div>
+    <div class="cases" style="grid-template-columns:1fr">
+      <div class="case"><b>Simbolurile</b><span>arată ce elemente sunt: în CH₄, carbon și hidrogen.</span></div>
+      <div class="case"><b>Indicele</b><span>cifra mică din dreapta-jos: câți atomi din acel element. CH₄ are 4 atomi de H.</span></div>
+      <div class="case"><b>Indicele 1 nu se scrie</b><span>CH₄ are un atom de C, dar nu scriem C₁H₄.</span></div>
+    </div>
+  </div>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr);margin-top:24px">
+    <div class="case"><b>Molecule din 2 atomi</b><span>H₂, N₂, O₂, Cl₂, I₂</span></div>
+    <div class="case"><b>Molecule din mai mulți</b><span>P₄ (fosfor), S₈ (sulf)</span></div>
+    <div class="case"><b>Doar simbolul</b><span>gazele nobile (Ne, Ar) și metalele (Ag, Cu, Fe)</span></div>
+  </div>
+  <p class="note" style="margin-top:16px">Berzelius, care a inventat simbolurile, a scris și primele formule. Doar că punea cifrele sus (H²O). Azi le scriem jos: H₂O.</p>
+</div></section>
+
+<section id="cruce"><div class="wrap">
+  <h2 class="in-view">Formula din valențe: trei pași</h2>
+  <ol class="steps" style="counter-reset:s">
+    <li class="on">Scrii simbolurile: <b>Al</b> și <b>O</b>.</li>
+    <li class="on">Scrii deasupra valența fiecăruia: Al<sup>III</sup> O<sup>II</sup>.</li>
+    <li class="on">Indicele fiecărui element e valența celuilalt („în cruce”), simplificat dacă se poate: <b>Al₂O₃</b>. Verificare: 3 · 2 = 2 · 3 = 6 ✓</li>
+  </ol>
+  <p style="margin-top:18px">Regula, cu litere: pentru <b>AₙBₘ</b>, cu valențele x și y: <b>n · x = m · y</b>.</p>
+  <div class="scroll-x"><table class="tbl">
+    <tr><th>Substanța</th><th>Valențe</th><th>În cruce</th><th>Formula</th></tr>
+    <tr><td>amoniac</td><td>N<sup>III</sup> H<sup>I</sup></td><td>N₁H₃</td><td><b>NH₃</b></td></tr>
+    <tr><td>acid sulfhidric</td><td>H<sup>I</sup> S<sup>II</sup></td><td>H₂S₁</td><td><b>H₂S</b></td></tr>
+    <tr><td>dioxid de carbon</td><td>C<sup>IV</sup> O<sup>II</sup></td><td>C₂O₄ → simplifici cu 2</td><td><b>CO₂</b></td></tr>
+    <tr><td>clorură de fier (II)</td><td>Fe<sup>II</sup> Cl<sup>I</sup></td><td>Fe₁Cl₂</td><td><b>FeCl₂</b></td></tr>
+    <tr><td>oxid de calciu</td><td>Ca<sup>II</sup> O<sup>II</sup></td><td>Ca₂O₂ → simplifici cu 2</td><td><b>CaO</b></td></tr>
+  </table></div>
+</div></section>
+
+<section id="lab"><div class="wrap">
+  <h2 class="in-view">Laborator: pune tu indicii</h2>
+  <p class="lead in-view">Alege două elemente, apoi potrivește indicii până când „valența × indice” e la fel de ambele părți. Formula trebuie să fie și simplificată.</p>
+  <div class="lab">
+    <div>
+      <p class="mute" style="margin:0 0 6px">Primul element</p><div class="picker" id="fA"></div>
+      <p class="mute" style="margin:14px 0 6px">Al doilea element</p><div class="picker" id="fB"></div>
+      <svg id="fSvg" viewBox="0 0 420 200" role="img" aria-label="Formula cu valențele deasupra" style="margin-top:12px"></svg>
+    </div>
+    <div class="ctrl">
+      <div class="cnt"><span class="lbl" id="iaL"></span><button data-i="a,-1" aria-label="Micșorează primul indice">−</button><output id="ia">1</output><button data-i="a,1" aria-label="Mărește primul indice">+</button></div>
+      <div class="cnt"><span class="lbl" id="ibL"></span><button data-i="b,-1" aria-label="Micșorează al doilea indice">−</button><output id="ib">1</output><button data-i="b,1" aria-label="Mărește al doilea indice">+</button></div>
+      <div class="def" id="fChk" style="margin:0" aria-live="polite"></div>
+      <div class="row"><button class="btn ghost" id="fHint">Arată-mi în cruce</button></div>
+      <p class="mute" id="fScore" style="margin:0"></p>
+    </div>
+  </div>
+  <p class="note" style="margin-top:12px">Ca în manual, nemetalele C, N, P și S apar aici doar în compuși cu oxigenul.</p>
+</div></section>
+
+<section id="invers"><div class="wrap">
+  <h2 class="in-view">Invers: valența din formulă</h2>
+  <p class="lead in-view">Știi formula și o valență? O afli pe cealaltă. În SO₂: oxigenul are II, iar 2 atomi · II = 4, deci sulful (1 atom) are <b>IV</b>. În SO₃: 3 · 2 = 6, deci sulful are <b>VI</b>.</p>
+  <div class="quest" id="invGame"></div>
+</div></section>
+
+<section id="numara"><div class="wrap">
+  <h2 class="in-view">Formule cu ioni și formule mai lungi</h2>
+  <p class="lead in-view">La compușii ionici, formula nu arată molecule, ci <b>perechi de ioni</b>: NaCl = Na⁺Cl⁻ (1 : 1), CaCl₂ = un Ca²⁺ la doi Cl⁻.</p>
+  <div class="panel in-view">
+    <h3>Joc: numără atomii</h3>
+    <p class="mute">Câți atomi sunt, în total, într-o unitate din formulă?</p>
+    <div id="countGame"></div>
+  </div>
+  <h3 style="margin-top:36px">Pas cu pas: 4 molecule de CO și 10 molecule de NO₂. Câți atomi de oxigen?</h3>
+  <div data-steps><ol class="steps">
+    <li>CO are 1 atom de O: 4 · 1 = 4.</li>
+    <li>NO₂ are 2 atomi de O: 10 · 2 = 20.</li>
+    <li>Total: <b>24 de atomi de oxigen</b>.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <div class="ro" style="margin-top:44px">
+    <div class="case" style="text-align:center;min-width:150px"><span class="mute">9 atomi</span><b class="zread" style="font-size:2.2rem;margin:4px 0">NH₄NO₃</b><span>Târgu Mureș</span></div>
+    <div><h3>Fabrica de formule de la Târgu Mureș</h3><p><b>Azomureș</b>, cea mai mare fabrică de îngrășăminte din România, pornește de la metan (CH₄) și azotul din aer. Produce amoniac (NH₃), apoi azotat de amoniu (NH₄NO₃), un îngrășământ. În NH₄NO₃ numeri 2 atomi de N, 4 de H și 3 de O: 9 atomi.</p></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„CH₄ are 4 atomi de carbon.”</div><div class="b"><small>Corect</small>Indicele e după H: 4 de hidrogen, 1 de carbon.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Oxidul de calciu e Ca₂O₂.”</div><div class="b"><small>Corect</small>Se simplifică: CaO.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„NaCl e o moleculă.”</div><div class="b"><small>Corect</small>E compus ionic: perechi de ioni Na⁺Cl⁻.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„În SO₃ sulful are valența III.”</div><div class="b"><small>Corect</small>3 atomi O · II = 6: sulful are VI.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Formula</b> = simboluri + indici. Indicele = număr de atomi. Indicele 1 nu se scrie.</div>
+    <div><b>Un singur element:</b> Xₙ (H₂, O₂, P₄, S₈). Metalele și gazele nobile: doar simbolul.</div>
+    <div><b>Din valențe:</b> în cruce, apoi simplifici. Verifici: n · x = m · y.</div>
+    <div><b>Compușii ionici:</b> formula arată raportul ionilor, nu molecule.</div>
+  </div>
+</div></section>

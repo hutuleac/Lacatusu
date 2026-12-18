@@ -2,8 +2,9 @@
 
 Lecții interactive statice: HTML, vanilla JS și Three.js de pe CDN. Nu au pas de build.
 
-- `chimie-7/index.html`: cuprinsul capitolului
-- `chimie-7/atomul.html`: lecția-pilot în formatul nou (atom 3D, zoom, laborator, joc de simboluri, misiune finală)
+- `content/<lecție>.html`: conținutul fiecărei lecții. Paginile din `chimie-7/` se generează cu `python3 tools/build.py` (nu le edita direct)
+- `assets/js/<lecție>.js`: interacțiunile fiecărei lecții. Modulele comune sunt `common.js` (misiuni, pași, carduri), `ionlab.js`, `ptable.js`, `atom3d.js`, `crystal3d.js` și `molecule3d.js`
+- `assets/data/`: banca de întrebări și testele recapitulative
 - `assets/js/elements.js`: logica pentru atom, cu test în `tests/` (`node --test tests/`)
 - Pagina salvată a site-ului vechi e păstrată doar ca referință.
 

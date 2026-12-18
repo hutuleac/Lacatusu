@@ -1,0 +1,90 @@
+<!--{"short":"Recapitulare","desc":"Recapitulare interactivă de chimie, clasa a VII-a: ioni, molecule, compuși ionici, valență, formule, masă molară și calcule. Cu joc de sortare, probleme ca la test și misiune mixtă.","nav":[["harta","Harta unității"],["sortare","Sortare"],["test","Cum arată testul"],["probleme","Probleme"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero" style="grid-template-columns:1fr">
+    <div>
+      <h1>Ești gata de test?</h1>
+      <p class="lead">Toată unitatea 4 pe o singură pagină: harta ideilor, un joc de sortare, două probleme ca la test și o misiune cu întrebări din toate lecțiile.</p>
+    </div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Încălzire</h2>
+    <p class="lead">Care dintre aceste substanțe conduce curentul când e dizolvată în apă?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Zahărul</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Sarea de bucătărie</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Alcoolul</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> NaCl e compus ionic: în apă, ionii Na⁺ și Cl⁻ devin mobili și conduc curentul. Zahărul și alcoolul sunt formate din molecule, care rămân întregi și nu transportă sarcină.</p></div></div>
+  </div>
+</div></section>
+
+<section id="harta"><div class="wrap">
+  <h2 class="in-view">Harta unității</h2>
+  <p class="lead in-view">Apasă pe fiecare lecție ca să vezi ce trebuie să știi și un exemplu.</p>
+  <div class="flips four" id="map"></div>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr);margin-top:20px">
+    <div class="case"><b>Izoelectronice</b><span>același număr de electroni: Na⁺, Mg²⁺, Al³⁺, O²⁻, F⁻ și Ne au câte 10.</span></div>
+    <div class="case"><b>Ion pozitiv / negativ</b><span>mai puțini, respectiv mai mulți electroni decât protoni.</span></div>
+    <div class="case"><b>Ionic / molecular</b><span>metal + nemetal (NaCl) / numai nemetale (H₂O).</span></div>
+  </div>
+</div></section>
+
+<section id="sortare"><div class="wrap">
+  <h2 class="in-view">Joc: ion, moleculă sau compus ionic?</h2>
+  <p class="lead in-view">Apasă pe o specie, apoi pe cutia potrivită. Sunt 12.</p>
+  <div class="panel">
+    <div class="picker" id="pool"></div>
+    <div class="cases" style="grid-template-columns:repeat(4,1fr);margin-top:14px" id="bins"></div>
+    <div class="fb" id="sortFb" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section id="test"><div class="wrap">
+  <h2 class="in-view">Cum arată testul din manual</h2>
+  <p class="lead in-view">Patru subiecte, 90 de puncte plus 10 din oficiu.</p>
+  <ol class="timeline">
+    <li><b class="y">I · 20p</b><span><b>Completare:</b> zece enunțuri cu un cuvânt lipsă: ionizare, compus ionic, valență, electroliți…</span></li>
+    <li><b class="y">II · 20p</b><span><b>Alegere:</b> cinci întrebări cu un singur răspuns corect, unele cu un mic calcul.</span></li>
+    <li><b class="y">III · 20p</b><span><b>Problemă:</b> afli o formulă din raportul atomic și faci un calcul cu moli.</span></li>
+    <li><b class="y">IV · 30p</b><span><b>Problemă:</b> formula din procente, apoi mase de element și impurități.</span></li>
+  </ol>
+  <a class="btn" href="teste-u4.html" style="text-decoration:none">Dă un test recapitulativ cu notă →</a>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <h3>O substanță din miere (ca subiectul III)</h3>
+  <p class="mute">Substanța A conține C, H și O, are 24 de atomi în moleculă și raportul atomic C : H : O = 1 : 2 : 1. a) Formula? b) Ce masă de apă conține tot atâta oxigen cât 9 g de A?</p>
+  <div data-steps><ol class="steps">
+    <li>a) 1 + 2 + 1 = 4 părți; 24 / 4 = 6 → <b>C₆H₁₂O₆</b> (glucoza sau fructoza).</li>
+    <li>b) M(A) = 6 · 12 + 12 · 1 + 6 · 16 = 180 g/mol. n = 9 / 180 = 0,05 mol A.</li>
+    <li>O moleculă are 6 atomi O → 0,05 · 6 = 0,3 mol de atomi O.</li>
+    <li>Apa are un atom O pe moleculă → 0,3 mol H₂O = 0,3 · 18 = <b>5,4 g de apă</b>.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <h3 style="margin-top:36px">Oxidul unui metal divalent</h3>
+  <p class="mute">Oxidul MO al unui metal divalent conține 20% oxigen. Ce metal e?</p>
+  <div data-steps><ol class="steps">
+    <li>În 100 g: 20 g O = 20 / 16 = 1,25 mol O.</li>
+    <li>Formula MO → tot 1,25 mol de metal, cu masa 100 − 20 = 80 g.</li>
+    <li>Masa atomică = 80 / 1,25 = 64 → <b>cuprul</b> (CuO).</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Cele mai frecvente greșeli din unitate</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Ionul pozitiv se formează prin acceptare.”</div><div class="b"><small>Corect</small>Prin cedare de electroni (metalele).</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Compușii ionici conduc și solizi.”</div><div class="b"><small>Corect</small>Doar în soluție sau topitură.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Raportul atomic al apei e 1 : 8.”</div><div class="b"><small>Corect</small>1 : 8 e raportul de masă. Atomic: 2 : 1.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„n = M / m.”</div><div class="b"><small>Corect</small>n = m / M.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea mare: zece lacăte</h2>
+  <p class="lead in-view">Zece întrebări amestecate din toate lecțiile unității 4. La fiecare rundă primești altele.</p>
+  <div class="quest" id="quest"></div>
+</div></section>

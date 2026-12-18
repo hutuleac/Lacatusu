@@ -1,0 +1,150 @@
+<!--{"short":"Masa molară","desc":"Lecție interactivă de chimie, clasa a VII-a: molul, numărul lui Avogadro, masa molară, calcule n = m / M. Cu constructor de masă molară, cântarul molilor și probleme rezolvate.","nav":[["mol","Molul"],["masa","Masa molară"],["constructor","Constructor"],["calcule","Grame ↔ moli"],["probleme","Probleme"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Același număr de bucăți, greutăți diferite</h1>
+      <p class="lead">O duzină de pepeni și o duzină de nuci au tot 12 bucăți, dar nu cântăresc la fel. Cu molii e la fel: un mol din orice substanță are <b>6,022 · 10²³</b> particule, dar fiecare cântărește altfel.</p>
+      <div class="seg" id="heroSeg" role="group" aria-label="Substanța de pe cântar"></div>
+    </div>
+    <div class="panel"><svg id="scaleSvg" viewBox="0 0 560 320" role="img" aria-label="Cântar cu un mol din două substanțe"></svg><p class="note" id="scaleTxt" style="margin:6px 0 0" aria-live="polite"></p></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Un mol de fier și un mol de apă. Ce au la fel?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Aceeași masă</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Același număr de particule</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Același volum</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Un mol de fier are 6,022 · 10²³ atomi și cântărește 56 g. Un mol de apă are 6,022 · 10²³ molecule și cântărește doar 18 g.</p></div></div>
+  </div>
+</div></section>
+
+<section id="mol"><div class="wrap">
+  <h2 class="in-view">Molul și numărul lui Avogadro</h2>
+  <div class="scroll-x"><table class="tbl" style="max-width:720px">
+    <tr><th>Mărimea</th><th>Simbol</th><th>Unitatea (SI)</th><th>Simbolul unității</th></tr>
+    <tr><td>masa</td><td>m</td><td>kilogramul</td><td>kg</td></tr>
+    <tr><td>cantitatea de substanță</td><td>n</td><td><b>molul</b></td><td>mol</td></tr>
+  </table></div>
+  <div class="def"><b>Molul</b> e cantitatea de substanță care conține <b>6,022 · 10²³ particule</b>: atomi, molecule, ioni sau perechi de ioni. Numărul se numește <b>numărul lui Avogadro</b> (Nₐ).</div>
+  <div class="duo">
+    <div class="ask"><h3>Avogadro n-a cunoscut „numărul lui Avogadro”</h3><p class="mute" style="margin:0">Amedeo Avogadro a propus în 1811 că volume egale de gaze, în aceleași condiții, au același număr de molecule. Numele de „numărul lui Avogadro” l-a dat abia în 1909 Jean Perrin, în onoarea lui. Din 2019 valoarea e fixată exact: 6,02214076 · 10²³.</p></div>
+    <div class="ask"><h3>Kilogramul numărul 2 e al României</h3><p class="mute" style="margin:0">Până în 2019, kilogramul era masa unui cilindru de platină și iridiu păstrat lângă Paris. În 1889 țările au primit copii oficiale, iar România a primit prototipul național cu numărul 2. Azi kilogramul e definit printr-o constantă a naturii.</p></div>
+  </div>
+</div></section>
+
+<section id="masa"><div class="wrap">
+  <h2 class="in-view">Masa molară</h2>
+  <div class="def"><b>Masa molară (M)</b> = masa unui mol de substanță, în <b>g/mol</b>. O calculezi adunând, pentru fiecare element din formulă, masa atomică × numărul de atomi.</div>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>M(H₂)</b><span>2 · 1 = <b>2 g/mol</b></span></div>
+    <div class="case"><b>M(CaO)</b><span>40 + 16 = <b>56 g/mol</b></span></div>
+    <div class="case"><b>M(Fe₂S₃)</b><span>2 · 56 + 3 · 32 = 112 + 96 = <b>208 g/mol</b></span></div>
+  </div>
+  <div class="scroll-x"><table class="tbl" style="margin-top:22px">
+    <tr><th>1 mol de</th><th>cântărește</th><th>și conține</th></tr>
+    <tr><td>Fe</td><td>56 g</td><td>6,022 · 10²³ atomi de Fe</td></tr>
+    <tr><td>Ne</td><td>20 g</td><td>6,022 · 10²³ atomi de Ne</td></tr>
+    <tr><td>NaCl</td><td>58,5 g</td><td>6,022 · 10²³ perechi de ioni Na⁺Cl⁻</td></tr>
+    <tr><td>H₂</td><td>2 g</td><td>6,022 · 10²³ molecule de H₂</td></tr>
+    <tr><td>NH₃</td><td>17 g</td><td>6,022 · 10²³ molecule de NH₃</td></tr>
+  </table></div>
+</div></section>
+
+<section id="constructor"><div class="wrap">
+  <h2 class="in-view">Laborator: construiește molecula, află masa molară</h2>
+  <p class="lead in-view">Apasă pe atomi ca să-i pui în formulă. Masa molară se calculează pe loc. Încearcă provocările.</p>
+  <div class="lab">
+    <div>
+      <div class="picker" id="atomBtns" aria-label="Adaugă atomi"></div>
+      <p class="formula" id="mmF" style="margin:18px 0 6px;min-height:1.2em"></p>
+      <p id="mmCalc" class="lead" style="font-variant-numeric:tabular-nums" aria-live="polite"></p>
+      <div class="row"><button class="btn ghost" id="mmUndo">Scoate ultimul</button><button class="btn ghost" id="mmClear">Golește</button></div>
+    </div>
+    <div class="ctrl">
+      <div class="card-id"><div class="big" id="mmM" style="font-size:48px">0</div><div><b>g/mol</b><br><span class="mute">masa molară</span></div></div>
+      <div class="mission" id="mmMission" aria-live="polite"></div>
+      <p class="note" style="margin:0">Mase atomice rotunjite, ca în manual: H 1, C 12, N 14, O 16, Na 23, S 32, Cl 35,5, Ca 40, Fe 56.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="calcule"><div class="wrap">
+  <h2 class="in-view">Din grame în moli și înapoi</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b class="formula" style="font-size:2rem">n = m / M</b><span>molii, din masă</span></div>
+    <div class="case"><b class="formula" style="font-size:2rem">m = n · M</b><span>masa, din moli</span></div>
+    <div class="case"><b class="formula" style="font-size:2rem">N = n · Nₐ</b><span>numărul de particule</span></div>
+  </div>
+  <div class="panel in-view" style="margin-top:24px">
+    <h3>Cântarul molilor</h3>
+    <div class="row"><div class="seg" id="cSub" role="group" aria-label="Substanța"></div></div>
+    <label class="mute" for="cN" style="display:block;margin-top:14px">Moli: <b id="cNv"></b></label>
+    <input type="range" id="cN" min="0.1" max="5" step="0.1" value="1">
+    <div class="cases" style="grid-template-columns:repeat(3,1fr);margin-top:10px" aria-live="polite">
+      <div class="case"><span class="mute">n</span><b class="zread" id="cn" style="font-size:1.9rem"></b></div>
+      <div class="case"><span class="mute">m = n · M</span><b class="zread" id="cm" style="font-size:1.9rem"></b></div>
+      <div class="case"><span class="mute">N = n · 6,022 · 10²³</span><b class="zread" id="cp" style="font-size:1.9rem"></b></div>
+    </div>
+  </div>
+  <p class="mute" style="margin-top:18px"><b>Multipli:</b> 1 kmol = 1000 mol, 1 mol = 1000 mmol. Se potrivesc cu masele: mmol ↔ mg, mol ↔ g, kmol ↔ kg. 1 mmol de apă cântărește 18 mg.</p>
+  <div class="ask try">
+    <h3>Rândul tău: câți moli sunt în 90 g de apă?</h3>
+    <div class="row" data-check="5" data-yes="Corect! M(H₂O) = 18 g/mol, n = 90 / 18 = 5 mol." data-no="Nu chiar. Calculează M(H₂O) = 2 · 1 + 16, apoi n = m / M."><input class="num" type="text" inputmode="decimal" aria-label="Moli de apă"><span class="mute">mol</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme rezolvate</h2>
+  <h3>640 g de oxigen (O₂): câți moli, câte molecule, câți atomi?</h3>
+  <div data-steps><ol class="steps">
+    <li>M(O₂) = 2 · 16 = 32 g/mol. n = 640 / 32 = <b>20 mol</b> O₂.</li>
+    <li>N = 20 · 6,022 · 10²³ = <b>120,44 · 10²³ molecule</b> (= 1,2044 · 10²⁵).</li>
+    <li>Fiecare moleculă are 2 atomi: 2 · 120,44 · 10²³ = <b>240,88 · 10²³ atomi</b>.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <h3 style="margin-top:36px">Amestec echimolar de Fe și S, 17,6 g. Ce procent e fier?</h3>
+  <p class="mute">Echimolar = același număr de moli din fiecare.</p>
+  <div data-steps><ol class="steps">
+    <li>Notăm cu a molii din fiecare: 56a + 32a = 17,6 → 88a = 17,6 → <b>a = 0,2 mol</b>.</li>
+    <li>Masa de fier: 0,2 · 56 = <b>11,2 g</b>.</li>
+    <li>Procentul: 11,2 / 17,6 · 100 = <b>63,6% Fe</b>.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <div class="ask try">
+    <h3>Adevărat sau fals: „88 g de CO₂ conțin 36,132 · 10²³ atomi.”</h3>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span>Adevărat</button>
+      <button class="opt" data-ok="0"><span class="k">F</span>Fals</button>
+    </div>
+    <div class="reveal"><div><p><b>Adevărat.</b> M(CO₂) = 44 g/mol, deci 88 g = 2 mol de molecule. Fiecare are 3 atomi: 6 mol de atomi = 6 · 6,022 · 10²³ = 36,132 · 10²³.</p></div></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„M(H₂O) = 1 + 16 = 17.”</div><div class="b"><small>Corect</small>Doi atomi de H: 2 · 1 + 16 = 18 g/mol.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„n = M / m.”</div><div class="b"><small>Corect</small>n = m / M: masa împărțită la masa molară.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Masa molară se măsoară în grame.”</div><div class="b"><small>Corect</small>În grame pe mol: g/mol.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„1 mol = 100 mmol.”</div><div class="b"><small>Corect</small>1 mol = 1000 mmol.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Molul</b> = 6,022 · 10²³ particule. Simbol n, unitate mol.</div>
+    <div><b>Masa molară M</b> = suma maselor atomice × indici, în g/mol. M(H₂O) = 18.</div>
+    <div><b>n = m / M</b>, m = n · M, N = n · 6,022 · 10²³.</div>
+    <div><b>mmol ↔ mg, mol ↔ g, kmol ↔ kg.</b> Echimolar = moli egali.</div>
+  </div>
+</div></section>

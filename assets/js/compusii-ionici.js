@@ -2,12 +2,11 @@ import { initPage, mountQuest, pickQuestions, $, $$ } from './common.js';
 import { BANK } from '../data/bank.js';
 import { shellsSVG, COL } from './draw.js';
 import { gcd, sub } from './elements.js';
+import { mountSteps } from './steps.js';
 initPage();
-const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---------- Hero: transferul electronului (pilot GSAP) ---------- */
-// Cronologie în 5 pași cu nume; copilul o poate rula, opri la un pas sau derula cu glisorul.
-const tr = $('#xfer'), cap = $('#xCap'), scrub = $('#xScrub'), stepsEl = $('#xSteps');
+const tr = $('#xfer');
 const R = [30, 52, 74];
 const ring = (r, cls = '') => `<circle class="${cls}" r="${r}" fill="none" stroke="${COL.acc}" stroke-opacity=".3" stroke-dasharray="4 6"/>`;
 const dots = (r, n, slots = n, skip = -1) => Array.from({ length: slots }, (_, i) => i === skip ? '' : (a => `<circle cx="${(r * Math.cos(a)).toFixed(1)}" cy="${(r * Math.sin(a)).toFixed(1)}" r="7" fill="${COL.e}"/>`)(i / slots * Math.PI * 2 - Math.PI / 2)).join('');
@@ -24,61 +23,46 @@ tr.innerHTML = `
     <text x="300" y="318" text-anchor="middle" fill="#eef1f8" stroke="none" font-weight="800" font-size="26">NaCl</text></g>
   <circle id="ex" cx="150" cy="96" r="8" fill="${COL.e}"/>`;
 
-const STEPS = [
-  ['Sodiul', 'Sodiul are un singur electron pe ultimul strat. Îl dă ușor.'],
-  ['Clorul', 'Clorul are 7 electroni pe ultimul strat. Îi lipsește unul ca să ajungă la 8.'],
-  ['Transferul', 'Electronul sare de la sodiu la clor.'],
-  ['Ionii', 'Sodiul rămâne cu un proton în plus: Na⁺. Clorul are un electron în plus: Cl⁻.'],
-  ['Atracția', 'Sarcinile opuse se atrag. Așa se formează clorura de sodiu, NaCl.'],
-];
-stepsEl.innerHTML = STEPS.map(([t], i) => `<button data-s="${i}">${i + 1}. ${t}</button>`).join('');
-const stepBtns = $$('button', stepsEl);
-function showStep(i) {
-  if (cap.dataset.s === String(i)) return;
-  cap.dataset.s = i; cap.textContent = STEPS[i][1];
-  stepBtns.forEach((b, k) => b.setAttribute('aria-pressed', k === i));
-}
-showStep(0);
-
-import('gsap').then(({ gsap }) => {
-  const q = s => tr.querySelector(s), orbNa = q('#naOut .orb'), orbCl = q('#cl .orb');
-  const tl = gsap.timeline({ paused: true, defaults: { ease: 'power2.out', duration: .6 },
-    onUpdate() { scrub.value = Math.round(tl.progress() * 1000); let i = STEPS.length - 1; while (i > 0 && tl.time() < tl.labels['s' + i]) i--; showStep(i); } });
-  tl.addLabel('s0')
-    .to(orbNa, { attr: { stroke: COL.e, 'stroke-opacity': .9 } })
-    .to('#ex', { scale: 1.5, transformOrigin: '50% 50%', yoyo: true, repeat: 3, duration: .3 }, '<')
-    .addLabel('s1', '+=.4')
-    .to(orbCl, { attr: { stroke: COL.e, 'stroke-opacity': .9 } }, 's1')
-    .to('#hole', { opacity: 1, scale: 1.3, transformOrigin: '50% 50%', yoyo: true, repeat: 3, duration: .3 }, '<')
-    .addLabel('s2', '+=.4')
-    .to('#ex', { keyframes: [{ x: 108, y: -40 }, { x: 216, y: 74 }], duration: 1.6, ease: 'power1.inOut' }, 's2')
-    .to('#hole', { opacity: 0, duration: .2 })
-    .addLabel('s3', '+=.3')
-    .to('#naOut', { opacity: 0, scale: .6, transformOrigin: '50% 50%' }, 's3')
-    .to(['#naT', '#clT'], { opacity: 0, duration: .3 }, 's3')
-    .to(['#naI', '#clI'], { opacity: 1, duration: .3 }, '<.2')
-    .to(['#naQ', '#clQ'], { opacity: 1, scale: 1, startAt: { scale: 0 }, transformOrigin: '50% 50%', ease: 'back.out(3)' }, '<')
-    .to([orbCl], { attr: { stroke: COL.acc, 'stroke-opacity': .3 } }, '<')
-    .addLabel('s4', '+=.4')
-    .to('#na', { x: 200, duration: 1, ease: 'expo.out' }, 's4')
-    .to('#cl', { x: 400, duration: 1, ease: 'expo.out' }, 's4')
-    .to('#ex', { x: 176, duration: 1, ease: 'expo.out' }, 's4')
-    .to('#pull', { opacity: 1 }, '<.4')
-    .addLabel('s5');
-  gsap.set('#na', { x: 150, y: 170 }); gsap.set('#cl', { x: 440, y: 170 });
-  // fără mișcare: fiecare pas sare direct la starea lui finală
-  const go = i => reduce ? tl.seek(tl.labels['s' + (i + 1)] - .001, false) : tl.tweenFromTo(tl.labels['s' + i], tl.labels['s' + (i + 1)] - .001);
-  stepBtns.forEach((b, i) => b.onclick = () => go(i));
-  scrub.oninput = () => { tl.pause(); tl.progress(scrub.value / 1000); };
-  $('#replay').onclick = () => reduce ? tl.seek(tl.duration(), false) : tl.restart();
-  if (reduce) tl.progress(1); else tl.play();
-}).catch(() => {
-  // GSAP nu s-a încărcat: arăt starea finală, fără controale
-  ['#naOut', '#naT', '#clT', '#hole'].forEach(s => tr.querySelector(s).style.display = 'none');
-  ['#naI', '#clI', '#naQ', '#clQ', '#pull'].forEach(s => tr.querySelector(s).setAttribute('opacity', 1));
-  tr.querySelector('#na').setAttribute('transform', 'translate(200,170)'); tr.querySelector('#cl').setAttribute('transform', 'translate(400,170)');
-  tr.querySelector('#ex').setAttribute('cx', 326); tr.querySelector('#ex').setAttribute('cy', 170);
-  stepsEl.hidden = scrub.hidden = true; $('#replay').hidden = true; showStep(4);
+mountSteps(tr.parentElement, {
+  replay: $('#replay'),
+  steps: [
+    ['Sodiul', 'Sodiul are un singur electron pe ultimul strat. Îl dă ușor.'],
+    ['Clorul', 'Clorul are 7 electroni pe ultimul strat. Îi lipsește unul ca să ajungă la 8.'],
+    ['Transferul', 'Electronul sare de la sodiu la clor.'],
+    ['Ionii', 'Sodiul rămâne cu un proton în plus: Na⁺. Clorul are un electron în plus: Cl⁻.'],
+    ['Atracția', 'Sarcinile opuse se atrag. Așa se formează clorura de sodiu, NaCl.'],
+  ],
+  build(tl, gsap) {
+    const orbNa = tr.querySelector('#naOut .orb'), orbCl = tr.querySelector('#cl .orb');
+    gsap.set('#na', { x: 150, y: 170 }); gsap.set('#cl', { x: 440, y: 170 });
+    tl.addLabel('s0')
+      .to(orbNa, { attr: { stroke: COL.e, 'stroke-opacity': .9 } })
+      .to('#ex', { scale: 1.5, transformOrigin: '50% 50%', yoyo: true, repeat: 3, duration: .3 }, '<')
+      .addLabel('s1', '+=.4')
+      .to(orbCl, { attr: { stroke: COL.e, 'stroke-opacity': .9 } }, 's1')
+      .to('#hole', { opacity: 1, scale: 1.3, transformOrigin: '50% 50%', yoyo: true, repeat: 3, duration: .3 }, '<')
+      .addLabel('s2', '+=.4')
+      .to('#ex', { keyframes: [{ x: 108, y: -40 }, { x: 216, y: 74 }], duration: 1.6, ease: 'power1.inOut' }, 's2')
+      .to('#hole', { opacity: 0, duration: .2 })
+      .addLabel('s3', '+=.3')
+      .to('#naOut', { opacity: 0, scale: .6, transformOrigin: '50% 50%' }, 's3')
+      .to(['#naT', '#clT'], { opacity: 0, duration: .3 }, 's3')
+      .to(['#naI', '#clI'], { opacity: 1, duration: .3 }, '<.2')
+      .to(['#naQ', '#clQ'], { opacity: 1, scale: 1, startAt: { scale: 0 }, transformOrigin: '50% 50%', ease: 'back.out(3)' }, '<')
+      .to(orbCl, { attr: { stroke: COL.acc, 'stroke-opacity': .3 } }, '<')
+      .addLabel('s4', '+=.4')
+      .to('#na', { x: 200, duration: 1, ease: 'expo.out' }, 's4')
+      .to('#cl', { x: 400, duration: 1, ease: 'expo.out' }, 's4')
+      .to('#ex', { x: 176, duration: 1, ease: 'expo.out' }, 's4')
+      .to('#pull', { opacity: 1 }, '<.4')
+      .addLabel('s5');
+  },
+  final() {
+    ['#naOut', '#naT', '#clT', '#hole'].forEach(s => tr.querySelector(s).style.display = 'none');
+    ['#naI', '#clI', '#naQ', '#clQ', '#pull'].forEach(s => tr.querySelector(s).setAttribute('opacity', 1));
+    tr.querySelector('#na').setAttribute('transform', 'translate(200,170)'); tr.querySelector('#cl').setAttribute('transform', 'translate(400,170)');
+    tr.querySelector('#ex').setAttribute('cx', 326); tr.querySelector('#ex').setAttribute('cy', 170);
+  },
 });
 
 /* ---------- Circuitul cu bec ---------- */

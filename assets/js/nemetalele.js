@@ -3,22 +3,53 @@ import { BANK } from '../data/bank.js';
 import { shells } from './elements.js';
 import { nucleus, shellsSVG, SPIN_CSS, lewis, COL } from './draw.js';
 import { mountIonLab } from './ionlab.js';
+import { mountSteps } from './steps.js';
 initPage();
 const L = ['K', 'L', 'M', 'N'];
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-/* ---------- Hero: Cl primește un electron ---------- */
+/* ---------- Hero: Cl primește un electron, în pași ---------- */
 const hero = $('#heroIon');
-function heroFrame(ion) {
-  hero.innerHTML = SPIN_CSS + nucleus(17, 18, 6) + shellsSVG(ion ? [2, 8, 8] : [2, 8, 7], { spin: !reduce }) +
-    `<text x="0" y="196" text-anchor="middle" fill="#eef1f8" font-size="22" font-weight="800">${ion ? 'Cl⁻ · 18 electroni · ca argonul' : 'Cl · 17 electroni'}</text>`;
-  if (ion) return;
-  const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-  c.setAttribute('r', 9); c.setAttribute('fill', COL.acc); hero.append(c);
-  c.animate([{ transform: 'translate(190px,-170px)', opacity: 0 }, { transform: 'translate(103px,-103px)', opacity: 1 }], { duration: 1600, delay: 600, easing: 'cubic-bezier(.16,1,.3,1)', fill: 'both' });
-}
-let ion = false; heroFrame(false);
-if (!reduce) setInterval(() => { ion = !ion; heroFrame(ion); }, 2800);
+const lbl = (id, t, o) => `<text id="${id}" x="0" y="196" text-anchor="middle" fill="#eef1f8" font-size="22" font-weight="800" opacity="${o}">${t}</text>`;
+// 7 electroni pe 8 locuri ale stratului M; locul 1 (dreapta-sus) e cel gol
+const slot = i => { const a = i / 8 * Math.PI * 2 - Math.PI / 2; return [(146 * Math.cos(a)).toFixed(1), (146 * Math.sin(a)).toFixed(1)]; };
+const [hx, hy] = slot(1);
+hero.innerHTML = SPIN_CSS + nucleus(17, 18, 6) + shellsSVG([2, 8], { spin: !reduce }) +
+  `<circle id="orbM" r="146" fill="none" stroke="${COL.acc}" stroke-opacity=".3" stroke-dasharray="4 6"/>
+   ${[0, 2, 3, 4, 5, 6, 7].map(i => `<circle cx="${slot(i)[0]}" cy="${slot(i)[1]}" r="7" fill="${COL.e}"/>`).join('')}
+   <circle id="hole" cx="${hx}" cy="${hy}" r="10" fill="none" stroke="${COL.e}" stroke-width="2" stroke-dasharray="3 3" opacity="0"/>
+   <circle id="ex" cx="${hx}" cy="${hy}" r="9" fill="${COL.acc}" opacity="0"/>
+   <text id="q" x="-150" y="-140" text-anchor="middle" fill="${COL.acc}" font-size="48" font-weight="800" opacity="0">−</text>` +
+  lbl('t0', 'Cl · 17 electroni', 1) + lbl('t1', 'Cl⁻ · 18 electroni', 0) + lbl('t2', 'Cl⁻ · 2, 8, 8 · ca argonul', 0);
+mountSteps(hero.parentElement, {
+  steps: [
+    ['Atomul Cl', 'Clorul are 17 protoni și 17 electroni, pe trei straturi: 2, 8, 7.'],
+    ['Locul gol', 'Pe stratul M are 7 electroni. Îi lipsește unul ca să ajungă la 8.'],
+    ['Vine electronul', 'Un electron venit de la un metal ocupă locul gol.'],
+    ['Ionul Cl⁻', 'Acum are 17 protoni și 18 electroni. Un electron în plus: sarcina −1.'],
+    ['Ca argonul', 'Ultimul strat are 8 electroni, la fel ca argonul. De aceea Cl⁻ e stabil.'],
+  ],
+  build(tl) {
+    tl.addLabel('s0').to('#orbM', { attr: { 'stroke-opacity': .5 }, duration: .8 })
+      .addLabel('s1')
+      .to('#orbM', { attr: { stroke: COL.e, 'stroke-opacity': .9 } }, 's1')
+      .to('#hole', { opacity: 1, scale: 1.4, transformOrigin: '50% 50%', yoyo: true, repeat: 3, duration: .3 }, 's1')
+      .addLabel('s2', '+=.3')
+      .fromTo('#ex', { x: 90, y: -70, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 1.4, ease: 'power3.out' }, 's2')
+      .to('#hole', { opacity: 0, duration: .3 }, 's2+=1')
+      .addLabel('s3', '+=.3')
+      .to('#t0', { opacity: 0, duration: .3 }, 's3').to('#t1', { opacity: 1, duration: .3 }, '<.2')
+      .to('#q', { opacity: 1, scale: 1, startAt: { scale: 0 }, transformOrigin: '50% 50%', ease: 'back.out(3)' }, '<')
+      .addLabel('s4', '+=.6')
+      .to('#orbM', { attr: { 'stroke-dasharray': '0 0', 'stroke-width': 3 } }, 's4')
+      .to('#t1', { opacity: 0, duration: .3 }, 's4').to('#t2', { opacity: 1, duration: .3 }, '<.2')
+      .addLabel('s5', '+=.6');
+  },
+  final() {
+    ['#t0', '#hole'].forEach(s => hero.querySelector(s).setAttribute('opacity', 0));
+    ['#ex', '#q', '#t2'].forEach(s => hero.querySelector(s).setAttribute('opacity', 1));
+  },
+});
 
 /* ---------- Cl, Cl⁻, Ar ---------- */
 $('#trio').innerHTML = [['atomul Cl', 17, 17, '0'], ['ionul Cl⁻', 17, 18, '−1'], ['atomul Ar', 18, 18, '0']].map(([t, p, e, q]) =>

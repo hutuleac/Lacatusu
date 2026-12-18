@@ -6,7 +6,7 @@ Lecții interactive statice pentru clasa a VII-a. Publicul: copii de 12–13 ani
 
 - Editezi `content/*.html` și `assets/`, apoi rulezi `python3 tools/build.py`. Nu edita `chimie-7/*.html`: e generat. Fișierele generate se urcă și ele în commit, pentru că Pages servește `main` direct.
 - Lecție nouă: o adaugi în `UNITS` din `tools/build.py`, scrii `content/<slug>.html` (comentariu JSON de metadate pe primul rând) și `assets/js/<slug>.js`, iar întrebările misiunii le pui în `BANK[slug]` din `assets/data/bank.js` (unitățile 1–2: `bank-u12.js`). Jocurile de sortare pe categorii folosesc `mountSort` din `sort.js`.
-- Fără framework și fără npm. Three.js 0.170 vine prin importmap (meta `"three": true`), cu text de rezervă dacă nu se încarcă.
+- Fără framework și fără npm. Bibliotecile vin prin importmap, doar pe paginile care le cer în meta (`"three": true`, `"gsap": true`), definite în `LIBS` din `tools/build.py`. Le încarci cu `import()` dinamic și ai stare de rezervă dacă nu se încarcă, ca restul paginii să meargă.
 - Refolosește ce există înainte să scrii cod nou: `data-predict`, `data-steps`, `data-check`, `.flip`, `mountQuest`, `pickQuestions`, `parseFormula`, `molarMass`, `crossFormula`, `fmt` sau `sci`.
 - Masele atomice sunt rotunjite ca în manual (Cl 35,5). Numerele afișate folosesc virgula zecimală (`fmt`), iar intrările acceptă și virgula (`parseNum`).
 - Design: temă închisă, culori pentru particule p `#ff6b5e`, n `#a9b4c9`, e `#ffd23f`, accent `#5ad1ff`. Fără etichete mici deasupra titlurilor. Animațiile respectă `prefers-reduced-motion`. Nu pune link sau buton în interiorul unui `<button>`.
@@ -16,6 +16,12 @@ Lecții interactive statice pentru clasa a VII-a. Publicul: copii de 12–13 ani
 - Id-urile din `content/` nu pot fi `bar` (e bara de progres din antet) și nu se pot repeta pe pagină.
 - Orice element pus direct în `<body>` cu `position: fixed` trebuie adăugat la excepțiile din `body>:not(...)` din `app.css`.
 - Afirmațiile științifice și istorice trebuie să poată fi verificate. Dacă un număr se poate calcula, calculează-l în cod.
+
+## Biblioteci: ce folosim și ce urmează
+
+- **Acum:** Three.js 0.170 (3D) și GSAP 3.13 (cronologii pe pași). Pilotul GSAP e transferul de electron din `compusii-ionici.js`: pași cu nume, legendă, butoane pe pași și glisor. Cu `prefers-reduced-motion`, fiecare pas sare direct la starea lui finală. La `seek` dai `false`, altfel nu se mai apelează `onUpdate`.
+- **Când apare nevoia:** KaTeX + mhchem (formule și ecuații, ușor), Matter.js (fizică 2D: plutire, sedimentare, ciocniri; întâi pilot pe o lecție), 3Dmol.js (molecule reale din PDB/SDF, biologie), JSXGraph (geometrie și grafice trase cu degetul, matematică), Leaflet + GeoJSON (hărți la istorie). Modele 3D de biologie: fișiere `.glb` cu licență liberă, încărcate cu GLTFLoader din Three.js. Rapier doar dacă nu mai ajunge fizica 2D.
+- **Evităm:** React, Vue sau Svelte (ar cere pas de compilare), Babylon.js și A-Frame (dublează Three.js), D3 (prea greu; pentru grafice ajunge SVG-ul sau Observable Plot) și Lottie (ar cere un designer cu After Effects).
 
 ## Verificare înainte de push
 

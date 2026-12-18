@@ -55,11 +55,19 @@ TITLES = {s: t for s, t, _, _ in ORDER}
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E"
            "%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E"
            "%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E")
-IMPORTMAP = ('<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",'
-             '"three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>\n')
+LIBS = {
+    "three": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+              "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"},
+    "gsap": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"},
+}
 
 
-def head(title, desc, three=False):
+def importmap(meta):
+    imports = {k: v for lib, m in LIBS.items() if meta.get(lib) for k, v in m.items()}
+    return f'<script type="importmap">{json.dumps({"imports": imports})}</script>\n' if imports else ""
+
+
+def head(title, desc, meta=None):
     return f"""<!DOCTYPE html>
 <html lang="ro">
 <head>
@@ -72,7 +80,7 @@ def head(title, desc, three=False):
 <script>document.documentElement.classList.add("js")</script>
 <link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/app.css">
-{IMPORTMAP if three else ''}</head>
+{importmap(meta or {})}</head>
 <body>
 """
 
@@ -84,7 +92,7 @@ def lesson_page(slug, short, meta, body):
     title = TITLES[slug]
     main, footer = body.split("<footer>", 1) if "<footer>" in body else (body, "")
     next_btn = (f'<a class="btn" href="{nxt[0]}.html">Mai departe: {nxt[1]} →</a>' if nxt else "")
-    return (head(f"{title} · Chimie clasa a VII-a · Învață altfel", meta["desc"], meta.get("three", False)) +
+    return (head(f"{title} · Chimie clasa a VII-a · Învață altfel", meta["desc"], meta) +
             f"""<header class="top"><div class="wrap">
   <a href="index.html">Chimie 7 <span class="crumb">/ {short}</span></a>
   <nav aria-label="Secțiuni">{nav}</nav>

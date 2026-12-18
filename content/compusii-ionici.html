@@ -1,4 +1,4 @@
-<!--{"short":"Compuși ionici","desc":"Lecție interactivă de chimie, clasa a VII-a: formarea compușilor ionici, saramura conduce curentul, cationi și anioni, cristalul de sare în 3D, raportul ionilor.","three":true,"nav":[["transfer","Transferul"],["curent","Curentul"],["cristal","Cristalul 3D"],["formula","Constructorul"],["misiune","Misiunea"]]}-->
+<!--{"short":"Compuși ionici","desc":"Lecție interactivă de chimie, clasa a VII-a: formarea compușilor ionici, saramura conduce curentul, cationi și anioni, cristalul de sare în 3D, raportul ionilor.","three":true,"gsap":true,"nav":[["transfer","Transferul"],["curent","Curentul"],["cristal","Cristalul 3D"],["formula","Constructorul"],["misiune","Misiunea"]]}-->
 <div class="wrap">
   <div class="hero">
     <div>
@@ -6,7 +6,11 @@
       <p class="lead">Sodiul vrea să dea un electron, iar clorul vrea să primească unul. Când se întâlnesc, schimbul se face pe loc. Ionii rămași cu sarcini opuse se atrag puternic: așa ia naștere <b>clorura de sodiu</b>, sarea din solniță.</p>
       <button class="btn" id="replay">Rulează din nou transferul</button>
     </div>
-    <div class="panel"><svg id="xfer" viewBox="0 0 600 340" role="img" aria-label="Electronul trece de la atomul de sodiu la atomul de clor; se formează ionii Na plus și Cl minus, care se atrag"></svg></div>
+    <div class="panel"><svg id="xfer" viewBox="0 0 600 340" role="img" aria-label="Electronul trece de la atomul de sodiu la atomul de clor; se formează ionii Na plus și Cl minus, care se atrag"></svg>
+      <p class="def" id="xCap" aria-live="polite" style="margin:8px 0 12px"></p>
+      <div class="seg" id="xSteps" role="group" aria-label="Pașii transferului"></div>
+      <input type="range" id="xScrub" min="0" max="1000" value="0" aria-label="Derulează transferul pas cu pas" style="width:100%;margin-top:12px">
+    </div>
   </div>
 </div>
 

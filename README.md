@@ -1,11 +1,36 @@
 # Învață altfel · Chimie clasa a VII-a
 
-Lecții interactive statice: HTML, vanilla JS și Three.js de pe CDN. Nu au pas de build.
+Lecții interactive de chimie pentru clasa a VII-a (12–13 ani), după programa școlară. Fiecare lecție are vizualizări (unele 3D), laboratoare, jocuri, probleme pas cu pas și o misiune finală. Două pagini de teste recapitulative dau notă ca la școală.
 
-- `content/<lecție>.html`: conținutul fiecărei lecții. Paginile din `chimie-7/` se generează cu `python3 tools/build.py` (nu le edita direct)
-- `assets/js/<lecție>.js`: interacțiunile fiecărei lecții. Modulele comune sunt `common.js` (misiuni, pași, carduri), `ionlab.js`, `ptable.js`, `atom3d.js`, `crystal3d.js` și `molecule3d.js`
-- `assets/data/`: banca de întrebări și testele recapitulative
-- `assets/js/elements.js`: logica pentru atom, cu test în `tests/` (`node --test tests/`)
+**Online:** https://hutuleac.github.io/Lacatusu/chimie-7/
+
+## Conținut
+
+| Unitatea 3 · Atomul | Unitatea 4 · Ioni, molecule, calcule |
+|---|---|
+| Atomul, Izotopi, Învelișul de electroni, Tabelul periodic, Teste U3 | Metale, Nemetale, Compuși ionici, Molecule, Valența, Formule, Masa molară, Calcule, Recapitulare, Teste U4 |
+
+Unitățile 1 și 2 nu sunt încă scrise.
+
+## Cum lucrezi
+
+```sh
+python3 tools/build.py          # generează chimie-7/*.html din content/
+python3 -m http.server 8765     # apoi http://localhost:8765/chimie-7/
+node --test tests/              # testele logicii de chimie
+```
+
+Site static: HTML, JavaScript fără framework și Three.js de pe CDN. Generatorul rulează doar pe calculatorul tău; GitHub Pages servește fișierele direct din `main`.
+
+## Structură
+
+- `content/<lecție>.html`: conținutul lecției, cu un comentariu JSON de metadate pe primul rând (`short`, `desc`, `nav`, opțional `three`, `js`).
+- `chimie-7/`: pagini generate. Nu le edita direct, se suprascriu.
+- `tools/build.py`: lista lecțiilor (`UNITS`), antetul, navigarea, butonul spre lecția următoare și cuprinsul.
+- `assets/js/<lecție>.js`: interacțiunile fiecărei lecții.
+- `assets/js/` module comune: `common.js` (pași, predicții, verificări, carduri, misiunea), `elements.js` (date și calcule chimice), `draw.js` (SVG), `atom3d.js`, `crystal3d.js`, `molecule3d.js`, `ptable.js`, `ionlab.js`, `teste.js`.
+- `assets/data/`: `bank.js` (întrebările misiunilor), `teste-u3.js`, `teste-u4.js`.
+- `assets/css/app.css`: sistemul de design. `PRODUCT.md`: publicul și principiile.
 - Pagina salvată a site-ului vechi e păstrată doar ca referință.
 
-Rulare locală: `python3 -m http.server`, apoi deschide `/chimie-7/`.
+Progresul elevului (scoruri, note) se salvează doar în browser (`localStorage`, cheia `ia-chimie7`).

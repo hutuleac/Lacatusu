@@ -84,7 +84,7 @@ function cntDraw() {
   const inp = $('#countGame input'), fb = $('#countGame .fb');
   const go = () => { const v = parseNum(inp.value); if (isNaN(v)) return; const ok = v === total;
     fb.className = 'fb ' + (ok ? 'ok' : 'no'); fb.textContent = `${ok ? 'Corect!' : 'Nu chiar.'} ${parts.map(([s, n]) => `${n} ${s}`).join(' + ')} = ${total} atomi.`; };
-  $('#countGame [data-go]').onclick = go; inp.onkeydown = e => e.key === 'Enter' && go();
+  $('#countGame [data-go]').onclick = go; inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); go(); } };
   $('#countGame [data-next]').onclick = () => { ci++; cntDraw(); };
 }
 cntDraw();

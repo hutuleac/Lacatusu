@@ -60,7 +60,7 @@ export function initPage() {
     const inp = $('input', box), fb = $('.fb', box), ok = parseNum(box.dataset.check), tol = +(box.dataset.tol || 0.001);
     const go = () => { const v = parseNum(inp.value); if (isNaN(v)) return; const r = Math.abs(v - ok) <= tol;
       fb.className = 'fb ' + (r ? 'ok' : 'no'); fb.textContent = r ? box.dataset.yes : box.dataset.no; };
-    $('button', box).onclick = go; inp.onkeydown = e => e.key === 'Enter' && go();
+    $('button', box).onclick = go; inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); go(); } };
   });
   $$('.flip').forEach(f => f.onclick = () => f.classList.toggle('on'));
   initFx();
@@ -110,7 +110,7 @@ export function mountQuest(el, lesson, getQuestions) {
     } else if (c.t === 'num') {
       const inp = $('input', el), go = $('[data-go]', el);
       const check = () => { const v = parseNum(inp.value); if (isNaN(v)) return; inp.disabled = go.disabled = true; done(Math.abs(v - c.a) <= (c.tol ?? 0.001)); };
-      go.onclick = check; inp.onkeydown = e => e.key === 'Enter' && check();
+      go.onclick = check; inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); check(); } };
     } else {
       let sel = null, left = c.pairs.length, errors = 0;
       $$('.tile', el).forEach(t => t.onclick = () => {

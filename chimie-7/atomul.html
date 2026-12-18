@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atomul, elementul și simbolul chimic · Chimie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de chimie pentru clasa a VII-a: din ce e făcut atomul, numărul atomic Z, numărul de masă A, element și simbol chimic. Cu atom 3D, laborator și misiune finală.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Chimie 7 <span class="crumb">/ Atomul</span></a>
+  <nav aria-label="Secțiuni">
+    <a href="#zoom">Cât de mic</a><a href="#particule">Particule</a><a href="#buletin">Z și A</a><a href="#lab">Laborator</a><a href="#simboluri">Simboluri</a><a href="#misiune">Misiunea</a>
+  </nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Atomul: piesa de Lego a universului</h1>
+      <p class="lead">Tot ce atingi e făcut din atomi: banca, aerul, tu. Și toți atomii sunt construiți din doar <b>trei</b> feluri de particule. Ce schimbă un atom de aur într-unul de carbon? Doar câte piese are.</p>
+      <div class="legend"><span><i class="dot" style="background:var(--p)"></i>proton</span><span><i class="dot" style="background:var(--n)"></i>neutron</span><span><i class="dot" style="background:var(--e)"></i>electron</span></div>
+      <div class="picker" id="pick3d" role="group" aria-label="Alege elementul"></div>
+    </div>
+    <div class="stage" id="stage3d" aria-label="Atom 3D. Trage ca să-l rotești.">
+      <div class="tag"><b id="t3sym">C</b><span id="t3name">carbon · Z = 6</span></div>
+      <span class="hint">Trage ca să rotești · ciupește pentru zoom</span>
+    </div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Un atom de <b>aur</b> și unul de <b>plumb</b> sunt făcuți din aceleași trei particule. Atunci ce îi face diferiți?</p>
+    <div class="opts" data-predict="1">
+      <button class="opt" data-ok="0"><span class="k">A</span>Particulele au culori diferite</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Câți protoni au în nucleu</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Cât de repede se mișcă electronii</button>
+    </div>
+    <div class="reveal"><div>
+      <p><b>Numărul de protoni.</b> Aurul are 79, plumbul are 82. Toți protonii din univers sunt identici, așa că numai <em>câți</em> sunt contează. Numărul ăsta e „buletinul” atomului. Îl vei folosi în toată chimia de anul ăsta.</p>
+    </div></div>
+  </div>
+</div></section>
+
+<section id="zoom"><div class="wrap">
+  <h2 class="in-view">Cât de mic e un atom?</h2>
+  <p class="lead in-view">Trage de cursor: pornim de la vârful unui creion și intrăm tot mai adânc.</p>
+  <div class="zoom">
+    <div class="zview"><svg id="zsvg" viewBox="0 0 400 400" role="img" aria-labelledby="zname"></svg></div>
+    <div>
+      <div class="zread" id="zsize">1 mm</div>
+      <h3 id="zname" style="margin-top:.4em">Vârful minei de creion</h3>
+      <p id="ztext" class="mute"></p>
+      <input type="range" id="zr" min="0" max="5" step="1" value="0" aria-label="Nivel de zoom">
+      <div class="ztrack"><span>creion</span><span>nucleu</span></div>
+    </div>
+  </div>
+  <figure class="stadium in-view">
+    <svg viewBox="0 0 520 320" role="img" aria-label="Un stadion văzut de sus; nucleul e un punct cât o gămălie de ac în centru.">
+      <ellipse cx="260" cy="160" rx="245" ry="145" fill="#121a2e" stroke="#2a3658" stroke-width="2"/>
+      <ellipse cx="260" cy="160" rx="200" ry="110" fill="none" stroke="#ffd23f" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 7"/>
+      <rect x="130" y="80" width="260" height="160" rx="6" fill="#16314a" stroke="#5ad1ff" stroke-opacity=".35"/>
+      <line x1="260" y1="80" x2="260" y2="240" stroke="#5ad1ff" stroke-opacity=".35"/>
+      <circle cx="260" cy="160" r="30" fill="none" stroke="#5ad1ff" stroke-opacity=".35"/>
+      <circle cx="260" cy="160" r="2.5" fill="#ff6b5e"><animate attributeName="r" values="2.5;5;2.5" dur="2s" repeatCount="indefinite"/></circle>
+      <line x1="266" y1="154" x2="330" y2="112" stroke="#ff6b5e"/>
+      <text x="336" y="108" fill="#ff6b5e" font-size="15" font-weight="700">nucleul: o gămălie de ac</text>
+      <text x="260" y="34" fill="#ffd23f" font-size="15" font-weight="700" text-anchor="middle">electronii: pe la tribune</text>
+    </svg>
+    <figcaption>
+      <h3>Dacă atomul ar fi un stadion</h3>
+      <p>Nucleul ar fi o <b>gămălie de ac</b> pusă în centrul terenului. Electronii s-ar mișca pe undeva pe la tribune. Între ei nu e aproape nimic.</p>
+      <p class="mute">Și totuși, aproape toată masa atomului stă în gămălia aceea. Nucleul e de circa 100 000 de ori mai mic decât atomul.</p>
+    </figcaption>
+  </figure>
+</div></section>
+
+<section id="particule"><div class="wrap">
+  <h2 class="in-view">Trei particule, atât</h2>
+  <p class="lead in-view">În centru stă <b>nucleul</b>, cu protoni și neutroni. În jurul lui se mișcă <b>electronii</b>. Protonii și neutronii au împreună un nume: <b>nucleoni</b>.</p>
+  <div class="parts in-view">
+    <div class="part"><div class="ball" style="background:radial-gradient(circle at 35% 30%,#ffb1a8,var(--p))"></div><h3>Proton <span class="pc">p⁺</span></h3><p class="mute">Dă „identitatea” atomului.</p><dl><dt>Unde</dt><dd>în nucleu</dd><dt>Sarcină</dt><dd class="pc">+1</dd><dt>Masă</dt><dd>≈ 1 u</dd></dl></div>
+    <div class="part"><div class="ball" style="background:radial-gradient(circle at 35% 30%,#eef2f8,var(--n))"></div><h3>Neutron <span class="nc">n⁰</span></h3><p class="mute">Lipiciul nucleului, fără sarcină.</p><dl><dt>Unde</dt><dd>în nucleu</dd><dt>Sarcină</dt><dd>0</dd><dt>Masă</dt><dd>≈ 1 u</dd></dl></div>
+    <div class="part"><div class="ball" style="width:26px;height:26px;margin:14px 0 30px 14px;background:radial-gradient(circle at 35% 30%,#fff3b8,var(--e))"></div><h3>Electron <span class="ec">e⁻</span></h3><p class="mute">Mic, ușor și mereu în mișcare.</p><dl><dt>Unde</dt><dd>în jurul nucleului</dd><dt>Sarcină</dt><dd class="ec">−1</dd><dt>Masă</dt><dd>≈ 0 (neglijabilă)</dd></dl></div>
+  </div>
+  <p class="mute" style="margin-top:14px;font-size:16px"><b>u</b> (u.a.m.) = unitatea atomică de masă. Kilogramul e mult prea mare pentru atomi, așa că pentru ei folosim o unitate pe măsura lor.</p>
+  <div class="scale in-view" id="scale">
+    <h3>Pune-i pe cântar</h3>
+    <p class="mute">Un electron e de circa <b>1836</b> de ori mai ușor decât un proton. Bara lui e desenată la scară. O vezi?</p>
+    <div class="beam" aria-hidden="true">
+      <div class="col"><div class="blk" data-h="100" style="height:0;background:var(--p)"></div>proton</div>
+      <div class="col"><div class="blk" data-h="100" style="height:0;background:var(--n)"></div>neutron</div>
+      <div class="col"><div class="blk" data-h="0.054" style="height:0;background:var(--e);min-height:1px"></div>electron</div>
+    </div>
+    <p style="margin:14px 0 0">De asta spunem că <b>masa atomului stă în nucleu</b>.</p>
+  </div>
+</div></section>
+
+<section id="buletin"><div class="wrap">
+  <h2 class="in-view">Buletinul atomului: Z și A</h2>
+  <p class="lead in-view">Ca să știi exact ce atom ai, îți trebuie două numere. Treci cu mouse-ul sau apasă pe fiecare parte a notației.</p>
+  <div class="id in-view">
+    <div class="nota" aria-label="Notația atomului de fier: A egal 56 sus, Z egal 26 jos, simbolul Fe">
+      <span class="A" data-k="A" tabindex="0">56</span><span class="S" data-k="S" tabindex="0">Fe</span><span class="Z" data-k="Z" tabindex="0">26</span>
+    </div>
+    <div class="keys">
+      <div class="key" data-k="Z"><code class="pc">Z</code><b>numărul atomic</b> = câți protoni are atomul. Atomul e neutru, deci tot atâția electroni are.</div>
+      <div class="key" data-k="A"><code style="color:var(--acc)">A</code><b>numărul de masă</b> = protoni + neutroni (toți nucleonii).</div>
+      <div class="key" data-k="S"><code>N</code><b>neutronii</b> nu au numărul lor scris: îi afli cu <b>N = A − Z</b>.</div>
+    </div>
+  </div>
+  <h3 style="margin-top:48px">Pas cu pas: fierul, <sup>56</sup><sub>26</sub>Fe</h3>
+  <ol class="steps" id="steps">
+    <li class="on">Citește numerele: sus <b>A = 56</b>, jos <b>Z = 26</b>.</li>
+    <li>Protoni = Z = <b class="pc">26</b>. Electroni = Z = <b class="ec">26</b> (atom neutru).</li>
+    <li>Neutroni = A − Z = 56 − 26 = <b>30</b>.</li>
+    <li>Verifică: 26 + 30 = 56 = A ✓. Fă verificarea asta mereu la test.</li>
+  </ol>
+  <div class="row" style="margin-top:14px"><button class="btn" id="next">Pasul următor</button></div>
+  <div style="margin-top:40px" class="ask">
+    <h3>Rândul tău: <sup>27</sup><sub>13</sub>Al (aluminiu)</h3>
+    <p class="mute">Câți neutroni are?</p>
+    <div class="row"><input class="num" id="alN" type="number" inputmode="numeric" aria-label="Număr de neutroni"><button class="btn" id="alGo">Verifică</button></div>
+    <div class="fb" id="alFb" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section id="lab"><div class="wrap">
+  <h2 class="in-view">Laborator: construiește un atom</h2>
+  <p class="lead in-view">Adaugă sau scoate particule. Fii atent la ce se schimbă: <b>elementul</b>, <b>masa</b> sau <b>sarcina</b>.</p>
+  <div class="lab">
+    <svg id="labsvg" viewBox="-200 -200 400 400" role="img" aria-label="Desenul atomului construit"></svg>
+    <div class="ctrl">
+      <div class="card-id" aria-live="polite">
+        <div class="big" id="labSym">H</div>
+        <div><b id="labName">hidrogen</b><br><span class="mute" id="labInfo"></span></div>
+      </div>
+      <div class="cnt"><span class="dot" style="background:var(--p)"></span><span class="lbl">Protoni</span><button data-d="p,-1" aria-label="Scoate un proton">−</button><output id="cp">1</output><button data-d="p,1" aria-label="Adaugă un proton">+</button></div>
+      <div class="cnt"><span class="dot" style="background:var(--n)"></span><span class="lbl">Neutroni</span><button data-d="n,-1" aria-label="Scoate un neutron">−</button><output id="cn">0</output><button data-d="n,1" aria-label="Adaugă un neutron">+</button></div>
+      <div class="cnt"><span class="dot" style="background:var(--e)"></span><span class="lbl">Electroni</span><button data-d="e,-1" aria-label="Scoate un electron">−</button><output id="ce">1</output><button data-d="e,1" aria-label="Adaugă un electron">+</button></div>
+      <div class="mission" id="mission" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="mute" style="font-size:15px;margin-top:12px">Desenul nu e la scară: nucleul adevărat ar fi prea mic ca să se vadă. Electronii sunt așezați pe straturi de câte 2, 8, 8, cum vei învăța în lecția despre învelișul de electroni.</p>
+</div></section>
+
+<section id="element"><div class="wrap">
+  <h2 class="in-view">Element chimic = toți atomii cu același Z</h2>
+  <p class="lead in-view">Orice atom cu <b>6 protoni</b> e carbon, fie că stă în mina creionului, într-un diamant sau în corpul tău. Dacă schimbi numărul de protoni, obții alt element. Dacă schimbi neutronii, rămâne tot carbon.</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b class="zread" style="font-size:3rem">118</b><span>elemente cunoscute azi</span></div>
+    <div class="case"><b class="zread" style="font-size:3rem">94</b><span>se găsesc în natură</span></div>
+    <div class="case"><b class="zread" style="font-size:3rem">24</b><span>au fost create în laborator</span></div>
+  </div>
+  <p style="margin-top:22px">Puține elemente se găsesc libere, <b>în stare nativă</b>, cum sunt aurul și sulful. Cele mai multe sunt legate de alte elemente, în substanțe compuse.</p>
+</div></section>
+
+<section id="simboluri"><div class="wrap">
+  <h2 class="in-view">Simbolul chimic: prescurtarea elementului</h2>
+  <p class="lead in-view">Fiecare element are o „poreclă” de una sau două litere. <b>Prima literă e mare, a doua e mică.</b> Sistemul a fost inventat în 1813 de chimistul suedez Berzelius, după numele latinești ale elementelor.</p>
+  <div class="cases in-view">
+    <div class="case"><b>O literă</b><span>H hidrogen · C carbon · O oxigen · S sulf</span></div>
+    <div class="case"><b>Primele două</b><span>He heliu · Ca calciu · Al aluminiu · Ne neon</span></div>
+    <div class="case"><b>Prima + alta</b><span>Mg magneziu · Zn zinc · Fe fier · Pb plumb</span></div>
+    <div class="case"><b>Din latină</b><span>Na sodiu (<i>natrium</i>) · K potasiu (<i>kalium</i>) · N azot (<i>nitrogenium</i>) · Au aur (<i>aurum</i>)</span></div>
+  </div>
+  <h3 style="margin-top:44px">Joc: potrivește perechile</h3>
+  <p class="mute">Apasă pe un simbol, apoi pe numele lui.</p>
+  <div class="match" id="match"></div>
+  <div class="fb" id="matchFb" aria-live="polite"></div>
+  <h3 style="margin-top:44px">O literă mare schimbă tot</h3>
+  <div class="co">
+    <div class="big" id="coBig">Co</div>
+    <div><p id="coTxt" style="margin:0"><b>Co</b> = un singur element: <b>cobalt</b>, un metal.</p></div>
+    <button class="btn ghost" id="coBtn">Comută Co ↔ CO</button>
+  </div>
+</div></section>
+
+<section id="romania"><div class="wrap ro">
+  <div class="case" style="text-align:center;min-width:150px"><span class="mute">52</span><b class="zread" style="font-size:4.5rem;margin:0">Te</b><span>telur</span></div>
+  <div>
+    <h2>Un element descoperit în Munții Apuseni</h2>
+    <p>În <b>1782</b>, <b>Franz-Joseph Müller von Reichenstein</b>, inspector al minelor din Transilvania, a cercetat un minereu de aur de lângă <b>Zlatna</b> (județul Alba). Și-a dat seama că minereul ascunde un metal necunoscut. În 1798, chimistul <b>Martin Heinrich Klaproth</b> i-a dat numele <b>telur</b>, de la latinescul <i>tellus</i>, „pământ”.</p>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <p class="lead in-view">Fiecare carte arată o greșeală frecventă. Apasă pe ea ca să vezi varianta corectă.</p>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„A este numărul de neutroni.”</div><div class="b"><small>Corect</small>A = protoni + neutroni. Neutronii sunt A − Z.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Neutronii decid ce element e.”</div><div class="b"><small>Corect</small>Protonii (Z) decid elementul. Neutronii pot varia.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Cupru se scrie CU.”</div><div class="b"><small>Corect</small>Cu: prima literă mare, a doua mică.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Electronii dau mare parte din masă.”</div><div class="b"><small>Corect</small>Masa electronilor e neglijabilă. Masa stă în nucleu.</div></div></button>
+  </div>
+  <div class="ask" style="margin-top:28px">
+    <h3>Ce știe știința azi</h3>
+    <p class="mute" style="margin:0">Manualul spune că electronii „se rotesc” în jurul nucleului. La test poți folosi formularea asta. Fizicienii îi descriu însă ca pe un <b>nor</b> în jurul nucleului, nu ca pe niște planete pe orbite fixe.</p>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șase lacăte, câte o întrebare pentru fiecare. Dacă greșești, primești explicația și mergi mai departe. Cel mai bun scor al tău se salvează pe acest dispozitiv.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Atomul</b> are un nucleu (protoni și neutroni, adică nucleoni) și electroni care se mișcă în jurul lui.</div>
+    <div><b>Sarcini:</b> proton +1, neutron 0, electron −1. Masa atomului stă în nucleu.</div>
+    <div><b>Z</b> = protoni = electroni. <b>A</b> = protoni + neutroni. <b>N = A − Z</b>.</div>
+    <div><b>Element</b> = atomi cu același Z. Simbolul are prima literă mare și a doua mică.</div>
+  </div>
+  <div class="row" style="margin-top:36px"><a class="btn" href="https://lacatusu.com/invata-altfel/chimie-7/izotopi.html" style="text-decoration:none">Lecția următoare: Izotopi →</a><a class="btn ghost" href="index.html" style="text-decoration:none">Toate lecțiile</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <h3>Surse</h3>
+  <ul>
+    <li>Manualul de Chimie pentru clasa a VII-a, Unitatea 3, lecția „Atom. Element chimic. Simbol chimic”.</li>
+    <li><a href="https://openstax.org/books/college-physics/pages/30-2-discovery-of-the-parts-of-the-atom-electrons-and-nuclei">OpenStax, College Physics, 30.2: Descoperirea particulelor din atom</a></li>
+    <li><a href="https://chem.libretexts.org/Courses/University_of_Arkansas_Little_Rock/Chem_1300%3A_Preparatory_Chemistry/Learning_Modules/03%3A_Atoms_and_Elements/3.01%3A_The_Nuclear_Atom">LibreTexts, The Nuclear Atom</a></li>
+    <li><a href="https://www.britannica.com/topic/chemical-symbol">Britannica, Chemical symbol</a> · <a href="https://en.wikipedia.org/wiki/Tellurium">Wikipedia, Tellurium</a></li>
+  </ul>
+</div></footer>
+
+<script type="module" src="../assets/js/atomul.js"></script>
+</body>
+</html>

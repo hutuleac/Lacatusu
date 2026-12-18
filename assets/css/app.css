@@ -310,7 +310,7 @@ section.lit h2::after{width:72px}
 .chip,.opt,.seg button,.tile,.pt-c,.cnt button,.tcard{position:relative;overflow:hidden}
 .chip:active,.opt:active,.tile:active,.pt-c:active{transform:scale(.95)}
 .chip[aria-pressed=true]{background:linear-gradient(135deg,var(--acc),var(--lime));box-shadow:0 4px 10px -4px rgb(0 0 0 / .5)}
-.seg button[aria-pressed=true]{background:linear-gradient(135deg,var(--pink),var(--violet));color:#fff;box-shadow:0 4px 10px -4px rgb(0 0 0 / .5)}
+.seg button[aria-pressed=true]{background:linear-gradient(135deg,var(--pink),var(--violet));color:#2a0716;box-shadow:0 4px 10px -4px rgb(0 0 0 / .5)}
 .opt:hover{border-color:var(--pink);background:#24203f}
 .opt:hover .k{background:var(--pink);color:#fff}
 .opt .k{transition:background .2s,color .2s}
@@ -372,7 +372,7 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.25)}
 @media (max-width:760px){
   .top .wrap{flex-wrap:wrap;height:auto;padding:8px 0;gap:4px 16px}
   .top nav{display:flex;order:3;flex-basis:100%;margin:0 -20px;padding:0 20px 2px}
-  .top nav a.on{background:linear-gradient(135deg,var(--pink),var(--violet));color:#fff}
+  .top nav a.on{background:linear-gradient(135deg,var(--pink),var(--violet));color:#2a0716}
 }
 /* cărțile se înalță după text, nu se mai taie */
 .flip .in{display:grid}

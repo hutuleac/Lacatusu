@@ -1,0 +1,97 @@
+<!--{"short":"Laboratorul","desc":"Lecție interactivă de chimie, clasa a VII-a: ustensilele din laboratorul de chimie, pictogramele de pericol și regulile de protecție. Cu masă de laborator interactivă, joc de alegere a ustensilei și citirea cilindrului gradat.","nav":[["masa","Ustensile"],["alege","Joc"],["citire","Citește volumul"],["pericol","Pictograme"],["reguli","Reguli"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Bine ai venit în laboratorul de chimie</h1>
+      <p class="lead">Aici substanțele se încălzesc, se amestecă, se filtrează și se măsoară. Fiecare vas are numele și treaba lui. Iar câteva reguli simple te țin în siguranță.</p>
+      <div class="row"><a class="btn" href="#masa">Intră în laborator</a></div>
+    </div>
+    <div class="panel figure"><svg id="heroLab" viewBox="0 0 520 340" role="img" aria-label="Masă de laborator cu un bec de gaz care încălzește un pahar cu lichid care fierbe"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Îți sare pe mână o picătură dintr-o substanță corosivă. Ce faci întâi?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>O ștergi cu un șervețel și continui</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Clătești imediat, mult timp, cu apă rece de la robinet și anunți profesorul</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Pui altă substanță peste, ca s-o neutralizezi</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Apa multă diluează și spală substanța. Profesorul știe ce urmează. Nu încerca să „neutralizezi” singur: o reacție pe piele poate produce căldură și face rana mai rea.</p></div></div>
+  </div>
+</div></section>
+
+<section id="masa"><div class="wrap">
+  <h2 class="in-view">Masa de laborator</h2>
+  <p class="lead in-view">Apasă pe fiecare ustensilă ca să afli cum se numește, la ce folosește și la ce să fii atent.</p>
+  <div class="lab">
+    <div class="tools" id="tools"></div>
+    <div class="ctrl"><div class="card-id" style="align-items:flex-start"><div id="toolPic" style="width:84px;flex:none"></div><div><b id="toolName" style="font:800 1.4rem var(--disp)">Alege o ustensilă</b><p id="toolUse" class="mute" style="margin:6px 0 0">Fiecare are un rol precis.</p></div></div>
+      <div class="def" id="toolTip" style="margin:0">Sfat: vasele de sticlă de laborator rezistă la încălzire, dar nu la șocuri. Nu pune sticla fierbinte pe o suprafață rece sau udă.</div></div>
+  </div>
+</div></section>
+
+<section id="alege"><div class="wrap">
+  <h2 class="in-view">Joc: ce îți trebuie?</h2>
+  <p class="lead in-view">Ai o sarcină. Alege ustensila potrivită de pe masă. Sunt 8 runde.</p>
+  <div class="panel">
+    <p class="qtext" id="taskQ"></p>
+    <div class="tools small" id="taskTools"></div>
+    <div class="fb" id="taskFb" aria-live="polite"></div>
+    <div class="row"><button class="btn" id="taskNext" hidden>Următoarea →</button><span class="mute" id="taskScore"></span></div>
+  </div>
+</div></section>
+
+<section id="citire"><div class="wrap">
+  <h2 class="in-view">Citește volumul din cilindrul gradat</h2>
+  <div class="duo">
+    <div class="panel figure"><svg id="cyl" viewBox="0 0 240 360" role="img" aria-label="Cilindru gradat cu lichid"></svg></div>
+    <div>
+      <p class="lead">Suprafața apei se curbează în jos, ca o lingură. Curba se numește <b>menisc</b>. Citești la <b>baza meniscului</b>, cu ochii la același nivel cu el.</p>
+      <p class="mute">O gradație mică = 2 mL. Ce volum arată cilindrul?</p>
+      <div class="row"><input class="num" id="cylIn" type="text" inputmode="numeric" aria-label="Volumul citit"><span class="mute">mL</span><button class="btn" id="cylGo">Verifică</button><button class="btn ghost" id="cylNew">Alt volum</button></div>
+      <div class="fb" id="cylFb" aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="pericol"><div class="wrap">
+  <h2 class="in-view">Pictogramele de pericol</h2>
+  <p class="lead in-view">Romburile roșii de pe etichete îți spun ce poate face substanța. Le găsești și acasă, pe produsele de curățenie. Apasă pe fiecare.</p>
+  <div class="flips four" id="ghs"></div>
+  <p class="note">Desenele sunt simplificate. Pe etichetele reale, simbolul e negru, pe fond alb, într-un romb cu margine roșie.</p>
+</div></section>
+
+<section id="reguli"><div class="wrap">
+  <h2 class="in-view">Sigur sau periculos?</h2>
+  <p class="lead in-view">Pune fiecare obicei în cutia potrivită.</p>
+  <div id="rules"></div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Miros substanța ținând eprubeta sub nas.”</div><div class="b"><small>Corect</small>Aduci mirosul spre tine cu mâna, de la distanță.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Eprubeta se încălzește cu gura spre colegi, ca să vezi mai bine.”</div><div class="b"><small>Corect</small>Gura eprubetei stă îndreptată spre perete, departe de oameni.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Paharul Berzelius măsoară volume exact.”</div><div class="b"><small>Corect</small>Gradațiile lui sunt aproximative. Pentru volume exacte folosești cilindrul gradat, pipeta sau biureta.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Gust substanța ca să văd ce e.”</div><div class="b"><small>Corect</small>În laborator nu guști și nu mănânci nimic, niciodată.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Încălzești</b> în eprubetă sau pahar Berzelius, cu becul de gaz sau spirtiera.</div>
+    <div><b>Măsori volume</b> cu cilindrul gradat, citind la baza meniscului.</div>
+    <div><b>Pictogramele</b> din romb roșu arată pericolul: inflamabil, coroziv, toxic…</div>
+    <div><b>Halat, ochelari, păr strâns.</b> Nu guști, nu miroși direct, anunți orice accident.</div>
+  </div>
+</div></section>

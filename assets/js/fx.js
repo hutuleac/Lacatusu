@@ -17,11 +17,12 @@ const GROUPS = [
   ['[data-check]', '✍️ Scrie răspunsul tău'],
   ['.ctrl:has(.cnt)', '＋ Adaugă particule'],
   ['.picker', '👆 Apasă pe unul'],
+  ['.tools', '👆 Alege o ustensilă'],
   ['.seg', '👆 Încearcă altă variantă'],
   ['.tgrid', '👆 Alege un test'],
   [':has(> input[type=range])', '↔ Trage cursorul'],
 ];
-const ITEMS = '.opt,.chip,.seg button,.flip,.pt-c,.tile,.cnt button,[data-steps] .btn,[data-check] .btn,.tcard,[data-bin]';
+const ITEMS = '.tool,.opt,.chip,.seg button,.flip,.pt-c,.tile,.cnt button,[data-steps] .btn,[data-check] .btn,.tcard,[data-bin]';
 const known = new WeakSet(), popped = new WeakSet();
 let idleIO;
 
@@ -102,7 +103,7 @@ export function initFx() {
 
   // Efect de undă la apăsare
   document.addEventListener('pointerdown', e => {
-    const b = e.target.closest?.('.btn,.chip,.opt,.seg button,.tile,.pt-c,.cnt button,.tcard'); if (!b || reduce) return;
+    const b = e.target.closest?.('.btn,.tool,.chip,.opt,.seg button,.tile,.pt-c,.cnt button,.tcard'); if (!b || reduce) return;
     const r = b.getBoundingClientRect(); b.style.setProperty('--rx', e.clientX - r.left + 'px'); b.style.setProperty('--ry', e.clientY - r.top + 'px');
     b.classList.remove('rip'); void b.offsetWidth; b.classList.add('rip');
   });

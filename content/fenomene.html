@@ -1,0 +1,100 @@
+<!--{"short":"Fenomene","desc":"Lecție interactivă de chimie, clasa a VII-a: fenomene fizice și fenomene chimice, stări de agregare și transformările lor, semnele unei reacții chimice. Cu simulator de particule, experimente animate și joc de sortare.","nav":[["stari","Stări"],["transformari","Transformări"],["semne","Semnele reacției"],["experiment","Experiment"],["sortare","Joc"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Gheața topită e tot apă. Hârtia arsă mai e hârtie?</h1>
+      <p class="lead">Unele schimbări păstrează substanța: se schimbă doar forma sau starea. Altele fac din ea <b>substanțe noi</b>. Prima categorie sunt <b>fenomenele fizice</b>, a doua <b>fenomenele chimice</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="heroPh" viewBox="0 0 520 300" role="img" aria-label="Stânga: un cub de gheață se topește. Dreapta: o foaie de hârtie arde"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Pui sare în apă și se „face nevăzută”. Ce fel de fenomen e?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span>Fizic: sarea e tot acolo</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>Chimic: sarea a dispărut</button>
+    </div>
+    <div class="reveal"><div><p><b>Fizic.</b> Sarea s-a desfăcut în particule prea mici ca să le vezi. Dacă lași apa să se evapore, sarea apare înapoi. Nicio substanță nouă.</p></div></div>
+  </div>
+</div></section>
+
+<section id="stari"><div class="wrap">
+  <h2 class="in-view">Aceeași apă, trei stări</h2>
+  <p class="lead in-view">Trage termometrul. Particulele de apă rămân aceleași; se schimbă doar cât de repede se mișcă și cât de aproape stau.</p>
+  <div class="lab">
+    <canvas id="sim" width="560" height="380" style="width:100%;height:auto;border-radius:16px;background:var(--bg)" aria-label="Particule de apă la temperatura aleasă"></canvas>
+    <div class="ctrl">
+      <div class="card-id"><div class="big" id="tVal" style="font-size:48px">20 °C</div><div><b id="tState">lichidă</b><br><span class="mute" id="tDesc"></span></div></div>
+      <label class="mute" for="temp">Temperatura</label>
+      <input type="range" id="temp" min="-30" max="130" value="20">
+      <div class="ztrack"><span>−30 °C</span><span>0 °C</span><span>100 °C</span><span>130 °C</span></div>
+      <p class="note" style="margin:0">La 0 °C gheața se topește, la 100 °C apa fierbe (la presiunea de la nivelul mării).</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="transformari"><div class="wrap">
+  <h2 class="in-view">Cum se numesc transformările</h2>
+  <p class="lead in-view">Apasă pe fiecare săgeată.</p>
+  <div class="duo">
+    <div class="panel figure"><svg id="cycle" viewBox="0 0 440 380" role="img" aria-label="Triunghiul stărilor de agregare cu săgețile transformărilor"></svg></div>
+    <div class="def" id="cycTxt" aria-live="polite">Toate sunt <b>fenomene fizice</b>: substanța rămâne aceeași.</div>
+  </div>
+</div></section>
+
+<section id="semne"><div class="wrap">
+  <h2 class="in-view">Cum recunoști un fenomen chimic</h2>
+  <p class="lead in-view">Apar substanțe noi. Le „vezi” după câteva semne:</p>
+  <div class="cases in-view" id="signs" style="grid-template-columns:repeat(5,1fr)"></div>
+  <p class="mute" style="margin-top:14px">Atenție: un semn singur nu e o dovadă. Și apa care fierbe face bule, dar e un fenomen fizic.</p>
+</div></section>
+
+<section id="experiment"><div class="wrap">
+  <h2 class="in-view">Experiment: oțet și bicarbonat</h2>
+  <div class="duo">
+    <div class="panel figure"><svg id="exp" viewBox="0 0 320 320" role="img" aria-label="Sticlă cu oțet și un balon cu bicarbonat"></svg></div>
+    <div>
+      <div data-steps id="expSteps"><ol class="steps">
+        <li>În sticlă e oțet. În balon pui o linguriță de bicarbonat de sodiu.</li>
+        <li>Prinzi balonul pe gâtul sticlei și ridici balonul: bicarbonatul cade în oțet.</li>
+        <li>Spumează puternic și balonul se umflă: s-a format un <b>gaz nou</b>, dioxidul de carbon.</li>
+        <li>Concluzie: <b>fenomen chimic</b>. Bicarbonatul și oțetul s-au transformat în alte substanțe.</li>
+      </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+      <p class="note">Îl poți face acasă, cu un adult, în chiuvetă. Nu închide sticla cu dop.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="sortare"><div class="wrap">
+  <h2 class="in-view">Joc: fizic sau chimic?</h2>
+  <div id="sortPh"></div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Topirea fierului e fenomen chimic, că e la temperatură mare.”</div><div class="b"><small>Corect</small>E fizic: fierul topit e tot fier.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Bulele înseamnă mereu reacție.”</div><div class="b"><small>Corect</small>Apa care fierbe face bule de vapori de apă: fizic.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Condensarea înseamnă trecerea din lichid în gaz.”</div><div class="b"><small>Corect</small>Invers: din gaz în lichid, ca aburul pe oglindă.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Ruperea unei foi e chimică.”</div><div class="b"><small>Corect</small>E fizică: bucățile sunt tot hârtie.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Fenomen fizic</b>: se schimbă forma sau starea, substanța rămâne.</div>
+    <div><b>Fenomen chimic</b>: apar substanțe noi (ardere, ruginire, putrezire, coacere).</div>
+    <div><b>Topire, solidificare, vaporizare, condensare, sublimare, desublimare</b>: toate fizice.</div>
+    <div><b>Semne chimice</b>: gaz, culoare nouă, precipitat, căldură sau lumină, miros nou.</div>
+  </div>
+</div></section>

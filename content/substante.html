@@ -1,0 +1,104 @@
+<!--{"short":"Substanțe","desc":"Lecție interactivă de chimie, clasa a VII-a: materie, corp, substanță, material; substanțe organice și anorganice; proprietăți fizice și chimice. Cu fișe de substanțe, test de plutire și jocuri de sortare.","nav":[["corp","Corp și substanță"],["fise","Fișe"],["pluteste","Plutește?"],["organic","Organic"],["proprietati","Proprietăți"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Un cui, o sârmă, o lingură: aceeași substanță</h1>
+      <p class="lead">Obiectele au forme și roluri diferite. Dar din ce sunt făcute? Chimia se uită dincolo de formă, la <b>substanță</b>: ce rămâne la fel oricum ai modela-o.</p>
+    </div>
+    <div class="panel figure"><svg id="heroObj" viewBox="0 0 520 300" role="img" aria-label="Un cui, o sârmă și o cheie, toate din fier"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Care dintre acestea este o <b>substanță</b>?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Cuiul</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Fierul</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Lingura</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Cuiul și lingura sunt <b>corpuri</b>: au formă și mărime. Fierul e <b>substanța</b> din care sunt făcute. Un cui topit nu mai e cui, dar e tot fier.</p></div></div>
+  </div>
+</div></section>
+
+<section id="corp"><div class="wrap">
+  <h2 class="in-view">Materie, corp, substanță, material</h2>
+  <div class="cases in-view">
+    <div class="case"><b>Materia</b><span>tot ce are masă și ocupă loc: aer, apă, pietre, tu.</span></div>
+    <div class="case"><b>Corpul</b><span>o porțiune de materie cu formă și mărime: un cui, un pahar, o picătură.</span></div>
+    <div class="case"><b>Substanța</b><span>felul de materie din care e făcut corpul: fier, apă, sare, oxigen.</span></div>
+    <div class="case"><b>Materialul</b><span>ce folosim ca să facem obiecte: lemn, sticlă, oțel, plastic. Adesea e un amestec.</span></div>
+  </div>
+  <h3 style="margin-top:36px">Joc: corp sau substanță?</h3>
+  <div id="sortCorp"></div>
+</div></section>
+
+<section id="fise"><div class="wrap">
+  <h2 class="in-view">Fișele substanțelor</h2>
+  <p class="lead in-view">Fiecare substanță are „buletinul” ei: proprietăți după care o recunoști. Alege una.</p>
+  <div class="seg" id="subSeg" role="group" aria-label="Substanța"></div>
+  <div class="duo" style="margin-top:18px">
+    <div class="panel figure"><svg id="subPic" viewBox="0 0 300 220" role="img" aria-label="Substanța aleasă"></svg></div>
+    <div class="scroll-x"><table class="tbl" id="subTbl"></table></div>
+  </div>
+  <p class="note">Valorile sunt rotunjite. Gazele au densitatea în g/L, nu în g/cm³: un litru de aer cântărește cam 1,2 g.</p>
+</div></section>
+
+<section id="pluteste"><div class="wrap">
+  <h2 class="in-view">Plutește sau se scufundă?</h2>
+  <p class="lead in-view">Densitatea arată câtă masă e într-un volum: <b>ρ = m / V</b>. Ce e mai puțin dens decât apa (1 g/cm³) plutește. Apasă pe un corp ca să-l arunci în apă.</p>
+  <div class="lab">
+    <svg id="tank" viewBox="0 0 420 320" role="img" aria-label="Vas cu apă"></svg>
+    <div class="ctrl"><div class="picker" id="dropBtns"></div><div class="def" id="dropTxt" style="margin:0" aria-live="polite">Alege un corp.</div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: un cub de 10 cm³ cântărește 27 g. Ce densitate are? (g/cm³)</h3>
+    <div class="row" data-check="2.7" data-tol="0.01" data-yes="Corect! ρ = 27 / 10 = 2,7 g/cm³. Asta e densitatea aluminiului: se scufundă." data-no="Nu chiar. Împarte masa la volum: ρ = m / V."><input class="num" type="text" inputmode="decimal" aria-label="Densitatea"><span class="mute">g/cm³</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="organic"><div class="wrap">
+  <h2 class="in-view">Substanțe organice și anorganice</h2>
+  <div class="duo in-view">
+    <div class="case"><b>Organice</b><span>conțin carbon legat de hidrogen. Le găsești în viețuitoare și în produse din ele: zahăr, amidon, grăsimi, proteine, alcool, metan.</span></div>
+    <div class="case"><b>Anorganice</b><span>restul: apa, sarea, oxigenul, metalele, nisipul. Și dioxidul de carbon, deși are carbon.</span></div>
+  </div>
+  <p class="mute" style="margin-top:14px">În 1828, Friedrich Wöhler a obținut în laborator ureea, o substanță organică, dintr-una anorganică. Așa s-a aflat că substanțele organice nu au nevoie de o „forță vitală” ca să existe.</p>
+  <div id="sortOrg"></div>
+</div></section>
+
+<section id="proprietati"><div class="wrap">
+  <h2 class="in-view">Proprietăți fizice și proprietăți chimice</h2>
+  <div class="duo in-view">
+    <div class="case"><b>Fizice</b><span>le observi sau le măsori fără să schimbi substanța: stare, culoare, miros, densitate, temperaturi de topire și fierbere, conductibilitate.</span></div>
+    <div class="case"><b>Chimice</b><span>se văd doar când substanța se transformă în alta: arde, ruginește, se descompune, reacționează cu un acid.</span></div>
+  </div>
+  <div id="sortProp" style="margin-top:18px"></div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Sticla de apă e o substanță.”</div><div class="b"><small>Corect</small>Sticla (recipientul) e un corp. Apa din ea e o substanță.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Tot ce conține carbon e organic.”</div><div class="b"><small>Corect</small>CO₂, CO și calcarul au carbon, dar sunt anorganice.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Corpurile grele se scufundă.”</div><div class="b"><small>Corect</small>Contează densitatea, nu masa. Un buștean greu plutește, un cui ușor se scufundă.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Arderea e o proprietate fizică.”</div><div class="b"><small>Corect</small>E chimică: după ardere apar alte substanțe.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Corp</b> = are formă (cuiul). <b>Substanță</b> = din ce e făcut (fierul).</div>
+    <div><b>Organice</b>: carbon legat de hidrogen. <b>Anorganice</b>: restul.</div>
+    <div><b>Fizice</b>: fără schimbarea substanței. <b>Chimice</b>: apar substanțe noi.</div>
+    <div><b>ρ = m / V</b>. Mai puțin dens decât apa → plutește.</div>
+  </div>
+</div></section>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solul, amestec eterogen · Chimie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de chimie, clasa a VII-a: solul, amestec eterogen; compoziția solului; orizonturile solului; experimentul borcanului și reținerea apei. Cu profil de sol interactiv, borcan care se agită și joc de sortare.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Chimie 7 <span class="crumb">/ Solul</span></a>
+  <nav aria-label="Secțiuni"><a href="#profil">Profilul</a><a href="#compozitie">Compoziția</a><a href="#borcan">Borcanul</a><a href="#apa">Apa în sol</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ce se ascunde într-o mână de pământ?</h1>
+      <p class="lead">Solul e stratul afânat de la suprafața uscatului, în care cresc plantele. E un <b>amestec eterogen</b>: grăunțe de rocă, apă, aer și resturi de plante și animale. Ca să se formeze 1 cm de sol pot trece sute de ani.</p>
+    </div>
+    <div class="panel figure"><svg id="profile" viewBox="0 0 320 340" role="img" aria-label="Profilul solului, pe straturi"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Într-un sol bun pentru plante, cât din volum e ocupat de aer și apă împreună?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Aproape nimic</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Cam jumătate</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Aproape tot</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Între grăunțe rămân pori. Într-un sol bun, cam un sfert din volum e aer și un sfert e apă. Rădăcinile au nevoie de amândouă.</p></div></div>
+  </div>
+</div></section>
+
+<section id="profil"><div class="wrap">
+  <h2 class="in-view">Profilul solului</h2>
+  <p class="lead in-view">Dacă sapi o groapă adâncă, vezi straturi, numite <b>orizonturi</b>. Apasă pe fiecare în desenul de sus sau aici.</p>
+  <div class="picker" id="layBtns"></div>
+  <div class="def" id="layTxt" aria-live="polite"></div>
+</div></section>
+
+<section id="compozitie"><div class="wrap">
+  <h2 class="in-view">Compoziția unui sol bun</h2>
+  <div class="duo">
+    <div class="panel figure"><svg id="soilDonut" viewBox="0 0 320 320" role="img" aria-label="Grafic circular: compoziția solului"></svg></div>
+    <div><div class="picker" id="compBtns"></div><div class="def" id="compTxt" aria-live="polite"></div><p class="note">Procente în volum, pentru un sol fertil tipic. Ele variază de la un sol la altul și chiar după ploaie.</p></div>
+  </div>
+</div></section>
+
+<section id="borcan"><div class="wrap">
+  <h2 class="in-view">Experimentul borcanului</h2>
+  <p class="lead in-view">Pui pământ într-un borcan cu apă, îl agiți și îl lași. Componentele se separă după cât de mari și grele sunt: o <b>decantare</b>.</p>
+  <div class="lab">
+    <div class="figure"><svg id="jar" viewBox="0 0 300 340" role="img" aria-label="Borcan cu pământ și apă"></svg></div>
+    <div class="ctrl"><button class="btn" id="shake">Agită borcanul</button><div class="def" id="jarTxt" style="margin:0" aria-live="polite">Apasă butonul și urmărește cum se așază straturile.</div></div>
+  </div>
+</div></section>
+
+<section id="apa"><div class="wrap">
+  <h2 class="in-view">Cât de bine ține solul apa?</h2>
+  <p class="lead in-view">Torni aceeași cantitate de apă, 100 mL, peste trei soluri puse în pâlnii.</p>
+  <div class="panel">
+    <svg id="drain" viewBox="0 0 600 300" role="img" aria-label="Trei pâlnii cu nisip, lut și argilă"></svg>
+    <div class="row" style="margin-top:10px"><button class="btn" id="pour">Toarnă apa</button></div>
+    <div class="def" id="drainTxt" aria-live="polite">Pe care crezi că trece apa cel mai repede?</div>
+  </div>
+  <div class="ro" style="margin-top:36px">
+    <div class="case" style="text-align:center;min-width:150px"><span class="mute">cel mai fertil sol</span><b class="zread" style="font-size:2.2rem;margin:4px 0">cernoziom</b><span>Bărăgan · Dobrogea</span></div>
+    <div><h3>Pământul negru al României</h3><p>Cernoziomul are un strat gros de humus, de aceea e negru. Îl găsești mai ales în Câmpia Română, în Dobrogea și în sudul Moldovei. Pe el cresc cele mai mari culturi de grâu și porumb ale țării.</p></div>
+  </div>
+</div></section>
+
+<section id="sortare"><div class="wrap">
+  <h2 class="in-view">Joc: ce fel de componentă?</h2>
+  <div id="sortSoil"></div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Solul e un amestec omogen.”</div><div class="b"><small>Corect</small>E eterogen: vezi grăunțe, resturi de plante, culori diferite.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Humusul e un mineral.”</div><div class="b"><small>Corect</small>E materie organică: resturi de plante și animale descompuse.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Solul nisipos ține apa cel mai bine.”</div><div class="b"><small>Corect</small>Nisipul lasă apa să treacă repede. Argila o ține cel mai mult.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„În sol nu e aer.”</div><div class="b"><small>Corect</small>Cam un sfert din volum, în pori. Rădăcinile și râmele respiră.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Solul</b>: amestec eterogen la suprafața uscatului.</div>
+    <div><b>Compoziție</b>: ~45% minerale, ~25% apă, ~25% aer, ~5% materie organică.</div>
+    <div><b>Humusul</b> face solul negru și fertil.</div>
+    <div><b>Nisipul</b> lasă apa să treacă, <b>argila</b> o ține.</div>
+  </div>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="solutii.html">Mai departe: Soluții apoase. Dizolvarea →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li><a href="https://edu.litera.ro/manuale/2024_CHM7/2024_CHM7_Planificare.pdf">Planificarea Litera, Chimie clasa a VII-a, 2024</a></li><li><a href="https://www.fao.org/soils-portal">FAO Soils Portal</a></li></ul></div></footer>
+<script type="module" src="../assets/js/solul.js"></script>
+</body>
+</html>

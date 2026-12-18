@@ -13,6 +13,22 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "chimie-7"
 
 UNITS = [
+    ("Chimia și viața. Substanțele în natură", "Unitatea 1", [
+        ("laboratorul", "Laboratorul de chimie. Ustensile și reguli de protecție", "Ce faci dacă îți sare acid pe mână?", "⚗"),
+        ("substante", "Materie, corp, substanță. Proprietăți", "Ce au în comun un cui și o lingură?", "Fe"),
+        ("fenomene", "Fenomene fizice și fenomene chimice", "Gheața care se topește e tot apă. Hârtia arsă mai e hârtie?", "🔥"),
+        ("amestecuri", "Substanțe pure și amestecuri", "Apa de la robinet e o substanță pură?", "⊕"),
+        ("separare", "Separarea amestecurilor", "Cum scoți sarea din apa de mare?", "⇵"),
+        ("teste-u1", "Teste recapitulative, unitatea 1", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+    ("Aerul. Apa. Solul", "Unitatea 2", [
+        ("aerul", "Aerul, amestec omogen. Arderea. Poluarea", "Din ce e făcut aerul pe care îl respiri?", "O₂"),
+        ("apa", "Apa în natură. Apa potabilă și apa distilată", "Câtă apă din lume poți bea, de fapt?", "H₂O"),
+        ("solul", "Solul, amestec eterogen", "Ce se ascunde într-o mână de pământ?", "⛰"),
+        ("solutii", "Soluții apoase. Dizolvarea", "De ce zahărul se dizolvă mai repede în ceai fierbinte?", "≈"),
+        ("concentratia", "Concentrația procentuală de masă", "Ce înseamnă „ser fiziologic 0,9%”?", "c%"),
+        ("teste-u2", "Teste recapitulative, unitatea 2", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
     ("Atomul. Tabelul periodic", "Unitatea 3", [
         ("atomul", "Atom. Element chimic. Simbol chimic", "Dacă atomul ar fi un stadion, nucleul ar fi o gămălie de ac", "C"),
         ("izotopi", "Izotopi. Masa atomică relativă. Mol de atomi", "Cum numeri atomii dintr-un cui fără să-i vezi?", "¹⁴C"),
@@ -93,7 +109,7 @@ def index_page():
             for s, t, sub, sy in lessons)
         rows.append(f'<div class="unit"><h2>{name} <span>{label}</span></h2><ul class="lessons">\n{items}</ul></div>')
     return (head("Chimie clasa a VII-a: lecții interactive · Învață altfel",
-                 "Lecții interactive gratuite de chimie pentru clasa a VII-a: atomul, tabelul periodic, ioni, molecule și calcule, cu modele 3D, laboratoare și misiuni.") +
+                 "Lecții interactive gratuite de chimie pentru clasa a VII-a: laboratorul, substanțe și amestecuri, aerul, apa, solul, soluții, atomul, tabelul periodic, ioni, molecule și calcule, cu modele 3D, laboratoare și misiuni.") +
             f"""<header class="top"><div class="wrap"><a href="https://lacatusu.com/invata-altfel/index.html">Învață altfel</a><nav aria-label="Site"><a href="https://lacatusu.com/invata-altfel/index.html">Alte materii</a></nav></div></header>
 <main><div class="wrap">
   <div style="padding:clamp(48px,8vw,96px) 0 40px">
@@ -103,8 +119,6 @@ def index_page():
     <p class="fb" id="stripInfo" aria-live="polite" style="color:var(--mute);font-weight:400"></p>
   </div>
   <div class="units">
-    <div class="unit off"><h2>Chimia și viața. Substanțele în natură <span>Unitatea 1 · în lucru</span></h2></div>
-    <div class="unit off"><h2>Aerul. Apa. Solul <span>Unitatea 2 · în lucru</span></h2></div>
     {''.join(rows)}
   </div>
 </div></main>

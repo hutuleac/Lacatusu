@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aerul, amestec omogen. Arderea. Poluarea · Chimie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de chimie, clasa a VII-a: aerul, amestec omogen; compoziția aerului; arderea și triunghiul focului; poluarea aerului. Cu 100 de particule de aer, experimentul lumânării și joc de stingere a focului.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Chimie 7 <span class="crumb">/ Aerul</span></a>
+  <nav aria-label="Secțiuni"><a href="#compozitie">Compoziția</a><a href="#lumanare">Lumânarea</a><a href="#foc">Triunghiul focului</a><a href="#poluare">Poluarea</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Din ce e făcut aerul pe care îl respiri?</h1>
+      <p class="lead">Aerul e un <b>amestec omogen</b> de gaze. Dacă ai putea lua 100 de particule din aerul uscat, cam 78 ar fi de azot, 21 de oxigen și una de argon. Dioxidul de carbon nu ar ajunge nici la una.</p>
+    </div>
+    <div class="panel figure"><svg id="air100" viewBox="0 0 400 400" role="img" aria-label="100 de particule de aer: 78 azot, 21 oxigen, 1 argon"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Care gaz e cel mai mult în aer?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Oxigenul</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Azotul</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Dioxidul de carbon</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Azotul (N₂) e cam 78% din aer. Oxigenul, de care avem nevoie ca să respirăm, e doar cam 21%.</p></div></div>
+  </div>
+</div></section>
+
+<section id="compozitie"><div class="wrap">
+  <h2 class="in-view">Compoziția aerului uscat</h2>
+  <p class="lead in-view">Procente în volum. Treci cu degetul peste grafic sau apasă pe un gaz.</p>
+  <div class="duo">
+    <div class="panel figure"><svg id="donut" viewBox="0 0 320 320" role="img" aria-label="Grafic circular cu compoziția aerului"></svg></div>
+    <div><div class="picker" id="gasBtns"></div><div class="def" id="gasTxt" aria-live="polite"></div>
+      <p class="note">Aerul mai conține vapori de apă, între 0 și 4%, în funcție de vreme. De aceea compoziția se dă pentru aerul uscat.</p></div>
+  </div>
+</div></section>
+
+<section id="lumanare"><div class="wrap">
+  <h2 class="in-view">Experimentul lumânării</h2>
+  <div class="duo">
+    <div class="panel figure"><svg id="candle" viewBox="0 0 320 320" role="img" aria-label="Lumânare acoperită cu un pahar, într-un vas cu apă"></svg></div>
+    <div>
+      <div data-steps id="candleSteps"><ol class="steps">
+        <li>O lumânare arde într-un vas cu apă colorată.</li>
+        <li>O acoperi cu un pahar întors. Arderea continuă câteva secunde.</li>
+        <li>Flacăra se micșorează și se stinge: oxigenul din pahar s-a consumat.</li>
+        <li>Apa urcă în pahar, cam o cincime din înălțime. În locul oxigenului consumat intră apă.</li>
+      </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+      <p class="note">Ce trebuie să știi pentru test: arderea consumă oxigenul. De fapt, apa urcă și pentru că gazul din pahar se răcește după ce flacăra se stinge.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="foc"><div class="wrap">
+  <h2 class="in-view">Triunghiul focului</h2>
+  <p class="lead in-view">Arderea e un <b>fenomen chimic</b> care are nevoie de trei lucruri deodată. Ia una dintre laturi și focul se stinge.</p>
+  <div class="lab">
+    <div class="figure"><svg id="tri" viewBox="0 0 360 320" role="img" aria-label="Triunghiul focului: combustibil, oxigen, temperatură"></svg></div>
+    <div class="ctrl">
+      <button class="btn ghost" data-side="0">Iau combustibilul</button>
+      <button class="btn ghost" data-side="1">Iau oxigenul</button>
+      <button class="btn ghost" data-side="2">Răcesc</button>
+      <div class="def" id="triTxt" style="margin:0" aria-live="polite">Focul arde: are combustibil, oxigen și căldură.</div>
+      <button class="btn" id="triReset" hidden>Aprinde din nou</button>
+    </div>
+  </div>
+</div></section>
+
+<section id="poluare"><div class="wrap">
+  <h2 class="in-view">Poluarea aerului</h2>
+  <p class="lead in-view">Apasă pe fiecare poluant ca să vezi de unde vine și ce face.</p>
+  <div class="flips four" id="pol"></div>
+  <div class="ro" style="margin-top:36px">
+    <div class="case" style="text-align:center;min-width:150px"><span class="mute">rețeaua națională</span><b class="zread" style="font-size:2rem;margin:4px 0">calitateaer.ro</b></div>
+    <div><h3>Cât de curat e aerul în orașul tău?</h3><p>România are o rețea de stații care măsoară poluanții din aer. Datele se văd pe <a href="https://www.calitateaer.ro">calitateaer.ro</a>. Caută stația cea mai apropiată și uită-te la particulele în suspensie (PM10 și PM2,5).</p></div>
+  </div>
+  <h3 style="margin-top:36px">Joc: crește sau scade poluarea?</h3>
+  <div id="sortPol"></div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Aerul e cam jumătate oxigen.”</div><div class="b"><small>Corect</small>Cam 21%: aproximativ o cincime.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Aerul e o substanță.”</div><div class="b"><small>Corect</small>E un amestec omogen de gaze.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Oxigenul arde.”</div><div class="b"><small>Corect</small>Oxigenul întreține arderea. Arde combustibilul.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Uleiul încins care ia foc se stinge cu apă.”</div><div class="b"><small>Corect</small>Niciodată! Apa sare și împrăștie uleiul aprins. Acoperi tigaia cu un capac.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Aerul</b>: amestec omogen. ~78% azot, ~21% oxigen, ~1% argon, 0,04% CO₂.</div>
+    <div><b>Arderea</b>: fenomen chimic; cere combustibil, oxigen și temperatură.</div>
+    <div><b>Stingi focul</b> luând una din cele trei: răcești, acoperi, îndepărtezi combustibilul.</div>
+    <div><b>Poluanți</b>: particule, oxizi de sulf și azot, monoxid de carbon.</div>
+  </div>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="apa.html">Mai departe: Apa în natură. Apa potabilă și apa distilată →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li><a href="https://edu.litera.ro/manuale/2024_CHM7/2024_CHM7_Planificare.pdf">Planificarea Litera, Chimie clasa a VII-a, 2024</a></li><li><a href="https://www.noaa.gov">NOAA, compoziția atmosferei</a></li><li><a href="https://www.calitateaer.ro">Rețeaua Națională de Monitorizare a Calității Aerului</a></li></ul></div></footer>
+<script type="module" src="../assets/js/aerul.js"></script>
+</body>
+</html>

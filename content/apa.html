@@ -1,0 +1,111 @@
+<!--{"short":"Apa","desc":"Lecție interactivă de chimie, clasa a VII-a: apa în natură, circuitul apei, apa potabilă și condițiile ei, apa distilată, tratarea apei și rolul apei în organism. Cu găleata apei de pe Pământ, testul picăturii și stația de tratare.","nav":[["galeata","Apa Pământului"],["circuit","Circuitul"],["tipuri","Tipuri de apă"],["tratare","Tratarea"],["corp","În corp"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Câtă apă din lume poți bea, de fapt?</h1>
+      <p class="lead">Planeta e acoperită mai mult de apă decât de uscat. Dar aproape toată e sărată sau înghețată. Dacă toată apa Pământului ar încăpea într-o găleată de 100 de litri, apa dulce din râuri și lacuri ar fi cam <b>două linguri</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="heroDrop" viewBox="0 0 400 320" role="img" aria-label="O picătură de apă care cade și face valuri"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Care apă e o substanță pură?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Apa de izvor, foarte curată</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>Apa minerală</button>
+      <button class="opt" data-ok="1"><span class="k">C</span>Apa distilată</button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> Apa de izvor și cea minerală au săruri dizolvate: sunt amestecuri omogene. Doar apa distilată e (aproape) numai H₂O.</p></div></div>
+  </div>
+</div></section>
+
+<section id="galeata"><div class="wrap">
+  <h2 class="in-view">Găleata cu toată apa Pământului</h2>
+  <p class="lead in-view">Apasă pașii, de la toată apa până la cea pe care o putem lua ușor.</p>
+  <div class="seg" id="bkSeg" role="group" aria-label="Pasul"><button data-k="0" aria-pressed="true">Toată apa</button><button data-k="1">Apa dulce</button><button data-k="2">Râuri și lacuri</button></div>
+  <div class="duo" style="margin-top:14px">
+    <div class="panel figure"><svg id="bucket" viewBox="0 0 320 320" role="img" aria-label="Găleata cu apa Pământului"></svg></div>
+    <div class="def" id="bkTxt" aria-live="polite"></div>
+  </div>
+  <p class="note">După datele U.S. Geological Survey: apa dulce e cam 2,5% din toată apa; din ea, cam 69% e gheață, 30% e în subteran, iar restul e la suprafață și în aer.</p>
+</div></section>
+
+<section id="circuit"><div class="wrap">
+  <h2 class="in-view">Circuitul apei în natură</h2>
+  <p class="lead in-view">Apa se mișcă mereu, prin fenomene fizice. Apasă pe săgeți.</p>
+  <div class="duo">
+    <div class="panel figure"><svg id="cycleW" viewBox="0 0 520 320" role="img" aria-label="Circuitul apei: evaporare, condensare, precipitații, scurgere"></svg></div>
+    <div class="def" id="cwTxt" aria-live="polite">Soarele încălzește apa, iar gravitația o aduce înapoi. Aceeași apă circulă de miliarde de ani.</div>
+  </div>
+</div></section>
+
+<section id="tipuri"><div class="wrap">
+  <h2 class="in-view">Testul picăturii</h2>
+  <p class="lead in-view">Lași să se evapore câte o picătură pe o sticlă de ceas. Ce rămâne arată ce era dizolvat. Alege apa.</p>
+  <div class="lab">
+    <div class="figure"><svg id="dropSvg" viewBox="0 0 320 240" role="img" aria-label="Picătură care se evaporă pe sticla de ceas"></svg></div>
+    <div class="ctrl"><div class="seg" id="wSeg" role="group" aria-label="Tipul de apă"></div><div class="def" id="wTxt" style="margin:0" aria-live="polite"></div></div>
+  </div>
+  <h3 style="margin-top:36px">Când e apa potabilă?</h3>
+  <div class="cases">
+    <div class="case"><b>Limpede</b><span>incoloră, fără particule.</span></div>
+    <div class="case"><b>Fără miros</b><span>și fără gust neplăcut.</span></div>
+    <div class="case"><b>Fără microbi</b><span>nici bacterii, nici paraziți.</span></div>
+    <div class="case"><b>Săruri în limite</b><span>puține săruri și fără substanțe toxice. pH între 6,5 și 9,5.</span></div>
+  </div>
+</div></section>
+
+<section id="tratare"><div class="wrap">
+  <h2 class="in-view">De la râu la robinet</h2>
+  <p class="lead in-view">Stația de tratare folosește metodele de separare pe care le știi. Mergi pas cu pas.</p>
+  <div class="panel">
+    <svg id="plant" viewBox="0 0 640 200" role="img" aria-label="Etapele tratării apei"></svg>
+    <div class="row" style="margin-top:12px"><button class="btn" id="plNext">Pasul următor</button><button class="btn ghost" id="plReset">De la capăt</button></div>
+    <div class="def" id="plTxt" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section id="corp"><div class="wrap">
+  <h2 class="in-view">Apa din corpul tău</h2>
+  <div class="lab">
+    <div class="figure"><svg id="body" viewBox="0 0 200 320" role="img" aria-label="Silueta unui om umplută cu apă"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="ageSeg" role="group" aria-label="Vârsta"></div>
+      <div class="card-id"><div class="big" id="ageVal">60%</div><div><b>apă</b><br><span class="mute">din masa corpului</span></div></div>
+      <p class="mute" style="margin:0">Apa transportă hrana și oxigenul, scoate deșeurile prin urină, îți răcește corpul prin transpirație. La vârsta ta ai nevoie de aproximativ 2 litri pe zi, din băuturi și din mâncare.</p>
+    </div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: un copil de 40 kg are 65% apă. Câte kilograme de apă are?</h3>
+    <div class="row" data-check="26" data-yes="Corect: 65% din 40 = 0,65 · 40 = 26 kg de apă." data-no="Nu chiar. Calculează 65 / 100 · 40."><input class="num" type="text" inputmode="decimal" aria-label="Kilograme de apă"><span class="mute">kg</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Apa limpede e sigur potabilă.”</div><div class="b"><small>Corect</small>Poate avea microbi sau substanțe dizolvate pe care nu le vezi.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Apa distilată e cea mai sănătoasă de băut.”</div><div class="b"><small>Corect</small>Nu are săruri minerale. Se folosește în laborator, la fiare de călcat, la baterii.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Circuitul apei e un fenomen chimic.”</div><div class="b"><small>Corect</small>Evaporarea, condensarea, înghețul sunt fenomene fizice.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Avem apă dulce din belșug.”</div><div class="b"><small>Corect</small>Cam 2,5% din apa Pământului e dulce, și cea mai mare parte e înghețată.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>~97%</b> din apa Pământului e sărată; apa dulce e ~2,5%, mai ales gheață.</div>
+    <div><b>Apa potabilă</b>: limpede, fără miros, fără microbi, săruri în limite.</div>
+    <div><b>Apa distilată</b>: substanță pură, obținută prin distilare.</div>
+    <div><b>În corp</b>: ~60% la adult. Transportă, curăță, răcește.</div>
+  </div>
+</div></section>

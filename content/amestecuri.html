@@ -1,0 +1,89 @@
+<!--{"short":"Amestecuri","desc":"Lecție interactivă de chimie, clasa a VII-a: substanțe pure, puritatea, amestecuri omogene și eterogene. Cu vedere la nivel de particule, constructor de amestecuri, curba de topire și joc de sortare.","nav":[["particule","Particule"],["constructor","Constructor"],["puritate","Puritate"],["sortare","Joc"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Apa de la robinet nu e o substanță pură</h1>
+      <p class="lead">Are dizolvate în ea săruri minerale și puțin clor. Aproape tot ce te înconjoară e un <b>amestec</b>: aerul, apa de mare, solul, pâinea. Substanțele pure sunt rare și le obții în laborator.</p>
+    </div>
+    <div class="panel figure"><svg id="heroMix" viewBox="0 0 540 300" role="img" aria-label="Trei pahare: substanță pură, amestec omogen, amestec eterogen"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Amesteci apă cu sare până nu mai vezi sarea. Ce ai obținut?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>O substanță nouă</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Un amestec omogen</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Un amestec eterogen</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Arată la fel peste tot, nu mai deosebești componentele: e <b>omogen</b>. Dar sarea și apa sunt tot acolo, deci e un amestec, nu o substanță nouă.</p></div></div>
+  </div>
+</div></section>
+
+<section id="particule"><div class="wrap">
+  <h2 class="in-view">Ce vezi la microscop</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Substanța pură</b><span>un singur fel de particule. Are proprietăți constante: apa pură fierbe la 100 °C, oricând.</span></div>
+    <div class="case"><b>Amestec omogen</b><span>două sau mai multe substanțe, amestecate perfect. Nu le deosebești nici cu lupa.</span></div>
+    <div class="case"><b>Amestec eterogen</b><span>componentele se văd separat: cu ochiul liber sau cu lupa.</span></div>
+  </div>
+  <div class="seg" id="zoomSeg" role="group" aria-label="Paharul" style="margin-top:20px"></div>
+  <div class="duo" style="margin-top:14px">
+    <div class="panel figure"><svg id="zoomSvg" viewBox="0 0 320 320" role="img" aria-label="Particulele din pahar"></svg></div>
+    <div class="def" id="zoomTxt" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section id="constructor"><div class="wrap">
+  <h2 class="in-view">Laborator: fă-ți amestecul</h2>
+  <p class="lead in-view">Alege două componente. Vezi ce iese și de ce.</p>
+  <div class="lab">
+    <div class="figure"><svg id="mixSvg" viewBox="0 0 320 300" role="img" aria-label="Paharul cu amestecul ales"></svg></div>
+    <div class="ctrl">
+      <div class="picker" id="mixA" aria-label="Prima componentă"></div>
+      <div class="picker" id="mixB" aria-label="A doua componentă"></div>
+      <div class="def" id="mixTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="puritate"><div class="wrap">
+  <h2 class="in-view">Cum știi că o substanță e pură?</h2>
+  <p class="lead in-view">O substanță pură se topește și fierbe la o temperatură fixă. Un amestec se topește într-un interval și la altă temperatură. Treci cu degetul peste grafic.</p>
+  <div class="panel"><svg id="curve" viewBox="0 0 640 320" role="img" aria-label="Grafic: temperatura gheții încălzite în timp, pentru apă pură și apă sărată"></svg>
+    <p class="note" id="curveTxt" aria-live="polite" style="margin:6px 0 0">Apa pură stă la 0 °C cât timp gheața se topește. Apa sărată începe să se topească sub 0 °C și nu are un palier drept.</p></div>
+  <p class="mute" style="margin-top:14px">De aceea iarna se pune sare pe drumuri: apa sărată îngheață abia sub 0 °C.</p>
+</div></section>
+
+<section id="sortare"><div class="wrap">
+  <h2 class="in-view">Joc: pur, omogen sau eterogen?</h2>
+  <div id="sortMix"></div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Aerul e o substanță.”</div><div class="b"><small>Corect</small>E un amestec omogen de gaze: azot, oxigen, argon, CO₂…</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Un amestec are proprietăți fixe.”</div><div class="b"><small>Corect</small>Proprietățile lui depind de cât pui din fiecare componentă.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Apa minerală e apă pură.”</div><div class="b"><small>Corect</small>Are săruri minerale dizolvate: e un amestec omogen. Pură e apa distilată.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Componentele unui amestec își pierd proprietățile.”</div><div class="b"><small>Corect</small>Și le păstrează. De aceea le poți separa.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Substanță pură</b>: un singur fel de particule, proprietăți constante.</div>
+    <div><b>Amestec omogen</b>: arată la fel peste tot (apă cu sare, aer, oțet).</div>
+    <div><b>Amestec eterogen</b>: vezi componentele (apă cu nisip, apă cu ulei, granit).</div>
+    <div>Componentele unui amestec își păstrează proprietățile și se pot separa.</div>
+  </div>
+</div></section>

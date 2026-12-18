@@ -1,0 +1,113 @@
+<!--{"short":"Concentrația","desc":"Lecție interactivă de chimie, clasa a VII-a: concentrația procentuală de masă, c = md / ms · 100. Cu mixer de soluții și misiuni, laborator de diluare și concentrare, probleme rezolvate pas cu pas.","nav":[["formula","Formula"],["mixer","Mixerul"],["diluare","Diluare"],["probleme","Probleme"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ce înseamnă „ser fiziologic 0,9%”?</h1>
+      <p class="lead">Că în fiecare 100 g de ser sunt dizolvate 0,9 g de sare, iar restul e apă. Numărul acesta e <b>concentrația procentuală</b>: arată cât de „tare” e o soluție.</p>
+    </div>
+    <div class="panel figure"><svg id="heroC" viewBox="0 0 420 300" role="img" aria-label="Trei pahare cu soluții tot mai concentrate"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Dizolvi 10 g de zahăr în 90 g de apă. Ce concentrație are soluția?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>11,1%, adică 10 / 90</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>10%, adică 10 / 100</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>90%</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Împarți la masa <b>soluției</b>, nu a apei: ms = 10 + 90 = 100 g. c = 10 / 100 · 100 = 10%.</p></div></div>
+  </div>
+</div></section>
+
+<section id="formula"><div class="wrap">
+  <h2 class="in-view">Formula</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b class="formula" style="font-size:2rem">c = md / ms · 100</b><span>concentrația, în %</span></div>
+    <div class="case"><b class="formula" style="font-size:2rem">ms = md + m<sub>apă</sub></b><span>soluția = ce dizolvi + apa</span></div>
+    <div class="case"><b class="formula" style="font-size:2rem">md = c · ms / 100</b><span>cât ai dizolvat, din concentrație</span></div>
+  </div>
+  <div class="def"><b>md</b> = masa substanței dizolvate; <b>ms</b> = masa soluției; <b>c</b> = grame de substanță dizolvată în 100 g de soluție.</div>
+  <div class="scroll-x"><table class="tbl">
+    <tr><th>Soluția din viața de zi cu zi</th><th>Concentrația</th><th>Ce e dizolvat</th></tr>
+    <tr><td>ser fiziologic</td><td>0,9%</td><td>sare (NaCl)</td></tr>
+    <tr><td>apă oxigenată de la farmacie</td><td>3%</td><td>peroxid de hidrogen</td></tr>
+    <tr><td>oțet de masă</td><td>de obicei 6–9%</td><td>acid acetic</td></tr>
+    <tr><td>apă de mare</td><td>cam 3,5%</td><td>săruri</td></tr>
+  </table></div>
+</div></section>
+
+<section id="mixer"><div class="wrap">
+  <h2 class="in-view">Mixerul de soluții</h2>
+  <p class="lead in-view">Trage cursoarele. Încearcă misiunile din dreapta.</p>
+  <div class="lab">
+    <div class="figure"><svg id="mix" viewBox="0 0 320 320" role="img" aria-label="Paharul cu soluția"></svg></div>
+    <div class="ctrl">
+      <label class="mute" for="md">Sare dizolvată, md: <b id="mdV"></b></label><input type="range" id="md" min="0" max="100" value="20">
+      <label class="mute" for="mw">Apă: <b id="mwV"></b></label><input type="range" id="mw" min="0" max="500" step="5" value="180">
+      <div class="card-id"><div class="big" id="cV">10%</div><div><b id="msV"></b><br><span class="mute" id="cCalc"></span></div></div>
+      <div class="mission" id="mxMission" aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="diluare"><div class="wrap">
+  <h2 class="in-view">Laborator: diluare și concentrare</h2>
+  <p class="lead in-view">Pornești de la 100 g de soluție de 20%. Ce se întâmplă cu concentrația?</p>
+  <div class="lab">
+    <div class="figure"><svg id="dil" viewBox="0 0 320 320" role="img" aria-label="Pahar cu soluție"></svg></div>
+    <div class="ctrl">
+      <div class="row"><button class="btn ghost" data-op="w">+ 50 g apă</button><button class="btn ghost" data-op="e">evaporă 20 g apă</button><button class="btn ghost" data-op="s">+ 10 g sare</button><button class="btn ghost" data-op="r">de la capăt</button></div>
+      <div class="scroll-x"><table class="tbl" id="dilTbl"></table></div>
+      <div class="def" id="dilTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme rezolvate</h2>
+  <h3>Câtă sare și câtă apă îți trebuie pentru 300 g de soluție de 15%?</h3>
+  <div data-steps><ol class="steps">
+    <li>Știm: ms = 300 g, c = 15%. Căutăm md și m<sub>apă</sub>.</li>
+    <li>md = c · ms / 100 = 15 · 300 / 100 = <b>45 g de sare</b>.</li>
+    <li>m<sub>apă</sub> = ms − md = 300 − 45 = <b>255 g de apă</b>.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <h3 style="margin-top:36px">Peste 200 g de soluție de 20% torni 200 g de apă. Ce concentrație obții?</h3>
+  <div data-steps><ol class="steps">
+    <li>Sarea din soluția inițială: md = 20 · 200 / 100 = 40 g.</li>
+    <li>Apa adăugată nu aduce sare: md rămâne <b>40 g</b>. Soluția crește: ms = 200 + 200 = <b>400 g</b>.</li>
+    <li>c = 40 / 400 · 100 = <b>10%</b>. Ai dublat masa soluției, concentrația s-a înjumătățit.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <div class="ask try">
+    <h3>Rândul tău: câte grame de sare sunt în 500 g de ser fiziologic de 0,9%?</h3>
+    <div class="row" data-check="4.5" data-tol="0.01" data-yes="Corect: md = 0,9 · 500 / 100 = 4,5 g de sare." data-no="Nu chiar. Folosește md = c · ms / 100."><input class="num" type="text" inputmode="decimal" aria-label="Grame de sare"><span class="mute">g</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„c = md / m<sub>apă</sub> · 100.”</div><div class="b"><small>Corect</small>Împarți la masa soluției: ms = md + m<sub>apă</sub>.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Dacă adaug apă, se schimbă și md.”</div><div class="b"><small>Corect</small>md rămâne la fel; crește doar ms, deci c scade.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Concentrația poate trece de 100%.”</div><div class="b"><small>Corect</small>Nu: md e mereu o parte din ms.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Două soluții de 10% amestecate dau 20%.”</div><div class="b"><small>Corect</small>Dau tot 10%: aduni și md, și ms.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>c = md / ms · 100</b>, unde ms = md + m<sub>apă</sub>.</div>
+    <div><b>md = c · ms / 100</b>; m<sub>apă</sub> = ms − md.</div>
+    <div><b>Diluare</b>: adaugi apă, md rămâne, c scade.</div>
+    <div><b>Concentrare</b>: evaporezi apă sau adaugi substanță, c crește.</div>
+  </div>
+</div></section>

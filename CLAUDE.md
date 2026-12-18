@@ -5,7 +5,7 @@ Lecții interactive statice pentru clasa a VII-a. Publicul: copii de 12–13 ani
 ## Reguli
 
 - Editezi `content/*.html` și `assets/`, apoi rulezi `python3 tools/build.py`. Nu edita `chimie-7/*.html`: e generat. Fișierele generate se urcă și ele în commit, pentru că Pages servește `main` direct.
-- Lecție nouă: o adaugi în `UNITS` din `tools/build.py`, scrii `content/<slug>.html` (comentariu JSON de metadate pe primul rând) și `assets/js/<slug>.js`, iar întrebările misiunii le pui în `BANK[slug]` din `assets/data/bank.js`.
+- Lecție nouă: o adaugi în `UNITS` din `tools/build.py`, scrii `content/<slug>.html` (comentariu JSON de metadate pe primul rând) și `assets/js/<slug>.js`, iar întrebările misiunii le pui în `BANK[slug]` din `assets/data/bank.js` (unitățile 1–2: `bank-u12.js`). Jocurile de sortare pe categorii folosesc `mountSort` din `sort.js`.
 - Fără framework și fără npm. Three.js 0.170 vine prin importmap (meta `"three": true`), cu text de rezervă dacă nu se încarcă.
 - Refolosește ce există înainte să scrii cod nou: `data-predict`, `data-steps`, `data-check`, `.flip`, `mountQuest`, `pickQuestions`, `parseFormula`, `molarMass`, `crossFormula`, `fmt` sau `sci`.
 - Masele atomice sunt rotunjite ca în manual (Cl 35,5). Numerele afișate folosesc virgula zecimală (`fmt`), iar intrările acceptă și virgula (`parseNum`).

@@ -1,90 +1,129 @@
 {
-"izotopi": [
-"Manualul de chimie pentru clasa a VII-a, Unitatea 3, lecția „Izotopi. Masa atomică relativă. Mol de atomi” (definiții, exercițiile și testul de evaluare).",
-"<a href=\"https://www.nndc.bnl.gov/discovery/abstracts/10/22.pdf\">Discovery of neon-22</a> (NNDC, Brookhaven): Thomson a observat în 1913 cele două mase ale neonului; Aston a separat izotopii.",
-"<a href=\"https://en.wikipedia.org/wiki/Stable_nuclide\">Stable nuclide</a> (Wikipedia): 251 de nuclizi stabili; niciun izotop stabil după plumb.",
-"<a href=\"https://en.wikipedia.org/wiki/Tritium\">Tritium</a> (Wikipedia): tritiul natural din radiațiile cosmice, folosirea în surse de lumină.",
-"<a href=\"https://en.wikipedia.org/wiki/Cernavoda_nuclear_power_plant\">Cernavodă Nuclear Power Plant</a> (Wikipedia): reactoare CANDU cu apă grea, două unități, circa 20% din electricitate.",
-"<a href=\"https://www.capital.ro/nuclearelectrica-preia-uzina-de-apa-grea-severin-acum-in-faliment-va-fi-necesara-pentru-reactoarele-3-si-4.html\">Nuclearelectrica preia Uzina de Apă Grea Severin</a> (Capital): producție 1987–2015, una dintre cele mai mari capacități din lume.",
-"<a href=\"https://www.bipm.org/documents/20126/41489679/SI-App2-mole.pdf\">SI Brochure, Appendix 2: the mole</a> (BIPM): definiția molului din 2019.",
-"Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
-],
-"invelisul": [
-"Manualul de chimie pentru clasa a VII-a, Unitatea 3, lecția „Învelișul de electroni. Configurații electronice” (definiții, modelele pentru H–Ne, exercițiile).",
-"<a href=\"https://en.wikipedia.org/wiki/Bohr_model\">Bohr model</a> (Wikipedia): modelul din 1913.",
-"<a href=\"https://www.nobelprize.org/prizes/physics/1922/bohr/facts/\">Niels Bohr – Facts</a> (Nobel Prize): Premiul Nobel pentru fizică, 1922.",
-"<a href=\"https://en.wikipedia.org/wiki/%C8%98tefan_Procopiu\">Ștefan Procopiu</a> (Wikipedia): născut la Bârlad (1890–1972), lucrarea din 1913 despre momentul magnetic al electronului.",
-"<a href=\"https://en.wikipedia.org/wiki/Bohr_magneton\">Bohr magneton</a> (Wikipedia): denumirea de magneton Bohr–Procopiu.",
-"Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
-],
-"tabelul": [
-"Manualul de chimie pentru clasa a VII-a, Unitatea 3, lecția „Tabelul periodic al elementelor. Relația dintre structura învelișului de electroni și poziția ocupată de element în Tabelul periodic” (definiții, activități, exerciții).",
-"<a href=\"https://en.wikipedia.org/wiki/History_of_the_periodic_table\">History of the periodic table</a> (Wikipedia): Döbereiner 1829, Newlands 1864, Mendeleev 1869 cu 63 de elemente, galiu 1875, germaniu 1886 (Winkler).",
-"<a href=\"https://en.wikipedia.org/wiki/Tennessine\">Tennessine</a> (Wikipedia): obținut în 2010 la Dubna (6 evenimente), după oganesson (2002).",
-"<a href=\"https://en.wikipedia.org/wiki/Henry_Moseley\">Henry Moseley</a> (Wikipedia): ordonarea elementelor după numărul atomic, 1913.",
-"<a href=\"https://en.wikipedia.org/wiki/Salina_Turda\">Salina Turda</a> (Wikipedia): atestată în 1271, exploatare până în 1932, deschisă turiștilor în 1992, mina Iosif 112 m.",
-"Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
-],
-"metalele": [
-"Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Metale. Formarea ionilor pozitivi” (definiții, ionizarea sodiului, exercițiile).",
-"<a href=\"https://en.wikipedia.org/wiki/Noble_gas_compound\">Noble gas compound</a> (Wikipedia): Neil Bartlett, primul compus al unui gaz nobil (xenon), 1962.",
-"<a href=\"https://en.wikipedia.org/wiki/Alro_Slatina\">Alro Slatina</a> (Wikipedia): înființat în 1963, pornit în 1965, una dintre cele mai mari companii de aluminiu din Europa.",
-"<a href=\"https://en.wikipedia.org/wiki/Hall%E2%80%93H%C3%A9roult_process\">Hall–Héroult process</a> (Wikipedia): obținerea aluminiului prin electroliza aluminei.",
-"Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
-],
-"nemetalele": [
-"Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Nemetale. Formarea ionilor negativi” (definiții, ionizarea clorului, exercițiile).",
-"<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC3598548/\">Air ions and mood outcomes: a review and meta-analysis</a> (Perez și colab., BMC Psychiatry, 2013): niciun efect constant asupra stării de spirit; legătură doar cu depresia, la expuneri mari.",
-"<a href=\"https://leap.unep.org/en/countries/ro/national-legislation/government-decision-no-568-universal-iodization-salt-intended\">HG 568/2002 privind iodarea universală a sării</a> (FAOLEX): în România se folosește în alimentație doar sare iodată.",
-"<a href=\"https://en.wikipedia.org/wiki/Iodised_salt\">Iodised salt</a> (Wikipedia): iodul se adaugă ca iodură sau iodat de potasiu.",
-"Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
-],
-"compusii-ionici": [
-"Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Formarea compușilor ionici” (experimentul cu saramura, cristalul de NaCl, exercițiile).",
-"<a href=\"https://en.wikipedia.org/wiki/Ion\">Ion</a> (Wikipedia): Faraday a introdus termenul în 1834, la sugestia lui William Whewell, care a propus și anod, catod, anion, cation.",
-"<a href=\"https://en.wikipedia.org/wiki/Ionic_radius\">Ionic radius</a> (Wikipedia): razele ionilor Na⁺ (circa 102 pm) și Cl⁻ (circa 181 pm), folosite în modelul 3D; distanța Na⁺–Cl⁻ în cristal e de circa 282 pm.",
-"<a href=\"https://en.wikipedia.org/wiki/Lattice_energy\">Lattice energy</a> (Wikipedia): energia eliberată la formarea cristalului ionic.",
-"<a href=\"https://en.wikipedia.org/wiki/Sodium_chloride\">Sodium chloride</a> (Wikipedia): se topește la circa 801 °C; cristal cubic.",
-"<a href=\"https://en.wikipedia.org/wiki/Sl%C4%83nic_mine\">Slănic mine</a> (Wikipedia): salina Unirea, exploatată 1943–1970, 208 m, 12 °C.",
-"Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
-],
-"moleculele": [
-"Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Molecule. Proprietăți fizice ale unor compuși moleculari” (definiții, exemplele, exercițiile).",
-"<a href=\"https://en.wikipedia.org/wiki/Hydrogen_chloride\">Hydrogen chloride</a> (Wikipedia): gazul HCl se numește clorură de hidrogen; acidul clorhidric e soluția lui în apă.",
-"<a href=\"https://en.wikipedia.org/wiki/Molecule\">Molecule</a> (Wikipedia): proprietăți ale moleculelor și ale substanțelor.",
-"<a href=\"https://www.romania-insider.com/omv-petrom-romgaz-confirm-production-neptun-deep-offshore\">OMV Petrom, Romgaz confirm production at Neptun Deep</a> (Romania Insider): primul gaz în 2027, platou de 8 miliarde m³ pe an.",
-"<a href=\"https://en.wikipedia.org/wiki/Molecular_geometry\">Molecular geometry</a> (Wikipedia): forma apei (unghi de circa 104,5°), a amoniacului (piramidă, circa 107°) și a metanului (tetraedru, 109,5°).",
-"<a href=\"https://en.wikipedia.org/wiki/Van_der_Waals_radius\">Van der Waals radius</a> și <a href=\"https://en.wikipedia.org/wiki/Bond_length\">Bond length</a> (Wikipedia): mărimea atomilor și distanțele dintre ei, folosite în modelele 3D.",
-"Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
-],
-"valenta": [
-"Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Valența” (regulile, tabelul valențelor unor nemetale, exercițiile).",
-"<a href=\"https://en.wikipedia.org/wiki/Laz%C4%83r_Edeleanu\">Lazăr Edeleanu</a> (Wikipedia): 1861–1941; procedeul din 1908 cu SO₂ lichid, încercat întâi la rafinăria Vega.",
-"<a href=\"https://en.wikipedia.org/wiki/Edeleanu_process\">Edeleanu process</a> (Wikipedia): rafinarea petrolului cu dioxid de sulf lichid.",
-"<a href=\"https://en.wikipedia.org/wiki/Oxidation_state\">Oxidation state</a> (Wikipedia): numărul de oxidare, cu semn.",
-"Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
-],
-"formulele": [
-"Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Formule chimice” (definiția, etapele din tabelul 3, exercițiile).",
-"<a href=\"https://chemed.chem.purdue.edu/genchem/history/berzelius.html\">Jöns Jacob Berzelius</a> (Purdue University): Berzelius scria cifrele din formule ca exponenți, nu ca indici.",
-"<a href=\"https://www.romania-insider.com/news/romanias-largest-fertilizer-factory-azomures-secures-financing-for-eur-66-mln-investment\">Romania's largest fertilizer factory Azomures</a> (Romania Insider) și <a href=\"https://www.gem.wiki/Azomures_Ammonia_Plant\">Azomures Ammonia Plant</a> (GEM): amoniac, azotat de amoniu, din gaz natural.",
-"Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
-],
-"masa-molara": [
-"Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Masă molară. Calcule pe baza masei molare” (definiții, problemele rezolvate, exercițiile).",
-"<a href=\"https://en.wikipedia.org/wiki/Avogadro_constant\">Avogadro constant</a> (Wikipedia): valoarea exactă din 2019; numele dat de Jean Perrin în 1909; ipoteza lui Avogadro din 1811.",
-"<a href=\"https://en.wikipedia.org/wiki/Timeline_of_International_Kilogram_Prototypes\">Timeline of International Kilogram Prototypes</a> (Wikipedia): România, prototipul nr. 2, 1889.",
-"<a href=\"https://en.wikipedia.org/wiki/International_Prototype_of_the_Kilogram\">International Prototype of the Kilogram</a> (Wikipedia): redefinirea kilogramului prin constanta lui Planck, 2019.",
-"Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
-],
-"calcule": [
-"Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Calcule pe baza formulei chimice” (tipurile de calcule, problemele rezolvate).",
-"<a href=\"https://en.wikipedia.org/wiki/Stoichiometry\">Stoichiometry</a> (Wikipedia): termenul folosit de J. B. Richter în 1792; etimologia.",
-"<a href=\"https://en.wikipedia.org/wiki/Alro_Slatina\">Alro Slatina</a> (Wikipedia): Alum Tulcea, cumpărată în 2005, 540 000 t de alumină în 2006.",
-"Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
-],
-"ioni-molecule": [
-"Manualul de chimie pentru clasa a VII-a, Unitatea 4: lecțiile unității și testul de Evaluare (structura și tipurile de subiecte).",
-"Faptele noi din această pagină sunt verificate în lecțiile unității, unde găsești și sursele lor."
-]
+ "izotopi": [
+  "Manualul de chimie pentru clasa a VII-a, Unitatea 3, lecția „Izotopi. Masa atomică relativă. Mol de atomi” (definiții, exercițiile și testul de evaluare).",
+  "<a href=\"https://www.nndc.bnl.gov/discovery/abstracts/10/22.pdf\">Discovery of neon-22</a> (NNDC, Brookhaven): Thomson a observat în 1913 cele două mase ale neonului; Aston a separat izotopii.",
+  "<a href=\"https://en.wikipedia.org/wiki/Stable_nuclide\">Stable nuclide</a> (Wikipedia): 251 de nuclizi stabili; niciun izotop stabil după plumb.",
+  "<a href=\"https://en.wikipedia.org/wiki/Tritium\">Tritium</a> (Wikipedia): tritiul natural din radiațiile cosmice, folosirea în surse de lumină.",
+  "<a href=\"https://en.wikipedia.org/wiki/Cernavoda_nuclear_power_plant\">Cernavodă Nuclear Power Plant</a> (Wikipedia): reactoare CANDU cu apă grea, două unități, circa 20% din electricitate.",
+  "<a href=\"https://www.capital.ro/nuclearelectrica-preia-uzina-de-apa-grea-severin-acum-in-faliment-va-fi-necesara-pentru-reactoarele-3-si-4.html\">Nuclearelectrica preia Uzina de Apă Grea Severin</a> (Capital): producție 1987–2015, una dintre cele mai mari capacități din lume.",
+  "<a href=\"https://www.bipm.org/documents/20126/41489679/SI-App2-mole.pdf\">SI Brochure, Appendix 2: the mole</a> (BIPM): definiția molului din 2019.",
+  "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+ ],
+ "invelisul": [
+  "Manualul de chimie pentru clasa a VII-a, Unitatea 3, lecția „Învelișul de electroni. Configurații electronice” (definiții, modelele pentru H–Ne, exercițiile).",
+  "<a href=\"https://en.wikipedia.org/wiki/Bohr_model\">Bohr model</a> (Wikipedia): modelul din 1913.",
+  "<a href=\"https://www.nobelprize.org/prizes/physics/1922/bohr/facts/\">Niels Bohr – Facts</a> (Nobel Prize): Premiul Nobel pentru fizică, 1922.",
+  "<a href=\"https://en.wikipedia.org/wiki/%C8%98tefan_Procopiu\">Ștefan Procopiu</a> (Wikipedia): născut la Bârlad (1890–1972), lucrarea din 1913 despre momentul magnetic al electronului.",
+  "<a href=\"https://en.wikipedia.org/wiki/Bohr_magneton\">Bohr magneton</a> (Wikipedia): denumirea de magneton Bohr–Procopiu.",
+  "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+ ],
+ "tabelul": [
+  "Manualul de chimie pentru clasa a VII-a, Unitatea 3, lecția „Tabelul periodic al elementelor. Relația dintre structura învelișului de electroni și poziția ocupată de element în Tabelul periodic” (definiții, activități, exerciții).",
+  "<a href=\"https://en.wikipedia.org/wiki/History_of_the_periodic_table\">History of the periodic table</a> (Wikipedia): Döbereiner 1829, Newlands 1864, Mendeleev 1869 cu 63 de elemente, galiu 1875, germaniu 1886 (Winkler).",
+  "<a href=\"https://en.wikipedia.org/wiki/Tennessine\">Tennessine</a> (Wikipedia): obținut în 2010 la Dubna (6 evenimente), după oganesson (2002).",
+  "<a href=\"https://en.wikipedia.org/wiki/Henry_Moseley\">Henry Moseley</a> (Wikipedia): ordonarea elementelor după numărul atomic, 1913.",
+  "<a href=\"https://en.wikipedia.org/wiki/Salina_Turda\">Salina Turda</a> (Wikipedia): atestată în 1271, exploatare până în 1932, deschisă turiștilor în 1992, mina Iosif 112 m.",
+  "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+ ],
+ "metalele": [
+  "Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Metale. Formarea ionilor pozitivi” (definiții, ionizarea sodiului, exercițiile).",
+  "<a href=\"https://en.wikipedia.org/wiki/Noble_gas_compound\">Noble gas compound</a> (Wikipedia): Neil Bartlett, primul compus al unui gaz nobil (xenon), 1962.",
+  "<a href=\"https://en.wikipedia.org/wiki/Alro_Slatina\">Alro Slatina</a> (Wikipedia): înființat în 1963, pornit în 1965, una dintre cele mai mari companii de aluminiu din Europa.",
+  "<a href=\"https://en.wikipedia.org/wiki/Hall%E2%80%93H%C3%A9roult_process\">Hall–Héroult process</a> (Wikipedia): obținerea aluminiului prin electroliza aluminei.",
+  "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+ ],
+ "nemetalele": [
+  "Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Nemetale. Formarea ionilor negativi” (definiții, ionizarea clorului, exercițiile).",
+  "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC3598548/\">Air ions and mood outcomes: a review and meta-analysis</a> (Perez și colab., BMC Psychiatry, 2013): niciun efect constant asupra stării de spirit; legătură doar cu depresia, la expuneri mari.",
+  "<a href=\"https://leap.unep.org/en/countries/ro/national-legislation/government-decision-no-568-universal-iodization-salt-intended\">HG 568/2002 privind iodarea universală a sării</a> (FAOLEX): în România se folosește în alimentație doar sare iodată.",
+  "<a href=\"https://en.wikipedia.org/wiki/Iodised_salt\">Iodised salt</a> (Wikipedia): iodul se adaugă ca iodură sau iodat de potasiu.",
+  "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+ ],
+ "compusii-ionici": [
+  "Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Formarea compușilor ionici” (experimentul cu saramura, cristalul de NaCl, exercițiile).",
+  "<a href=\"https://en.wikipedia.org/wiki/Ion\">Ion</a> (Wikipedia): Faraday a introdus termenul în 1834, la sugestia lui William Whewell, care a propus și anod, catod, anion, cation.",
+  "<a href=\"https://en.wikipedia.org/wiki/Ionic_radius\">Ionic radius</a> (Wikipedia): razele ionilor Na⁺ (circa 102 pm) și Cl⁻ (circa 181 pm), folosite în modelul 3D; distanța Na⁺–Cl⁻ în cristal e de circa 282 pm.",
+  "<a href=\"https://en.wikipedia.org/wiki/Lattice_energy\">Lattice energy</a> (Wikipedia): energia eliberată la formarea cristalului ionic.",
+  "<a href=\"https://en.wikipedia.org/wiki/Sodium_chloride\">Sodium chloride</a> (Wikipedia): se topește la circa 801 °C; cristal cubic.",
+  "<a href=\"https://en.wikipedia.org/wiki/Sl%C4%83nic_mine\">Slănic mine</a> (Wikipedia): salina Unirea, exploatată 1943–1970, 208 m, 12 °C.",
+  "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+ ],
+ "moleculele": [
+  "Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Molecule. Proprietăți fizice ale unor compuși moleculari” (definiții, exemplele, exercițiile).",
+  "<a href=\"https://en.wikipedia.org/wiki/Hydrogen_chloride\">Hydrogen chloride</a> (Wikipedia): gazul HCl se numește clorură de hidrogen; acidul clorhidric e soluția lui în apă.",
+  "<a href=\"https://en.wikipedia.org/wiki/Molecule\">Molecule</a> (Wikipedia): proprietăți ale moleculelor și ale substanțelor.",
+  "<a href=\"https://www.romania-insider.com/omv-petrom-romgaz-confirm-production-neptun-deep-offshore\">OMV Petrom, Romgaz confirm production at Neptun Deep</a> (Romania Insider): primul gaz în 2027, platou de 8 miliarde m³ pe an.",
+  "<a href=\"https://en.wikipedia.org/wiki/Molecular_geometry\">Molecular geometry</a> (Wikipedia): forma apei (unghi de circa 104,5°), a amoniacului (piramidă, circa 107°) și a metanului (tetraedru, 109,5°).",
+  "<a href=\"https://en.wikipedia.org/wiki/Van_der_Waals_radius\">Van der Waals radius</a> și <a href=\"https://en.wikipedia.org/wiki/Bond_length\">Bond length</a> (Wikipedia): mărimea atomilor și distanțele dintre ei, folosite în modelele 3D.",
+  "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+ ],
+ "valenta": [
+  "Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Valența” (regulile, tabelul valențelor unor nemetale, exercițiile).",
+  "<a href=\"https://en.wikipedia.org/wiki/Laz%C4%83r_Edeleanu\">Lazăr Edeleanu</a> (Wikipedia): 1861–1941; procedeul din 1908 cu SO₂ lichid, încercat întâi la rafinăria Vega.",
+  "<a href=\"https://en.wikipedia.org/wiki/Edeleanu_process\">Edeleanu process</a> (Wikipedia): rafinarea petrolului cu dioxid de sulf lichid.",
+  "<a href=\"https://en.wikipedia.org/wiki/Oxidation_state\">Oxidation state</a> (Wikipedia): numărul de oxidare, cu semn.",
+  "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+ ],
+ "formulele": [
+  "Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Formule chimice” (definiția, etapele din tabelul 3, exercițiile).",
+  "<a href=\"https://chemed.chem.purdue.edu/genchem/history/berzelius.html\">Jöns Jacob Berzelius</a> (Purdue University): Berzelius scria cifrele din formule ca exponenți, nu ca indici.",
+  "<a href=\"https://www.romania-insider.com/news/romanias-largest-fertilizer-factory-azomures-secures-financing-for-eur-66-mln-investment\">Romania's largest fertilizer factory Azomures</a> (Romania Insider) și <a href=\"https://www.gem.wiki/Azomures_Ammonia_Plant\">Azomures Ammonia Plant</a> (GEM): amoniac, azotat de amoniu, din gaz natural.",
+  "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+ ],
+ "masa-molara": [
+  "Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Masă molară. Calcule pe baza masei molare” (definiții, problemele rezolvate, exercițiile).",
+  "<a href=\"https://en.wikipedia.org/wiki/Avogadro_constant\">Avogadro constant</a> (Wikipedia): valoarea exactă din 2019; numele dat de Jean Perrin în 1909; ipoteza lui Avogadro din 1811.",
+  "<a href=\"https://en.wikipedia.org/wiki/Timeline_of_International_Kilogram_Prototypes\">Timeline of International Kilogram Prototypes</a> (Wikipedia): România, prototipul nr. 2, 1889.",
+  "<a href=\"https://en.wikipedia.org/wiki/International_Prototype_of_the_Kilogram\">International Prototype of the Kilogram</a> (Wikipedia): redefinirea kilogramului prin constanta lui Planck, 2019.",
+  "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+ ],
+ "calcule": [
+  "Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Calcule pe baza formulei chimice” (tipurile de calcule, problemele rezolvate).",
+  "<a href=\"https://en.wikipedia.org/wiki/Stoichiometry\">Stoichiometry</a> (Wikipedia): termenul folosit de J. B. Richter în 1792; etimologia.",
+  "<a href=\"https://en.wikipedia.org/wiki/Alro_Slatina\">Alro Slatina</a> (Wikipedia): Alum Tulcea, cumpărată în 2005, 540 000 t de alumină în 2006.",
+  "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+ ],
+ "ioni-molecule": [
+  "Manualul de chimie pentru clasa a VII-a, Unitatea 4: lecțiile unității și testul de Evaluare (structura și tipurile de subiecte).",
+  "Faptele noi din această pagină sunt verificate în lecțiile unității, unde găsești și sursele lor."
+ ],
+ "laboratorul": [
+  "<a href=\"https://edu.litera.ro/manuale/2024_CHM7/2024_CHM7_Planificare.pdf\">Planificarea Litera, Chimie clasa a VII-a, 2024</a>",
+  "<a href=\"https://pubchem.ncbi.nlm.nih.gov/ghs/\">Pictogramele GHS, PubChem</a>"
+ ],
+ "substante": [
+  "<a href=\"https://edu.litera.ro/manuale/2024_CHM7/2024_CHM7_Planificare.pdf\">Planificarea Litera, Chimie clasa a VII-a, 2024</a>",
+  "Densități: CRC Handbook of Chemistry and Physics"
+ ],
+ "fenomene": [
+  "<a href=\"https://edu.litera.ro/manuale/2024_CHM7/2024_CHM7_Planificare.pdf\">Planificarea Litera, Chimie clasa a VII-a, 2024</a>"
+ ],
+ "amestecuri": [
+  "<a href=\"https://edu.litera.ro/manuale/2024_CHM7/2024_CHM7_Planificare.pdf\">Planificarea Litera, Chimie clasa a VII-a, 2024</a>"
+ ],
+ "separare": [
+  "<a href=\"https://edu.litera.ro/manuale/2024_CHM7/2024_CHM7_Planificare.pdf\">Planificarea Litera, Chimie clasa a VII-a, 2024</a>",
+  "<a href=\"https://www.salinapraid.ro\">Salina Praid</a>"
+ ],
+ "aerul": [
+  "<a href=\"https://edu.litera.ro/manuale/2024_CHM7/2024_CHM7_Planificare.pdf\">Planificarea Litera, Chimie clasa a VII-a, 2024</a>",
+  "<a href=\"https://www.noaa.gov\">NOAA, compoziția atmosferei</a>",
+  "<a href=\"https://www.calitateaer.ro\">Rețeaua Națională de Monitorizare a Calității Aerului</a>"
+ ],
+ "apa": [
+  "<a href=\"https://edu.litera.ro/manuale/2024_CHM7/2024_CHM7_Planificare.pdf\">Planificarea Litera, Chimie clasa a VII-a, 2024</a>",
+  "<a href=\"https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water\">USGS, Where is Earth's water?</a>",
+  "<a href=\"https://www.usgs.gov/special-topics/water-science-school/science/water-you-water-and-human-body\">USGS, The water in you</a>"
+ ],
+ "solul": [
+  "<a href=\"https://edu.litera.ro/manuale/2024_CHM7/2024_CHM7_Planificare.pdf\">Planificarea Litera, Chimie clasa a VII-a, 2024</a>",
+  "<a href=\"https://www.fao.org/soils-portal\">FAO Soils Portal</a>"
+ ],
+ "solutii": [
+  "<a href=\"https://edu.litera.ro/manuale/2024_CHM7/2024_CHM7_Planificare.pdf\">Planificarea Litera, Chimie clasa a VII-a, 2024</a>",
+  "Solubilități: CRC Handbook of Chemistry and Physics"
+ ],
+ "concentratia": [
+  "<a href=\"https://edu.litera.ro/manuale/2024_CHM7/2024_CHM7_Planificare.pdf\">Planificarea Litera, Chimie clasa a VII-a, 2024</a>"
+ ]
 }

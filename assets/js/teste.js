@@ -4,7 +4,7 @@ initPage();
 const root = $('#tests'), U = root.dataset.u;
 const { TESTE } = await import(`../data/teste-${U}.js`);
 const KEY = 'ia-chimie7', slug = `teste-${U}`;
-const LESSON = { atomul: 'Atomul', izotopi: 'Izotopi', invelisul: 'Învelișul de electroni', tabelul: 'Tabelul periodic', metalele: 'Metale', nemetalele: 'Nemetale', 'compusii-ionici': 'Compuși ionici', moleculele: 'Molecule', valenta: 'Valența', formulele: 'Formule', 'masa-molara': 'Masa molară', calcule: 'Calcule', 'ioni-molecule': 'Recapitulare' };
+const LESSON = { laboratorul: 'Laboratorul', substante: 'Substanțe', fenomene: 'Fenomene', amestecuri: 'Amestecuri', separare: 'Separarea', aerul: 'Aerul', apa: 'Apa', solul: 'Solul', solutii: 'Soluții', concentratia: 'Concentrația', atomul: 'Atomul', izotopi: 'Izotopi', invelisul: 'Învelișul de electroni', tabelul: 'Tabelul periodic', metalele: 'Metale', nemetalele: 'Nemetale', 'compusii-ionici': 'Compuși ionici', moleculele: 'Molecule', valenta: 'Valența', formulele: 'Formule', 'masa-molara': 'Masa molară', calcule: 'Calcule', 'ioni-molecule': 'Recapitulare' };
 const grades = () => loadProgress()[slug]?.grades || {};
 function saveGrade(i, g) {
   const s = loadProgress(), r = s[slug] || { grades: {} }; r.grades ||= {};

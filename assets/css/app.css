@@ -397,3 +397,21 @@ svg circle[fill="#ff6b5e"],svg circle[fill="#a9b4c9"],svg circle[fill="#ffd23f"]
 @media (max-width:600px){.tip{font-size:16px}}
 svg[data-tip],svg [data-tip],[data-tip]:not(.term){cursor:help}
 @media (hover:hover){svg [data-tip]:hover{filter:brightness(1.3)}}
+.chip.shake{animation:shake .35s}
+@media (max-width:600px){.cases.bins{grid-template-columns:1fr 1fr!important}.cases.bins .case{min-height:90px!important;padding:12px}}
+/* ilustrații de lecție */
+.figure{display:grid;place-items:center}
+.figure svg{width:100%;height:auto;max-height:420px}
+.gauge{height:14px;border-radius:99px;background:var(--s2);overflow:hidden}
+.gauge i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--lime));transition:width .5s var(--ease)}
+.tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px}
+.tools.small{grid-template-columns:repeat(auto-fill,minmax(84px,1fr));margin:14px 0}
+.tool{all:unset;box-sizing:border-box;display:grid;justify-items:center;gap:4px;padding:10px 6px;border-radius:14px;background:var(--bg);border:1px solid var(--line);cursor:pointer;text-align:center;font:700 13px/1.2 var(--disp);color:var(--mute);transition:transform .2s var(--ease),border-color .2s,background .2s;touch-action:manipulation;position:relative;overflow:hidden}
+.tool:hover{transform:translateY(-3px);border-color:var(--pink);color:var(--tx)}
+.tool[aria-pressed=true]{border-color:var(--acc);background:var(--s2);color:var(--tx)}
+.tool.good{border-color:var(--ok);background:#12332a;color:#fff}
+.tool.shake{animation:shake .35s}
+.tool[disabled]{cursor:default}
+.g-idle .tool{animation:nudge 2.6s var(--ease) infinite;animation-delay:calc(var(--i,0) * 90ms)}
+.ghs{display:grid;place-items:center;width:84px;height:84px;transform:rotate(45deg);border:5px solid #e63946;border-radius:8px;background:#fff}
+.ghs i{transform:rotate(-45deg);font-style:normal;font-size:38px;line-height:1}

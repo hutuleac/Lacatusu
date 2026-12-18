@@ -1,0 +1,91 @@
+<!--{"short":"Separarea","desc":"Lecție interactivă de chimie, clasa a VII-a: metode de separare a amestecurilor eterogene (decantare, filtrare, separare magnetică) și omogene (cristalizare, distilare). Cu stație de separare animată și instalație de distilare explicată.","nav":[["metode","Metode"],["statie","Stația"],["distilare","Distilarea"],["sare","Sarea"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum scoți sarea din apa de mare?</h1>
+      <p class="lead">Componentele unui amestec își păstrează proprietățile. Pe una se lasă la fund, alta trece prin hârtie, alta fierbe mai repede, alta e atrasă de magnet. Fiecare diferență e o metodă de separare.</p>
+    </div>
+    <div class="panel figure"><svg id="heroSep" viewBox="0 0 480 300" role="img" aria-label="Apă sărată evaporată într-o capsulă; rămân cristale de sare"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Ai apă cu nisip. Ce faci ca să obții apă limpede?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Fierb amestecul</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Las nisipul să se depună, apoi filtrez</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Folosesc un magnet</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Nisipul e mai greu și nu se dizolvă: se depune (<b>decantare</b>) și rămâne pe hârtia de filtru (<b>filtrare</b>).</p></div></div>
+  </div>
+</div></section>
+
+<section id="metode"><div class="wrap">
+  <h2 class="in-view">Ce metodă, pentru ce amestec</h2>
+  <div class="duo in-view">
+    <div class="case"><b>Amestecuri eterogene</b><span><b>Decantarea</b>: solidul se depune, lichidul se toarnă încet deasupra.<br><b>Filtrarea</b>: solidul rămâne pe hârtia de filtru, lichidul trece.<br><b>Separarea magnetică</b>: magnetul atrage fierul.<br><b>Pâlnia de separare</b>: două lichide care nu se amestecă.</span></div>
+    <div class="case"><b>Amestecuri omogene</b><span><b>Cristalizarea</b>: apa se evaporă, substanța dizolvată rămâne sub formă de cristale.<br><b>Distilarea</b>: lichidul fierbe, vaporii se răcesc și se adună separat. Așa se obține apa distilată.</span></div>
+  </div>
+</div></section>
+
+<section id="statie"><div class="wrap">
+  <h2 class="in-view">Stația de separare</h2>
+  <p class="lead in-view">Alege un amestec, apoi metoda. Dacă alegi bine, vezi separarea.</p>
+  <div class="lab">
+    <div class="figure"><svg id="stSvg" viewBox="0 0 360 320" role="img" aria-label="Separarea aleasă"></svg></div>
+    <div class="ctrl">
+      <b>1. Amestecul</b><div class="seg" id="stMix" role="group" aria-label="Amestecul"></div>
+      <b>2. Metoda</b><div class="picker" id="stMet" aria-label="Metoda"></div>
+      <div class="def" id="stTxt" style="margin:0" aria-live="polite">Alege amestecul și metoda.</div>
+      <p class="mute" id="stScore" style="margin:0"></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="distilare"><div class="wrap">
+  <h2 class="in-view">Instalația de distilare</h2>
+  <p class="lead in-view">Apasă pe fiecare parte a instalației.</p>
+  <div class="duo">
+    <div class="panel figure"><svg id="dist" viewBox="0 0 560 340" role="img" aria-label="Instalație de distilare: balon încălzit, termometru, refrigerent cu apă rece, vas colector"></svg></div>
+    <div class="def" id="distTxt" aria-live="polite">Apa fierbe în balon. Vaporii urcă, trec prin tubul răcit și se fac din nou lichid, curat. Sărurile rămân în balon.</div>
+  </div>
+</div></section>
+
+<section id="sare"><div class="wrap">
+  <div class="ro">
+    <div class="case" style="text-align:center;min-width:150px"><span class="mute">sare gemă</span><b class="zread" style="font-size:2.6rem;margin:4px 0">NaCl</b><span>Praid · Slănic</span></div>
+    <div><h3>Sarea din România vine din munte</h3><p>Sarea de mare se obține prin <b>cristalizare</b>: apa de mare se evaporă la soare în bazine mari, numite saline. În România, sarea se scoate mai ales din mine (Praid, Slănic, Târgu Ocna). La Ocnele Mari, lângă Râmnicu Vâlcea, sarea se dizolvă în apă sub pământ și se scoate ca saramură, din care se separă apoi.</p></div>
+  </div>
+  <div class="ask try" style="margin-top:28px">
+    <h3>Rândul tău: din 1 kg de apă de mare se obțin cam 35 g de săruri. Câte grame de săruri dau 4 kg?</h3>
+    <div class="row" data-check="140" data-yes="Corect: 4 · 35 = 140 g de săruri, prin cristalizare." data-no="Nu chiar. Dacă 1 kg dă 35 g, 4 kg dau de 4 ori mai mult."><input class="num" type="text" inputmode="decimal" aria-label="Grame de săruri"><span class="mute">g</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Sarea dizolvată se separă prin filtrare.”</div><div class="b"><small>Corect</small>Trece prin filtru împreună cu apa. O separi prin cristalizare.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Distilarea separă amestecuri eterogene.”</div><div class="b"><small>Corect</small>Separă lichide din amestecuri omogene, după temperatura de fierbere.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Separarea e un fenomen chimic.”</div><div class="b"><small>Corect</small>E fizic: componentele rămân aceleași substanțe.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Cu magnetul scoți sulful din amestecul fier-sulf.”</div><div class="b"><small>Corect</small>Magnetul atrage fierul; sulful rămâne.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Eterogene</b>: decantare, filtrare, magnet, pâlnie de separare.</div>
+    <div><b>Omogene</b>: cristalizare (păstrezi solidul), distilare (păstrezi lichidul).</div>
+    <div>Fiecare metodă folosește o <b>diferență de proprietăți</b>: densitate, mărime, magnetism, fierbere.</div>
+    <div>Separarea e un <b>fenomen fizic</b>.</div>
+  </div>
+</div></section>

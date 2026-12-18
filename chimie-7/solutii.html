@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soluții apoase. Dizolvarea · Chimie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de chimie, clasa a VII-a: soluții apoase, dizolvant și substanță dizolvată, factorii care influențează dizolvarea, solubilitatea, soluții saturate și nesaturate. Cu simulator de dizolvare, pahar care se saturează și curbe de solubilitate.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Chimie 7 <span class="crumb">/ Soluții</span></a>
+  <nav aria-label="Secțiuni"><a href="#ce-e">Ce e o soluție</a><a href="#factori">Factorii</a><a href="#saturata">Saturată?</a><a href="#curbe">Solubilitatea</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce zahărul se dizolvă mai repede în ceai fierbinte?</h1>
+      <p class="lead">Când pui zahăr în apă, particulele de apă îl „rup” bucată cu bucată și îl împrăștie printre ele. Iese o <b>soluție</b>: un amestec omogen. Cât de repede și cât de mult se dizolvă depinde de câțiva factori pe care îi poți controla.</p>
+    </div>
+    <div class="panel figure"><svg id="heroSol" viewBox="0 0 400 320" role="img" aria-label="Cub de zahăr care se dizolvă în apă"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Pui sare în apă, linguriță după linguriță. Se va dizolva toată, oricât ai pune?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Da, apa dizolvă orice cantitate</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Nu, la un moment dat sarea rămâne pe fund</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> 100 g de apă la 20 °C dizolvă cel mult 36 g de sare. Peste atât, soluția e <b>saturată</b> și sarea în plus rămâne nedizolvată.</p></div></div>
+  </div>
+</div></section>
+
+<section id="ce-e"><div class="wrap">
+  <h2 class="in-view">Ce e o soluție</h2>
+  <div class="formula in-view" style="font-size:clamp(1.6rem,5vw,2.6rem);margin:10px 0 18px">soluție = <span style="color:var(--acc)">dizolvant</span> + <span style="color:var(--pink)">substanță dizolvată</span></div>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Dizolvantul</b><span>substanța în care se dizolvă, de obicei cea în cantitate mai mare. În soluțiile apoase: apa.</span></div>
+    <div class="case"><b>Substanța dizolvată</b><span>sarea, zahărul, alcoolul, oxigenul din apă. Pot fi solide, lichide sau gaze.</span></div>
+    <div class="case"><b>Soluția</b><span>amestec omogen: limpede, nu se depune, trece prin filtru.</span></div>
+  </div>
+  <p class="mute" style="margin-top:14px">Apa dizolvă atât de multe substanțe încât e numită „dizolvantul universal”. Dar nu dizolvă tot: uleiul, nisipul și grăsimile nu se dizolvă în apă.</p>
+</div></section>
+
+<section id="factori"><div class="wrap">
+  <h2 class="in-view">Laborator: dizolvă cubul de zahăr</h2>
+  <p class="lead in-view">Schimbă condițiile și apasă „Pornește”. Compară timpii.</p>
+  <div class="lab">
+    <div class="figure"><svg id="dis" viewBox="0 0 320 300" role="img" aria-label="Pahar cu zahăr care se dizolvă"></svg></div>
+    <div class="ctrl">
+      <b>Temperatura apei</b><div class="seg" id="fT" role="group" aria-label="Temperatura"><button data-v="1" aria-pressed="true">rece, 10 °C</button><button data-v=".5">caldă, 40 °C</button><button data-v=".25">fierbinte, 80 °C</button></div>
+      <b>Amestecare</b><div class="seg" id="fS" role="group" aria-label="Amestecare"><button data-v="1" aria-pressed="true">nu amestec</button><button data-v=".35">amestec cu lingurița</button></div>
+      <b>Forma zahărului</b><div class="seg" id="fG" role="group" aria-label="Forma"><button data-v="1" aria-pressed="true">cub</button><button data-v=".4">cristale</button><button data-v=".15">zahăr pudră</button></div>
+      <div class="row"><button class="btn" id="disGo">Pornește</button><span class="zread" id="disT" style="font-size:2rem"></span></div>
+      <div class="def" id="disTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">Timpii sunt aproximativi, ca să compari factorii. Ce contează e regula: mai cald, amestecat și mai mărunt = mai repede.</p>
+</div></section>
+
+<section id="saturata"><div class="wrap">
+  <h2 class="in-view">Când se saturează apa?</h2>
+  <p class="lead in-view">În pahar sunt 100 g de apă. Adaugă sare câte 5 g.</p>
+  <div class="lab">
+    <div class="figure"><svg id="satSvg" viewBox="0 0 320 300" role="img" aria-label="Pahar cu apă în care se adaugă sare"></svg></div>
+    <div class="ctrl">
+      <div class="card-id"><div class="big" id="satG">0 g</div><div><b>sare adăugată</b><br><span class="mute" id="satT">la 20 °C</span></div></div>
+      <div class="row"><button class="btn" id="satAdd">+ 5 g sare</button><button class="btn ghost" id="satHeat">Încălzește la 100 °C</button><button class="btn ghost" id="satReset">Golește</button></div>
+      <div class="def" id="satTxt" style="margin:0" aria-live="polite">Soluție nesaturată: mai poate dizolva sare.</div>
+    </div>
+  </div>
+  <div class="cases" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Nesaturată</b><span>mai poate dizolva substanță, la aceeași temperatură.</span></div>
+    <div class="case"><b>Saturată</b><span>a dizolvat cât poate; ce mai pui rămâne nedizolvat.</span></div>
+  </div>
+</div></section>
+
+<section id="curbe"><div class="wrap">
+  <h2 class="in-view">Solubilitatea depinde de temperatură</h2>
+  <p class="lead in-view"><b>Solubilitatea</b> = câte grame de substanță se dizolvă în 100 g de apă, la o temperatură dată. Trage cursorul.</p>
+  <div class="panel">
+    <svg id="sol" viewBox="0 0 640 360" role="img" aria-label="Curbele de solubilitate pentru azotat de potasiu și sare"></svg>
+    <label class="mute" for="solT">Temperatura: <b id="solTv"></b></label><input type="range" id="solT" min="0" max="100" value="20">
+    <div class="cases" style="grid-template-columns:1fr 1fr;margin-top:8px" aria-live="polite">
+      <div class="case"><span class="mute">azotat de potasiu, KNO₃</span><b class="zread" id="sK" style="font-size:1.8rem"></b></div>
+      <div class="case"><span class="mute">sare de bucătărie, NaCl</span><b class="zread" id="sN" style="font-size:1.8rem"></b></div>
+    </div>
+  </div>
+  <p class="mute" style="margin-top:14px">La gaze e invers: în apă caldă se dizolvă mai puțin oxigen. De aceea peștii suferă vara, în bălțile încălzite.</p>
+  <div class="ask try">
+    <h3>Rândul tău: câte grame de KNO₃ se dizolvă în 100 g de apă la 60 °C? (citește din grafic)</h3>
+    <div class="row" data-check="110" data-tol="3" data-yes="Corect: aproximativ 110 g. La 60 °C apa dizolvă mai mult KNO₃ decât propria ei masă!" data-no="Nu chiar. Pune cursorul pe 60 °C și citește curba roz."><input class="num" type="text" inputmode="decimal" aria-label="Grame de KNO3"><span class="mute">g</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Amestecarea crește solubilitatea.”</div><div class="b"><small>Corect</small>Amestecarea grăbește dizolvarea, dar nu schimbă cât se poate dizolva.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Soluțiile sunt mereu lichide.”</div><div class="b"><small>Corect</small>Și aerul e o soluție de gaze, iar aliajele sunt soluții solide.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Gazele se dizolvă mai bine în apă caldă.”</div><div class="b"><small>Corect</small>Invers: o băutură carbogazoasă caldă își pierde repede bulele.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Dizolvarea e un fenomen chimic.”</div><div class="b"><small>Corect</small>E fizic: prin evaporare recuperezi substanța.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Soluție</b> = dizolvant + substanță dizolvată; amestec omogen.</div>
+    <div><b>Dizolvare mai rapidă</b>: încălzire, amestecare, mărunțire.</div>
+    <div><b>Solubilitate</b> = g dizolvate în 100 g apă, la o temperatură. La solide crește de obicei cu temperatura.</div>
+    <div><b>Saturată</b>: nu mai dizolvă. <b>Nesaturată</b>: mai dizolvă.</div>
+  </div>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="concentratia.html">Mai departe: Concentrația procentuală de masă →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li><a href="https://edu.litera.ro/manuale/2024_CHM7/2024_CHM7_Planificare.pdf">Planificarea Litera, Chimie clasa a VII-a, 2024</a></li><li>Solubilități: CRC Handbook of Chemistry and Physics</li></ul></div></footer>
+<script type="module" src="../assets/js/solutii.js"></script>
+</body>
+</html>

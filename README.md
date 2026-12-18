@@ -6,11 +6,12 @@ Lecții interactive de chimie pentru clasa a VII-a (12–13 ani), după programa
 
 ## Conținut
 
-| Unitatea 3 · Atomul | Unitatea 4 · Ioni, molecule, calcule |
+| Unitatea | Lecții |
 |---|---|
-| Atomul, Izotopi, Învelișul de electroni, Tabelul periodic, Teste U3 | Metale, Nemetale, Compuși ionici, Molecule, Valența, Formule, Masa molară, Calcule, Recapitulare, Teste U4 |
-
-Unitățile 1 și 2 nu sunt încă scrise.
+| 1 · Chimia și viața | Laboratorul, Substanțe, Fenomene, Amestecuri, Separarea, Teste U1 |
+| 2 · Aerul. Apa. Solul | Aerul, Apa, Solul, Soluții, Concentrația, Teste U2 |
+| 3 · Atomul | Atomul, Izotopi, Învelișul de electroni, Tabelul periodic, Teste U3 |
+| 4 · Ioni, molecule, calcule | Metale, Nemetale, Compuși ionici, Molecule, Valența, Formule, Masa molară, Calcule, Recapitulare, Teste U4 |
 
 ## Cum lucrezi
 
@@ -29,7 +30,7 @@ Site static: HTML, JavaScript fără framework și Three.js de pe CDN. Generator
 - `tools/build.py`: lista lecțiilor (`UNITS`), antetul, navigarea, butonul spre lecția următoare și cuprinsul.
 - `assets/js/<lecție>.js`: interacțiunile fiecărei lecții.
 - `assets/js/` module comune: `common.js` (pași, predicții, verificări, carduri, misiunea), `fx.js` (indicii proactive, confetti, animații de intrare, efect la apăsare), `explain.js` (explicații pentru termeni și particule, text SVG lizibil pe mobil), `elements.js` (date și calcule chimice), `draw.js` (SVG), `atom3d.js`, `crystal3d.js`, `molecule3d.js`, `ptable.js`, `ionlab.js`, `teste.js`.
-- `assets/data/`: `bank.js` (întrebările misiunilor), `teste-u3.js`, `teste-u4.js`, `tips.js` (explicațiile desenelor și graficelor, pe lecții).
+- `assets/data/`: `bank.js` (întrebările misiunilor; unitățile 1–2 în `bank-u12.js`), `teste-u1.js` … `teste-u4.js`, `tips.js` (explicațiile desenelor și graficelor, pe lecții).
 - `assets/css/app.css`: sistemul de design. `PRODUCT.md`: publicul și principiile.
 - Pagina salvată a site-ului vechi e păstrată doar ca referință.
 

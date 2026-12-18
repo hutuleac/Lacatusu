@@ -89,7 +89,7 @@ export function initFx() {
   // Copiii unei liste apar pe rând
   const pop = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return;
     [...e.target.children].forEach((c, i) => { c.style.setProperty('--k', i % 10); c.classList.add('pop'); }); pop.unobserve(e.target); }), { threshold: .15 });
-  const popScan = () => qa('.cases,.flips,.recap,.lessons,.tgrid,.timeline,.parts,.opts,.keys').forEach(l => { if (!popped.has(l)) { popped.add(l); pop.observe(l); } });
+  const popScan = () => qa('.cases,.flips,.recap,.cards,.utiles,.tgrid,.timeline,.parts,.opts,.keys').forEach(l => { if (!popped.has(l)) { popped.add(l); pop.observe(l); } });
   popScan();
 
   // Secțiunile: sublinierea colorată a titlului și markerul pe termeni

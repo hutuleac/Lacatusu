@@ -101,26 +101,69 @@ def lesson_page(slug, short, meta, body):
 """)
 
 
+UNIT_ICONS = [
+    # eprubetă
+    '<path d="M24 6h16M28 6v30l-12 20a4 4 0 0 0 3 6h26a4 4 0 0 0 3-6L36 36V6"/><path d="M20 48h24" opacity=".5"/><circle cx="30" cy="54" r="2" fill="currentColor"/><circle cx="37" cy="50" r="1.6" fill="currentColor"/>',
+    # nor, picătură, munte
+    '<path d="M14 26a8 8 0 0 1 2-15 11 11 0 0 1 21 3 7 7 0 0 1 1 12z"/><path d="M22 34c-4 6-5 9-5 11a5 5 0 0 0 10 0c0-2-1-5-5-11z"/><path d="M30 58l12-20 8 12 4-5 8 13z"/>',
+    # atom
+    '<circle cx="32" cy="32" r="4" fill="currentColor"/><ellipse cx="32" cy="32" rx="26" ry="10"/><ellipse cx="32" cy="32" rx="26" ry="10" transform="rotate(60 32 32)"/><ellipse cx="32" cy="32" rx="26" ry="10" transform="rotate(-60 32 32)"/>',
+    # moleculă
+    '<circle cx="32" cy="34" r="10"/><circle cx="12" cy="20" r="6"/><circle cx="52" cy="20" r="6"/><circle cx="32" cy="56" r="5"/><path d="M17 23l7 5M47 23l-7 5M32 44v7"/>',
+]
+UNIT_COLORS = ["var(--e)", "var(--acc)", "var(--p)", "var(--ok)"]
+
+
+def icon(i):
+    return f'<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{UNIT_ICONS[i]}</svg>'
+
+
 def index_page():
-    rows = []
-    for name, label, lessons in UNITS:
-        items = "".join(
-            f'<li><a href="{s}.html" data-l="{s}"><span class="sy">{sy}</span><span><b>{t}</b><small>{sub}</small></span><span class="st"></span></a></li>\n'
+    tiles, sections = [], []
+    for i, (name, label, lessons) in enumerate(UNITS):
+        n = i + 1
+        les = [l for l in lessons if not l[0].startswith("teste")]
+        topics = "".join(f"<li>{t.split('.')[0]}</li>" for _, t, _, _ in les)
+        tiles.append(
+            f'<a class="utile" href="#u{n}" style="--c:{UNIT_COLORS[i]}" data-u="{n}">'
+            f'<span class="uic">{icon(i)}</span>'
+            f'<span class="ubody"><b>{name}</b><span class="umeta">{label} · {len(les)} lecții + teste</span>'
+            f'<ul class="utop">{topics}</ul>'
+            f'<span class="ubar"><i></i></span><span class="uprog"></span></span></a>')
+        cards = "".join(
+            f'<li class="{"test" if s.startswith("teste") else ""}"><a href="{s}.html" data-l="{s}">'
+            f'<span class="sy">{sy}</span><b>{t}</b><small>{sub}</small><span class="st"></span></a></li>\n'
             for s, t, sub, sy in lessons)
-        rows.append(f'<div class="unit"><h2>{name} <span>{label}</span></h2><ul class="lessons">\n{items}</ul></div>')
+        sections.append(
+            f'<section class="usec" id="u{n}" data-u="{n}" style="--c:{UNIT_COLORS[i]}">'
+            f'<div class="uhead"><span class="uic">{icon(i)}</span><h2>{name}<span>{label}</span></h2>'
+            f'<a class="totop" href="#top">Sus ↑</a></div>'
+            f'<ul class="cards">\n{cards}</ul></section>')
     return (head("Chimie clasa a VII-a: lecții interactive · Învață altfel",
                  "Lecții interactive gratuite de chimie pentru clasa a VII-a: laboratorul, substanțe și amestecuri, aerul, apa, solul, soluții, atomul, tabelul periodic, ioni, molecule și calcule, cu modele 3D, laboratoare și misiuni.") +
             f"""<header class="top"><div class="wrap"><a href="https://lacatusu.com/invata-altfel/index.html">Învață altfel</a><nav aria-label="Site"><a href="https://lacatusu.com/invata-altfel/index.html">Alte materii</a></nav></div></header>
 <main><div class="wrap">
-  <div style="padding:clamp(48px,8vw,96px) 0 40px">
-    <h1 style="font-size:clamp(2.8rem,8vw,5.5rem)">Chimie, clasa a VII-a</h1>
-    <p class="lead" style="margin-top:.6em">Din ce sunt făcute lucrurile și cum se transformă. Mai jos sunt primele 20 de elemente: treci cu mouse-ul peste ele sau apasă pe ele.</p>
+  <div class="hero" id="top">
+    <h1>Chimie, clasa a VII-a</h1>
+    <p class="lead">Patru unități, ca în manual. Alege una sau caută direct ce te interesează.</p>
+    <div class="hero-row">
+      <label class="search"><span class="sr">Caută o lecție</span><input id="q" type="search" placeholder="Caută: apă, atom, mol, soluții…" autocomplete="off"></label>
+      <a class="btn" id="resume" href="{ORDER[0][0]}.html">Începe cu prima lecție →</a>
+    </div>
+  </div>
+  <nav class="utiles" aria-label="Unități">
+    {''.join(tiles)}
+  </nav>
+  <p class="none" id="none" hidden>Nicio lecție nu se potrivește. Încearcă alt cuvânt.</p>
+  <div class="units">
+    {''.join(sections)}
+  </div>
+  <section class="bonus">
+    <h2>Primele 20 de elemente</h2>
+    <p class="lead">Treci cu mouse-ul peste ele sau apasă pe ele.</p>
     <div class="picker" id="strip" aria-label="Primele 20 de elemente"></div>
     <p class="fb" id="stripInfo" aria-live="polite" style="color:var(--mute);font-weight:400"></p>
-  </div>
-  <div class="units">
-    {''.join(rows)}
-  </div>
+  </section>
 </div></main>
 <footer><div class="wrap">Lecțiile pornesc de la manualul de clasa a VII-a. Progresul se păstrează doar pe acest dispozitiv.</div></footer>
 <script type="module" src="../assets/js/index.js"></script>

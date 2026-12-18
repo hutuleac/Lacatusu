@@ -417,7 +417,7 @@ svg[data-tip],svg [data-tip],[data-tip]:not(.term){cursor:help}
 .uic{flex:none;width:64px;height:64px;border-radius:16px;display:grid;place-items:center;background:var(--s2);color:var(--c)}
 .uic svg{width:44px;height:44px}
 .ubody{display:flex;flex-direction:column;gap:6px;min-width:0;flex:1}
-.ubody b{font:800 1.3rem/1.2 var(--disp);letter-spacing:-.015em}
+.ubody b{font:800 1.3rem/1.3 var(--disp);letter-spacing:-.015em}
 .umeta,.uprog{color:var(--mute);font-size:15px}
 .utop{list-style:none;padding:0;margin:4px 0;display:flex;flex-wrap:wrap;gap:6px}
 .utop li{font-size:14px;padding:3px 10px;border-radius:99px;background:var(--s2);color:var(--tx)}
@@ -431,12 +431,13 @@ svg[data-tip],svg [data-tip],[data-tip]:not(.term){cursor:help}
 .uhead h2 span{font:500 15px var(--font);color:var(--mute)}
 .totop{color:var(--mute);font-size:15px;white-space:nowrap}
 .cards{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
-.cards a{height:100%;display:flex;flex-direction:column;gap:8px;padding:18px;border-radius:16px;background:var(--s1);border:1px solid var(--line);color:var(--tx);text-decoration:none;transition:transform .25s var(--ease),border-color .25s}
+.cards a{height:100%;display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto 1fr auto;column-gap:14px;row-gap:8px;align-items:center;padding:18px;border-radius:16px;background:var(--s1);border:1px solid var(--line);color:var(--tx);text-decoration:none;transition:transform .25s var(--ease),border-color .25s}
 .cards a:hover,.cards a:focus-visible{transform:translateY(-3px);border-color:var(--c)}
-.cards .sy{font:800 22px var(--disp);width:52px;height:52px;border-radius:12px;display:grid;place-items:center;background:var(--s2);color:var(--c);margin-bottom:4px;transition:transform .3s var(--ease)}
+.cards .sy{font:800 22px var(--disp);width:52px;height:52px;border-radius:12px;display:grid;place-items:center;background:var(--s2);color:var(--c);transition:transform .3s var(--ease)}
 .cards a:hover .sy{transform:rotate(-8deg) scale(1.08)}
-.cards b{font:700 1.1rem/1.25 var(--disp);letter-spacing:-.01em}
-.cards small{color:var(--mute);font-size:15px;flex:1}
+.cards b{font:700 1.1rem/1.3 var(--disp);letter-spacing:-.01em}
+.cards small{grid-column:1/-1;align-self:start;color:var(--mute);font-size:15px;line-height:1.5}
+.cards .st{grid-column:1/-1}
 .cards .st{font-size:14px;color:var(--dim)}
 .cards .st.ok{color:var(--ok);font-weight:700}
 .cards .test a{border-style:dashed}

@@ -10,10 +10,14 @@ Lecții interactive statice pentru clasa a VII-a. Publicul: copii de 12–13 ani
 - Refolosește ce există înainte să scrii cod nou: `data-predict`, `data-steps`, `data-check`, `.flip`, `mountQuest`, `pickQuestions`, `parseFormula`, `molarMass`, `crossFormula`, `fmt` sau `sci`.
 - Masele atomice sunt rotunjite ca în manual (Cl 35,5). Numerele afișate folosesc virgula zecimală (`fmt`), iar intrările acceptă și virgula (`parseNum`).
 - Design: temă închisă, culori pentru particule p `#ff6b5e`, n `#a9b4c9`, e `#ffd23f`, accent `#5ad1ff`. Fără etichete mici deasupra titlurilor. Animațiile respectă `prefers-reduced-motion`. Nu pune link sau buton în interiorul unui `<button>`.
+- Mișcarea și explicațiile vin din `fx.js` și `explain.js`, pornite de `initPage()`. Un grup interactiv nou primește indiciu automat dacă folosește clasele existente (`.opts`, `.picker`, `.seg`, `[data-check]` etc.). Pentru o explicație pe un element, pune `data-tip="..."`; termenii noi de glosar intră în `GLOSSAR` din `explain.js`.
+- Handler de tastă: nu scrie `onkeydown = e => cond && f()`. Întoarce false și blochează tastarea. Folosește `if (e.key === 'Enter') { e.preventDefault(); f(); }`.
+- Nu folosi text cu gradient și nici umbre colorate (le semnalează hook-ul de design). Culorile tari se folosesc pline.
+- Orice element pus direct în `<body>` cu `position: fixed` trebuie adăugat la excepțiile din `body>:not(...)` din `app.css`.
 - Afirmațiile științifice și istorice trebuie să poată fi verificate. Dacă un număr se poate calcula, calculează-l în cod.
 
 ## Verificare înainte de push
 
 1. `node --test tests/`. Pentru logică nouă în `elements.js`, adaugă un test.
-2. Pornește `python3 -m http.server 8765` și deschide fiecare pagină modificată: zero erori în consolă și fără depășire orizontală la lățimea de 390 px.
+2. Pornește `python3 -m http.server 8765` și deschide fiecare pagină modificată: zero erori în consolă și fără depășire orizontală la lățimea de 390 px. Pe mobil emulat (`hasTouch`), atinge fiecare buton din laboratoarele modificate și scrie în fiecare căsuță: trebuie să se schimbe ceva și să apară feedback. În Playwright pune `cache-control: no-cache`, altfel rulezi JS vechi.
 3. Commit cu un mesaj scurt în română și un corp descriptiv, fără linii Co-Authored-By, apoi push pe `main`. După deploy, verifici că URL-urile de pe `hutuleac.github.io/Lacatusu/chimie-7/` întorc 200.

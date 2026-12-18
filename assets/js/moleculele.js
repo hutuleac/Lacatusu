@@ -75,7 +75,7 @@ let sel = null;
 shuffle(SUBST).forEach(([s, st]) => { const b = document.createElement('button'); b.className = 'chip'; b.textContent = s; b.dataset.st = st;
   b.onclick = e => { e.stopPropagation(); if (b.closest('[data-got]')) return; $$('#sortPool .chip').forEach(x => x.setAttribute('aria-pressed', x === b)); sel = b; }; $('#sortPool').append(b); });
 $$('[data-bin]').forEach(bin => bin.onclick = () => {
-  if (!sel) return; const fb = $('#sortFb');
+  const fb = $('#sortFb'); if (!sel) { fb.className = 'fb'; fb.textContent = 'Întâi apasă pe o substanță de sus, apoi pe cutie.'; return; }
   if (sel.dataset.st === bin.dataset.bin) { sel.setAttribute('aria-pressed', false); $('[data-got]', bin).append(sel); fb.className = 'fb ok';
     fb.textContent = $('#sortPool').children.length ? `Corect: ${sel.textContent} e ${bin.dataset.bin}.` : 'Gata! Toate sunt substanțe din molecule, dar în stări diferite.'; }
   else { fb.className = 'fb no'; fb.textContent = `Nu: ${sel.textContent} nu e ${bin.dataset.bin} la temperatura camerei.`; }

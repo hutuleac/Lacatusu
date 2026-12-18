@@ -1,5 +1,6 @@
 // Comun tuturor lecțiilor: bara de progres, secțiunea activă, intrări la scroll,
 // predicții, pași, carduri, misiunea finală și scorurile salvate local.
+import { initFx } from './fx.js';
 const KEY = 'ia-chimie7';
 export const $ = (s, r = document) => r.querySelector(s);
 export const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -24,7 +25,10 @@ export function initPage() {
 
   const links = $$('.top nav a');
   const io = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.hash === '#' + e.target.id));
+    if (!e.isIntersecting) return;
+    links.forEach(a => { const on = a.hash === '#' + e.target.id; a.classList.toggle('on', on);
+      // pe telefon, meniul derulează singur până la secțiunea curentă
+      if (on) { const n = a.parentElement; n.scrollTo({ left: a.offsetLeft - n.clientWidth / 2 + a.clientWidth / 2, behavior: 'smooth' }); } });
   }), { rootMargin: '-45% 0px -50% 0px' });
   links.forEach(a => { const t = a.hash && $(a.hash); t && io.observe(t); });
 
@@ -59,6 +63,7 @@ export function initPage() {
     $('button', box).onclick = go; inp.onkeydown = e => e.key === 'Enter' && go();
   });
   $$('.flip').forEach(f => f.onclick = () => f.classList.toggle('on'));
+  initFx();
 }
 
 /* ---------- Misiunea finală ---------- */

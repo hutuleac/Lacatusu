@@ -1,5 +1,6 @@
 import { ELEMENTS } from './elements.js';
 import { loadProgress } from './common.js';
+import { initFx } from './fx.js';
 const strip = document.getElementById('strip'), info = document.getElementById('stripInfo');
 ELEMENTS.forEach((e, z) => {
   if (!e) return;
@@ -13,3 +14,4 @@ document.querySelectorAll('[data-l]').forEach(a => {
   const st = a.querySelector('.st');
   st.textContent = r.grade ? `Nota maximă: ${r.grade}` : `Misiune: ${r.best}/${r.total}`; st.classList.add('ok');
 });
+initFx();

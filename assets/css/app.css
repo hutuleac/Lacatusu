@@ -268,3 +268,119 @@ footer li{margin-bottom:6px}
 .blank.sel{border-style:solid;background:#3a3010}
 .blank.good{color:var(--ok);border-color:var(--ok)}.blank.bad{color:var(--bad);border-color:var(--bad)}
 select.num{font-size:16px}
+
+/* ================= mișcare și culoare (fx.js) ================= */
+:root{--pink:#ff3d9a;--lime:#c6ff3d;--violet:#9b6bff;--grad:linear-gradient(90deg,var(--e),var(--pink),var(--acc))}
+.bar{background:var(--grad);height:3px}
+
+/* lumini în fundal */
+.orbs{position:absolute;inset:0 0 auto;height:110vh;overflow:hidden;pointer-events:none;z-index:0}
+.orbs i{position:absolute;width:46vmax;height:46vmax;border-radius:50%;filter:blur(90px);opacity:.22;animation:drift 18s ease-in-out infinite alternate}
+.orbs i:nth-child(1){background:var(--pink);left:-14vmax;top:-18vmax}
+.orbs i:nth-child(2){background:var(--acc);right:-16vmax;top:6vmax;animation-duration:23s;animation-delay:-6s}
+.orbs i:nth-child(3){background:var(--violet);left:28vw;top:36vh;opacity:.14;animation-duration:27s}
+@keyframes drift{to{transform:translate(8vmax,6vmax) scale(1.15)}}
+body>:not(.orbs,.top,.fx-canvas){position:relative;z-index:1}
+.fx-canvas{position:fixed;inset:0;pointer-events:none;z-index:60}
+
+/* titlul */
+.hero h1 .w{display:inline-block;animation:rise .9s var(--ease) both;animation-delay:var(--d)}
+.grad{background:linear-gradient(90deg,var(--e),var(--pink),var(--acc),var(--e));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 .grad{animation:rise .9s var(--ease) both,shine 7s linear infinite;animation-delay:var(--d),0s}
+@keyframes rise{from{opacity:0;transform:translateY(.5em) rotate(4deg)}}
+@keyframes shine{to{background-position:300% 0}}
+
+/* titlurile de secțiune primesc o bară colorată, termenii un marker */
+section h2{position:relative;padding-bottom:.25em}
+section h2::after{content:"";position:absolute;left:0;bottom:0;height:5px;width:0;border-radius:9px;background:var(--grad);transition:width 1s var(--ease) .2s}
+section.lit h2::after{width:72px}
+.def{border-left:4px solid var(--pink)}
+.def b:first-child,.lead b{background:linear-gradient(transparent 58%,rgb(255 61 154 / .55) 58%) no-repeat 0 0/0% 100%;transition:background-size 1s var(--ease) .4s;padding:0 2px}
+.lit .def b:first-child,.lit .lead b{background-size:100% 100%}
+.ask h2,.ask>h3{color:var(--e)}
+.timeline b.y{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* butoane mai vii */
+.btn{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--acc),var(--lime));box-shadow:0 6px 22px -8px rgb(90 209 255 / .7)}
+.btn::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgb(255 255 255 / .45) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s var(--ease)}
+.btn:hover::before{transform:translateX(120%)}
+.btn:active{transform:scale(.96)}
+.btn.ghost{background:var(--s2);box-shadow:none;border:1px solid var(--line)}
+.next .btn{font-size:18px;padding:16px 26px;background:linear-gradient(135deg,var(--e),var(--pink));color:#2a0716;animation:glow 2.6s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 0 8px rgb(255 61 154 / .18),0 10px 30px -6px rgb(255 61 154 / .7)}}
+.chip,.opt,.seg button,.tile,.pt-c,.cnt button,.tcard{position:relative;overflow:hidden}
+.chip:active,.opt:active,.tile:active,.pt-c:active{transform:scale(.95)}
+.chip[aria-pressed=true]{background:linear-gradient(135deg,var(--acc),var(--lime));box-shadow:0 4px 16px -4px rgb(90 209 255 / .8)}
+.seg button[aria-pressed=true]{background:linear-gradient(135deg,var(--pink),var(--violet));color:#fff;box-shadow:0 4px 14px -4px rgb(255 61 154 / .7)}
+.opt:hover{border-color:var(--pink);background:#24203f}
+.opt:hover .k{background:var(--pink);color:#fff}
+.opt .k{transition:background .2s,color .2s}
+.opt.right{animation:yay .5s var(--ease)}.opt.right .k{background:var(--ok);color:#06281a}
+.opt.wrong{animation:shake .4s}.opt.wrong .k{background:var(--bad);color:#2a0710}
+@keyframes yay{40%{transform:scale(1.04)}}
+
+/* undă la apăsare */
+.rip::after{content:"";position:absolute;left:var(--rx);top:var(--ry);width:12px;height:12px;margin:-6px;border-radius:50%;background:rgb(255 255 255 / .5);pointer-events:none;animation:rip .6s ease-out forwards}
+@keyframes rip{to{transform:scale(28);opacity:0}}
+
+/* lumină care urmărește cursorul + înclinare */
+:is(.case,.ask,.panel,.lab,.quest,.tcard,.part,.key){background-image:radial-gradient(420px circle at var(--mx,-999px) var(--my,-999px),rgb(255 61 154 / .11),transparent 45%)}
+.case,.tcard{transition:transform .25s var(--ease),border-color .25s}
+@media (hover:hover){.case:hover,.tcard:hover{transform:perspective(700px) rotateX(var(--tx,0)) rotateY(var(--ty,0)) translateY(-3px);border-color:var(--pink)}}
+
+/* intrare pe rând */
+.pop{animation:popin .6s var(--ease) both;animation-delay:calc(var(--k) * 70ms)}
+@keyframes popin{from{opacity:0;transform:translateY(16px) scale(.96)}}
+
+/* indicii proactive */
+.g-hint{position:relative}
+.g-idle::before{content:attr(data-hint);position:absolute;z-index:5;right:10px;top:-16px;padding:6px 12px;border-radius:99px;font:700 14px var(--disp);color:#2a0716;background:linear-gradient(135deg,var(--e),var(--pink));box-shadow:0 8px 20px -6px rgb(255 61 154 / .8);white-space:nowrap;pointer-events:none;animation:bob 1.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-5px)}}
+.g-idle :is(.opt,.chip,.seg button,.pt-c,.tile,.cnt button,[data-steps] .btn,[data-check] .btn,.tcard,[data-bin]){animation:nudge 2.6s var(--ease) infinite;animation-delay:calc(var(--i,0) * 90ms)}
+@keyframes nudge{0%,62%,100%{transform:none;box-shadow:none}72%{transform:translateY(-5px);box-shadow:0 0 0 3px var(--pink),0 10px 24px -6px rgb(255 61 154 / .8)}84%{transform:none}}
+.g-idle .flip .in{animation:peek 3.2s var(--ease) infinite;animation-delay:calc(var(--i,0) * 250ms)}
+@keyframes peek{0%,60%,100%{transform:none}75%{transform:rotateY(32deg)}}
+.g-idle:is(.stage,.big3d){box-shadow:inset 0 0 0 2px rgb(255 61 154 / .6)}
+.g-idle:is(.stage,.big3d)::before{top:auto;bottom:14px;right:50%;transform:translateX(50%);animation:sway 1.6s ease-in-out infinite}
+@keyframes sway{50%{transform:translateX(calc(50% + 14px))}}
+.g-idle input[type=range]::-webkit-slider-thumb{animation:thumb 1.2s ease-in-out infinite}
+
+/* cursoare */
+input[type=range]{-webkit-appearance:none;appearance:none;background:transparent;--p:50%}
+input[type=range]::-webkit-slider-runnable-track{height:10px;border-radius:99px;background:linear-gradient(90deg,var(--e),var(--pink)) 0/var(--p) 100% no-repeat,var(--s2)}
+input[type=range]::-moz-range-track{height:10px;border-radius:99px;background:var(--s2)}
+input[type=range]::-moz-range-progress{height:10px;border-radius:99px;background:linear-gradient(90deg,var(--e),var(--pink))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-9px;border-radius:50%;background:#fff;border:5px solid var(--pink);box-shadow:0 4px 14px rgb(255 61 154 / .6);transition:transform .2s var(--ease)}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff;border:5px solid var(--pink)}
+input[type=range]:active::-webkit-slider-thumb{transform:scale(1.25)}
+@keyframes thumb{50%{box-shadow:0 0 0 10px rgb(255 61 154 / .25)}}
+
+/* feedback */
+.fb.ok{color:var(--lime)}
+.fb.ok::before{content:"★ ";color:var(--e)}
+.jolt{animation:shake .4s}
+.mission{border-color:var(--e);background:rgb(255 210 63 / .06)}
+.mission.done{background:rgb(74 222 155 / .1);animation:yay .5s var(--ease)}
+.locks i.cur{background:var(--grad);background-size:200% 100%;animation:shine 2s linear infinite}
+.locks i.ok{background:var(--lime);animation:yay .4s}
+.result .score{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise .8s var(--ease)}
+.steps li.on{border-color:var(--violet);animation:popin .5s var(--ease)}
+.steps li.on::before{background:var(--violet);color:#fff}
+.num:focus{outline:none;border-color:var(--pink);box-shadow:0 0 0 4px rgb(255 61 154 / .25)}
+.lessons a:hover .sy{transform:rotate(-8deg) scale(1.08);background:var(--pink);color:#fff}
+.lessons .sy{transition:transform .3s var(--ease),background .3s}
+
+/* telefon: meniul de secțiuni rămâne, ca bandă derulabilă */
+@media (max-width:760px){
+  .top .wrap{flex-wrap:wrap;height:auto;padding:8px 0;gap:4px 16px}
+  .top nav{display:flex;order:3;flex-basis:100%;margin:0 -20px;padding:0 20px 2px}
+  .top nav a.on{background:linear-gradient(135deg,var(--pink),var(--violet));color:#fff}
+}
+/* cărțile se înalță după text, nu se mai taie */
+.flip .in{display:grid}
+.flip .f,.flip .b{position:relative;inset:auto;grid-area:1/1}
+/* tabelul periodic mic, pe telefon */
+@media (max-width:480px){.pt{gap:3px;grid-template-columns:16px repeat(8,minmax(0,1fr))}.pt-c small{font-size:9px}.pt-c{border-radius:7px}}
+@media (prefers-reduced-motion:reduce){.orbs{display:none}.g-idle::before{animation:none}}
+section{scroll-margin-top:64px}
+@media (max-width:760px){section{scroll-margin-top:100px}}

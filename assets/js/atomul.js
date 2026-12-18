@@ -57,7 +57,7 @@ const keys = document.querySelectorAll('[data-k]');
 keys.forEach(k => {
   const on = v => () => keys.forEach(x => x.classList.toggle('hl', v && x.dataset.k === k.dataset.k));
   k.addEventListener('mouseenter', on(true)); k.addEventListener('mouseleave', on(false));
-  k.addEventListener('focus', on(true)); k.addEventListener('blur', on(false));
+  k.addEventListener('focus', on(true)); k.addEventListener('click', on(true)); k.addEventListener('blur', on(false));
 });
 
 /* ---------- Exercițiu Al ---------- */

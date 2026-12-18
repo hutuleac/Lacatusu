@@ -280,7 +280,7 @@ select.num{font-size:16px}
 .orbs i:nth-child(2){background:var(--acc);right:-16vmax;top:6vmax;animation-duration:23s;animation-delay:-6s}
 .orbs i:nth-child(3){background:var(--violet);left:28vw;top:36vh;opacity:.14;animation-duration:27s}
 @keyframes drift{to{transform:translate(8vmax,6vmax) scale(1.15)}}
-body>:not(.orbs,.top,.fx-canvas){position:relative;z-index:1}
+body>:not(.orbs,.top,.fx-canvas,.tip){position:relative;z-index:1}
 .fx-canvas{position:fixed;inset:0;pointer-events:none;z-index:60}
 
 /* titlul */
@@ -387,3 +387,11 @@ section{scroll-margin-top:64px}
 *{touch-action:manipulation}
 .hero .stage,.big3d,.stage canvas,.big3d canvas{touch-action:pan-y}
 :is(.opt,.tile,.pt-c,.tcard,.flip,.blank),.match .tile{touch-action:manipulation}
+/* explicații la cerere */
+.term{border-bottom:2px dotted var(--acc);cursor:help;border-radius:2px;transition:background .2s,color .2s}
+.term:hover,.term:focus-visible{background:rgb(90 209 255 / .15);color:#fff;outline:none}
+.tip{position:fixed;z-index:70;padding:10px 14px;border-radius:12px;background:#f4f6fb;color:#0b1020;font:400 15px/1.45 var(--font);box-shadow:0 12px 30px -8px rgb(0 0 0 / .7);pointer-events:none;opacity:0;transform:translateY(6px) scale(.97);transition:opacity .18s,transform .25s var(--ease)}
+.tip.on{opacity:1;transform:none}
+svg circle[fill="#ff6b5e"],svg circle[fill="#a9b4c9"],svg circle[fill="#ffd23f"]{cursor:help;transform-box:fill-box;transform-origin:center;transition:transform .2s var(--ease)}
+@media (hover:hover){svg circle[fill="#ff6b5e"]:hover,svg circle[fill="#a9b4c9"]:hover,svg circle[fill="#ffd23f"]:hover{transform:scale(1.5)}}
+@media (max-width:600px){.tip{font-size:16px}}

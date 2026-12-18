@@ -1,5 +1,6 @@
 // Strat comun de mișcare: îi arată copilului ce se poate atinge (indicii care se activează singure),
 // răsplătește răspunsurile corecte (confetti) și dă viață paginii (titlu, lumini, efect la apăsare).
+import { initExplain } from './explain.js';
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
 const qa = (s, r = document) => [...r.querySelectorAll(s)];
@@ -63,6 +64,7 @@ function countUp(el) {
 
 export function initFx() {
   document.documentElement.classList.add('fx');
+  initExplain();
 
   // Titlul intră cuvânt cu cuvânt; ultimul cuvânt primește gradient
   const h1 = document.querySelector('.hero h1');

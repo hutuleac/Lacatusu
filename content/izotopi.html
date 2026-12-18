@@ -1,0 +1,160 @@
+<!--{"short":"Izotopi","desc":"Lecție interactivă de chimie, clasa a VII-a: izotopi, masa atomică relativă și molul de atomi. Cu fabrica de izotopi, balanța maselor și calculatorul de atomi.","nav":[["izotop","Izotopi"],["fabrica","Laborator"],["masa","Masa atomică"],["mol","Molul"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Izotopi: frați cu greutăți diferite</h1>
+      <p class="lead">Același element, același număr de protoni, dar mase diferite. Hidrogenul are trei astfel de „frați”, iar unul dintre ei face să lumineze cadranele unor ceasuri în întuneric.</p>
+      <div class="legend"><span><i class="dot" style="background:var(--p)"></i>proton</span><span><i class="dot" style="background:var(--n)"></i>neutron</span><span><i class="dot" style="background:var(--e)"></i>electron</span></div>
+    </div>
+    <div class="panel"><svg id="hTrio" viewBox="0 0 600 260" role="img" aria-label="Cei trei izotopi ai hidrogenului: protiu, deuteriu și tritiu"></svg>
+      <p class="note" id="hTrioTxt" style="margin:8px 0 0">Treci cu mouse-ul sau apasă pe un izotop.</p></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Tabelul periodic spune că masa atomică a clorului e <b>35,5</b>. Dar un atom are un număr <b>întreg</b> de protoni și neutroni. Cum e posibil?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Clorul are jumătăți de neutroni</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Clorul din natură e un amestec de atomi cu mase diferite, iar 35,5 e media lor</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>E o greșeală de tipar</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Cam trei sferturi din atomii de clor au A = 35, iar restul au A = 37. Media lor „cântărită” iese aproximativ 35,5. Atomii aceluiași element care au mase diferite se numesc <b>izotopi</b>.</p></div></div>
+  </div>
+</div></section>
+
+<section id="izotop"><div class="wrap">
+  <h2 class="in-view">Același element, mase diferite</h2>
+  <div class="duo">
+    <div>
+      <p>În 1912–1913, fizicianul britanic <b>J. J. Thomson</b> și asistentul său <b>Francis Aston</b> au trecut neon printr-un aparat care desparte atomii după masă. Au găsit <b>două</b> feluri de atomi de neon: unii cu A = 20, alții cu A = 22. Amândouă aveau însă <b>Z = 10</b>.</p>
+      <p>Dacă Z e același, protonii și electronii sunt la fel. Diferă doar <b>neutronii</b>: 10 la neon-20, 12 la neon-22.</p>
+      <div class="def"><b>Izotopii</b> sunt atomi cu același Z, dar cu A diferit, pentru că au alt număr de neutroni.</div>
+      <p class="mute">Numele vine din greacă: <i>isos</i> = același, <i>topos</i> = loc. Izotopii stau <b>în același loc</b> în Tabelul periodic, fiindcă sunt același element.</p>
+    </div>
+    <div class="panel"><svg id="neon" viewBox="0 0 520 260" role="img" aria-label="Neon-20 și neon-22: același număr de protoni, neutroni diferiți"></svg></div>
+  </div>
+  <p style="margin-top:28px">Cele mai multe elemente din natură sunt amestecuri de doi sau mai mulți izotopi. Câteva au un singur fel de atomi (sunt <b>monoizotopice</b>), de exemplu sodiul, aluminiul, fosforul și beriliul.</p>
+  <div class="scroll-x"><table class="tbl" style="max-width:720px">
+    <tr><th>Izotopul hidrogenului</th><th>Notație</th><th>Protoni</th><th>Neutroni</th><th>Electroni</th></tr>
+    <tr><td><b>protiu</b> (hidrogen ușor)</td><td><sup>1</sup><sub>1</sub>H</td><td>1</td><td>0</td><td>1</td></tr>
+    <tr><td><b>deuteriu</b> (hidrogen greu)</td><td><sup>2</sup><sub>1</sub>H sau D</td><td>1</td><td>1</td><td>1</td></tr>
+    <tr><td><b>tritiu</b> (hidrogen supergreu)</td><td><sup>3</sup><sub>1</sub>H sau T</td><td>1</td><td>2</td><td>1</td></tr>
+  </table></div>
+</div></section>
+
+<section id="fabrica"><div class="wrap">
+  <h2 class="in-view">Laborator: fabrica de izotopi</h2>
+  <p class="lead in-view">Alege un element și adaugă sau scoate neutroni. Protonii rămân pe loc, deci elementul nu se schimbă. Uită-te ce se întâmplă cu masa și cu stabilitatea.</p>
+  <div class="lab">
+    <div>
+      <div class="seg" id="isoEl" role="group" aria-label="Elementul"></div>
+      <svg id="isoSvg" viewBox="-130 -130 260 260" role="img" aria-label="Nucleul izotopului ales" style="max-width:380px;margin:10px auto 0"></svg>
+    </div>
+    <div class="ctrl">
+      <div class="card-id" aria-live="polite"><div class="big" id="isoSym"></div><div><b id="isoName"></b><br><span class="mute" id="isoInfo"></span></div></div>
+      <div class="cnt"><span class="dot" style="background:var(--n)"></span><span class="lbl">Neutroni</span><button data-n="-1" aria-label="Scoate un neutron">−</button><output id="isoN">0</output><button data-n="1" aria-label="Adaugă un neutron">+</button></div>
+      <div class="def" id="isoStatus" style="margin:0"></div>
+      <div class="mission" id="isoMission" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note" style="margin-top:12px">Model simplificat, nu la scară. Procentele din natură sunt valorile IUPAC, rotunjite. Electronii nu sunt desenați: toți izotopii unui element au același număr de electroni.</p>
+</div></section>
+
+<section id="radio"><div class="wrap">
+  <h2 class="in-view">Izotopi stabili și radioactivi</h2>
+  <p class="lead in-view">Mulți izotopi sunt <b>stabili</b>: rămân neschimbați oricât ar trece. Alții sunt <b>radioactivi</b>: se transformă singuri în alți atomi și eliberează energie. Toți izotopii elementelor de după bismut (Z = 83) sunt radioactivi.</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Deuteriul</b><span>intră în apa grea, folosită în unele reactoare nucleare.</span></div>
+    <div class="case"><b>Tritiul</b><span>face să lumineze în întuneric unele cadrane de ceas și indicatoare „Ieșire”.</span></div>
+    <div class="case"><b>Carbonul-14</b><span>îi ajută pe arheologi să afle vârsta oaselor și a lemnului vechi.</span></div>
+  </div>
+  <div class="duo">
+    <div class="ask"><h3>Pentru test (după manual)</h3><p class="mute" style="margin:0">Tritiul a fost obținut artificial. Se cunosc aproximativ <b>280</b> de izotopi stabili.</p></div>
+    <div class="ask"><h3>Ce știe știința azi</h3><p class="mute" style="margin:0">Tritiul apare și în natură, în cantități foarte mici, când radiațiile cosmice lovesc aerul. Izotopii stabili cunoscuți azi sunt <b>251</b>. La test scrie ce cere manualul.</p></div>
+  </div>
+  <div class="ro" style="margin-top:40px">
+    <div class="case" style="text-align:center;min-width:150px"><span class="mute">apă grea</span><b class="zread" style="font-size:3.4rem;margin:4px 0">D₂O</b><span>Cernavodă</span></div>
+    <div><h3>Apa grea de la Drobeta-Turnu Severin</h3>
+      <p>Centrala nucleară de la <b>Cernavodă</b> are reactoare de tip CANDU. Ele folosesc apă grea ca să încetinească neutronii și ca să răcească reactorul. Cele două reactoare produc în jur de <b>20%</b> din curentul electric al României. Apa grea a fost produsă la uzina de lângă <b>Drobeta-Turnu Severin</b>, între 1987 și 2015, una dintre cele mai mari fabrici de acest fel din lume.</p></div>
+  </div>
+</div></section>
+
+<section id="masa"><div class="wrap">
+  <h2 class="in-view">Masa atomică relativă</h2>
+  <p class="lead in-view">Un atom cântărește cam 0,000 000 000 000 000 000 000 000 01 kg. Kilogramul e mult prea mare pentru el, așa că chimiștii au ales o unitate pe măsura atomilor.</p>
+  <div class="def"><b>1 u.a.m.</b> (unitatea atomică de masă) = a 12-a parte din masa unui atom de carbon-12, <sup>12</sup><sub>6</sub>C. Adică 1,66 · 10⁻²⁷ kg.</div>
+  <div class="def"><b>Masa atomică relativă</b> arată de câte ori e mai mare masa unui atom decât 1 u.a.m.</div>
+  <p>Dacă un element e amestec de izotopi, masa lui atomică e o <b>medie ponderată</b>: fiecare izotop contează cu atât mai mult, cu cât e mai răspândit.</p>
+  <p class="formula" style="font-size:clamp(1.3rem,3vw,1.8rem)">mₐ = a₁/100 · A₁ + a₂/100 · A₂ + …</p>
+  <div class="panel in-view" style="margin-top:24px">
+    <h3>Balanța clorului</h3>
+    <p class="mute">Trage de cursor ca să schimbi câți atomi de clor-35 sunt în amestec. Restul sunt clor-37.</p>
+    <svg id="bal" viewBox="0 0 640 150" role="img" aria-label="Linia maselor între 35 și 37, cu media calculată"></svg>
+    <input type="range" id="balR" min="0" max="100" step="0.01" value="50" aria-label="Procentul de clor-35">
+    <p id="balTxt" style="margin:8px 0 0;font-variant-numeric:tabular-nums"></p>
+    <button class="btn ghost" id="balNat" style="margin-top:10px">Pune valorile din natură (75,77%)</button>
+  </div>
+  <h3 style="margin-top:40px">Pas cu pas: masa atomică a clorului</h3>
+  <div data-steps><ol class="steps">
+    <li>Date: <sup>35</sup>Cl are 75,77%, iar <sup>37</sup>Cl are 24,23%.</li>
+    <li>mₐ = 75,77/100 · 35 + 24,23/100 · 37</li>
+    <li>= 26,52 + 8,97 = <b>35,48 ≈ 35,5</b> u.a.m.</li>
+    <li>Verifică: rezultatul e între 35 și 37 și mai aproape de 35, izotopul mai răspândit ✓</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <p class="note" style="margin-top:20px">De aceea masele atomice nu sunt numere întregi (sulf 32,066, magneziu 24,305). În probleme le rotunjești la cel mai apropiat întreg, cu excepția clorului: <b>35,5</b>.</p>
+</div></section>
+
+<section id="mol"><div class="wrap">
+  <h2 class="in-view">Molul: un pachet uriaș de atomi</h2>
+  <p class="lead in-view">O <b>duzină</b> înseamnă 12 bucăți, orice ar fi ele. Chimiștii au și ei un „pachet”, doar că uriaș: <b>molul</b>.</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Molul</b><span>cantitatea de substanță cu tot atâția atomi câți sunt în 12 g de carbon-12.</span></div>
+    <div class="case"><b>6,022 · 10²³</b><span>atomi într-un mol: numărul lui Avogadro, Nₐ.</span></div>
+    <div class="case"><b>1 mol = masa în grame</b><span>1 mol de H cântărește 1 g, iar 1 mol de Fe cântărește 56 g.</span></div>
+  </div>
+  <div class="panel in-view" style="margin-top:28px">
+    <h3>Câți atomi are un cui?</h3>
+    <p class="mute">Alege masa cuiului de fier (Fe = 56) și urmărește drumul: grame → moli → atomi.</p>
+    <input type="range" id="cuiR" min="0.56" max="11.2" step="0.56" value="1.68" aria-label="Masa cuiului în grame">
+    <div class="cases" style="grid-template-columns:repeat(3,1fr);margin-top:12px" aria-live="polite">
+      <div class="case"><span class="mute">masa</span><b class="zread" id="cuiG" style="font-size:2rem"></b></div>
+      <div class="case"><span class="mute">÷ 56 = moli</span><b class="zread" id="cuiM" style="font-size:2rem"></b></div>
+      <div class="case"><span class="mute">· 6,022 · 10²³ = atomi</span><b class="zread" id="cuiA" style="font-size:2rem"></b></div>
+    </div>
+    <p class="note" id="cuiU" style="margin:12px 0 0"></p>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: câți moli sunt în 4 g de sulf (S = 32)?</h3>
+    <div class="row" data-check="0.125" data-yes="Corect! 4 / 32 = 0,125 mol, adică 0,125 · 6,022 · 10²³ = 7,5275 · 10²² atomi." data-no="Nu chiar. Împarte masa la masa atomică: 4 / 32."><input class="num" type="text" inputmode="decimal" aria-label="Moli de sulf"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <p class="note" style="margin-top:18px"><b>Ce știe știința azi:</b> din 2019 molul se definește direct prin numărul lui Avogadro, fixat exact: 6,022 140 76 · 10²³. Pentru calculele tale nu se schimbă nimic.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <p class="lead in-view">Apasă pe fiecare carte ca s-o întorci.</p>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Izotopii au același număr de neutroni.”</div><div class="b"><small>Corect</small>Același număr de protoni (Z), neutroni diferiți.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Izotopii sunt elemente diferite.”</div><div class="b"><small>Corect</small>Sunt același element, deci stau în același loc în tabel.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Masa atomică = numărul de masă.”</div><div class="b"><small>Corect</small>Masa atomică e media izotopilor. A e numărul de nucleoni dintr-un singur atom.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„1 mol de Fe și 1 mol de Al cântăresc la fel.”</div><div class="b"><small>Corect</small>Au același număr de atomi, dar 56 g și 27 g.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Pentru calcule poți scrie cu virgulă, de exemplu 0,5.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Izotopii</b> au același Z, dar A diferit (alt număr de neutroni). Stau în același loc în tabel.</div>
+    <div><b>Hidrogenul:</b> protiu ¹H, deuteriu ²H (D), tritiu ³H (T).</div>
+    <div><b>Masa atomică</b> = media ponderată a izotopilor. În probleme: valori rotunjite, clorul 35,5.</div>
+    <div><b>1 mol</b> = 6,022 · 10²³ atomi și cântărește masa atomică în grame. Ca să afli molii, împarți gramele la masa atomică.</div>
+  </div>
+</div></section>

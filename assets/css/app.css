@@ -156,7 +156,7 @@ input[type=range]{width:100%;accent-color:var(--e);height:32px;cursor:pointer}
 @keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
 .cases{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
 .case{padding:18px;border-radius:14px;background:var(--s1);border:1px solid var(--line)}
-.case b{display:block;font:800 18px var(--disp);margin-bottom:6px}
+.case>b{display:block;font:800 18px var(--disp);margin-bottom:6px}
 .case span{color:var(--mute);font-size:15px}
 @media (max-width:860px){.cases{grid-template-columns:1fr 1fr}}
 .co{display:flex;gap:18px;align-items:center;margin-top:24px;flex-wrap:wrap}
@@ -208,3 +208,45 @@ footer li{margin-bottom:6px}
 .lessons .st.ok{color:var(--ok);font-weight:700}
 @media (max-width:600px){.lessons a{grid-template-columns:44px 1fr}.lessons .sy{width:44px;height:44px;font-size:19px}.lessons .st{grid-column:2}}
 .ro{display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:center}@media (max-width:600px){.ro{grid-template-columns:1fr}}
+.next{border:0;padding:24px 0 72px}
+.next .btn{text-decoration:none}
+/* tabele de date */
+.tbl{width:100%;border-collapse:collapse;margin:18px 0;font-size:16px;font-variant-numeric:tabular-nums}
+.tbl th,.tbl td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line)}
+.tbl th{color:var(--mute);font-weight:400;font-size:14px}
+.tbl tr:hover td{background:var(--s1)}
+.scroll-x{overflow-x:auto}
+/* două coloane: vizual + text */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;margin-top:24px}
+@media (max-width:860px){.duo{grid-template-columns:1fr}}
+.panel{background:var(--s1);border:1px solid var(--line);border-radius:20px;padding:clamp(16px,3vw,28px)}
+.panel svg{width:100%;height:auto;display:block}
+.def{padding:18px 20px;border-radius:14px;background:var(--s2);margin:16px 0}
+.def b:first-child{color:var(--e)}
+.note{font-size:15px;color:var(--mute)}
+.timeline{list-style:none;padding:0;margin:24px 0;display:grid;gap:0}
+.timeline li{display:grid;grid-template-columns:88px 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.timeline b.y{font:800 1.4rem var(--disp);color:var(--e)}
+.seg{display:inline-flex;background:var(--bg);border-radius:12px;padding:4px;gap:4px;flex-wrap:wrap}
+.seg button{border:0;background:none;color:var(--mute);font:700 15px var(--disp);padding:9px 14px;border-radius:9px;cursor:pointer;transition:background .2s,color .2s}
+.seg button:hover{color:var(--tx)}
+.seg button[aria-pressed=true]{background:var(--s2);color:var(--tx)}
+.formula{font:800 clamp(2.2rem,6vw,3.6rem)/1.1 var(--disp);letter-spacing:-.02em}
+.formula sub{font-size:.55em}
+.big3d{position:relative;aspect-ratio:4/3;border-radius:20px;background:radial-gradient(circle at 50% 45%,#1b2747,var(--bg) 75%);overflow:hidden;touch-action:none;cursor:grab}
+.big3d canvas{display:block;width:100%!important;height:100%!important}
+.big3d .hint{position:absolute;right:14px;bottom:12px;font-size:13px;color:var(--dim)}
+.try{margin-top:22px}
+/* tabel periodic mic */
+.pt{display:grid;grid-template-columns:28px repeat(8,minmax(0,1fr));gap:6px;max-width:720px}
+.pt-h{display:grid;place-items:center;font:700 13px var(--disp);color:var(--dim)}
+.pt-c{all:unset;box-sizing:border-box;aspect-ratio:1;border-radius:10px;background:color-mix(in srgb,var(--c) 16%,var(--s1));border:1px solid color-mix(in srgb,var(--c) 45%,transparent);display:flex;flex-direction:column;justify-content:center;align-items:center;cursor:pointer;transition:transform .2s var(--ease),background .2s,box-shadow .2s}
+.pt-c b{font:800 clamp(15px,3vw,24px) var(--disp);color:var(--tx)}
+.pt-c small{font-size:12px;color:var(--mute);line-height:1}
+.pt-c:hover,.pt-c.on{transform:translateY(-3px);background:color-mix(in srgb,var(--c) 34%,var(--s1));box-shadow:0 8px 20px rgb(0 0 0 / .35)}
+.pt-c.dim{opacity:.25}
+.pt-c.good{background:var(--ok);border-color:var(--ok)}.pt-c.good b{color:#06281a}
+.pt-c.bad{animation:shake .35s}
+.fam{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;color:var(--mute);margin-top:12px}
+.hit{cursor:pointer;pointer-events:stroke;transition:stroke .2s}
+.hit:hover{stroke:rgb(90 209 255 / .14)}

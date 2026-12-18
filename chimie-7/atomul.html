@@ -3,24 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Atomul, elementul și simbolul chimic · Chimie clasa a VII-a · Învață altfel</title>
+<title>Atom. Element chimic. Simbol chimic · Chimie clasa a VII-a · Învață altfel</title>
 <meta name="description" content="Lecție interactivă de chimie pentru clasa a VII-a: din ce e făcut atomul, numărul atomic Z, numărul de masă A, element și simbol chimic. Cu atom 3D, laborator și misiune finală.">
 <meta name="theme-color" content="#0b1020">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
-<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/app.css">
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a href="index.html">Chimie 7 <span class="crumb">/ Atomul</span></a>
-  <nav aria-label="Secțiuni">
-    <a href="#zoom">Cât de mic</a><a href="#particule">Particule</a><a href="#buletin">Z și A</a><a href="#lab">Laborator</a><a href="#simboluri">Simboluri</a><a href="#misiune">Misiunea</a>
-  </nav>
+  <nav aria-label="Secțiuni"><a href="#zoom">Cât de mic</a><a href="#particule">Particule</a><a href="#buletin">Z și A</a><a href="#lab">Laborator</a><a href="#simboluri">Simboluri</a><a href="#misiune">Misiunea</a></nav>
   <div class="bar" id="bar"></div>
 </div></header>
-
 <main>
 <div class="wrap">
   <div class="hero">
@@ -120,13 +117,13 @@
     </div>
   </div>
   <h3 style="margin-top:48px">Pas cu pas: fierul, <sup>56</sup><sub>26</sub>Fe</h3>
-  <ol class="steps" id="steps">
-    <li class="on">Citește numerele: sus <b>A = 56</b>, jos <b>Z = 26</b>.</li>
+  <div data-steps><ol class="steps">
+    <li>Citește numerele: sus <b>A = 56</b>, jos <b>Z = 26</b>.</li>
     <li>Protoni = Z = <b class="pc">26</b>. Electroni = Z = <b class="ec">26</b> (atom neutru).</li>
     <li>Neutroni = A − Z = 56 − 26 = <b>30</b>.</li>
     <li>Verifică: 26 + 30 = 56 = A ✓. Fă verificarea asta mereu la test.</li>
   </ol>
-  <div class="row" style="margin-top:14px"><button class="btn" id="next">Pasul următor</button></div>
+  <div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
   <div style="margin-top:40px" class="ask">
     <h3>Rândul tău: <sup>27</sup><sub>13</sub>Al (aluminiu)</h3>
     <p class="mute">Câți neutroni are?</p>
@@ -211,7 +208,7 @@
 
 <section id="misiune"><div class="wrap">
   <h2 class="in-view">Misiunea finală: deschide seiful</h2>
-  <p class="lead in-view">Șase lacăte, câte o întrebare pentru fiecare. Dacă greșești, primești explicația și mergi mai departe. Cel mai bun scor al tău se salvează pe acest dispozitiv.</p>
+  <p class="lead in-view">Șapte lacăte, câte o întrebare pentru fiecare. Dacă greșești, primești explicația și mergi mai departe. Cel mai bun scor al tău se salvează pe acest dispozitiv.</p>
   <div class="quest" id="quest"></div>
 </div></section>
 
@@ -223,10 +220,9 @@
     <div><b>Z</b> = protoni = electroni. <b>A</b> = protoni + neutroni. <b>N = A − Z</b>.</div>
     <div><b>Element</b> = atomi cu același Z. Simbolul are prima literă mare și a doua mică.</div>
   </div>
-  <div class="row" style="margin-top:36px"><a class="btn" href="https://lacatusu.com/invata-altfel/chimie-7/izotopi.html" style="text-decoration:none">Lecția următoare: Izotopi →</a><a class="btn ghost" href="index.html" style="text-decoration:none">Toate lecțiile</a></div>
 </div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="izotopi.html">Mai departe: Izotopi. Masa atomică relativă. Mol de atomi →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
 </main>
-
 <footer><div class="wrap">
   <h3>Surse</h3>
   <ul>
@@ -236,7 +232,6 @@
     <li><a href="https://www.britannica.com/topic/chemical-symbol">Britannica, Chemical symbol</a> · <a href="https://en.wikipedia.org/wiki/Tellurium">Wikipedia, Tellurium</a></li>
   </ul>
 </div></footer>
-
 <script type="module" src="../assets/js/atomul.js"></script>
 </body>
 </html>

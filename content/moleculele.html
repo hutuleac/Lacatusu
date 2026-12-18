@@ -1,0 +1,151 @@
+<!--{"short":"Molecule","desc":"Lecție interactivă de chimie, clasa a VII-a: molecule, electroni puși în comun, H₂, Cl₂, HCl, H₂O, NH₃, CH₄, modele compacte și deschise în 3D, proprietăți ale compușilor moleculari.","three":true,"nav":[["comun","În comun"],["lab","Laborator"],["trusa","Trusa 3D"],["proprietati","Proprietăți"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Când nimeni nu cedează, electronii se împart</h1>
+      <p class="lead">Doi atomi de clor vor amândoi un electron în plus. Niciunul nu cedează, așa că fac o înțelegere: <b>pun în comun</b> câte un electron. Perechea e a amândurora și așa ia naștere o <b>moleculă</b>.</p>
+      <div class="seg" id="heroSeg" role="group" aria-label="Molecula"></div>
+    </div>
+    <div class="big3d" id="heroMol" aria-label="Moleculă 3D. Trage ca să o rotești."><span class="hint">Trage ca să rotești</span></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Gazul clor e format din atomi legați câte doi. Fiecare atom are 7 electroni pe ultimul strat. Cum ajung <b>amândoi</b> la octet?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Unul îi dă celuilalt un electron</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Fiecare pune în comun un electron, iar perechea e a amândurora</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Nu se pot lega, fiindcă sunt la fel</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Dacă unul i-ar da celuilalt un electron, primul ar rămâne cu 6, mai departe de octet. Așa că pun în comun câte unul. Perechea se „numără” la amândoi, deci fiecare are 8 electroni în jur. Rezultă <b>Cl₂</b>, scris Cl–Cl.</p></div></div>
+  </div>
+</div></section>
+
+<section id="comun"><div class="wrap">
+  <h2 class="in-view">Două căi spre octet</h2>
+  <div class="cases in-view" style="grid-template-columns:1fr 1fr">
+    <div class="case"><b>Acceptă un electron</b><span>de la un metal (de exemplu sodiul) → ion Cl⁻ → compus ionic (NaCl).</span></div>
+    <div class="case"><b>Pune în comun un electron</b><span>cu alt nemetal → moleculă (Cl₂, HCl).</span></div>
+  </div>
+  <div class="def" style="margin-top:20px"><b>Molecula</b> e cea mai mică particulă dintr-o substanță care poate exista liberă și care are proprietățile substanței.</div>
+  <p class="note"><b>Ce știe știința azi:</b> asta e adevărat pentru proprietățile chimice. Punctul de fierbere sau starea de agregare apar doar când sunt foarte multe molecule împreună: o singură moleculă de apă nu e nici lichidă, nici „udă”. La test, învață definiția din manual.</p>
+  <h3 style="margin-top:32px">De la H₂ la CH₄</h3>
+  <p>Perechea de electroni pusă în comun se desenează ca o <b>liniuță</b>. Hidrogenul ajunge la <b>dublet</b>, ceilalți atomi la <b>octet</b>.</p>
+  <div class="scroll-x"><table class="tbl">
+    <tr><th>Moleculă</th><th>Cum se formează</th><th>Cu liniuțe</th></tr>
+    <tr><td><b>H₂</b> hidrogen</td><td>fiecare H pune în comun 1 e⁻</td><td>H–H</td></tr>
+    <tr><td><b>Cl₂</b> clor</td><td>fiecare Cl pune în comun 1 e⁻</td><td>Cl–Cl</td></tr>
+    <tr><td><b>HCl</b> acid clorhidric</td><td>H și Cl pun în comun câte 1 e⁻</td><td>H–Cl</td></tr>
+    <tr><td><b>H₂O</b> apă</td><td>O pune în comun 2 e⁻, câte unul cu fiecare H</td><td>H–O–H</td></tr>
+    <tr><td><b>NH₃</b> amoniac</td><td>N pune în comun 3 e⁻</td><td>3 liniuțe N–H</td></tr>
+    <tr><td><b>CH₄</b> metan</td><td>C pune în comun 4 e⁻</td><td>4 liniuțe C–H</td></tr>
+  </table></div>
+  <div class="cases" style="grid-template-columns:1fr 1fr">
+    <div class="case"><b>Diatomice</b><span>din 2 atomi: H₂, Cl₂, O₂, N₂, HCl.</span></div>
+    <div class="case"><b>Poliatomice</b><span>din mai mulți: H₂O (3), NH₃ (4), CH₄ (5).</span></div>
+  </div>
+  <p class="note" style="margin-top:14px"><b>Numele lui HCl:</b> manualul îl numește „acid clorhidric” și așa scrii la test. Chimiștii numesc gazul <i>clorură de hidrogen</i>, iar acidul clorhidric e soluția lui în apă.</p>
+</div></section>
+
+<section id="lab"><div class="wrap">
+  <h2 class="in-view">Laborator: leagă atomi de hidrogen</h2>
+  <p class="lead in-view">Alege atomul din centru și adaugă hidrogeni până când are octet. Liniuța e perechea pusă în comun, iar punctele sunt electronii care nu participă.</p>
+  <div class="lab">
+    <svg id="lewisLab" viewBox="-200 -170 400 340" role="img" aria-label="Molecula construită"></svg>
+    <div class="ctrl">
+      <div class="seg" id="centerSeg" role="group" aria-label="Atomul din centru"></div>
+      <div class="row"><button class="btn" id="addH">+ atom de H</button><button class="btn ghost" id="remH">− atom de H</button></div>
+      <div class="card-id" aria-live="polite"><div class="big" id="molF" style="font-size:44px"></div><div id="molT"></div></div>
+      <div class="mission" id="molMission" aria-live="polite"></div>
+    </div>
+  </div>
+  <h3 style="margin-top:40px">Pas cu pas: câți hidrogeni are metanul?</h3>
+  <div data-steps><ol class="steps">
+    <li>Carbonul (Z = 6): K 2, L 4 → 4 electroni de valență. Îi lipsesc 4 până la octet.</li>
+    <li>Fiecare H pune în comun 1 electron, deci trebuie 4 atomi de H.</li>
+    <li>Molecula <b>CH₄</b>, cu 4 perechi în comun. Carbonul are octet, fiecare H are dublet.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <div class="ask try">
+    <h3>Rândul tău: câți atomi sunt în 6 molecule de amoniac?</h3>
+    <div class="row" data-check="24" data-yes="Corect! NH₃ are 1 + 3 = 4 atomi. 6 · 4 = 24 (dintre care 18 de hidrogen)." data-no="Nu chiar. Numără atomii dintr-o moleculă NH₃, apoi înmulțește cu 6."><input class="num" type="text" inputmode="numeric" aria-label="Număr de atomi"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="trusa"><div class="wrap">
+  <h2 class="in-view">Trusa de modele 3D</h2>
+  <p class="lead in-view">Pe hârtie scriem H–O–H în linie. În realitate, moleculele au formă în spațiu. Rotește-le și comută între cele două modele.</p>
+  <div class="duo">
+    <div class="big3d" id="kit"><span class="hint">Trage ca să rotești</span></div>
+    <div>
+      <div class="seg" id="kitSeg" role="group" aria-label="Molecula"></div>
+      <div class="row" style="margin-top:10px"><div class="seg" id="kitMode"><button data-c="0" aria-pressed="true">Bile și bețișoare</button><button data-c="1">Compact</button></div></div>
+      <p class="def" id="kitTxt" aria-live="polite"></p>
+      <div class="cases" style="grid-template-columns:1fr 1fr">
+        <div class="case"><b>Model compact</b><span>bilele se ating: arată forma și cât loc ocupă molecula.</span></div>
+        <div class="case"><b>Model deschis</b><span>bile legate cu bețișoare: arată cine cu cine e legat.</span></div>
+      </div>
+      <p class="note">Culorile sunt cele din trusele de modele: alb = H, negru = C, albastru = N, roșu = O, verde = Cl. Un bețișor înseamnă o pereche pusă în comun, două bețișoare două perechi, trei bețișoare trei perechi.</p>
+    </div>
+  </div>
+  <div class="panel" style="margin-top:28px">
+    <h3>Provocare: ce moleculă e?</h3>
+    <div class="duo" style="margin-top:8px">
+      <div class="big3d" id="guess" style="aspect-ratio:16/10"><span class="hint">Rotește ca s-o vezi bine</span></div>
+      <div><div class="opts" id="guessOpts"></div><div class="fb" id="guessFb" aria-live="polite"></div><button class="btn" id="guessNext" hidden>Alta</button></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="proprietati"><div class="wrap">
+  <h2 class="in-view">Proprietăți fizice ale compușilor moleculari</h2>
+  <p class="lead in-view">Compușii ionici sunt solizi. Substanțele din molecule pot fi în <b>toate cele trei stări</b> la temperatura camerei. Sortează-le!</p>
+  <div class="panel">
+    <p class="mute">Apasă pe o substanță, apoi pe starea ei.</p>
+    <div class="picker" id="sortPool"></div>
+    <div class="cases" style="grid-template-columns:repeat(3,1fr);margin-top:14px">
+      <button class="case" data-bin="gaz" style="cursor:pointer;color:inherit;font:inherit;text-align:left"><b>Gaze</b><div class="picker" data-got></div></button>
+      <button class="case" data-bin="lichid" style="cursor:pointer;color:inherit;font:inherit;text-align:left"><b>Lichide</b><div class="picker" data-got></div></button>
+      <button class="case" data-bin="solid" style="cursor:pointer;color:inherit;font:inherit;text-align:left"><b>Solide</b><div class="picker" data-got></div></button>
+    </div>
+    <div class="fb" id="sortFb" aria-live="polite"></div>
+  </div>
+  <div class="scroll-x"><table class="tbl" style="margin-top:28px">
+    <tr><th></th><th>Compuși ionici</th><th>Compuși moleculari</th></tr>
+    <tr><td>particule</td><td>ioni</td><td>molecule</td></tr>
+    <tr><td>se formează prin</td><td>transfer de electroni</td><td>punere în comun de electroni</td></tr>
+    <tr><td>la temperatura camerei</td><td>solizi</td><td>gaze, lichide sau solizi</td></tr>
+    <tr><td>conduc curentul</td><td>în soluție și topitură</td><td>nu, în stare pură</td></tr>
+  </table></div>
+  <div class="ro" style="margin-top:36px">
+    <div class="case" style="text-align:center;min-width:150px"><span class="mute">Marea Neagră</span><b class="zread" style="font-size:3rem;margin:4px 0">CH₄</b><span>Neptun Deep</span></div>
+    <div><h3>Metanul din Marea Neagră</h3><p>Gazul natural din România e în cea mai mare parte metan, CH₄. Proiectul <b>Neptun Deep</b> (OMV Petrom și Romgaz) urmează să scoată primul gaz în 2027, cu circa 8 miliarde de metri cubi pe an. Fiecare metru cub conține un număr uriaș de molecule, fiecare cu un carbon și patru hidrogeni.</p></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„În Cl₂ un atom îi dă celuilalt un electron.”</div><div class="b"><small>Corect</small>Fiecare pune în comun câte unul. Nu se formează ioni.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„H₂O are 2 atomi.”</div><div class="b"><small>Corect</small>3 atomi: 2 de H și 1 de O.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Compușii moleculari sunt toți gaze.”</div><div class="b"><small>Corect</small>Gaze (O₂), lichide (apa, bromul) sau solide (sulful, iodul).</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Amoniacul e NH₄.”</div><div class="b"><small>Corect</small>Azotul pune în comun 3 electroni: NH₃.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Nemetalele pun în comun</b> electroni și formează molecule. Perechea = o liniuță.</div>
+    <div><b>Exemple:</b> H₂, Cl₂, HCl, H₂O, NH₃, CH₄. H ajunge la dublet, ceilalți la octet.</div>
+    <div><b>Diatomice</b> (2 atomi) și <b>poliatomice</b>. Modele compacte și deschise.</div>
+    <div><b>Compușii moleculari</b> pot fi în orice stare și nu conduc curentul în stare pură.</div>
+  </div>
+</div></section>

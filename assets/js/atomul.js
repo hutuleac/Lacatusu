@@ -1,7 +1,5 @@
 import { ELEMENTS, MAX_Z, element, shells, describe } from './elements.js';
-import { initPage, saveBest } from './common.js';
-
-const $ = s => document.querySelector(s);
+import { initPage, mountQuest, $ } from './common.js';
 initPage();
 
 /* ---------- Atom 3D (încărcat doar dacă există WebGL) ---------- */
@@ -18,16 +16,6 @@ picks.forEach(z => {
 });
 import('./atom3d.js').then(m => { atom3d = m.mountAtom(stage, { z: 6, onChange: show3d }); })
   .catch(() => { stage.querySelector('.hint').textContent = 'Modelul 3D nu s-a putut încărca pe acest dispozitiv.'; });
-
-/* ---------- Predicție ---------- */
-document.querySelectorAll('[data-predict]').forEach(box => {
-  const opts = box.querySelectorAll('.opt');
-  opts.forEach(o => o.onclick = () => {
-    opts.forEach(x => { x.disabled = true; if (x.dataset.ok === '1') x.classList.add('right'); });
-    if (o.dataset.ok !== '1') o.classList.add('wrong');
-    box.nextElementSibling.classList.add('open');
-  });
-});
 
 /* ---------- Zoom (puteri ale lui 10) ---------- */
 const Z = [
@@ -72,12 +60,7 @@ keys.forEach(k => {
   k.addEventListener('focus', on(true)); k.addEventListener('blur', on(false));
 });
 
-/* ---------- Pași ---------- */
-const steps = [...document.querySelectorAll('#steps li')]; let st = 0;
-$('#next').onclick = e => {
-  if (st < steps.length - 1) steps[++st].classList.add('on');
-  if (st === steps.length - 1) { e.target.textContent = 'Ia-o de la capăt'; e.target.onclick = () => location.reload(); }
-};
+/* ---------- Exercițiu Al ---------- */
 $('#alGo').onclick = () => {
   const v = +$('#alN').value, fb = $('#alFb');
   fb.className = 'fb ' + (v === 14 ? 'ok' : 'no');
@@ -153,46 +136,15 @@ $('#coBtn').onclick = () => {
   $('#coBig').animate([{ transform: 'rotateX(90deg)' }, { transform: 'none' }], { duration: 400, easing: 'ease-out' });
 };
 
-/* ---------- Carduri greșit/corect ---------- */
-document.querySelectorAll('.flip').forEach(f => f.onclick = () => f.classList.toggle('on'));
-
 /* ---------- Misiunea finală ---------- */
 const Q = [
-  { q: 'Un atom are 17 protoni. Ce element e?', o: ['oxigen', 'clor', 'argon'], a: 1, e: 'Z = 17 înseamnă clor (Cl). Numărul de protoni decide elementul.' },
-  { q: 'Câți neutroni are ³⁵₁₇Cl?', num: 18, e: 'N = A − Z = 35 − 17 = 18.' },
-  { q: 'Unde se află aproape toată masa atomului?', o: ['în electroni', 'în nucleu', 'împărțită egal'], a: 1, e: 'Protonii și neutronii (în nucleu) au ≈ 1 u fiecare, electronii aproape 0.' },
-  { q: 'Care e scrierea corectă pentru magneziu?', o: ['MG', 'mg', 'Mg'], a: 2, e: 'Prima literă mare, a doua mică: Mg.' },
-  { q: 'Un atom de oxigen are Z = 8. Câți electroni are, dacă e neutru?', num: 8, e: 'Atom neutru: electroni = protoni = Z = 8.' },
-  { q: 'Doi atomi au amândoi 6 protoni, dar unul are 6 neutroni și celălalt 8. Sunt…', o: ['elemente diferite', 'același element', 'ioni'], a: 1, e: 'Același Z, deci același element (carbon). Vei afla în lecția următoare că se numesc izotopi.' },
+  { t: 'mcq', q: 'Un atom are 17 protoni. Ce element e?', o: ['oxigen', 'clor', 'argon'], a: 1, e: 'Z = 17 înseamnă clor (Cl). Numărul de protoni decide elementul.' },
+  { t: 'num', q: 'Câți neutroni are ³⁵₁₇Cl?', a: 18, e: 'N = A − Z = 35 − 17 = 18.' },
+  { t: 'mcq', q: 'Unde se află aproape toată masa atomului?', o: ['în electroni', 'în nucleu', 'împărțită egal'], a: 1, e: 'Protonii și neutronii (în nucleu) au ≈ 1 u fiecare, electronii aproape 0.' },
+  { t: 'mcq', q: 'Care e scrierea corectă pentru magneziu?', o: ['MG', 'mg', 'Mg'], a: 2, e: 'Prima literă mare, a doua mică: Mg.' },
+  { t: 'num', q: 'Un atom de oxigen are Z = 8. Câți electroni are, dacă e neutru?', a: 8, e: 'Atom neutru: electroni = protoni = Z = 8.' },
+  { t: 'mcq', q: 'Doi atomi au amândoi 6 protoni, dar unul are 6 neutroni și celălalt 8. Sunt…', o: ['elemente diferite', 'același element', 'ioni'], a: 1, e: 'Același Z, deci același element (carbon). În lecția următoare afli că se numesc izotopi.' },
 ];
-const quest = $('#quest'); let qi, score, marks;
-function startQuest() { qi = 0; score = 0; marks = []; renderQ(); }
-function renderQ() {
-  const locks = `<div class="locks" aria-hidden="true">${Q.map((_, i) => `<i class="${marks[i] ?? (i === qi ? 'cur' : '')}"></i>`).join('')}</div>`;
-  if (qi === Q.length) {
-    const best = saveBest('atomul', score, Q.length);
-    quest.innerHTML = locks + `<div class="result"><div class="score">${score}/${Q.length}</div><p style="margin:10px auto">${score === Q.length ? 'Seif deschis! Ești gata de test.' : score >= 4 ? 'Aproape! Uită-te încă o dată la ce ai greșit.' : 'Reia laboratorul și încearcă din nou. Așa se învață.'}</p><p class="mute" style="margin:0 auto 18px">Cel mai bun scor: ${best}/${Q.length}</p><button class="btn" id="again">Încearcă din nou</button></div>`;
-    $('#again').onclick = startQuest; return;
-  }
-  const c = Q[qi];
-  const body = c.o ? `<div class="opts">${c.o.map((o, j) => `<button class="opt" data-j="${j}"><span class="k">${'ABC'[j]}</span>${o}</button>`).join('')}</div>`
-    : `<div class="row" style="margin-top:14px"><input class="num" type="number" inputmode="numeric" aria-label="Răspuns"><button class="btn" data-go>Verifică</button></div>`;
-  quest.innerHTML = `${locks}<p class="mute" style="margin:0">Lacătul ${qi + 1} din ${Q.length}</p><div class="qtext">${c.q}</div>${body}<div class="fb" aria-live="polite"></div><button class="btn" data-next hidden style="margin-top:12px">${qi === Q.length - 1 ? 'Vezi rezultatul' : 'Lacătul următor →'}</button>`;
-  const fb = quest.querySelector('.fb'), nx = quest.querySelector('[data-next]');
-  const done = ok => {
-    marks[qi] = ok ? 'ok' : 'no'; if (ok) score++;
-    fb.className = 'fb ' + (ok ? 'ok' : 'no'); fb.textContent = (ok ? 'Corect! ' : 'Nu de data asta. ') + c.e;
-    nx.hidden = false; nx.focus();
-  };
-  nx.onclick = () => { qi++; renderQ(); };
-  if (c.o) quest.querySelectorAll('.opt').forEach(b => b.onclick = () => {
-    quest.querySelectorAll('.opt').forEach(x => { x.disabled = true; if (+x.dataset.j === c.a) x.classList.add('right'); });
-    if (+b.dataset.j !== c.a) b.classList.add('wrong'); done(+b.dataset.j === c.a);
-  });
-  else {
-    const inp = quest.querySelector('input'), go = quest.querySelector('[data-go]');
-    const check = () => { if (inp.value === '') return; inp.disabled = go.disabled = true; done(+inp.value === c.num); };
-    go.onclick = check; inp.onkeydown = e => e.key === 'Enter' && check();
-  }
-}
-startQuest();
+import { BANK } from '../data/bank.js';
+import { pickQuestions } from './common.js';
+mountQuest($('#quest'), 'atomul', () => [...pickQuestions(Q, 3), ...pickQuestions(BANK.atomul, 4)]);

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nemetale. Formarea ionilor negativi · Chimie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de chimie, clasa a VII-a: formarea ionilor negativi, caracter electronegativ, calcule cu ioni. Cu laborator de ioni și jocul „găsește greșeala”.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Chimie 7 <span class="crumb">/ Nemetale. Ioni negativi</span></a>
+  <nav aria-label="Secțiuni"><a href="#clor">Clorul</a><a href="#lab">Laborator</a><a href="#nemetale">Nemetalele</a><a href="#calcule">Calcule</a><a href="#greseala">Găsește greșeala</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Unde ajung electronii aruncați de metale?</h1>
+      <p class="lead">La nemetale. Clorului îi lipsește un singur electron ca să fie stabil ca argonul. Când îl primește, devine un <b>ion negativ</b>.</p>
+      <p class="formula" style="font-size:clamp(1.6rem,4vw,2.4rem)">Cl + e⁻ → Cl⁻</p>
+    </div>
+    <div class="panel"><svg id="heroIon" viewBox="-200 -200 400 400" role="img" aria-label="Atomul de clor primește un electron și devine ionul Cl minus"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Clorul (Z = 17) are K 2, L 8, M 7. Argonul, gazul nobil apropiat, are K 2, L 8, M 8. Ce face clorul?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Cedează 7 electroni</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Acceptă 1 electron</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Rămâne cum e, 7 e aproape de 8</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Îi lipsește un singur electron până la octet. Îl acceptă și devine <b>Cl⁻</b>: 17 protoni, 18 electroni, deci o sarcină negativă. Ar fi mult mai greu să cedeze 7.</p></div></div>
+  </div>
+</div></section>
+
+<section id="clor"><div class="wrap">
+  <h2 class="in-view">Clorul acceptă un electron</h2>
+  <div class="cases in-view" id="trio" style="grid-template-columns:repeat(3,1fr)"></div>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr);margin-top:14px">
+    <div class="case"><b style="color:var(--ok)">La fel</b><span>protonii (17). E tot clor.</span></div>
+    <div class="case"><b style="color:var(--e)">Diferit</b><span>electronii: 18 în loc de 17.</span></div>
+    <div class="case"><b>Sarcina</b><span>18 electroni față de 17 protoni dau −1.</span></div>
+  </div>
+  <div class="def" style="margin-top:22px">Prin <b>acceptare de electroni</b> se formează <b>ioni negativi</b>. Sarcina negativă = numărul electronilor acceptați. Cl⁻ e izoelectronic cu argonul.</div>
+  <h3 style="margin-top:32px">Cum se scrie</h3>
+  <p>Electronul primit (desenat cu albastru) completează octetul. Oxigenul (6 e⁻ de valență) primește 2, azotul (5) primește 3.</p>
+  <div class="panel"><svg id="lewisEq" viewBox="0 0 760 330" role="img" aria-label="Cl primește 1 electron, O primește 2, N primește 3"></svg></div>
+</div></section>
+
+<section id="lab"><div class="wrap">
+  <h2 class="in-view">Laborator: atomul acceptă electroni</h2>
+  <p class="lead in-view">Alege un nemetal și apasă „Acceptă” până ajunge la octet. Încearcă și „Cedează”, ca să vezi cât de lung ar fi drumul.</p>
+  <div id="ionlab"></div>
+  <div class="ro" style="margin-top:40px">
+    <div class="case" style="text-align:center;min-width:150px"><span class="mute">din 2002</span><b class="zread" style="font-size:3rem;margin:4px 0">I⁻</b><span>sare iodată</span></div>
+    <div><h3>Sarea iodată</h3><p>Iodul e un halogen, ca și clorul: are 7 electroni de valență și formează ionul <b>I⁻</b> (iodură). Corpul are nevoie de iod pentru hormonii glandei tiroide. De aceea, în România, din 2002 (HG nr. 568), sarea pentru alimentație trebuie să fie <b>iodată</b>.</p></div>
+  </div>
+</div></section>
+
+<section id="nemetale"><div class="wrap">
+  <h2 class="in-view">Caracter electronegativ: nemetalele</h2>
+  <p class="lead in-view">Atomii cu <b>7, 6 sau 5</b> electroni de valență acceptă electroni ca să ajungă la configurația gazului nobil apropiat.</p>
+  <div class="scroll-x"><table class="tbl">
+    <tr><th>Electroni de valență</th><th>Grupa</th><th>Acceptă</th><th>Ionul</th></tr>
+    <tr><td>7</td><td>17: F, Cl, Br, I</td><td>1</td><td><b>−1</b>: F⁻, Cl⁻</td></tr>
+    <tr><td>6</td><td>16: O, S</td><td>2</td><td><b>−2</b>: O²⁻, S²⁻</td></tr>
+    <tr><td>5</td><td>15: N, P</td><td>3</td><td><b>−3</b>: N³⁻, P³⁻</td></tr>
+  </table></div>
+  <div class="def">Elementele care acceptă electroni și devin ioni negativi au <b>caracter electronegativ</b>. Sunt <b>nemetale</b>.</div>
+  <h3 style="margin-top:28px">Metal sau nemetal: fața în față</h3>
+  <div class="scroll-x"><table class="tbl" style="max-width:720px">
+    <tr><th></th><th>Ion pozitiv</th><th>Ion negativ</th></tr>
+    <tr><td>se formează prin</td><td>cedare de electroni</td><td>acceptare de electroni</td></tr>
+    <tr><td>electroni față de protoni</td><td>mai puțini</td><td>mai mulți</td></tr>
+    <tr><td>caracterul elementului</td><td>electropozitiv</td><td>electronegativ</td></tr>
+    <tr><td>elementul este</td><td><b>metal</b></td><td><b>nemetal</b></td></tr>
+  </table></div>
+  <div class="duo">
+    <div class="ask"><h3>Pentru test (după manual)</h3><p class="mute" style="margin:0">Manualul are rubrica „Știai că… ionii negativi te fac pozitiv?” despre ionii din aer de lângă cascade sau după furtună și te trimite să cauți efectele lor.</p></div>
+    <div class="ask"><h3>Ce știe știința azi</h3><p class="mute" style="margin:0">O analiză din 2013 a studiilor serioase n-a găsit un efect constant al ionilor din aer asupra stării de bine, somnului sau anxietății. Concluzie: verifică sursa, nu reclama la „ionizatoare”.</p></div>
+  </div>
+</div></section>
+
+<section id="calcule"><div class="wrap">
+  <h2 class="in-view">Calcule cu ioni</h2>
+  <p class="lead in-view">Uneori testul îți cere câți electroni au fost acceptați de o anumită masă de atomi. Folosești molul: 1 mol de atomi are masa atomică în grame și conține 6,022 · 10²³ atomi.</p>
+  <h3>Pas cu pas: iodul (I = 127). Câți electroni acceptă 25,4 mg de iod?</h3>
+  <div data-steps><ol class="steps">
+    <li>Halogen → 7 electroni de valență → acceptă 1: <b>I + e⁻ → I⁻</b>.</li>
+    <li>1 mmol de iod = 127 mg. Deci 25,4 / 127 = 0,2 mmol = 0,0002 mol de atomi.</li>
+    <li>Fiecare atom acceptă 1 electron, deci electronii sunt la fel de mulți ca atomii.</li>
+    <li>0,0002 · 6,022 · 10²³ = <b>1,2044 · 10²⁰ electroni</b>.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+</div></section>
+
+<section id="greseala"><div class="wrap">
+  <h2 class="in-view">Joc: găsește greșeala</h2>
+  <p class="lead in-view">Pentru fiecare ecuație, apasă <b>corect</b> sau <b>greșit</b>.</p>
+  <div id="eqGame" class="quest"></div>
+  <div class="panel in-view" style="margin-top:28px">
+    <h3>Sortează în cluburi</h3>
+    <p class="mute">Apasă fiecare ion ca să-l muți între clubul neonului (10 electroni) și clubul argonului (18 electroni).</p>
+    <div class="duo" style="margin-top:10px">
+      <div class="case" style="min-height:120px"><b>Clubul neonului · 10 e⁻</b><div class="picker" id="clubNe"></div></div>
+      <div class="case" style="min-height:120px"><b>Clubul argonului · 18 e⁻</b><div class="picker" id="clubAr"></div></div>
+    </div>
+    <div class="picker" id="clubPool" style="margin-top:12px"></div>
+    <div class="row" style="margin-top:12px"><button class="btn" id="clubGo">Verifică</button></div>
+    <div class="fb" id="clubFb" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Ionul negativ se formează prin cedare.”</div><div class="b"><small>Corect</small>Prin acceptare de electroni.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Cl⁻ are 16 electroni.”</div><div class="b"><small>Corect</small>17 + 1 = 18 electroni.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Oxigenul formează O⁻.”</div><div class="b"><small>Corect</small>6 e⁻ de valență, acceptă 2: O²⁻.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Cl⁻ are 18 protoni, ca argonul.”</div><div class="b"><small>Corect</small>17 protoni. Doar electronii (18) sunt ca la argon.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Ionii negativi</b> se formează prin acceptare de electroni. Sarcina = electroni acceptați.</div>
+    <div><b>Mai mulți electroni decât protoni</b> (Cl⁻: 18 e⁻, 17 p⁺). Protonii nu se schimbă.</div>
+    <div><b>7, 6, 5</b> e⁻ de valență → acceptă 1, 2, 3: F⁻, Cl⁻, O²⁻, S²⁻, N³⁻.</div>
+    <div><b>Caracter electronegativ</b> = nemetale. Metalele sunt electropozitive.</div>
+  </div>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="compusii-ionici.html">Mai departe: Formarea compușilor ionici →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Nemetale. Formarea ionilor negativi” (definiții, ionizarea clorului, exercițiile).</li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3598548/">Air ions and mood outcomes: a review and meta-analysis</a> (Perez și colab., BMC Psychiatry, 2013): niciun efect constant asupra stării de spirit; legătură doar cu depresia, la expuneri mari.</li><li><a href="https://leap.unep.org/en/countries/ro/national-legislation/government-decision-no-568-universal-iodization-salt-intended">HG 568/2002 privind iodarea universală a sării</a> (FAOLEX): în România se folosește în alimentație doar sare iodată.</li><li><a href="https://en.wikipedia.org/wiki/Iodised_salt">Iodised salt</a> (Wikipedia): iodul se adaugă ca iodură sau iodat de potasiu.</li><li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li></ul></div></footer>
+<script type="module" src="../assets/js/nemetalele.js"></script>
+</body>
+</html>

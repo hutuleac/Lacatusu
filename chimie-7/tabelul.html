@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tabelul periodic al elementelor · Chimie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de chimie, clasa a VII-a: Tabelul periodic, legea periodicității, perioade și grupe, legătura dintre configurația electronică și locul elementului. Cu tabel interactiv și joc.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Chimie 7 <span class="crumb">/ Tabelul periodic</span></a>
+  <nav aria-label="Secțiuni"><a href="#istorie">Istoria</a><a href="#lege">Legea</a><a href="#harta">Perioade și grupe</a><a href="#loc">Locul din tabel</a><a href="#joc">Joc</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Tabelul periodic: harta tuturor atomilor</h1>
+      <p class="lead">Arată ca un orar ciudat, dar e cea mai deșteaptă hartă din știință. Numai din locul unui element afli câți electroni are pe ultimul strat și cum se va purta.</p>
+      <p id="ptInfo" class="def" aria-live="polite">Treci cu mouse-ul peste un element.</p>
+    </div>
+    <div class="panel"><div id="ptHero"></div>
+      <div class="fam"><span><i class="dot" style="background:#ff9f5e"></i>metale</span><span><i class="dot" style="background:#ffd23f"></i>alcalino-pământoase</span><span><i class="dot" style="background:#5ad1ff"></i>nemetale</span><span><i class="dot" style="background:#4ade9b"></i>halogeni</span><span><i class="dot" style="background:#c08bff"></i>gaze nobile</span></div></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Sodiul și potasiul sunt metale moi care reacționează violent cu apa. Unde crezi că stau ele în tabel?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Unul lângă altul, pe același rând</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Unul sub altul, în aceeași coloană</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Cât mai departe unul de altul</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Elementele care seamănă stau unul sub altul, în aceeași <b>grupă</b>. Sodiul și potasiul sunt în grupa 1, a metalelor alcaline. Vei vedea că au și ceva comun în atom: un singur electron pe ultimul strat.</p></div></div>
+  </div>
+</div></section>
+
+<section id="istorie"><div class="wrap">
+  <h2 class="in-view">De la liste la o hartă</h2>
+  <p class="lead in-view">Pe măsură ce se descopereau tot mai multe elemente, chimiștii au căutat o ordine în ele.</p>
+  <ol class="timeline">
+    <li><b class="y">1789</b><span><b>Antoine Lavoisier</b> publică o listă de substanțe simple, împărțite în metale și nemetale.</span></li>
+    <li><b class="y">1829</b><span><b>Johann Döbereiner</b> observă grupuri de câte trei elemente asemănătoare, numite <b>triade</b>: clor, brom, iod sau litiu, sodiu, potasiu.</span></li>
+    <li><b class="y">1864</b><span><b>John Newlands</b> așază elementele după masă și vede că proprietățile se repetă din 8 în 8, ca notele unei game: „legea octavelor”.</span></li>
+    <li><b class="y">1869</b><span><b>Dmitri Mendeleev</b> pune cele 63 de elemente cunoscute în primul Tabel periodic. Lasă <b>locuri goale</b> pentru elemente nedescoperite și le prezice proprietățile.</span></li>
+  </ol>
+  <div class="panel in-view">
+    <h3>Ghicitoarea lui Mendeleev: „eka-siliciul”</h3>
+    <p class="mute">În 1871, Mendeleev a descris un element care încă nu fusese găsit. În 1886, Clemens Winkler a descoperit <b>germaniul</b>. Compară.</p>
+    <div class="scroll-x"><table class="tbl">
+      <tr><th>Proprietate</th><th>Prezis de Mendeleev</th><th>Germaniu, măsurat</th></tr>
+      <tr><td>masa atomică</td><td>≈ 72</td><td>72,6</td></tr>
+      <tr><td>densitate (g/cm³)</td><td>5,5</td><td>5,35</td></tr>
+      <tr><td>culoare</td><td>cenușiu-închis</td><td>cenușiu-alb</td></tr>
+    </table></div>
+    <p class="note" style="margin:0">În onoarea lui, elementul cu Z = 101 se numește <b>mendeleeviu</b> (Md).</p>
+  </div>
+</div></section>
+
+<section id="lege"><div class="wrap">
+  <h2 class="in-view">Legea periodicității</h2>
+  <p class="lead in-view">De la Na la Cl, proprietățile se schimbă treptat. Apoi potasiul seamănă din nou cu sodiul. Desenul de mai jos arată câți electroni are fiecare element pe ultimul strat. Vezi cum se repetă?</p>
+  <div class="panel in-view"><svg id="saw" viewBox="0 0 800 260" role="img" aria-label="Electronii de pe ultimul strat pentru Z de la 1 la 20: urcă de la 1 la 8, apoi o iau de la capăt"></svg></div>
+  <div class="def" style="margin-top:20px"><b>Legea periodicității:</b> proprietățile elementelor și ale compușilor lor variază <b>periodic</b> în funcție de numărul atomic Z.</div>
+  <p class="note"><b>Ce știe știința azi:</b> Mendeleev a ordonat elementele după masa atomică, fiindcă pe vremea lui nu se știa de protoni. În 1913, Henry Moseley a arătat că ordinea corectă e după Z. Așa se explică de ce argonul (masa 40) stă înaintea potasiului (masa 39): are Z = 18, mai mic decât 19.</p>
+</div></section>
+
+<section id="harta"><div class="wrap">
+  <h2 class="in-view">Perioade și grupe</h2>
+  <div class="cases in-view" style="grid-template-columns:1fr 1fr">
+    <div class="case"><b class="zread" style="font-size:2.6rem">7 perioade</b><span>rândurile orizontale, de la 1 la 7. Perioada 1 are 2 elemente, perioadele 2 și 3 câte 8.</span></div>
+    <div class="case"><b class="zread" style="font-size:2.6rem">18 grupe</b><span>coloanele, de la 1 la 18: 8 grupe principale și 10 secundare. Numerotarea veche: I A–VIII A și I B–VIII B.</span></div>
+  </div>
+  <div class="scroll-x"><table class="tbl">
+    <tr><th>Grupa</th><th>Familia</th><th>Exemple</th></tr>
+    <tr><td>1 (I A)</td><td><b>metale alcaline</b></td><td>Li, Na, K</td></tr>
+    <tr><td>2 (II A)</td><td><b>metale alcalino-pământoase</b></td><td>Be, Mg, Ca</td></tr>
+    <tr><td>17 (VII A)</td><td><b>halogeni</b></td><td>F, Cl, Br, I</td></tr>
+    <tr><td>18 (VIII A)</td><td><b>gaze nobile</b> (rare, inerte)</td><td>He, Ne, Ar</td></tr>
+  </table></div>
+  <p>Fiecare perioadă începe cu un metal alcalin (în afară de perioada 1) și se termină cu un gaz nobil. O linie în zig-zag desparte <b>metalele</b> (la stânga, cele mai multe) de <b>nemetale</b> (la dreapta). Hidrogenul e nemetal, deși stă în stânga.</p>
+  <p class="mute">Azi tabelul are <b>118</b> elemente. Perioada 7 se încheie cu oganessonul (Z = 118), obținut în 2002.</p>
+  <div class="ro" style="margin-top:36px">
+    <div class="case" style="text-align:center;min-width:150px"><span class="mute">1 + 17</span><b class="zread" style="font-size:3rem;margin:4px 0">NaCl</b><span>Salina Turda</span></div>
+    <div><h3>Sarea de la Turda: grupa 1 + grupa 17</h3><p>Sarea de bucătărie unește un metal alcalin (sodiul) cu un halogen (clorul), din capetele opuse ale tabelului. La <b>Salina Turda</b> (județul Cluj), sarea se scoate încă din Antichitate. Mina e pomenită în documente din 1271, a produs sare până în 1932 și e deschisă turiștilor din 1992.</p></div>
+  </div>
+</div></section>
+
+<section id="loc"><div class="wrap">
+  <h2 class="in-view">Atomul îți spune locul din tabel</h2>
+  <p class="lead in-view">Litiul și sodiul au amândoi <b>1</b> electron pe ultimul strat. Fluorul și clorul au <b>7</b>. Ultimul strat se numește <b>strat de valență</b>.</p>
+  <div class="cases in-view" style="grid-template-columns:1fr 1fr">
+    <div class="case"><b>Grupa</b><span>= electronii de pe ultimul strat. Pentru 3–8 electroni aduni 10 (numerotarea 1–18): 3 e⁻ → grupa 13, 7 e⁻ → grupa 17.</span></div>
+    <div class="case"><b>Perioada</b><span>= numărul de straturi ocupate cu electroni.</span></div>
+  </div>
+  <p style="margin-top:20px">Asta explică legea: elementele din aceeași grupă au același număr de electroni pe ultimul strat, deci seamănă între ele. <b>Excepția de ținut minte:</b> heliul are 2 electroni, dar stă în grupa 18, pentru că și el are ultimul strat complet.</p>
+  <h3 style="margin-top:36px">Pas cu pas: aluminiul e în perioada 3, grupa 13</h3>
+  <div data-steps><ol class="steps">
+    <li>Perioada 3 → 3 straturi: K, L, M.</li>
+    <li>Grupa 13 → 13 − 10 = 3 electroni pe ultimul strat.</li>
+    <li>Configurația: <b>K 2, L 8, M 3</b>, deci Z = 13.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <div class="ask try">
+    <h3>Rândul tău</h3>
+    <p class="mute">Elementul Y e în perioada 3 și are 8 electroni pe ultimul strat. Elementul X are Z cu 1 mai mic. Ce Z are X?</p>
+    <div class="row" data-check="17" data-yes="Corect! Y: K 2, L 8, M 8 → Z = 18, argonul. X are Z = 17: clorul, perioada 3, grupa 17." data-no="Nu chiar. Scrie configurația lui Y (3 straturi, 8 pe ultimul), adună electronii, apoi scade 1."><input class="num" type="text" inputmode="numeric" aria-label="Z pentru X"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="joc"><div class="wrap">
+  <h2 class="in-view">Joc: găsește elementul după adresă</h2>
+  <p class="lead in-view">Primești o „adresă”. Apasă elementul care locuiește acolo. Ai 10 runde.</p>
+  <div class="duo">
+    <div class="panel"><div id="ptGame"></div></div>
+    <div><p class="qtext" id="gQ" aria-live="polite"></p><div class="fb" id="gFb" aria-live="polite"></div><p class="mute" id="gScore"></p><button class="btn" id="gNew" hidden>Joacă din nou</button></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Grupele sunt rândurile.”</div><div class="b"><small>Corect</small>Grupele sunt coloanele. Perioadele sunt rândurile.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Clorul are 7 e⁻, deci e în grupa 7.”</div><div class="b"><small>Corect</small>Grupa VII A, adică 17 în numerotarea 1–18.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Perioada = electronii de pe ultimul strat.”</div><div class="b"><small>Corect</small>Perioada = numărul de straturi. Electronii de pe ultimul strat dau grupa.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Elementele sunt ordonate după masă.”</div><div class="b"><small>Corect</small>Azi sunt ordonate după Z.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Istoric:</b> Döbereiner (1829, triade), Newlands (1864, octave), Mendeleev (1869, primul tabel, cu locuri goale).</div>
+    <div><b>Legea periodicității:</b> proprietățile variază periodic după Z.</div>
+    <div><b>7 perioade, 18 grupe.</b> Grupa 1 alcaline, 2 alcalino-pământoase, 17 halogeni, 18 gaze nobile.</div>
+    <div><b>Grupa</b> = electroni pe ultimul strat (+10 pentru 3–8). <b>Perioada</b> = straturi ocupate.</div>
+  </div>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="teste-u3.html">Mai departe: Teste recapitulative, unitatea 3 →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Manualul de chimie pentru clasa a VII-a, Unitatea 3, lecția „Tabelul periodic al elementelor. Relația dintre structura învelișului de electroni și poziția ocupată de element în Tabelul periodic” (definiții, activități, exerciții).</li><li><a href="https://en.wikipedia.org/wiki/History_of_the_periodic_table">History of the periodic table</a> (Wikipedia): Döbereiner 1829, Newlands 1864, Mendeleev 1869 cu 63 de elemente, galiu 1875, germaniu 1886 (Winkler).</li><li><a href="https://en.wikipedia.org/wiki/Tennessine">Tennessine</a> (Wikipedia): obținut în 2010 la Dubna (6 evenimente), după oganesson (2002).</li><li><a href="https://en.wikipedia.org/wiki/Henry_Moseley">Henry Moseley</a> (Wikipedia): ordonarea elementelor după numărul atomic, 1913.</li><li><a href="https://en.wikipedia.org/wiki/Salina_Turda">Salina Turda</a> (Wikipedia): atestată în 1271, exploatare până în 1932, deschisă turiștilor în 1992, mina Iosif 112 m.</li><li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li></ul></div></footer>
+<script type="module" src="../assets/js/tabelul.js"></script>
+</body>
+</html>

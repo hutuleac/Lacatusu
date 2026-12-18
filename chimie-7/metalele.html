@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Metale. Formarea ionilor pozitivi · Chimie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de chimie, clasa a VII-a: gazele nobile ca model, formarea ionilor pozitivi, specii izoelectronice, caracter electropozitiv. Cu laborator de ioni.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Chimie 7 <span class="crumb">/ Metale. Ioni pozitivi</span></a>
+  <nav aria-label="Secțiuni"><a href="#nobile">Gazele nobile</a><a href="#sodiu">Sodiul</a><a href="#lab">Laborator</a><a href="#izo">Izoelectronic</a><a href="#metale">Metalele</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce sodiul „aruncă” un electron?</h1>
+      <p class="lead">Unii atomi scapă de electroni ca de un bagaj în plus. Un singur electron dat, și sodiul ajunge la fel de stabil ca un gaz nobil. Așa se nasc <b>ionii pozitivi</b>.</p>
+      <p class="formula" style="font-size:clamp(1.6rem,4vw,2.4rem)">Na· → Na⁺ + e⁻</p>
+    </div>
+    <div class="panel"><svg id="heroIon" viewBox="-200 -200 400 400" role="img" aria-label="Atomul de sodiu pierde electronul de pe ultimul strat și devine ionul Na plus"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Sodiul are 11 electroni: K 2, L 8, M 1. Cel mai apropiat gaz nobil, neonul, are K 2, L 8. Ce e mai simplu pentru sodiu ca să ajungă ca neonul?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Să primească 7 electroni</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Să cedeze 1 electron</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Să-și schimbe numărul de protoni</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Dând electronul singuratic de pe stratul M, sodiul rămâne cu K 2, L 8, exact ca neonul. Protonii nu se schimbă niciodată într-o reacție chimică (altfel n-ar mai fi sodiu). Acum are 11 protoni și doar 10 electroni: a devenit ion pozitiv, <b>Na⁺</b>.</p></div></div>
+  </div>
+</div></section>
+
+<section id="nobile"><div class="wrap">
+  <h2 class="in-view">Modelul de urmat: gazele nobile</h2>
+  <p class="lead in-view">Gazele nobile (grupa 18) aproape că nu se combină cu nimic. Motivul: au ultimul strat <b>complet</b>.</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Dublet</b><span>2 electroni pe ultimul strat (K): heliul.</span></div>
+    <div class="case"><b>Octet</b><span>8 electroni pe ultimul strat: neon, argon, kripton, xenon, radon.</span></div>
+    <div class="case"><b>Configurație de gaz nobil</b><span>un dublet sau un octet. Dă o mare stabilitate.</span></div>
+  </div>
+  <p style="margin-top:22px">Ceilalți atomi încearcă să ajungă la configurația gazului nobil cel mai apropiat. Unii <b>cedează</b> electroni, alții <b>acceptă</b>, alții îi <b>pun în comun</b>. În lecția asta: cei care cedează.</p>
+  <div class="duo">
+    <div class="ask"><h3>Pentru test (după manual)</h3><p class="mute" style="margin:0">Gazele nobile au tendință foarte redusă de a se combina, pentru că au configurație stabilă de dublet sau octet.</p></div>
+    <div class="ask"><h3>Ce știe știința azi</h3><p class="mute" style="margin:0">„Foarte redusă” nu înseamnă zero. În 1962, Neil Bartlett a obținut primul compus al unui gaz nobil, cu xenonul. Heliul și neonul n-au format însă compuși stabili obișnuiți.</p></div>
+  </div>
+</div></section>
+
+<section id="sodiu"><div class="wrap">
+  <h2 class="in-view">Sodiul cedează un electron</h2>
+  <p class="lead in-view">Pune-le unul lângă altul: atomul de sodiu, ionul Na⁺ și atomul de neon. Ce s-a schimbat și ce a rămas la fel?</p>
+  <div class="cases in-view" id="trio" style="grid-template-columns:repeat(3,1fr)"></div>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr);margin-top:14px">
+    <div class="case"><b style="color:var(--ok)">La fel</b><span>protonii (11). E tot sodiu.</span></div>
+    <div class="case"><b style="color:var(--e)">Diferit</b><span>electronii: 10 în loc de 11.</span></div>
+    <div class="case"><b>Sarcina</b><span>11 (+) și 10 (−) dau +1.</span></div>
+  </div>
+  <div class="def" style="margin-top:22px">Ionul pozitiv se formează prin <b>cedarea electronilor de valență</b>. Sarcina lui = numărul electronilor cedați. Transformarea unui atom în ion se numește <b>ionizare</b>.</div>
+  <h3 style="margin-top:32px">Cum se scrie</h3>
+  <p>Electronii de pe ultimul strat se desenează ca puncte în jurul simbolului. Cifra 1 nu se scrie: <b>Na⁺</b>, nu Na¹⁺.</p>
+  <div class="panel"><svg id="lewisEq" viewBox="0 0 760 330" role="img" aria-label="Na pierde 1 electron, Mg pierde 2, Al pierde 3"></svg></div>
+</div></section>
+
+<section id="lab"><div class="wrap">
+  <h2 class="in-view">Laborator: atomul cedează electroni</h2>
+  <p class="lead in-view">Alege un atom și apasă „Cedează” până ajunge la configurația unui gaz nobil. Încearcă și „Acceptă”, ca să vezi de ce metalele nu aleg calea asta.</p>
+  <div id="ionlab"></div>
+  <p class="note" style="margin-top:12px">Model simplificat, ca în manual. În realitate atomii nu cedează electroni „singuri”: electronii trec de la un atom la altul în reacții chimice.</p>
+  <div class="ro" style="margin-top:40px">
+    <div class="case" style="text-align:center;min-width:150px"><span class="mute">Slatina</span><b class="zread" style="font-size:3rem;margin:4px 0">Al³⁺</b><span>din 1965</span></div>
+    <div><h3>Aluminiul de la Slatina</h3><p>Aluminiul se obține din alumină, un oxid în care aluminiul e sub formă de ioni <b>Al³⁺</b>. Prin electroliză, curentul electric le dă ionilor înapoi electronii, iar ionii devin metal. În România face asta combinatul <b>Alro Slatina</b> (județul Olt), pornit în 1965, unul dintre cei mai mari producători de aluminiu din Europa.</p></div>
+  </div>
+</div></section>
+
+<section id="izo"><div class="wrap">
+  <h2 class="in-view">Specii izoelectronice</h2>
+  <p class="lead in-view">Ionul Na⁺ are 10 electroni, la fel ca atomul de neon. Speciile cu același număr de electroni se numesc <b>izoelectronice</b>.</p>
+  <div class="def">Atenție: Na⁺ și Ne au același înveliș, dar <b>nuclee diferite</b> (11, respectiv 10 protoni). Na⁺ e tot sodiu, nu „a devenit neon”.</div>
+  <div class="panel in-view">
+    <h3>Joc: găsește clubul celor cu 10 electroni</h3>
+    <p class="mute">Apasă toate speciile care au exact 10 electroni, apoi apasă „Verifică”.</p>
+    <div class="picker" id="izoPick"></div>
+    <div class="row" style="margin-top:14px"><button class="btn" id="izoGo">Verifică</button></div>
+    <div class="fb" id="izoFb" aria-live="polite"></div>
+  </div>
+  <h3 style="margin-top:36px">Pas cu pas: potasiul (Z = 19) și calciul (Z = 20)</h3>
+  <div data-steps><ol class="steps">
+    <li>Potasiul: K 2, L 8, M 8, N 1 → cedează 1 electron: <b>K· → K⁺ + e⁻</b>. K⁺ are 18 electroni.</li>
+    <li>Calciul: K 2, L 8, M 8, N 2 → cedează 2 electroni: <b>·Ca· → Ca²⁺ + 2e⁻</b>. Ca²⁺ are 18 electroni.</li>
+    <li>Amândoi sunt izoelectronici cu <b>argonul</b> (18 electroni), deci și între ei.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <div class="ask try">
+    <h3>Rândul tău: aluminiul (Z = 13)</h3>
+    <p class="mute">Câți electroni are ionul Al³⁺?</p>
+    <div class="row" data-check="10" data-yes="Corect! K 2, L 8, M 3 → cedează 3: Al → Al³⁺ + 3e⁻. Rămân 10 electroni, ca la neon (și la Na⁺, Mg²⁺)." data-no="Nu chiar. Aluminiul are 13 electroni și cedează 3."><input class="num" type="text" inputmode="numeric" aria-label="Electroni în Al3+"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="metale"><div class="wrap">
+  <h2 class="in-view">Caracter electropozitiv: metalele</h2>
+  <p class="lead in-view">Atomii cu <b>1, 2 sau 3</b> electroni pe ultimul strat îi cedează și formează ioni pozitivi. E mai ușor să dai 1–3 electroni decât să primești 5–7.</p>
+  <div class="scroll-x"><table class="tbl">
+    <tr><th>Electroni de valență</th><th>Grupa</th><th>Exemple</th><th>Ionul</th></tr>
+    <tr><td>1</td><td>1</td><td>Li, Na, K</td><td><b>+1</b>: Li⁺, Na⁺, K⁺</td></tr>
+    <tr><td>2</td><td>2</td><td>Mg, Ca</td><td><b>+2</b>: Mg²⁺, Ca²⁺</td></tr>
+    <tr><td>3</td><td>13</td><td>Al</td><td><b>+3</b>: Al³⁺</td></tr>
+  </table></div>
+  <div class="def">Elementele care cedează electroni și devin ioni pozitivi au <b>caracter electropozitiv</b>. Din punct de vedere chimic, ele sunt <b>metale</b>.</div>
+  <p class="mute"><b>Truc pentru test:</b> într-un ion pozitiv, electronii sunt mai puțini decât protonii.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Na⁺ are 12 protoni.”</div><div class="b"><small>Corect</small>Tot 11 protoni. Are 10 electroni.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Ionul pozitiv a primit un proton.”</div><div class="b"><small>Corect</small>A cedat electroni. Protonii nu se schimbă.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Mg → Mg⁺ + e⁻”</div><div class="b"><small>Corect</small>Mg are 2 e⁻ de valență: Mg → Mg²⁺ + 2e⁻.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Na⁺ s-a transformat în neon.”</div><div class="b"><small>Corect</small>E izoelectronic cu Ne, dar are 11 protoni: e tot sodiu.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Gazele nobile</b> au dublet sau octet. Ceilalți atomi tind să ajungă ca ele.</div>
+    <div><b>Ionul pozitiv</b> se formează prin cedarea electronilor de valență. Sarcina = electroni cedați.</div>
+    <div><b>Protonii nu se schimbă</b> la ionizare. Na⁺, Mg²⁺, Al³⁺ și Ne sunt izoelectronice (10 e⁻).</div>
+    <div><b>1, 2, 3</b> e⁻ de valență → +1, +2, +3. Caracter electropozitiv = metale.</div>
+  </div>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="nemetalele.html">Mai departe: Nemetale. Formarea ionilor negativi →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Manualul de chimie pentru clasa a VII-a, Unitatea 4, lecția „Metale. Formarea ionilor pozitivi” (definiții, ionizarea sodiului, exercițiile).</li><li><a href="https://en.wikipedia.org/wiki/Noble_gas_compound">Noble gas compound</a> (Wikipedia): Neil Bartlett, primul compus al unui gaz nobil (xenon), 1962.</li><li><a href="https://en.wikipedia.org/wiki/Alro_Slatina">Alro Slatina</a> (Wikipedia): înființat în 1963, pornit în 1965, una dintre cele mai mari companii de aluminiu din Europa.</li><li><a href="https://en.wikipedia.org/wiki/Hall%E2%80%93H%C3%A9roult_process">Hall–Héroult process</a> (Wikipedia): obținerea aluminiului prin electroliza aluminei.</li><li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li></ul></div></footer>
+<script type="module" src="../assets/js/metalele.js"></script>
+</body>
+</html>

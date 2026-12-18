@@ -1,0 +1,125 @@
+<!--{"short":"Compuși ionici","desc":"Lecție interactivă de chimie, clasa a VII-a: formarea compușilor ionici, saramura conduce curentul, cationi și anioni, cristalul de sare în 3D, raportul ionilor.","three":true,"nav":[["transfer","Transferul"],["curent","Curentul"],["cristal","Cristalul 3D"],["formula","Constructorul"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Un electron schimbă locul, și apare sarea</h1>
+      <p class="lead">Sodiul vrea să dea un electron, iar clorul vrea să primească unul. Când se întâlnesc, schimbul se face pe loc. Ionii rămași cu sarcini opuse se atrag puternic: așa ia naștere <b>clorura de sodiu</b>, sarea din solniță.</p>
+      <button class="btn" id="replay">Rulează din nou transferul</button>
+    </div>
+    <div class="panel"><svg id="xfer" viewBox="0 0 600 340" role="img" aria-label="Electronul trece de la atomul de sodiu la atomul de clor; se formează ionii Na plus și Cl minus, care se atrag"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Pui doi electrozi legați la o baterie și un bec într-un pahar cu apă distilată și în altul cu apă sărată. Ce se întâmplă?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Becul se aprinde la amândouă</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Becul se aprinde doar la saramură</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>La niciunul: apa nu conduce curentul</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> În saramură plutesc liberi ionii Na⁺ și Cl⁻, iar ei transportă sarcina electrică. Apa distilată aproape că nu are ioni. Apa de la robinet conduce puțin, pentru că are săruri dizolvate.</p></div></div>
+  </div>
+</div></section>
+
+<section id="transfer"><div class="wrap">
+  <h2 class="in-view">Un electron, două probleme rezolvate</h2>
+  <p class="lead in-view">Din lecțiile trecute: sodiul cedează un electron (Na⁺), clorul acceptă unul (Cl⁻). Când se întâlnesc, cele două se întâmplă deodată.</p>
+  <p class="formula" style="font-size:clamp(1.5rem,4vw,2.3rem)">Na· + ·Cl: → Na⁺ [:Cl:]⁻</p>
+  <div class="cases in-view" style="grid-template-columns:1fr 1fr">
+    <div class="case"><b>Compus ionic</b><span>substanță formată din ioni pozitivi și negativi, ținuți împreună de atracția dintre sarcini opuse (forțe electrostatice).</span></div>
+    <div class="case"><b>Sarea de bucătărie</b><span>numele obișnuit al clorurii de sodiu, NaCl.</span></div>
+  </div>
+  <div class="duo">
+    <div class="ask"><h3>Pentru test (după manual)</h3><p class="mute" style="margin:0">Sodiul cedează un electron și clorul îl acceptă, ca amândoi să ajungă la octet. Ionii formați se atrag.</p></div>
+    <div class="ask"><h3>Ce știe știința azi</h3><p class="mute" style="margin:0">Smulgerea electronului de la sodiu costă mai multă energie decât eliberează clorul când îl primește. Reacția e posibilă datorită atracției dintre ioni în cristal, care eliberează foarte multă energie. De aceea sodiul arde în clor cu flacără.</p></div>
+  </div>
+</div></section>
+
+<section id="curent"><div class="wrap">
+  <h2 class="in-view">Laborator: aprinde becul</h2>
+  <p class="lead in-view">Alege ce pui în pahar. Becul se aprinde doar dacă ionii se pot mișca.</p>
+  <div class="lab">
+    <svg id="cell" viewBox="0 0 440 380" role="img" aria-label="Pahar cu doi electrozi, legați la baterie și bec"></svg>
+    <div class="ctrl">
+      <div class="seg" id="medium" role="group" aria-label="Ce e în pahar"></div>
+      <div class="def" id="cellTxt" style="margin:0" aria-live="polite"></div>
+      <div class="cases" style="grid-template-columns:1fr 1fr;margin:0">
+        <div class="case"><b>Catod (−)</b><span>atrage ionii pozitivi, de aceea se numesc <b>cationi</b>.</span></div>
+        <div class="case"><b>Anod (+)</b><span>atrage ionii negativi: <b>anioni</b>.</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="def" style="margin-top:22px">Soluțiile și topiturile compușilor ionici conduc curentul: sunt <b>electroliți</b>. Sarea solidă nu conduce, pentru că în cristal ionii stau pe loc.</div>
+  <p class="mute">Cuvintele vin de la <b>Michael Faraday</b>, care a studiat curentul prin soluții. În 1834 a introdus termenul <i>ion</i> (din grecescul pentru „a merge”). Prietenul lui, William Whewell, i-a propus cuvintele anod, catod, anion, cation.</p>
+</div></section>
+
+<section id="cristal"><div class="wrap">
+  <h2 class="in-view">Cristalul de sare, în 3D</h2>
+  <p class="lead in-view">În cristal, ionii Na⁺ și Cl⁻ stau ordonat: fiecare ion pozitiv e înconjurat de ioni negativi și invers. Rotește cristalul și apasă pe o bilă ca să-i vezi vecinii.</p>
+  <div class="duo">
+    <div class="big3d" id="crystal"><span class="hint">Trage ca să rotești · apasă pe o bilă</span></div>
+    <div>
+      <div class="legend"><span><i class="dot" style="background:#b48cff"></i>Na⁺</span><span><i class="dot" style="background:#4ade9b"></i>Cl⁻</span><span><i class="dot" style="background:var(--e)"></i>ionul ales</span></div>
+      <div class="row" style="margin-top:16px"><div class="seg" id="cMode"><button aria-pressed="true" data-c="0">Deschis</button><button data-c="1">Compact</button></div>
+        <div class="seg" id="cN"><button data-n="2">2</button><button data-n="3" aria-pressed="true">3</button><button data-n="4">4</button></div></div>
+      <p class="def" id="cTxt" aria-live="polite">Apasă pe un ion din interiorul cristalului.</p>
+      <p class="note">Modelul compact arată ionii la mărimea lor reală: Cl⁻ e cam de 1,8 ori mai mare decât Na⁺. Un bob de sare are pe fiecare muchie câteva milioane de ioni.</p>
+      <p>Cristalul e <b>neutru</b>: sarcinile pozitive sunt tot atâtea cât cele negative. În NaCl raportul e Na⁺ : Cl⁻ = <b>1 : 1</b>.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="formula"><div class="wrap">
+  <h2 class="in-view">Constructorul de cristale</h2>
+  <p class="lead in-view">Alege un ion pozitiv și unul negativ. Adaugă ioni până când sarcinile se anulează: atunci ai formula compusului.</p>
+  <div class="lab">
+    <div>
+      <div class="row"><div class="seg" id="catSeg" role="group" aria-label="Ionul pozitiv"></div></div>
+      <div class="row" style="margin-top:8px"><div class="seg" id="anSeg" role="group" aria-label="Ionul negativ"></div></div>
+      <svg id="ionBox" viewBox="0 0 400 220" role="img" aria-label="Ionii adăugați" style="margin-top:12px"></svg>
+    </div>
+    <div class="ctrl">
+      <div class="cnt"><span class="lbl" id="catLbl"></span><button data-k="c,-1" aria-label="Scoate un ion pozitiv">−</button><output id="catN">1</output><button data-k="c,1" aria-label="Adaugă un ion pozitiv">+</button></div>
+      <div class="cnt"><span class="lbl" id="anLbl"></span><button data-k="a,-1" aria-label="Scoate un ion negativ">−</button><output id="anN">1</output><button data-k="a,1" aria-label="Adaugă un ion negativ">+</button></div>
+      <div class="card-id" aria-live="polite"><div class="big" id="ionF" style="font-size:42px"></div><div id="ionT"></div></div>
+    </div>
+  </div>
+  <h3 style="margin-top:40px">Pas cu pas: clorura de calciu</h3>
+  <div data-steps><ol class="steps">
+    <li>Calciul cedează 2 electroni: <b>·Ca· → Ca²⁺ + 2e⁻</b>.</li>
+    <li>Fiecare atom de clor acceptă unul, deci trebuie doi: <b>2Cl + 2e⁻ → 2Cl⁻</b>.</li>
+    <li>Neutralitate: un Ca²⁺ (+2) are nevoie de doi Cl⁻. Raportul Ca²⁺ : Cl⁻ = 1 : 2, formula <b>CaCl₂</b>.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <div class="ro" style="margin-top:44px">
+    <div class="case" style="text-align:center;min-width:150px"><span class="mute">208 m</span><b class="zread" style="font-size:3rem;margin:4px 0">12 °C</b><span>Slănic Prahova</span></div>
+    <div><h3>Sub Slănic, într-un munte de sare</h3><p>La <b>Slănic Prahova</b> sarea se scoate din subteran de secole. Vechea salină Unirea, exploatată între 1943 și 1970, se vizitează azi: liftul coboară 208 metri, iar înăuntru sunt mereu cam 12 °C. Pereții nu sunt un singur cristal, ci miliarde de cristale mici de NaCl lipite.</p></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Sarea solidă conduce, fiindcă are ioni.”</div><div class="b"><small>Corect</small>Ionii sunt ficși. Conduce doar dizolvată sau topită.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Cationii sunt ionii negativi.”</div><div class="b"><small>Corect</small>Cationii sunt pozitivi (merg la catod, polul −).</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Anodul e la polul negativ.”</div><div class="b"><small>Corect</small>Anodul e la polul pozitiv. Catodul e la cel negativ.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„În CaCl₂, Ca²⁺ : Cl⁻ = 1 : 1.”</div><div class="b"><small>Corect</small>Ca²⁺ are două sarcini, deci 1 : 2.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Compus ionic:</b> electronii trec de la metal la nemetal, iar ionii opuși se atrag. Exemplu: NaCl.</div>
+    <div><b>Solizi, cristalini.</b> Ionii stau ordonat. Cristalul e neutru: NaCl 1 : 1, CaCl₂ 1 : 2.</div>
+    <div><b>Conduc curentul</b> doar în soluție sau topitură (sunt electroliți), nu ca solid.</div>
+    <div><b>Catodul (−)</b> atrage cationii (+). <b>Anodul (+)</b> atrage anionii (−).</div>
+  </div>
+</div></section>

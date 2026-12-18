@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Învelișul de electroni. Configurații electronice · Chimie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de chimie, clasa a VII-a: învelișul de electroni, straturile K, L, M, N, regula 2n², configurații electronice, dublet și octet. Cu atom 3D și pista electronilor.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Chimie 7 <span class="crumb">/ Învelișul de electroni</span></a>
+  <nav aria-label="Secțiuni"><a href="#pista">Pista</a><a href="#config">Configurația</a><a href="#lab">Laborator</a><a href="#octet">Dublet și octet</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Electronii aleg mereu culoarul din interior</h1>
+      <p class="lead">Electronii nu se învârt la întâmplare. Se așază pe <b>straturi</b>, ca alergătorii pe culoarele unei piste. Mută cursorul și urmărește cum se umple fiecare strat.</p>
+      <label class="mute" for="z3d" style="display:block;margin-top:18px">Numărul atomic Z: <b id="z3dv">11</b></label>
+      <input type="range" id="z3d" min="1" max="20" value="11">
+      <p class="formula" id="cfg3d" style="font-size:1.6rem;margin-top:10px" aria-live="polite"></p>
+    </div>
+    <div class="stage" id="stage3d" aria-label="Atom 3D. Trage ca să-l rotești.">
+      <div class="tag"><b id="t3sym">Na</b><span id="t3name">sodiu · Z = 11</span></div>
+      <span class="hint">Trage ca să rotești</span>
+    </div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Atomul de sodiu are 11 electroni. Cum crezi că stau ei în jurul nucleului?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Toți 11 la aceeași distanță de nucleu</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Pe straturi: 2 aproape de nucleu, 8 mai departe, 1 și mai departe</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Cum se nimerește, de fiecare dată altfel</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Primul strat (K) primește cel mult 2 electroni, al doilea (L) cel mult 8. Al 11-lea electron al sodiului trebuie să înceapă un strat nou, M. Configurația sodiului: <b>K 2, L 8, M 1</b>.</p></div></div>
+  </div>
+</div></section>
+
+<section id="pista"><div class="wrap">
+  <h2 class="in-view">Electronii, ținuți de nucleu</h2>
+  <div class="duo">
+    <div>
+      <p>Toți electronii unui atom formează <b>învelișul de electroni</b>. Ei se mișcă foarte repede în jurul nucleului.</p>
+      <p>Ce îi ține acolo? <b>Atracția electrică.</b> Nucleul are sarcina +Z, iar învelișul are −Z. Sarcinile opuse se atrag, și atracția e mai puternică atunci când sunt mai aproape. De aceea electronii vor să stea cât mai aproape de nucleu.</p>
+      <h3 style="margin-top:28px">Ca la o cursă pe pistă</h3>
+      <p>Alergătorii vor culoarul din interior: drumul e cel mai scurt și consumă cea mai puțină energie. Dar pe fiecare culoar încap doar câțiva. După ce culoarul interior s-a umplut, ceilalți trec pe culoare tot mai depărtate.</p>
+      <p class="mute">Un atom poate avea până la 7 straturi: n = 1…7, adică K, L, M, N, O, P, Q. Stratul K e cel mai apropiat de nucleu și are energia cea mai mică.</p>
+    </div>
+    <div class="panel">
+      <h3>Regula 2n²</h3>
+      <p class="mute">Stratul cu numărul n primește cel mult 2 · n² electroni. Alege un strat.</p>
+      <div class="seg" id="nSeg" role="group" aria-label="Stratul"></div>
+      <p class="formula" id="nOut" style="margin:18px 0 6px" aria-live="polite"></p>
+      <svg id="nSvg" viewBox="-100 -100 200 200" style="max-width:260px;margin:auto" aria-hidden="true"></svg>
+    </div>
+  </div>
+  <div class="ro" style="margin-top:48px">
+    <div class="case" style="text-align:center;min-width:150px"><span class="mute">1913</span><b class="zread" style="font-size:2.6rem;margin:4px 0">μ<sub>B</sub></b><span>Bârlad, Iași</span></div>
+    <div><h3>Un român a calculat „magnetul” electronului</h3>
+      <p>În 1913, Niels Bohr a propus modelul cu electroni pe straturi. În același an, fizicianul <b>Ștefan Procopiu</b> (1890–1972), născut la Bârlad, a calculat cât de puternic se comportă electronul ca un mic magnet. Bohr a ajuns la același rezultat independent, puțin mai târziu. De aceea, în cărțile românești, mărimea se numește <b>magnetonul Bohr–Procopiu</b>.</p></div>
+  </div>
+</div></section>
+
+<section id="config"><div class="wrap">
+  <h2 class="in-view">Configurația electronică</h2>
+  <p class="lead in-view">Straturile se umplu în ordine: întâi K, apoi L, apoi M, fără să depășească numărul maxim. Cum sunt așezați electronii pe straturi se numește <b>configurația electronică</b>.</p>
+  <div class="def">Ca s-o scrii, îți trebuie doar <b>Z</b>: numărul de electroni = numărul de protoni = Z.</div>
+  <p>Fiecare element are cu un electron mai mult decât cel dinaintea lui. Acel electron în plus se numește <b>electron distinctiv</b>: e ultimul așezat. Treci peste elemente ca să-l vezi.</p>
+  <div class="panel">
+    <div class="picker" id="cfgStrip" aria-label="Primele 20 de elemente"></div>
+    <div class="duo" style="margin-top:10px">
+      <svg id="cfgSvg" viewBox="-200 -200 400 400" role="img" aria-label="Electronii pe straturi" style="max-width:360px;margin:auto"></svg>
+      <div aria-live="polite"><p class="formula" id="cfgSym"></p><p id="cfgTxt" class="lead"></p><p class="note">Electronul distinctiv e desenat cu albastru.</p></div>
+    </div>
+  </div>
+  <div class="duo">
+    <div class="ask"><h3>Pentru test (după manual)</h3><p class="mute" style="margin:0">La clasa a VII-a lucrezi cu primele 20 de elemente: straturile se umplu cu <b>2, 8, 8</b>, apoi electronii 19 și 20 merg pe N. Potasiul: K 2, L 8, M 8, N 1.</p></div>
+    <div class="ask"><h3>Ce știe știința azi</h3><p class="mute" style="margin:0">Stratul M poate primi până la 18 electroni, dar după primii 8 e mai „ieftin” pentru electron să înceapă stratul N. Locurile rămase pe M se ocupă abia de la scandiu (Z = 21). Asta înveți la liceu.</p></div>
+  </div>
+</div></section>
+
+<section id="lab"><div class="wrap">
+  <h2 class="in-view">Laborator: așază tu electronii</h2>
+  <p class="lead in-view">Primești un element. Apasă pe strat ca să pui un electron acolo, în ordinea corectă. Dacă greșești, laboratorul îți spune de ce.</p>
+  <div class="lab">
+    <svg id="placeSvg" viewBox="-200 -200 400 400" role="img" aria-label="Straturile K, L, M, N; apasă pe un strat ca să pui un electron" style="cursor:pointer"></svg>
+    <div class="ctrl">
+      <div class="card-id"><div class="big" id="plSym"></div><div><b id="plName"></b><br><span class="mute" id="plInfo"></span></div></div>
+      <div class="row" id="plBtns" role="group" aria-label="Pune un electron pe stratul"></div>
+      <div class="fb" id="plFb" aria-live="polite"></div>
+      <div class="row"><button class="btn ghost" id="plUndo">Scoate ultimul</button><button class="btn" id="plNew">Alt element</button></div>
+      <p class="mute" id="plScore" style="margin:0"></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="octet"><div class="wrap">
+  <h2 class="in-view">Dublet și octet: straturi complete</h2>
+  <div class="cases in-view">
+    <div class="case"><b>Strat complet</b><span>are numărul maxim de electroni pe care îl poate primi.</span></div>
+    <div class="case"><b>Strat în completare</b><span>are mai puțini electroni decât maximul.</span></div>
+    <div class="case"><b>Dublet</b><span>2 electroni pe ultimul strat, când acesta e K (heliul). Stabil.</span></div>
+    <div class="case"><b>Octet</b><span>8 electroni pe ultimul strat (neonul, argonul). Stabil.</span></div>
+  </div>
+  <p style="margin-top:24px">Atomii cu dublet sau octet sunt foarte stabili. De aceea heliul, neonul și argonul aproape că nu reacționează cu nimic. Celelalte elemente „încearcă” să ajungă ca ei. Asta e povestea întregii unități 4.</p>
+  <div class="panel" style="margin-top:20px"><div class="picker" id="stableStrip" aria-label="Elementele stabile ies în evidență"></div><p class="note" style="margin:10px 0 0">Cele colorate au ultimul strat complet: dublet (He) sau octet (Ne, Ar).</p></div>
+  <h3 style="margin-top:44px">Pas cu pas: siliciul (14 protoni, 14 neutroni)</h3>
+  <div data-steps><ol class="steps">
+    <li>a) Simbolul: Z = 14, A = 14 + 14 = 28 → <sup>28</sup><sub>14</sub>Si.</li>
+    <li>b) 14 electroni: <b>K 2, L 8, M 4</b>. Ultimul strat (M) e în curs de completare.</li>
+    <li>c) Câți electroni sunt în 0,56 g de Si? 0,56 / 28 = 0,02 mol de atomi = 0,02 · 6,022 · 10²³ = 1,2044 · 10²² atomi.</li>
+    <li>Fiecare atom are 14 electroni: 14 · 1,2044 · 10²² = <b>1,686 · 10²³ electroni</b>.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <div class="ask try">
+    <h3>Rândul tău</h3>
+    <p class="mute">Un element are cu 2 electroni mai mult decât elementul care are 2 electroni pe stratul L. Câți electroni are pe stratul L?</p>
+    <div class="row" data-check="4" data-yes="Corect! Elementul cu L 2 are 4 electroni (beriliu). Cu 2 mai mult ai 6 electroni: carbonul, K 2, L 4." data-no="Nu chiar. Elementul cu L 2 are în total 2 + 2 = 4 electroni. Adaugă 2 și așază-i pe straturi."><input class="num" type="text" inputmode="numeric" aria-label="Electroni pe stratul L"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Electronii stau toți la aceeași distanță.”</div><div class="b"><small>Corect</small>Stau pe straturi. K e cel mai apropiat de nucleu.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Stratul L primește 4 electroni (2 · 2).”</div><div class="b"><small>Corect</small>Regula e 2 · n²: pentru L, 2 · 2² = 8.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Potasiul: K 2, L 8, M 9.”</div><div class="b"><small>Corect</small>K 2, L 8, M 8, N 1.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Electroni = neutroni.”</div><div class="b"><small>Corect</small>Într-un atom, electroni = protoni = Z.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Învelișul</b> = toți electronii. Sunt atrași de nucleu și stau cât mai aproape de el.</div>
+    <div><b>Straturi:</b> K, L, M, N… Un strat primește cel mult 2n² electroni (K 2, L 8, M 18).</div>
+    <div><b>Primele 20:</b> 2, 8, 8, 2. Numărul de electroni = Z. Electronul distinctiv e ultimul așezat.</div>
+    <div><b>Dublet</b> (2 pe K) și <b>octet</b> (8 pe ultimul strat) sunt structuri stabile.</div>
+  </div>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="tabelul.html">Mai departe: Tabelul periodic al elementelor →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Manualul de chimie pentru clasa a VII-a, Unitatea 3, lecția „Învelișul de electroni. Configurații electronice” (definiții, modelele pentru H–Ne, exercițiile).</li><li><a href="https://en.wikipedia.org/wiki/Bohr_model">Bohr model</a> (Wikipedia): modelul din 1913.</li><li><a href="https://www.nobelprize.org/prizes/physics/1922/bohr/facts/">Niels Bohr – Facts</a> (Nobel Prize): Premiul Nobel pentru fizică, 1922.</li><li><a href="https://en.wikipedia.org/wiki/%C8%98tefan_Procopiu">Ștefan Procopiu</a> (Wikipedia): născut la Bârlad (1890–1972), lucrarea din 1913 despre momentul magnetic al electronului.</li><li><a href="https://en.wikipedia.org/wiki/Bohr_magneton">Bohr magneton</a> (Wikipedia): denumirea de magneton Bohr–Procopiu.</li><li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li></ul></div></footer>
+<script type="module" src="../assets/js/invelisul.js"></script>
+</body>
+</html>

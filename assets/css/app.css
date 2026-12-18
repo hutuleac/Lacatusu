@@ -293,7 +293,7 @@ body>:not(.orbs,.top,.fx-canvas,.tip){position:relative;z-index:1}
 section h2{position:relative;padding-bottom:.25em}
 section h2::after{content:"";position:absolute;left:0;bottom:0;height:5px;width:0;border-radius:9px;background:var(--grad);transition:width 1s var(--ease) .2s}
 section.lit h2::after{width:72px}
-.def{border-left:4px solid var(--pink)}
+.def{border:1px solid rgb(255 61 154 / .45)}
 .def b:first-child,.lead b{background:linear-gradient(transparent 58%,rgb(255 61 154 / .55) 58%) no-repeat 0 0/0% 100%;transition:background-size 1s var(--ease) .4s;padding:0 2px}
 .lit .def b:first-child,.lit .lead b{background-size:100% 100%}
 .ask h2,.ask>h3{color:var(--e)}

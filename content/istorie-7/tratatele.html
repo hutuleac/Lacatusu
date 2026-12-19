@@ -1,0 +1,77 @@
+<!--{"gsap":true,"leaflet":true,"short":"Tratatele de pace","desc":"Lecție interactivă de istorie, clasa a VII-a: Conferința de pace de la Paris (1919–1920), tratatele de la Versailles, Saint-Germain, Neuilly, Trianon și Sèvres, principiul autodeterminării, statele noi, recunoașterea Marii Uniri și Liga Națiunilor, cu hartă.","nav":[["conferinta","Conferința"],["tratate","Tratatele"],["harta","Noua hartă"],["liga","Liga Națiunilor"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum s-a schimbat harta Europei după 1918?</h1>
+      <p class="lead">Trei imperii s-au destrămat: austro-ungar, rus și otoman. Al patrulea, cel german, a devenit republică și a pierdut teritorii. În locul lor au apărut state noi, desenate după un principiu nou: <b>fiecare popor să-și hotărască singur soarta</b>. Granițele au fost fixate prin <b>tratatele de pace</b> semnate lângă Paris, în 1919–1920.</p>
+    </div>
+    <div class="panel figure"><svg id="heroTr" viewBox="0 0 400 300" role="img" aria-label="De la conferința de pace la Liga Națiunilor"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Au participat statele învinse la negocierea tratatelor?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Da, ca egale cu învingătorii</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Nu; au primit tratatele gata scrise</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Germania a numit Tratatul de la Versailles un „Diktat”, adică o pace impusă. Nemulțumirea a fost folosită mai târziu de Hitler.</p></div></div>
+  </div>
+</div></section>
+
+<section id="conferinta"><div class="wrap">
+  <h2 class="in-view">Conferința de pace de la Paris</h2>
+  <p>S-a deschis pe 18 ianuarie 1919. Deciziile importante le-au luat liderii marilor puteri învingătoare: <b>Woodrow Wilson</b> (SUA), <b>David Lloyd George</b> (Marea Britanie), <b>Georges Clemenceau</b> (Franța) și <b>Vittorio Emanuele Orlando</b> (Italia). Wilson propusese, în cele „14 puncte” din ianuarie 1918, o pace bazată pe <b>autodeterminarea</b> popoarelor și o organizație care să păstreze pacea. România a fost reprezentată de <b>Ion I. C. Brătianu</b>.</p>
+</div></section>
+
+<section id="tratate"><div class="wrap">
+  <h2 class="in-view">Tratatele</h2>
+  <div class="scroll-x"><table class="tbl">
+    <thead><tr><th>Tratatul</th><th>Data</th><th>Cu cine</th><th>Ce a stabilit, pe scurt</th></tr></thead>
+    <tbody>
+      <tr><td>Versailles</td><td>28 iunie 1919</td><td>Germania</td><td>pierde Alsacia și Lorena, coloniile, teritorii în est; armată de cel mult 100 000 de oameni; despăgubiri de război.</td></tr>
+      <tr><td>Saint-Germain</td><td>10 septembrie 1919</td><td>Austria</td><td>recunoaște destrămarea imperiului și unirea Bucovinei cu România.</td></tr>
+      <tr><td>Neuilly</td><td>27 noiembrie 1919</td><td>Bulgaria</td><td>pierde ieșirea la Marea Egee.</td></tr>
+      <tr><td>Trianon</td><td>4 iunie 1920</td><td>Ungaria</td><td>recunoaște unirea Transilvaniei cu România și granițele noi ale Ungariei.</td></tr>
+      <tr><td>Sèvres</td><td>10 august 1920</td><td>Imperiul Otoman</td><td>pierde majoritatea teritoriilor; înlocuit în 1923 de Tratatul de la Lausanne.</td></tr>
+    </tbody>
+  </table></div>
+  <p style="margin-top:14px">Unirea Basarabiei a fost recunoscută prin <b>Tratatul de la Paris</b> din 28 octombrie 1920, semnat de Marea Britanie, Franța, Italia și Japonia.</p>
+</div></section>
+
+<section id="harta"><div class="wrap">
+  <h2 class="in-view">Noua hartă</h2>
+  <p class="lead in-view">Alege ce vezi pe hartă și atinge un punct.</p>
+  <div class="seg" id="tStrat" role="group" aria-label="Ce vezi"><button data-v="noi" aria-pressed="true">State noi</button><button data-v="tratate">Locul tratatelor</button></div>
+  <div class="map" id="tMap" style="margin-top:14px" aria-label="Harta statelor apărute după 1918"></div>
+  <div class="def" id="tTxt" aria-live="polite" style="margin-top:14px"></div>
+</div></section>
+
+<section id="liga"><div class="wrap">
+  <h2 class="in-view">Liga Națiunilor</h2>
+  <p>Înființată în ianuarie 1920, cu sediul la Geneva, trebuia să rezolve conflictele prin discuții, nu prin război. Avea însă o slăbiciune mare: <b>SUA</b>, țara care o propusese, nu au intrat în ea, iar Liga nu avea armată proprie. Nu a reușit să oprească agresiunile din anii 1930. A fost înlocuită, după al Doilea Război Mondial, de <b>Organizația Națiunilor Unite</b>.</p>
+</div></section>
+
+<section id="joc"><div class="wrap">
+  <h2 class="in-view">Joc: tratatul și statul învins</h2>
+  <p class="lead in-view">Atinge un tratat, apoi statul care l-a semnat.</p>
+  <div id="sortTr"></div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Conferința de pace de la Paris</b> (1919–1920); principiul <b>autodeterminării</b>.</div>
+    <div><b>Versailles</b> (Germania), <b>Saint-Germain</b> (Austria), <b>Neuilly</b> (Bulgaria), <b>Trianon</b> (Ungaria), <b>Sèvres</b> (Imperiul Otoman).</div>
+    <div>State noi, recunoașterea <b>Marii Uniri</b>, <b>Liga Națiunilor</b> (1920).</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de istorie.</p>
+</div></section>

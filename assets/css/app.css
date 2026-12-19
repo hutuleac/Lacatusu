@@ -461,3 +461,11 @@ svg[data-tip],svg [data-tip],[data-tip]:not(.term){cursor:help}
 /* biologie: experimentul petei oarbe; fondul alb e parte din experiment */
 .blind{display:flex;justify-content:space-between;align-items:center;max-width:360px;margin:18px auto 0;padding:34px 28px;background:#fff;border-radius:12px;color:#000;font:800 34px/1 sans-serif}
 .blind .dot{width:22px;height:22px;border-radius:50%;background:#000}
+/* hărți Leaflet (istorie) */
+.map,.map.leaflet-container{height:360px;border-radius:18px;overflow:hidden;background:#0b1020;border:1px solid var(--line)}
+.map.map-off{height:auto;padding:16px;display:flex;flex-wrap:wrap;gap:8px}
+.map .leaflet-tooltip.mtip{background:#0b1020;color:#e8ecf6;border:1px solid #2a3557;box-shadow:none;font:700 12px/1.2 inherit;padding:3px 7px;border-radius:8px}
+.map .leaflet-tooltip.mtip::before{display:none}
+.map .leaflet-control-attribution{background:rgba(11,16,32,.8);color:#a9b4c9}
+.map .leaflet-control-attribution a{color:#5ad1ff}
+@media (max-width:600px){.map{height:300px}}

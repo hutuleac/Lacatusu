@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>România în Primul Război Mondial · Istorie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de istorie, clasa a VII-a: România în Primul Război Mondial, neutralitatea, intrarea în război în 1916, retragerea în Moldova, bătăliile de la Mărăști, Mărășești și Oituz din 1917, pacea din 1918 și Marea Unire, cu hartă și convertor între stilul vechi și stilul nou.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm", "leaflet": "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet-src.esm.js"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Istorie 7 <span class="crumb">/ România în război</span></a>
+  <nav aria-label="Secțiuni"><a href="#neutralitatea">Neutralitatea</a><a href="#harta">Harta</a><a href="#calendar">Stil vechi, stil nou</a><a href="#unirea">Marea Unire</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce are 1 decembrie două date?</h1>
+      <p class="lead">Adunarea de la Alba Iulia a avut loc pe <b>18 noiembrie 1918</b> după calendarul folosit atunci în România, iulian (<b>stil vechi</b>). În calendarul gregorian (<b>stil nou</b>), pe care l-am adoptat în 1919 și îl folosim azi, ziua aceea a fost <b>1 decembrie</b>. De aceea în cărți vezi adesea date duble: 18 noiembrie / 1 decembrie 1918.</p>
+    </div>
+    <div class="panel figure"><svg id="heroRo" viewBox="0 0 400 300" role="img" aria-label="România în război: 1914, 1916, 1917, 1918"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">De ce a intrat România în război abia în 1916, nu în 1914?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Nu avea armată</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Avea interese în ambele tabere și a așteptat condiții bune</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Nu fusese invitată</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Românii din Transilvania și Bucovina trăiau în Austro-Ungaria, iar cei din Basarabia în Rusia, adică în tabere opuse. România a ales Antanta în 1916, după ce i s-a promis recunoașterea unirii cu Transilvania, Banatul și Bucovina.</p></div></div>
+  </div>
+</div></section>
+
+<section id="neutralitatea"><div class="wrap">
+  <h2 class="in-view">De la neutralitate la război</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>1914</b><span>Consiliul de Coroană de la Sinaia hotărăște <b>neutralitatea</b>, deși regele Carol I voia intrarea alături de Germania. Carol I moare în octombrie; urmează regele <b>Ferdinand</b>.</span></div>
+    <div class="case"><b>August 1916</b><span>Guvernul condus de <b>Ion I. C. Brătianu</b> semnează tratatul cu Antanta. România declară război Austro-Ungariei, iar armata intră în Transilvania.</span></div>
+    <div class="case"><b>Toamna 1916</b><span>Armatele germane, austro-ungare, bulgare și otomane atacă din două părți. <b>Bucureștiul</b> e ocupat în decembrie; regele, guvernul și parlamentul se mută la <b>Iași</b>.</span></div>
+  </div>
+</div></section>
+
+<section id="harta"><div class="wrap">
+  <h2 class="in-view">Harta</h2>
+  <p class="lead in-view">Alege anul și atinge un loc.</p>
+  <div class="seg" id="rAn" role="group" aria-label="Anul"><button data-v="1916" aria-pressed="true">1916</button><button data-v="1917">1917</button><button data-v="1918">1918</button></div>
+  <div class="map" id="rMap" style="margin-top:14px" aria-label="Harta României în Primul Război Mondial"></div>
+  <div class="def" id="rTxt" aria-live="polite" style="margin-top:14px"></div>
+</div></section>
+
+<section id="anul1917"><div class="wrap">
+  <h2 class="in-view">1917: „Pe aici nu se trece”</h2>
+  <p>În iarna 1916–1917, în Moldova, armata a fost refăcută cu ajutorul unei misiuni militare franceze, condusă de generalul <b>Henri Berthelot</b>, în ciuda tifosului care a ucis mii de oameni. Vara următoare, românii au câștigat la <b>Mărăști</b> și au oprit ofensiva germană la <b>Mărășești</b> și <b>Oituz</b>. Regina <b>Maria</b> îi vizita pe răniți prin spitale. La Mărășești a murit <b>Ecaterina Teodoroiu</b>, sublocotenent, una dintre puținele femei ofițer ale războiului.</p>
+  <p>După ieșirea Rusiei din război, România a rămas singură pe front și a fost obligată să semneze, în mai 1918, Pacea de la București, foarte grea. Regele Ferdinand nu a ratificat-o. România a reintrat în război pe 10 noiembrie 1918, cu o zi înainte de armistițiu.</p>
+</div></section>
+
+<section id="calendar"><div class="wrap">
+  <h2 class="in-view">Stil vechi, stil nou</h2>
+  <p class="lead in-view">Alege un eveniment: calculatorul adaugă cele 13 zile dintre cele două calendare.</p>
+  <div class="lab">
+    <div class="ctrl" style="grid-column:1/-1">
+      <div class="seg" id="rEv" role="group" aria-label="Evenimentul"><button data-v="1916-08-14" aria-pressed="true">Intrarea în război</button><button data-v="1916-11-23">Ocuparea Bucureștiului</button><button data-v="1918-03-27">Unirea Basarabiei</button><button data-v="1918-11-15">Unirea Bucovinei</button><button data-v="1918-11-18">Alba Iulia</button></div>
+      <div class="def" id="rData" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+  <p class="note">Diferența de 13 zile e valabilă între 1900 și 2100. România a trecut la stilul nou în 1919: după 31 martie a urmat direct 14 aprilie.</p>
+</div></section>
+
+<section id="unirea"><div class="wrap">
+  <h2 class="in-view">Marea Unire</h2>
+  <p>În 1918, imperiile rus și austro-ungar s-au prăbușit. Românii din fiecare provincie au hotărât, prin adunări alese, unirea cu România:</p>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Basarabia</b><span>27 martie / 9 aprilie 1918, prin votul <b>Sfatului Țării</b>, la Chișinău.</span></div>
+    <div class="case"><b>Bucovina</b><span>15 / 28 noiembrie 1918, prin <b>Congresul General al Bucovinei</b>, la Cernăuți.</span></div>
+    <div class="case"><b>Transilvania</b>, Banatul, Crișana și Maramureșul<span>18 noiembrie / 1 decembrie 1918, prin <b>Marea Adunare Națională</b> de la Alba Iulia.</span></div>
+  </div>
+  <p style="margin-top:18px">De aceea <b>1 decembrie</b> este Ziua Națională a României. Unirea a fost recunoscută internațional prin tratatele de pace din 1919–1920.</p>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>1914</b> neutralitate; <b>1916</b> intrarea în război alături de Antanta; retragerea la Iași.</div>
+    <div><b>1917</b>: Mărăști, Mărășești, Oituz. <b>1918</b>: Pacea de la București, nerecunoscută de rege.</div>
+    <div><b>Marea Unire</b>: Basarabia, Bucovina, Transilvania; <b>1 decembrie 1918</b>, Alba Iulia.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de istorie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="tratatele.html">Mai departe: Tratatele de pace. Noua hartă a Europei →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de istorie pentru clasa a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea”.</li><li><a href="https://ro.wikipedia.org/wiki/România_în_Primul_Război_Mondial">Wikipedia, România în Primul Război Mondial</a>, <a href="https://ro.wikipedia.org/wiki/Bătălia_de_la_Mărășești">Wikipedia, Bătălia de la Mărășești</a>, <a href="https://ro.wikipedia.org/wiki/Marea_Unire">Wikipedia, Marea Unire</a>.</li><li><a href="https://en.wikipedia.org/wiki/Adoption_of_the_Gregorian_calendar">Wikipedia, Adoption of the Gregorian calendar</a>: România trece la stilul nou în 1919 (31 martie urmat de 14 aprilie); diferența de 13 zile, calculată în cod.</li><li>Harta: Leaflet, cu contururile țărilor din <a href="https://www.naturalearthdata.com/">Natural Earth</a> (domeniu public).</li></ul></div></footer>
+<script type="module" src="../assets/js/istorie/romania-razboi.js"></script>
+</body>
+</html>

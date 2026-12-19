@@ -164,6 +164,29 @@ BIO_UNITS = [
     ]),
 ]
 
+IST_UNITS = [
+    ("Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "Unitatea 1", [
+        ("aliantele", "Marile alianțe", "Cum a ajuns Europa împărțită în două tabere?", "⚔"),
+        ("primul-razboi", "Primul Război Mondial", "Cum a pornit un război mondial de la două focuri de armă?", "1914"),
+        ("romania-razboi", "România în Primul Război Mondial", "De ce are 1 decembrie două date?", "RO"),
+        ("tratatele", "Tratatele de pace. Noua hartă a Europei", "Cum s-a schimbat harta Europei după 1918?", "✎"),
+        ("lumea-1914", "Recapitulare: lumea la începutul secolului XX", "Ești gata de test?", "✓"),
+    ]),
+    ("Perioada interbelică: o lume în schimbare", "Unitatea 2", [
+        ("viata-cotidiana", "Viața cotidiană între războaie", "Cum arăta o zi în 1930?", "☼"),
+        ("democratie-totalitarism", "Cetățean și stat: democrație și totalitarism", "Ce le lipsește oamenilor într-o dictatură?", "⚖"),
+    ]),
+    ("Lumea în război", "Unitatea 3", [
+        ("al-doilea-razboi", "Al Doilea Război Mondial", "Cum a devenit războiul cu adevărat mondial?", "1939"),
+        ("holocaustul", "Holocaustul", "De ce ne amintim?", "✡"),
+    ]),
+    ("Lumea postbelică", "Unitatea 4", [
+        ("razboiul-rece", "Războiul Rece", "Cum poate fi un război „rece”?", "❄"),
+        ("uniunea-europeana", "Uniunea Europeană", "Cum au devenit dușmanii parteneri?", "★"),
+        ("lumea-azi", "Lumea contemporană", "Ce înseamnă globalizarea pentru tine?", "◎"),
+    ]),
+]
+
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E"
            "%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E"
            "%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E")
@@ -171,6 +194,7 @@ LIBS = {
     "three": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
               "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"},
     "gsap": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"},
+    "leaflet": {"leaflet": "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet-src.esm.js"},
     "matter": {"matter-js": "https://cdn.jsdelivr.net/npm/matter-js@0.20.0/+esm"},
 }
 
@@ -253,6 +277,14 @@ ICONS = {
     "neuron": '<circle cx="20" cy="22" r="7"/><path d="M14 17l-6-7M20 15v-8M26 17l6-6M14 27l-7 4"/><path d="M26 27l20 20"/><path d="M46 47l4 9M46 47l9 3M46 47l8-3"/>',
     # os lung
     "os": '<path d="M18 46L46 18"/><circle cx="14" cy="44" r="6"/><circle cx="20" cy="50" r="6"/><circle cx="44" cy="14" r="6"/><circle cx="50" cy="20" r="6"/>',
+    # cască de soldat
+    "casca": '<path d="M10 40c0-14 10-24 22-24s22 10 22 24z"/><path d="M4 40h56"/><path d="M32 16v-4"/>',
+    # bobină de film
+    "film": '<circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="4"/><circle cx="32" cy="18" r="5"/><circle cx="32" cy="46" r="5"/><circle cx="18" cy="32" r="5"/><circle cx="46" cy="32" r="5"/>',
+    # avion
+    "avion": '<path d="M32 6v52M8 32l24-6 24 6M22 54l10-4 10 4"/>',
+    # glob
+    "glob": '<circle cx="32" cy="32" r="24"/><ellipse cx="32" cy="32" rx="10" ry="24"/><path d="M8 32h48M12 20h40M12 44h40"/>',
     "fluid": '<path d="M12 10l4 46h32l4-46"/><path d="M14 30c6-3 12 3 18 0s12-3 18 0"/><rect x="24" y="22" width="16" height="14" rx="2"/><path d="M32 44v8M28 48l4 4 4-4"/>',
 }
 COLORS = ["var(--e)", "var(--acc)", "var(--p)", "var(--ok)", "var(--e)", "var(--acc)", "var(--p)"]
@@ -286,6 +318,13 @@ SUBJECTS = {
         search="Caută: ochi, ureche, hormon, os…", bonus="",
         tagline="De la celulă la sistemul nervos, hormoni și oase, cu modele 3D reale pe care le întorci și le tai.",
         desc="Lecții interactive gratuite de biologie pentru clasa a VII-a: neuronul, măduva, encefalul, ochiul, urechea, nasul, gustul, pielea, simțurile vertebratelor, glandele endocrine, oasele și mușchii, cu modele 3D, laboratoare și teste."),
+    "istorie-7": dict(
+        name="Istorie", short="Istorie 7", grade="clasa a VII-a", src=ROOT / "content" / "istorie-7", js="istorie/", units=IST_UNITS,
+        icons=["casca", "film", "avion", "glob"], icon="casca",
+        lead="Secolul XX, ca în programă. Pilot: prima unitate, cu hărți și cronologii; celelalte urmează.",
+        search="Caută: alianțe, 1918, tratat, Unire…", bonus="",
+        tagline="Secolul XX pe hartă: alianțe, Primul Război Mondial, Marea Unire și noua Europă.",
+        desc="Lecții interactive gratuite de istorie pentru clasa a VII-a: marile alianțe, Primul Război Mondial, România în război și Marea Unire, tratatele de pace și noua hartă a Europei, cu hărți, cronologii și misiuni."),
 }
 for S in SUBJECTS.values():
     built = {p.stem for p in S["src"].glob("*.html")}
@@ -361,7 +400,7 @@ def home_page():
         f'<span class="st">{lessons(S)}</span></a></li>\n'
         for d, S in SUBJECTS.items())
     return (head("Învață altfel: lecții interactive pentru gimnaziu",
-                 "Lecții interactive gratuite pentru gimnaziu, după manual: chimie, fizică și biologie pentru clasa a VII-a, cu laboratoare, animații și teste.")
+                 "Lecții interactive gratuite pentru gimnaziu, după manual: chimie, fizică, biologie și istorie pentru clasa a VII-a, cu laboratoare, animații și teste.")
             .replace('href="../assets', 'href="assets') +
             f"""<header class="top"><div class="wrap"><a href="index.html">Învață altfel</a></div></header>
 <main><div class="wrap">

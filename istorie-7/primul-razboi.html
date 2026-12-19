@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Primul Război Mondial · Istorie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de istorie, clasa a VII-a: Primul Război Mondial (1914–1918), atentatul de la Sarajevo, fronturile de luptă, războiul de tranșee, armele noi, intrarea SUA, ieșirea Rusiei și armistițiul, cu hartă a bătăliilor pe ani.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm", "leaflet": "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet-src.esm.js"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Istorie 7 <span class="crumb">/ Primul Război Mondial</span></a>
+  <nav aria-label="Secțiuni"><a href="#declansarea">Declanșarea</a><a href="#harta">Bătăliile</a><a href="#transee">Tranșeele</a><a href="#sfarsit">Sfârșitul</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum a pornit un război mondial de la două focuri de armă?</h1>
+      <p class="lead">Pe 28 iunie 1914, la Sarajevo, un tânăr naționalist sârb bosniac l-a ucis pe <b>Franz Ferdinand</b>, moștenitorul tronului Austro-Ungariei. În cinci săptămâni, alianțele au tras după ele toate marile puteri. Războiul a durat <b id="durata">peste patru ani</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="heroPr" viewBox="0 0 400 300" role="img" aria-label="Lanțul declarațiilor de război din vara lui 1914"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">În august 1914, cei mai mulți soldați credeau că războiul va dura:</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span>Câteva luni, „până la Crăciun”</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>Peste patru ani</button>
+    </div>
+    <div class="reveal"><div><p><b>A</b> era ce credeau ei; <b>B</b> s-a întâmplat. Armele noi făceau apărarea mult mai puternică decât atacul, iar frontul a înghețat în tranșee.</p></div></div>
+  </div>
+</div></section>
+
+<section id="declansarea"><div class="wrap">
+  <h2 class="in-view">Două tabere</h2>
+  <div class="cases" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Puterile Centrale</b><span>Germania, Austro-Ungaria, Imperiul Otoman (din 1914), Bulgaria (din 1915).</span></div>
+    <div class="case"><b>Antanta și aliații</b><span>Franța, Rusia, Marea Britanie, Serbia, Belgia, Japonia; apoi Italia (1915), România (1916), SUA (1917) și altele.</span></div>
+  </div>
+  <p style="margin-top:18px">Germania plănuia să învingă repede Franța, trecând prin Belgia neutră, și apoi să se întoarcă împotriva Rusiei. Planul a eșuat în septembrie 1914, pe <b>Marna</b>. De atunci, au existat două fronturi mari: <b>frontul de vest</b> (Franța, Belgia) și <b>frontul de est</b> (Rusia).</p>
+</div></section>
+
+<section id="harta"><div class="wrap">
+  <h2 class="in-view">Bătăliile, an cu an</h2>
+  <p class="lead in-view">Alege anul și atinge o bătălie.</p>
+  <div class="seg" id="pAn" role="group" aria-label="Anul"><button data-v="1914" aria-pressed="true">1914</button><button data-v="1915">1915</button><button data-v="1916">1916</button><button data-v="1917">1917</button><button data-v="1918">1918</button></div>
+  <div class="map" id="pMap" style="margin-top:14px" aria-label="Harta bătăliilor din Primul Război Mondial"></div>
+  <div class="def" id="pTxt" aria-live="polite" style="margin-top:14px"></div>
+</div></section>
+
+<section id="transee"><div class="wrap">
+  <h2 class="in-view">Viața în tranșee</h2>
+  <p>Pe frontul de vest, armatele au săpat șanțuri adânci, apărate cu sârmă ghimpată și mitraliere, pe sute de kilometri. Între ele rămânea „pământul nimănui”. Soldații trăiau luni întregi în noroi, frig, printre șobolani și boli, sub bombardamente. Un atac aducea adesea doar câteva sute de metri câștigați, cu zeci de mii de morți.</p>
+  <p>Acasă, toată economia lucra pentru război: femeile au luat locul bărbaților în fabrici, iar hrana se dădea pe cartelă. De aceea istoricii îl numesc un <b>război total</b>.</p>
+</div></section>
+
+<section id="arme"><div class="wrap">
+  <h2 class="in-view">Joc: armele noi</h2>
+  <p class="lead in-view">Unde au luptat? Atinge arma, apoi locul.</p>
+  <div id="sortPr"></div>
+</div></section>
+
+<section id="sfarsit"><div class="wrap">
+  <h2 class="in-view">Cum s-a terminat</h2>
+  <p>În 1917, două lucruri au schimbat echilibrul. <b>SUA</b> au intrat în război în aprilie, după ce submarinele germane au scufundat nave americane. <b>Rusia</b>, cuprinsă de revoluție, a ieșit din război și a semnat pacea de la Brest-Litovsk în martie 1918. Ultima ofensivă germană din 1918 a fost oprită; aliații Germaniei au cedat pe rând. Pe <b>11 noiembrie 1918</b>, Germania a semnat armistițiul, într-un vagon de tren la Compiègne.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Atentatul a fost cauza războiului.”</div><div class="b"><small>Corect</small>A fost doar pretextul. Cauzele erau rivalitățile, alianțele și cursa înarmărilor.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Armistițiul e același lucru cu pacea.”</div><div class="b"><small>Corect</small>Armistițiul oprește luptele; pacea a venit prin tratatele din 1919–1920.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„SUA au luptat din 1914.”</div><div class="b"><small>Corect</small>Au intrat abia în aprilie 1917.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>28 iunie 1914</b>, Sarajevo: pretextul. <b>28 iulie</b>: Austro-Ungaria declară război Serbiei.</div>
+    <div>Fronturile de <b>vest</b> și de <b>est</b>; război de <b>tranșee</b>; arme noi: gaze, tancuri, avioane, submarine.</div>
+    <div>1917: intră <b>SUA</b>, iese <b>Rusia</b>. <b>11 noiembrie 1918</b>: armistițiul.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de istorie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="romania-razboi.html">Mai departe: România în Primul Război Mondial →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de istorie pentru clasa a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea”.</li><li><a href="https://ro.wikipedia.org/wiki/Primul_Război_Mondial">Wikipedia, Primul Război Mondial</a>; <a href="https://history.state.gov/milestones/1914-1920/wwi">Office of the Historian (SUA), American Entry into World War I</a>.</li><li>Harta: Leaflet, cu contururile țărilor din <a href="https://www.naturalearthdata.com/">Natural Earth</a> (domeniu public).</li></ul></div></footer>
+<script type="module" src="../assets/js/istorie/primul-razboi.js"></script>
+</body>
+</html>

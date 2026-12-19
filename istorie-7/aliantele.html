@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marile alianțe · Istorie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de istorie, clasa a VII-a: marile alianțe politico-militare de dinainte de Primul Război Mondial, Tripla Alianță și Antanta, rivalitățile dintre mari puteri, cursa înarmărilor și Balcanii, cu hartă interactivă.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm", "leaflet": "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet-src.esm.js"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Istorie 7 <span class="crumb">/ Marile alianțe</span></a>
+  <nav aria-label="Secțiuni"><a href="#cauze">Rivalitățile</a><a href="#harta">Harta</a><a href="#balcanii">Balcanii</a><a href="#joc">Joc</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum a ajuns Europa împărțită în două tabere?</h1>
+      <p class="lead">Pas cu pas, în 25 de ani. Marile puteri și-au căutat aliați de teama celorlalte: Germania, Austro-Ungaria și Italia au format <b>Tripla Alianță</b> (1882), iar Franța, Rusia și Marea Britanie, <b>Tripla Înțelegere</b>, numită și <b>Antanta</b> (1907). Fiecare alianță trebuia să împiedice un război. Împreună, au făcut ca un conflict mic să le atragă pe toate.</p>
+    </div>
+    <div class="panel figure"><svg id="heroAl" viewBox="0 0 400 300" role="img" aria-label="Formarea celor două blocuri de alianțe, 1882–1907"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">O alianță militară înseamnă că:</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span>Statele promit să se ajute dacă unul e atacat</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>Statele devin o singură țară</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Statele nu mai au armată</button>
+    </div>
+    <div class="reveal"><div><p><b>A.</b> Promisiunea de ajutor descurajează un atac, dar transformă un război dintre doi într-un război dintre mulți.</p></div></div>
+  </div>
+</div></section>
+
+<section id="cauze"><div class="wrap">
+  <h2 class="in-view">De ce se temeau unii de alții</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Imperiul German</b><span>proclamat în 1871, după ce a învins Franța, a devenit repede cea mai puternică industrie de pe continent. Franța voia înapoi Alsacia și Lorena, pierdute atunci.</span></div>
+    <div class="case"><b>Coloniile și flota</b><span>Marea Britanie avea cel mai mare imperiu colonial și cea mai mare flotă. Germania a început să-și construiască una pe măsură: o <b>cursă a înarmărilor</b> pe mare.</span></div>
+    <div class="case"><b>Naționalismul</b><span>popoarele din imperiile multinaționale, ca Austro-Ungaria, voiau state proprii sau unirea cu frații lor din alte state.</span></div>
+  </div>
+</div></section>
+
+<section id="harta"><div class="wrap">
+  <h2 class="in-view">Harta alianțelor</h2>
+  <p class="lead in-view">Alege un an, apoi atinge o capitală. Harta arată granițele de azi: atunci, Europa avea mult mai puține state.</p>
+  <div class="seg" id="aAn" role="group" aria-label="Anul"><button data-v="0" aria-pressed="true">1882</button><button data-v="1">1894</button><button data-v="2">1907</button><button data-v="3">1914</button></div>
+  <div class="map" id="aMap" style="margin-top:14px" aria-label="Harta Europei cu capitalele marilor puteri"></div>
+  <div class="def" id="aTxt" aria-live="polite" style="margin-top:14px"></div>
+  <p class="note"><span style="color:#ff6b5e">●</span> Tripla Alianță · <span style="color:#5ad1ff">●</span> Antanta și aliații ei · <span style="color:#ffd23f">●</span> alte state</p>
+</div></section>
+
+<section id="balcanii"><div class="wrap">
+  <h2 class="in-view">Balcanii, „butoiul cu pulbere”</h2>
+  <p>Imperiul Otoman pierduse treptat aproape toate teritoriile din Balcani. Austro-Ungaria și Rusia își disputau influența acolo: Rusia sprijinea Serbia, iar Austro-Ungaria se temea că Serbia îi va atrage pe sârbii și pe ceilalți slavi din imperiul ei. După cele două <b>războaie balcanice</b> (1912–1913), Serbia ieșise mai mare și mai încrezătoare. Al doilea s-a încheiat cu <b>Pacea de la București</b>, în august 1913, la care România participase ca învingătoare.</p>
+</div></section>
+
+<section id="joc"><div class="wrap">
+  <h2 class="in-view">Joc: în ce tabără era, în 1914?</h2>
+  <p class="lead in-view">Atinge un stat, apoi tabăra lui.</p>
+  <div id="sortAl"></div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Italia a luptat alături de Germania.”</div><div class="b"><small>Corect</small>Era în Tripla Alianță, dar a rămas neutră în 1914 și a intrat în război în 1915, de partea Antantei.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Antanta s-a format dintr-odată.”</div><div class="b"><small>Corect</small>Pe rând: Franța–Rusia (1892–1894), Franța–Marea Britanie (1904), Marea Britanie–Rusia (1907).</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„România era în Antanta din 1883.”</div><div class="b"><small>Corect</small>În 1883 a aderat, în secret, la Tripla Alianță. În 1914 a rămas neutră.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Tripla Alianță</b> (1882): Germania, Austro-Ungaria, Italia.</div>
+    <div><b>Antanta</b> (1907): Franța, Rusia, Marea Britanie.</div>
+    <div>Cauze: rivalitatea marilor puteri, cursa înarmărilor, naționalismul, criza din <b>Balcani</b>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de istorie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="primul-razboi.html">Mai departe: Primul Război Mondial →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de istorie pentru clasa a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea”.</li><li><a href="https://ro.wikipedia.org/wiki/Tripla_Alianță_(1882)">Wikipedia, Tripla Alianță</a>, <a href="https://ro.wikipedia.org/wiki/Antanta">Wikipedia, Antanta</a>, <a href="https://ro.wikipedia.org/wiki/Războaiele_balcanice">Wikipedia, Războaiele balcanice</a>.</li><li>Harta: Leaflet, cu contururile țărilor din <a href="https://www.naturalearthdata.com/">Natural Earth</a> (domeniu public).</li></ul></div></footer>
+<script type="module" src="../assets/js/istorie/aliantele.js"></script>
+</body>
+</html>

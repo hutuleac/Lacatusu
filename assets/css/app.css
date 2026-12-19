@@ -446,7 +446,8 @@ svg[data-tip],svg [data-tip],[data-tip]:not(.term){cursor:help}
 .bonus{padding:24px 0 72px;border-top:1px solid var(--line)}
 .bonus h2{font-size:1.5rem}
 @media (prefers-reduced-motion:reduce){.utile,.cards a,.cards .sy,.ubar i{transition:none}}/* lecții încă nescrise: card fără link */
-.cards .card-soon{height:100%;display:grid;grid-template-columns:auto 1fr;column-gap:14px;row-gap:8px;align-items:center;padding:18px;border-radius:16px;border:1px dashed var(--line);opacity:.55}
+.cards .card-soon{height:100%;display:grid;grid-template-columns:auto 1fr;column-gap:14px;row-gap:8px;align-items:center;padding:18px;border-radius:16px;border:1px dashed var(--line);color:var(--mute)}
+.cards .card-soon .sy{color:var(--mute)}
 /* indexul comun: o carte pe materie */
 .subjects{--c:var(--acc)}
 .subjects li:nth-child(2){--c:var(--e)}

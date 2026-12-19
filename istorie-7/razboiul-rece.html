@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Democrație și comunism: Războiul Rece · Istorie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de istorie, clasa a VII-a: democrație și comunism, modelele de organizare a statelor, Războiul Rece (1947–1991), NATO și Pactul de la Varșovia, Zidul Berlinului, criza rachetelor din Cuba, cursa spațială, România comunistă și Revoluția din 1989, cu hartă.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm", "leaflet": "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet-src.esm.js"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Istorie 7 <span class="crumb">/ Războiul Rece</span></a>
+  <nav aria-label="Secțiuni"><a href="#cortina">Cortina de fier</a><a href="#harta">Harta</a><a href="#crize">Crizele</a><a href="#romania">România</a><a href="#sfarsit">Sfârșitul</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum poate fi un război „rece”?</h1>
+      <p class="lead">Între 1947 și 1991, SUA și URSS, cele două <b>superputeri</b>, s-au înfruntat fără să se lupte direct una cu alta. Fiecare avea arme nucleare destule ca să distrugă lumea, așa că un război „cald” între ele ar fi fost sinucidere. S-au întrecut însă în arme, în spațiu, în propagandă și în războaie purtate prin alții, în Coreea și în Vietnam. De aici numele: <b>Războiul Rece</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="heroRr" viewBox="0 0 400 300" role="img" aria-label="Europa împărțită: Vestul, cortina de fier, Estul"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Zidul Berlinului a fost construit ca să:</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Oprească o invazie din Vest</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Îi împiedice pe locuitorii din Est să fugă în Vest</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Apere orașul de inundații</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Până în 1961, milioane de oameni fugiseră din Germania de Est prin Berlin. Zidul i-a oprit: zeci de mii de alții au încercat totuși să treacă, iar mulți au fost uciși la frontieră.</p></div></div>
+  </div>
+</div></section>
+
+<section id="cortina"><div class="wrap">
+  <h2 class="in-view">Cortina de fier</h2>
+  <p>În 1946, <b>Winston Churchill</b> spunea că o „<b>cortină de fier</b>” coborâse peste Europa. La est de ea, cu sprijinul armatei sovietice, partidele comuniste preluaseră puterea în Polonia, Cehoslovacia, Ungaria, România, Bulgaria și Germania de Est. Germania a fost împărțită în două state (1949): <b>RFG</b>, democratică, în Vest, și <b>RDG</b>, comunistă, în Est.</p>
+  <div class="cases" style="grid-template-columns:repeat(2,1fr);margin-top:18px">
+    <div class="case"><b>Blocul occidental</b><span>democrații cu economie de piață, conduse de SUA. Alianța militară: <b>NATO</b> (1949).</span></div>
+    <div class="case"><b>Blocul comunist</b><span>regimuri comuniste cu economie planificată, conduse de URSS. Alianța militară: <b>Pactul de la Varșovia</b> (1955).</span></div>
+  </div>
+</div></section>
+
+<section id="harta"><div class="wrap">
+  <h2 class="in-view">Harta</h2>
+  <p class="lead in-view">Alege un moment și atinge un punct.</p>
+  <div class="seg" id="cAn" role="group" aria-label="Momentul"><button data-v="0" aria-pressed="true">1949: NATO</button><button data-v="1">1955: Pactul de la Varșovia</button><button data-v="2">1989: sfârșitul</button></div>
+  <div class="map" id="cMap" style="margin-top:14px" aria-label="Harta Europei în Războiul Rece"></div>
+  <div class="def" id="cTxt" aria-live="polite" style="margin-top:14px"></div>
+</div></section>
+
+<section id="crize"><div class="wrap">
+  <h2 class="in-view">Crizele și întrecerile</h2>
+  <div class="cases" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Blocada Berlinului, 1948–1949</b><span>URSS blochează drumurile spre Berlinul de Vest; americanii și britanicii aprovizionează orașul cu avioane, aproape un an.</span></div>
+    <div class="case"><b>Zidul Berlinului, 1961</b><span>construit în noaptea de 13 august 1961, desparte orașul timp de 28 de ani.</span></div>
+    <div class="case"><b>Criza rachetelor din Cuba, 1962</b><span>URSS instalează rachete nucleare în Cuba; timp de 13 zile, lumea e mai aproape ca oricând de un război nuclear. Criza se încheie prin negocieri.</span></div>
+    <div class="case"><b>Cursa spațială</b><span>URSS lansează primul satelit, <b>Sputnik</b> (1957), și primul om în spațiu, <b>Iuri Gagarin</b> (1961). SUA ajung pe Lună: <b>Neil Armstrong</b>, 20 iulie 1969.</span></div>
+  </div>
+</div></section>
+
+<section id="romania"><div class="wrap">
+  <h2 class="in-view">România comunistă</h2>
+  <p>După abdicarea forțată a regelui Mihai (30 decembrie 1947), România a devenit <b>republică populară</b>. Regimul lui <b>Gheorghe Gheorghiu-Dej</b> a creat poliția politică, <b>Securitatea</b> (1948), a naționalizat fabricile și a colectivizat pământul țăranilor. Zeci de mii de oameni au fost închiși pentru motive politice, în închisori ca Sighet, Pitești sau Aiud, și puși la muncă forțată la Canalul Dunăre–Marea Neagră. Armata sovietică a plecat din România în 1958.</p>
+  <p><b>Nicolae Ceaușescu</b>, conducător din 1965, a refuzat în 1968 să participe la invadarea Cehoslovaciei, ceea ce i-a adus simpatie în Vest. Apoi a construit un cult al personalității, iar în anii 1980 oamenii trăiau cu alimente pe cartelă, curent oprit și frig în case.</p>
+</div></section>
+
+<section id="sfarsit"><div class="wrap">
+  <h2 class="in-view">Sfârșitul Războiului Rece</h2>
+  <p>În 1985, noul lider sovietic <b>Mihail Gorbaciov</b> a început reforme. În 1989, regimurile comuniste din Europa de Est au căzut unul după altul. Pe <b>9 noiembrie 1989</b> a căzut <b>Zidul Berlinului</b>, iar Germania s-a reunificat în 1990. În România, <b>Revoluția din decembrie 1989</b> a început la <b>Timișoara</b> (16 decembrie) și a continuat la București; regimul Ceaușescu a căzut pe 22 decembrie. A fost singura revoluție sângeroasă din Est: peste o mie de oameni au murit. Pe <b>26 decembrie 1991</b>, URSS s-a destrămat.</p>
+</div></section>
+
+<section id="joc"><div class="wrap">
+  <h2 class="in-view">Joc: Vest sau Est?</h2>
+  <p class="lead in-view">Atinge un termen, apoi tabăra.</p>
+  <div id="sortRr"></div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Războiul Rece</b> (1947–1991): SUA și URSS, <b>NATO</b> (1949) și <b>Pactul de la Varșovia</b> (1955).</div>
+    <div>Crize: Berlin (1948, 1961), Cuba (1962); cursa spațială: Sputnik, Gagarin, Luna (1969).</div>
+    <div><b>1989</b>: cade Zidul Berlinului, Revoluția română; <b>1991</b>: se destramă URSS.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de istorie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="uniunea-europeana.html">Mai departe: Uniunea Europeană →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de istorie pentru clasele a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Lumea postbelică”.</li><li><a href="https://ro.wikipedia.org/wiki/Războiul_Rece">Wikipedia, Războiul Rece</a>, <a href="https://ro.wikipedia.org/wiki/Zidul_Berlinului">Wikipedia, Zidul Berlinului</a>, <a href="https://ro.wikipedia.org/wiki/Criza_rachetelor_din_Cuba">Wikipedia, Criza rachetelor cubaneze</a>, <a href="https://ro.wikipedia.org/wiki/Revoluția_română_din_1989">Wikipedia, Revoluția Română din 1989</a>.</li><li>Harta: Leaflet, cu contururile țărilor din <a href="https://www.naturalearthdata.com/">Natural Earth</a> (domeniu public).</li></ul></div></footer>
+<script type="module" src="../assets/js/istorie/razboiul-rece.js"></script>
+</body>
+</html>

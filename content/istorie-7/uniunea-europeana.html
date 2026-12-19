@@ -1,0 +1,86 @@
+<!--{"gsap":true,"leaflet":true,"short":"Uniunea Europeană","desc":"Lecție interactivă de istorie, clasa a VII-a: Uniunea Europeană, de la Declarația Schuman și CECA la Tratatul de la Roma și Maastricht, principiile de organizare și funcționare, instituțiile, extinderile, România în UE, cu hartă a statelor membre pe ani.","nav":[["inceputul","Începutul"],["laborator","Extinderile"],["institutii","Instituțiile"],["romania","România"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum au devenit dușmanii parteneri?</h1>
+      <p class="lead">Franța și Germania se luptaseră în trei războaie în 70 de ani. În 1950, ministrul francez de externe, <b>Robert Schuman</b>, a propus ca cele două țări să-și pună în comun cărbunele și oțelul, materiile prime ale armelor. Dacă le administrează împreună, un nou război între ele devine „nu doar de neconceput, ci imposibil material”. Din această idee a crescut, pas cu pas, <b>Uniunea Europeană</b>: azi, 27 de state.</p>
+    </div>
+    <div class="panel figure"><svg id="heroUe" viewBox="0 0 400 300" role="img" aria-label="De la șase state la Uniunea Europeană"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Ce zi se sărbătorește pe 9 mai, Ziua Europei?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span>Declarația Schuman, din 1950</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>Aderarea României</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Căderea Zidului Berlinului</button>
+    </div>
+    <div class="reveal"><div><p><b>A.</b> Pe 9 mai 1950, Schuman și-a prezentat planul. Este considerată ziua de naștere a construcției europene.</p></div></div>
+  </div>
+</div></section>
+
+<section id="inceputul"><div class="wrap">
+  <h2 class="in-view">Pașii</h2>
+  <div class="cases" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>1951: CECA</b><span>Comunitatea Europeană a Cărbunelui și Oțelului: Franța, Germania de Vest, Italia, Belgia, Țările de Jos și Luxemburg.</span></div>
+    <div class="case"><b>1957: Tratatul de la Roma</b><span>aceleași șase state creează Comunitatea Economică Europeană: o „piață comună”, fără taxe vamale între ele.</span></div>
+    <div class="case"><b>1992: Tratatul de la Maastricht</b><span>se naște <b>Uniunea Europeană</b>, cu cetățenie europeană și pregătirea monedei unice.</span></div>
+    <div class="case"><b>2002: euro</b><span>bancnotele și monedele euro intră în buzunarele a peste 300 de milioane de oameni.</span></div>
+  </div>
+  <p style="margin-top:18px">Principiile de bază: <b>pacea</b>, <b>democrația</b> și <b>statul de drept</b>, respectarea <b>drepturilor omului</b> și cele patru libertăți ale pieței unice: libera circulație a <b>persoanelor</b>, a <b>mărfurilor</b>, a <b>serviciilor</b> și a <b>capitalurilor</b>. Fiecare stat rămâne independent, dar hotărăsc împreună în domeniile pe care le-au pus în comun.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Extinderile</h2>
+  <p class="lead in-view">Trage glisorul prin ani: harta arată statele membre (galben: cele care intră atunci). Atinge un punct pentru numele statului.</p>
+  <div class="lab">
+    <div class="ctrl" style="grid-column:1/-1">
+      <input type="range" id="uAn" min="1957" max="2026" step="1" value="1957" aria-label="Anul">
+      <div class="def" id="uTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+  <div class="map" id="uMap" style="margin-top:14px" aria-label="Harta statelor membre ale Uniunii Europene"></div>
+</div></section>
+
+<section id="institutii"><div class="wrap">
+  <h2 class="in-view">Cum funcționează</h2>
+  <div class="cases" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Parlamentul European</b><span>ales direct de cetățeni, din 1979, la fiecare cinci ani; votează legile europene.</span></div>
+    <div class="case"><b>Consiliul Uniunii Europene</b><span>miniștrii statelor membre; votează legile împreună cu Parlamentul.</span></div>
+    <div class="case"><b>Comisia Europeană</b><span>propune legile și verifică dacă sunt respectate; câte un comisar din fiecare stat.</span></div>
+    <div class="case"><b>Curtea de Justiție</b><span>la Luxemburg; veghează ca legile europene să fie aplicate la fel peste tot.</span></div>
+  </div>
+</div></section>
+
+<section id="romania"><div class="wrap">
+  <h2 class="in-view">România în Uniunea Europeană</h2>
+  <p>După 1989, România a ales drumul spre Vest: a intrat în <b>NATO</b> în 2004 și în <b>Uniunea Europeană</b> pe <b>1 ianuarie 2007</b>, împreună cu Bulgaria. De atunci, românii pot locui, studia și munci în orice stat membru, iar fondurile europene au finanțat drumuri, școli și spitale. Din 1 ianuarie 2025, România este membră deplină a <b>spațiului Schengen</b>, fără controale la frontierele interne.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„UE a fost înființată în 1957.”</div><div class="b"><small>Corect</small>În 1957, Comunitatea Economică Europeană; Uniunea Europeană, prin Tratatul de la Maastricht (1992).</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Toate statele UE folosesc euro.”</div><div class="b"><small>Corect</small>Nu toate; România folosește încă leul.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Statele UE nu mai sunt independente.”</div><div class="b"><small>Corect</small>Rămân state independente care decid împreună în anumite domenii.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>9 mai 1950</b>, Declarația Schuman; <b>CECA</b> (1951), <b>Tratatul de la Roma</b> (1957), <b>Maastricht</b> (1992).</div>
+    <div>Principii: pace, democrație, drepturile omului, libera circulație; instituții: Parlamentul, Consiliul, Comisia, Curtea.</div>
+    <div>România: NATO în 2004, <b>UE pe 1 ianuarie 2007</b>, Schengen în 2025.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de istorie.</p>
+</div></section>

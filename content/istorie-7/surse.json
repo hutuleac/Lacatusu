@@ -82,5 +82,32 @@
   ],
   "teste-u3": [
     "Întrebări scrise după programa școlară și după sursele lecțiilor unității 3."
+  ],
+  "reconstructia": [
+    "Programa școlară de istorie pentru clasele a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Lumea postbelică”.",
+    "<a href=\"https://ro.wikipedia.org/wiki/Planul_Marshall\">Wikipedia, Planul Marshall</a>, <a href=\"https://ro.wikipedia.org/wiki/Declarația_Universală_a_Drepturilor_Omului\">Wikipedia, Declarația Universală a Drepturilor Omului</a>."
+  ],
+  "razboiul-rece": [
+    "Programa școlară de istorie pentru clasele a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Lumea postbelică”.",
+    "<a href=\"https://ro.wikipedia.org/wiki/Războiul_Rece\">Wikipedia, Războiul Rece</a>, <a href=\"https://ro.wikipedia.org/wiki/Zidul_Berlinului\">Wikipedia, Zidul Berlinului</a>, <a href=\"https://ro.wikipedia.org/wiki/Criza_rachetelor_din_Cuba\">Wikipedia, Criza rachetelor cubaneze</a>, <a href=\"https://ro.wikipedia.org/wiki/Revoluția_română_din_1989\">Wikipedia, Revoluția Română din 1989</a>.",
+    "Harta: Leaflet, cu contururile țărilor din <a href=\"https://www.naturalearthdata.com/\">Natural Earth</a> (domeniu public)."
+  ],
+  "uniunea-europeana": [
+    "Programa școlară de istorie pentru clasele a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Lumea postbelică”.",
+    "<a href=\"https://ro.wikipedia.org/wiki/Declarația_Schuman\">Wikipedia, Declarația Schuman</a>, <a href=\"https://ro.wikipedia.org/wiki/Uniunea_Europeană\">Wikipedia, Uniunea Europeană</a>: anii aderărilor (ue.js, cu test).",
+    "Harta: Leaflet, cu contururile țărilor din <a href=\"https://www.naturalearthdata.com/\">Natural Earth</a> (domeniu public)."
+  ],
+  "lumea-azi": [
+    "Programa școlară de istorie pentru clasele a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Lumea postbelică”.",
+    "<a href=\"https://www.itu.int/itu-d/reports/statistics/2023/10/10/ff23-internet-use/\">Uniunea Internațională a Telecomunicațiilor, Facts and Figures 2023: Internet use</a> (67% în lume, 93% în țările cu venituri mari, 27% în cele cu venituri mici).",
+    "<a href=\"https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder\">Organizația Mondială a Sănătății, Gaming disorder</a>.",
+    "<a href=\"https://ro.wikipedia.org/wiki/Globalizare\">Wikipedia, Globalizare</a>, <a href=\"https://ro.wikipedia.org/wiki/Atentatele_din_11_septembrie_2001\">Wikipedia, Atentatele din 11 septembrie 2001</a>."
+  ],
+  "postbelica": [
+    "Programa școlară de istorie pentru clasele a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Lumea postbelică”.",
+    "Sursele celor patru lecții ale unității."
+  ],
+  "teste-u4": [
+    "Întrebări scrise după programa școlară și după sursele lecțiilor unității 4."
   ]
 }

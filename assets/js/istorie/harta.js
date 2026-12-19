@@ -16,11 +16,12 @@ export async function mountHarta(host, { center = [48, 15], zoom = 4, onPick, lu
     map.attributionControl.addAttribution('<a href="https://www.naturalearthdata.com/">Natural Earth</a>');
     const g = L.layerGroup().addTo(map);
     return {
-      show(P) {
+      // fit: încadrează punctele; etichetele stau permanent doar când sunt puține
+      show(P, fit = true) {
         g.clearLayers();
         P.forEach(([la, lo, n, t, c, d]) => L.circleMarker([la, lo], { radius: 9, color: '#0b1020', weight: 2, fillColor: c, fillOpacity: 1 })
-          .bindTooltip(n, { permanent: true, direction: typeof d === 'string' ? d : 'top', offset: d === 'bottom' ? [0, 8] : [0, -8], className: 'mtip' }).on('click', () => pick(n, t)).addTo(g));
-        if (P.length > 1) map.fitBounds(P.map(p => [p[0], p[1]]), { padding: [30, 30], maxZoom: 6 });
+          .bindTooltip(n, { permanent: P.length <= 12, direction: typeof d === 'string' ? d : 'top', offset: d === 'bottom' ? [0, 8] : [0, -8], className: 'mtip' }).on('click', () => pick(n, t)).addTo(g));
+        if (fit && P.length > 1) map.fitBounds(P.map(p => [p[0], p[1]]), { padding: [30, 30], maxZoom: 6 });
       },
     };
   } catch {

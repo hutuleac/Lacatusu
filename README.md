@@ -80,5 +80,6 @@ Progresul elevului (scoruri, note) se salvează doar în browser (`localStorage`
 | 1 · Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea | Marile alianțe, Primul Război Mondial, România în război, Tratatele de pace, Recapitulare, Teste U1 |
 | 2 · Perioada interbelică: o lume în schimbare | Viața cotidiană, Marea Criză, Democrație și totalitarism, Comunismul și nazismul, Recapitulare, Teste U2 |
 | 3 · Lumea în război | Agresiunea statelor totalitare, Al Doilea Război Mondial, România în război, Holocaustul, Recapitulare, Teste U3 |
+| 4 · Lumea postbelică | Reconstrucția, Războiul Rece, Uniunea Europeană, Lumea contemporană, Recapitulare, Teste U4 |
 
-Hărți Leaflet pe contururi Natural Earth (`assets/data/istorie/europa.json`), cronologie și convertor stil vechi / stil nou (`assets/js/istorie/timp.js`). Unitatea 4 e „În lucru”.
+Hărți Leaflet pe contururi Natural Earth (`assets/data/istorie/europa.json`), cronologie și convertor stil vechi / stil nou (`assets/js/istorie/timp.js`).

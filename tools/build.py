@@ -190,9 +190,12 @@ IST_UNITS = [
         ("teste-u3", "Teste recapitulative, unitatea 3", "10 teste cu notă, ca la sfârșitul unității", "10"),
     ]),
     ("Lumea postbelică", "Unitatea 4", [
-        ("razboiul-rece", "Războiul Rece", "Cum poate fi un război „rece”?", "❄"),
+        ("reconstructia", "Reconstrucția și drepturile omului", "Cum s-a ridicat Europa din ruine?", "↑"),
+        ("razboiul-rece", "Democrație și comunism: Războiul Rece", "Cum poate fi un război „rece”?", "❄"),
         ("uniunea-europeana", "Uniunea Europeană", "Cum au devenit dușmanii parteneri?", "★"),
         ("lumea-azi", "Lumea contemporană", "Ce înseamnă globalizarea pentru tine?", "◎"),
+        ("postbelica", "Recapitulare: lumea postbelică", "Ești gata de test?", "✓"),
+        ("teste-u4", "Teste recapitulative, unitatea 4", "10 teste cu notă, ca la sfârșitul unității", "10"),
     ]),
 ]
 

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reconstrucția și drepturile omului · Istorie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de istorie, clasa a VII-a: reconstrucția de după al Doilea Război Mondial, Planul Marshall, modele de dezvoltare economică în Vest și în Est, viața cotidiană de la dramele războiului la prosperitate, studiile de caz despre Declarația Universală a Drepturilor Omului și protestul tinerei generații.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Istorie 7 <span class="crumb">/ Reconstrucția</span></a>
+  <nav aria-label="Secțiuni"><a href="#ruine">Ruinele</a><a href="#marshall">Planul Marshall</a><a href="#laborator">Două modele</a><a href="#drepturi">Drepturile omului</a><a href="#tineri">Tinerii</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum s-a ridicat Europa din ruine?</h1>
+      <p class="lead">În 1945, orașe întregi erau distruse, milioane de oameni nu aveau casă, iar fabricile și podurile erau dărâmate. În Vest, ajutorul american prin <b>Planul Marshall</b> și economia de piață au adus, în 20 de ani, o prosperitate fără precedent: frigider, mașină și televizor în multe case. În Est, sub conducerea URSS, statul a reconstruit totul prin planuri centralizate, cu industrie grea, dar cu mai puține bunuri pentru oameni.</p>
+    </div>
+    <div class="panel figure"><svg id="heroRe" viewBox="0 0 400 300" role="img" aria-label="De la ruine la prosperitate: 1945, 1948, 1955, 1965"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">De ce au oferit SUA bani pentru reconstrucția Europei?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Pentru că Europa le cucerise</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Ca Europa să devină prosperă, stabilă și să nu aleagă comunismul</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Ca să cumpere teritorii</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Sărăcia ajuta partidele comuniste. O Europă prosperă era și un partener comercial pentru SUA.</p></div></div>
+  </div>
+</div></section>
+
+<section id="ruine"><div class="wrap">
+  <h2 class="in-view">De la dramele războiului…</h2>
+  <p>După 1945, milioane de oameni erau <b>refugiați</b>: prizonieri eliberați, supraviețuitori ai lagărelor, germani alungați din Europa de Est. Mâncarea se dădea pe cartelă ani buni după război. Femeile au curățat ruinele cărămidă cu cărămidă (în Germania li se spunea „femeile ruinelor”). Multe familii și-au căutat ani la rând rudele dispărute.</p>
+</div></section>
+
+<section id="marshall"><div class="wrap">
+  <h2 class="in-view">…la prosperitate: Planul Marshall</h2>
+  <p>Propus de secretarul de stat american <b>George Marshall</b>, în 1947, planul a dat statelor din Europa de Vest, între 1948 și 1952, ajutoare de peste 13 miliarde de dolari: alimente, mașini, materii prime și împrumuturi. URSS a interzis statelor din Est, inclusiv României, să-l accepte. În Germania de Vest, creșterea rapidă a fost numită <b>„miracolul economic”</b>. În anii 1950–1960, în Vest au apărut societatea de consum, concediile plătite și televizorul în casă.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Două modele de dezvoltare</h2>
+  <p class="lead in-view">Alege un aspect și compară.</p>
+  <div class="lab">
+    <div class="ctrl" style="grid-column:1/-1">
+      <div class="seg" id="mCrit" role="group" aria-label="Aspectul"><button data-v="0" aria-pressed="true">Proprietatea</button><button data-v="1">Prețurile</button><button data-v="2">Magazinele</button><button data-v="3">Libertatea</button></div>
+      <div class="cases" id="mCmp" style="grid-template-columns:repeat(2,1fr);margin-top:6px" aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="drepturi"><div class="wrap">
+  <h2 class="in-view">Studiu de caz: Declarația Universală a Drepturilor Omului</h2>
+  <p>După ororile războiului și ale Holocaustului, <b>ONU</b> a adoptat, pe <b>10 decembrie 1948</b>, <b>Declarația Universală a Drepturilor Omului</b>. Primul ei articol spune: „Toate ființele umane se nasc libere și egale în demnitate și în drepturi.” Declarația enumeră drepturi care aparțin fiecărui om, oriunde: dreptul la viață, la libertate, la un proces echitabil, la educație, libertatea de gândire și de exprimare. Ziua de 10 decembrie este Ziua Drepturilor Omului. Mulți ani, statele comuniste au semnat asemenea texte, dar nu le-au respectat.</p>
+</div></section>
+
+<section id="tineri"><div class="wrap">
+  <h2 class="in-view">Studiu de caz: protestul tinerei generații</h2>
+  <p>Copiii născuți după război au crescut în prosperitate, dar au contestat lumea părinților. Muzica rock (Elvis Presley, The Beatles), blugii și părul lung au devenit semne ale unei generații noi. În SUA, tinerii au protestat împotriva războiului din Vietnam și au sprijinit mișcarea pentru drepturile civile a lui <b>Martin Luther King</b>. În <b>1968</b>, studenții au ieșit în stradă în multe țări: la Paris, în mai 1968, protestele au paralizat Franța. În același an, la Praga, cehii și slovacii au cerut „socialism cu chip uman”, iar armatele Pactului de la Varșovia au invadat țara.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„România a primit ajutor prin Planul Marshall.”</div><div class="b"><small>Corect</small>URSS a interzis statelor din Est să-l accepte.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Declarația Drepturilor Omului e un tratat de pace.”</div><div class="b"><small>Corect</small>E un document al ONU despre drepturile fiecărui om, din 1948.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Protestele din 1968 au avut loc doar în SUA.”</div><div class="b"><small>Corect</small>Și la Paris, Praga, Berlin, Ciudad de México și în alte orașe.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Planul Marshall</b> (1948–1952): ajutor american pentru Europa de Vest; „miracolul economic”.</div>
+    <div>Vest: economie de piață, prosperitate. Est: economie planificată, industrie grea, lipsuri.</div>
+    <div><b>Declarația Universală a Drepturilor Omului</b> (10 decembrie 1948); protestele tinerilor din <b>1968</b>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de istorie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="razboiul-rece.html">Mai departe: Democrație și comunism: Războiul Rece →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de istorie pentru clasele a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Lumea postbelică”.</li><li><a href="https://ro.wikipedia.org/wiki/Planul_Marshall">Wikipedia, Planul Marshall</a>, <a href="https://ro.wikipedia.org/wiki/Declarația_Universală_a_Drepturilor_Omului">Wikipedia, Declarația Universală a Drepturilor Omului</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/istorie/reconstructia.js"></script>
+</body>
+</html>

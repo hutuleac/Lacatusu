@@ -100,7 +100,7 @@ mountQuest($('#quest'), 'solul', () => pickQuestions(BANK.solul, 7));
       ['Se sparge', 'Înghețul, apa și rădăcinile o crapă. Roca se sparge în bucăți tot mai mici: stratul C.'],
       ['Plantele', 'Pe roca mărunțită cresc plante. Rădăcinile lor intră printre bucăți și le sparg mai departe.'],
       ['Humusul', 'Frunzele și plantele moarte putrezesc. Din resturile lor se face humusul, negru și fertil: stratul A.'],
-      ['Solul', 'Ploaia spală săruri și argilă în stratul B. Acum ai un sol întreg. Durează mult: un singur centimetru se formează în sute de ani.'],
+      ['Solul', 'Ploaia spală săruri și argilă în stratul B. Acum ai un sol întreg. Durează foarte mult: pentru un singur centimetru de sol trec peste 1000 de ani.'],
     ],
     build(tl) {
       tl.addLabel('s0').to({}, { duration: .8 })

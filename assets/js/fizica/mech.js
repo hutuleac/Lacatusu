@@ -30,3 +30,14 @@ export function centroid(pts) {
 }
 // unghiul de răsturnare al unei cutii omogene pe pantă: tg α = lățime / înălțime
 export const tipAngle = (w, h) => Math.atan(w / h) * 180 / Math.PI;
+// unitățile 1–3: componentele unui vector, lucrul mecanic, puterea, randamentul, energia
+export const components = (F, deg) => ({ x: F * Math.cos(rad(deg)), y: F * Math.sin(rad(deg)) });
+export const work = (F, d, deg = 0) => { const L = F * d * Math.cos(rad(deg)); return Math.abs(L) < 1e-9 ? 0 : L; };
+export const power = (L, t) => L / t;
+// plan înclinat de înălțime h și lungime l, frecare mu: forța de urcare uniformă și randamentul
+export function incline(m, h, l, mu = 0, g = G) {
+  const sin = h / l, cos = Math.sqrt(1 - sin * sin), F = m * g * (sin + mu * cos);
+  return { F, eta: m * g * h / (F * l) };
+}
+export const kinetic = (m, v) => m * v * v / 2;
+export const elastic = (k, x) => k * x * x / 2;

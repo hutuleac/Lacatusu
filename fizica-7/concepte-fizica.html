@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recapitulare: vectori · Fizică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Recapitulare de fizică, clasa a VII-a, unitatea Concepte și modele matematice: mărimi scalare și vectoriale, compunerea și descompunerea vectorilor. Cu hartă animată, joc de sortare, exemplu rezolvat și misiune.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Fizică 7 <span class="crumb">/ Recapitulare U1</span></a>
+  <nav aria-label="Secțiuni"><a href="#tabel">Tot, într-un tabel</a><a href="#sorteaza">Sortează</a><a href="#exemplu">Exemplu</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ești gata de test?</h1>
+      <p class="lead">Unitatea 1 îți dă unealta pentru tot restul anului: vectorul. Cu el desenezi forțe, le aduni și le desfaci în bucăți.</p>
+    </div>
+    <div class="panel figure"><svg id="heroRec" viewBox="0 0 400 320" role="img" aria-label="Harta unității: vectorul, compunerea, descompunerea"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Care afirmație este <b>falsă</b>?</p>
+    <div class="opts" data-predict><button class="opt" data-ok="0"><span class="k">A</span>Masa este o mărime scalară</button><button class="opt" data-ok="1"><span class="k">B</span>Două forțe de 3 N și 4 N dau mereu 7 N</button><button class="opt" data-ok="0"><span class="k">C</span>Componenta orizontală a unei forțe e F · cos α</button></div>
+    <div class="reveal"><div><p><b>B.</b> Dau 7 N doar dacă au același sens. Perpendiculare dau 5 N, opuse 1 N.</p></div></div>
+  </div>
+</div></section>
+
+<section id="tabel"><div class="wrap">
+  <h2 class="in-view">Tot ce trebuie să știi, într-un tabel</h2>
+  <div class="scroll-x"><table class="tbl">
+    <thead><tr><th>Noțiunea</th><th>Ce trebuie să știi</th><th>Lecția</th></tr></thead>
+    <tbody><tr><td>Mărime scalară</td><td>număr și unitate: masa, timpul, temperatura, energia.</td><td><a href="marimi-vectoriale.html">Vectoriale</a></td></tr><tr><td>Mărime vectorială</td><td>și direcție, și sens: forța, viteza, deplasarea, greutatea.</td><td><a href="marimi-vectoriale.html">Vectoriale</a></td></tr><tr><td>Vectorul</td><td>punct de aplicație, direcție, sens, modul; se desenează la scară.</td><td><a href="marimi-vectoriale.html">Vectoriale</a></td></tr><tr><td>Aceeași direcție</td><td>același sens: R = F₁ + F₂; opuse: R = F₁ − F₂.</td><td><a href="compunerea-vectorilor.html">Compunerea</a></td></tr><tr><td>Unghi oarecare</td><td>regula paralelogramului sau a triunghiului; perpendiculare: R = √(F₁² + F₂²).</td><td><a href="compunerea-vectorilor.html">Compunerea</a></td></tr><tr><td>Mai multe forțe</td><td>regula poligonului; poligon închis: R = 0.</td><td><a href="compunerea-vectorilor.html">Compunerea</a></td></tr><tr><td>Componente</td><td>Fx = F cos α, Fy = F sin α; F = √(Fx² + Fy²).</td><td><a href="descompunerea-vectorilor.html">Descompunerea</a></td></tr></tbody>
+  </table></div>
+</div></section>
+
+<section id="sorteaza"><div class="wrap">
+  <h2 class="in-view">Joc: unde se potrivește?</h2>
+  <p class="lead in-view">Atinge o carte, apoi cutia în care se potrivește.</p>
+  <div id="sortRec"></div>
+</div></section>
+
+<section id="exemplu"><div class="wrap">
+  <h2 class="in-view">Exemplu rezolvat: trei forțe pe un inel</h2>
+  <p>Pe un inel trag 6 N spre est, 8 N spre nord și 6 N spre vest. Cât e rezultanta? Ce forță trebuie adăugată ca inelul să stea pe loc?</p>
+  <div data-steps><ol class="steps"><li>Forțele spre est și spre vest au același modul și sensuri opuse: se anulează.</li><li>Rămâne doar forța de 8 N spre nord: R = 8 N.</li><li>Ca inelul să stea pe loc, adaugi 8 N spre sud. Poligonul forțelor se închide.</li></ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips"><button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Distanța și deplasarea sunt același lucru.”</div><div class="b"><small>Corect</small>Distanța e un număr; deplasarea e un vector de la start la final.</div></div></button><button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Rezultanta e suma modulelor.”</div><div class="b"><small>Corect</small>Doar pentru forțe în același sens.</div></div></button><button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Fx = F · sin α, dacă α e față de orizontală.”</div><div class="b"><small>Corect</small>Fx = F · cos α; sinusul dă componenta verticală.</div></div></button></div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Opt lacăte, din toată unitatea. La fiecare rundă primești alte întrebări.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap"><div><b>Scalar</b>: număr și unitate. <b>Vector</b>: și direcție, și sens.</div><div><b>Compunere</b>: paralelogram, triunghi, poligon; perpendiculare: Pitagora.</div><div><b>Descompunere</b>: Fx = F cos α, Fy = F sin α.</div></div>
+  <p class="note" style="margin-top:18px">Recapitulare scrisă independent după programa școlară de clasa a VII-a. Nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="translatie.html">Mai departe: Echilibrul de translație →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de fizică pentru clasa a VII-a (2017), unitatea 1 „Concepte și modele matematice de studiu în fizică”.</li><li>Faptele și sursele lor sunt în fiecare lecție a unității.</li></ul></div></footer>
+<script type="module" src="../assets/js/fizica/concepte-fizica.js"></script>
+</body>
+</html>

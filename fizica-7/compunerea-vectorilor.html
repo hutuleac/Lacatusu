@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compunerea vectorilor · Fizică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de fizică, clasa a VII-a: compunerea vectorilor pe aceeași direcție, regula paralelogramului, a triunghiului și a poligonului, rezultanta a două forțe perpendiculare. Cu animație în pași și laborator cu două forțe.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Fizică 7 <span class="crumb">/ Compunerea vectorilor</span></a>
+  <nav aria-label="Secțiuni"><a href="#directie">Aceeași direcție</a><a href="#paralelogram">Paralelogramul</a><a href="#laborator">Laborator</a><a href="#poligon">Poligonul</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce 3 N și 4 N nu dau 7 N?</h1>
+      <p class="lead">Dacă trag în aceeași parte, dau 7 N. Dacă trag în unghi drept, dau 5 N. Vectorii nu se adună ca numerele: contează și unghiul dintre ei. Rezultatul se numește <b>rezultantă</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="heroCv" viewBox="0 0 400 320" role="img" aria-label="Regula triunghiului: forța de 4 N se mută cu originea în vârful forței de 3 N, iar rezultanta are 5 N"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Doi copii trag de o cutie cu câte 10 N. Cum trebuie să tragă ca să nu se miște deloc?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>În aceeași parte</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>În unghi drept</button>
+      <button class="opt" data-ok="1"><span class="k">C</span>În sensuri opuse, pe aceeași direcție</button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> Forțe egale și opuse se anulează: rezultanta e 0 N.</p></div></div>
+  </div>
+</div></section>
+
+<section id="directie"><div class="wrap">
+  <h2 class="in-view">Pe aceeași direcție</h2>
+  <div class="duo">
+    <div class="ask" style="margin:0"><h3>Același sens</h3><p style="margin:0">Modulele se adună: R = F₁ + F₂. Rezultanta are sensul lor comun.</p></div>
+    <div class="ask" style="margin:0"><h3>Sensuri opuse</h3><p style="margin:0">Modulele se scad: R = F₁ − F₂ (cea mare minus cea mică). Rezultanta are sensul forței mai mari.</p></div>
+  </div>
+</div></section>
+
+<section id="paralelogram"><div class="wrap">
+  <h2 class="in-view">Regula paralelogramului și a triunghiului</h2>
+  <p class="lead in-view">Când forțele fac un unghi, desenezi.</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Paralelogramul</b><span>Pui vectorii cu aceeași origine și completezi paralelogramul. Rezultanta e diagonala care pleacă din origine.</span></div>
+    <div class="case"><b>Triunghiul</b><span>Muți al doilea vector cu originea în vârful primului. Rezultanta unește originea primului cu vârful celui de-al doilea.</span></div>
+  </div>
+  <div class="formula in-view" style="font-size:clamp(1.4rem,4.5vw,2.2rem);margin:18px 0">perpendiculare: R = √(F₁² + F₂²)</div>
+  <p>Când forțele sunt perpendiculare, paralelogramul e un dreptunghi, iar rezultanta e ipotenuza: folosești teorema lui Pitagora. Pentru alte unghiuri, măsori diagonala pe desen, la scară.</p>
+  <div class="ask try">
+    <h3>Rândul tău: două forțe perpendiculare, de 5 N și 12 N. Cât e rezultanta?</h3>
+    <div class="row" data-check="13" data-yes="Corect: √(25 + 144) = √169 = 13 N." data-no="Ridică la pătrat, adună, apoi extrage radicalul."><input class="num" type="text" inputmode="decimal" aria-label="Rezultanta în newtoni"><span class="mute">N</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: două forțe pe un inel</h2>
+  <p class="lead in-view">Alege mărimile și unghiul dintre ele. Rezultanta (galben) e diagonala paralelogramului.</p>
+  <div class="lab">
+    <div class="figure"><svg id="cvLab" viewBox="0 0 320 300" role="img" aria-label="Două forțe pe un inel și rezultanta lor"></svg></div>
+    <div class="ctrl">
+      <b>F₁ (roșu)</b>
+      <div class="row"><button class="btn ghost" id="f1m">− 1 N</button><span class="zread" id="f1" style="font-size:1.5rem;min-width:4ch;text-align:center"></span><button class="btn ghost" id="f1p">+ 1 N</button></div>
+      <b>F₂ (albastru)</b>
+      <div class="row"><button class="btn ghost" id="f2m">− 1 N</button><span class="zread" id="f2" style="font-size:1.5rem;min-width:4ch;text-align:center"></span><button class="btn ghost" id="f2p">+ 1 N</button></div>
+      <b>Unghiul dintre ele</b>
+      <div class="seg" id="cvA" role="group" aria-label="Unghiul"><button data-v="0">0°</button><button data-v="60">60°</button><button data-v="90" aria-pressed="true">90°</button><button data-v="120">120°</button><button data-v="180">180°</button></div>
+      <div class="formula" style="font-size:1.3rem;margin:4px 0" id="cvRead" aria-live="polite"></div>
+      <div class="def" id="cvTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="poligon"><div class="wrap">
+  <h2 class="in-view">Mai multe forțe: regula poligonului</h2>
+  <p>Așezi vectorii unul după altul, fiecare cu originea în vârful celui dinainte. Rezultanta unește originea primului cu vârful ultimului. Dacă linia se închide și ajungi de unde ai plecat, rezultanta e zero și corpul e în echilibru: asta vei folosi la <a href="translatie.html">echilibrul de translație</a>.</p>
+  <div data-steps><ol class="steps">
+    <li>Trei forțe: 3 N spre est, 4 N spre nord, 3 N spre vest.</li>
+    <li>Le pui cap la coadă: mergi 3 spre est, 4 spre nord, 3 înapoi spre vest.</li>
+    <li>Estul și vestul se anulează. Rămâne <b id="pR"></b> spre nord.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Rezultanta e mereu suma forțelor.”</div><div class="b"><small>Corect</small>Doar dacă au același sens. Altfel e mai mică.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Rezultanta e cealaltă diagonală.”</div><div class="b"><small>Corect</small>E diagonala care pleacă din originea comună a vectorilor.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„3 N și 4 N perpendiculare dau 7 N.”</div><div class="b"><small>Corect</small>Dau √(9 + 16) = 5 N.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Același sens</b>: R = F₁ + F₂. <b>Sensuri opuse</b>: R = F₁ − F₂.</div>
+    <div><b>Perpendiculare</b>: R = √(F₁² + F₂²).</div>
+    <div><b>Paralelogram</b>: diagonala din origine. <b>Triunghi</b>: cap la coadă.</div>
+    <div><b>Poligon</b>: pentru mai multe forțe; dacă se închide, R = 0.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="descompunerea-vectorilor.html">Mai departe: Descompunerea vectorilor →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de fizică pentru clasa a VII-a (2017), unitatea 1: operații cu vectori (regula paralelogramului, a triunghiului, a poligonului).</li><li><a href="https://en.wikipedia.org/wiki/Parallelogram_of_force">Parallelogram of force</a> (Wikipedia).</li><li>Valorile din laborator sunt calculate în cod prin componente; desenele sunt schematice.</li></ul></div></footer>
+<script type="module" src="../assets/js/fizica/compunerea-vectorilor.js"></script>
+</body>
+</html>

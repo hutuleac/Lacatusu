@@ -1,0 +1,82 @@
+<!--{"gsap":true,"short":"Descompunerea vectorilor","desc":"Lecție interactivă de fizică, clasa a VII-a: descompunerea unui vector după două direcții perpendiculare, componentele Fx = F cos α și Fy = F sin α, sania trasă cu sfoara. Cu animație în pași și laborator.","nav":[["componente","Componente"],["laborator","Laborator"],["valori","Unghiuri"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce tragi sania mai ușor cu sfoara aproape de sol?</h1>
+      <p class="lead">Când tragi oblic, forța ta face două treburi deodată: o parte trage înainte, o parte ridică. Le găsești <b>descompunând</b> forța în două componente perpendiculare.</p>
+    </div>
+    <div class="panel figure"><svg id="heroDv" viewBox="0 0 400 320" role="img" aria-label="Forța pe sfoara saniei se descompune într-o componentă orizontală și una verticală"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Tragi sania cu 100 N. Când o mișcă înainte cel mai tare?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span>Sfoara orizontală</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>Sfoara la 45°</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Sfoara verticală</button>
+    </div>
+    <div class="reveal"><div><p><b>A.</b> Toți cei 100 N trag înainte. La 45°, doar ≈ 71 N; vertical, zero. (Pe zăpadă adâncă un unghi mic ajută, pentru că ridică puțin sania și scade frecarea.)</p></div></div>
+  </div>
+</div></section>
+
+<section id="componente"><div class="wrap">
+  <h2 class="in-view">Componentele unei forțe</h2>
+  <p class="lead in-view">Alegi două axe perpendiculare: x orizontal și y vertical. Din vârful forței cobori perpendiculare pe axe. Segmentele obținute sunt componentele.</p>
+  <div class="formula in-view" style="font-size:clamp(1.4rem,4.5vw,2.2rem);margin:18px 0">F<sub>x</sub> = F · cos α  ·  F<sub>y</sub> = F · sin α</div>
+  <p>α e unghiul dintre forță și axa x. Invers, din componente refaci forța: F = √(F<sub>x</sub>² + F<sub>y</sub>²). Descompunerea e compunerea făcută de-a-ndoaselea.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: sania</h2>
+  <p class="lead in-view">Alege forța și unghiul sforii. Verde trage înainte, albastru ridică.</p>
+  <div class="lab">
+    <div class="figure"><svg id="dvLab" viewBox="0 0 320 260" role="img" aria-label="Sania trasă de o sfoară oblică, cu cele două componente ale forței"></svg></div>
+    <div class="ctrl">
+      <b>Forța pe sfoară</b>
+      <div class="seg" id="dvF" role="group" aria-label="Forța"><button data-v="50">50 N</button><button data-v="100" aria-pressed="true">100 N</button><button data-v="200">200 N</button></div>
+      <b>Unghiul cu orizontala</b>
+      <div class="seg" id="dvA" role="group" aria-label="Unghiul"><button data-v="0">0°</button><button data-v="30" aria-pressed="true">30°</button><button data-v="45">45°</button><button data-v="60">60°</button><button data-v="90">90°</button></div>
+      <div class="formula" style="font-size:1.2rem;margin:4px 0" id="dvRead" aria-live="polite"></div>
+      <div class="def" id="dvTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="valori"><div class="wrap">
+  <h2 class="in-view">Unghiurile de la test</h2>
+  <div class="scroll-x"><table class="tbl">
+    <thead><tr><th>α</th><th>cos α</th><th>sin α</th><th>pentru F = 100 N</th></tr></thead>
+    <tbody id="trig"></tbody>
+  </table></div>
+  <div class="ask try">
+    <h3>Rândul tău: o forță de 40 N face 60° cu orizontala. Cât e componenta verticală? (sin 60° ≈ 0,87)</h3>
+    <div class="row" data-check="34.64" data-tol="0.5" data-yes="Corect: 40 · 0,87 ≈ 34,6 N." data-no="Componenta verticală e F · sin α."><input class="num" type="text" inputmode="decimal" aria-label="Componenta în newtoni"><span class="mute">N</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Componentele adunate dau forța: Fx + Fy = F.”</div><div class="b"><small>Corect</small>Se adună ca vectori: F = √(Fx² + Fy²).</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Orizontala merge cu sinus.”</div><div class="b"><small>Corect</small>Dacă α e față de orizontală: Fx = F cos α, Fy = F sin α.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Descompunere</b>: un vector se înlocuiește cu două componente perpendiculare.</div>
+    <div><b>F<sub>x</sub> = F cos α</b>, <b>F<sub>y</sub> = F sin α</b> (α față de orizontală).</div>
+    <div><b>F = √(F<sub>x</sub>² + F<sub>y</sub>²)</b>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>

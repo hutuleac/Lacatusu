@@ -1,0 +1,93 @@
+<!--{"gsap":true,"short":"Mărimi vectoriale","desc":"Lecție interactivă de fizică, clasa a VII-a: mărimi fizice scalare și vectoriale, elementele unui vector (punct de aplicație, direcție, sens, modul), distanță și deplasare, reprezentarea la scară. Cu animație în pași, joc de sortare și laborator.","nav":[["scalare","Scalare"],["vectorul","Vectorul"],["laborator","Laborator"],["sorteaza","Sortează"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ai mers 400 m și ai ajuns tot acasă. Cât te-ai deplasat?</h1>
+      <p class="lead">Zero. Distanța spune doar <i>cât</i> ai mers. Deplasarea spune și <i>încotro</i>. Unele mărimi fizice au nevoie doar de un număr. Altele, de un număr și de o săgeată: sunt <b>mărimi vectoriale</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="heroMv" viewBox="0 0 400 320" role="img" aria-label="Un copil ocolește un cvartal de 400 m și se întoarce acasă: distanța e 400 m, deplasarea zero"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Îți spun: „Am împins dulapul cu 200 N.” Știi destul ca să desenezi ce s-a întâmplat?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Da, 200 N spune tot</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Nu, lipsește încotro am împins</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Nu, lipsește masa dulapului</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Spre perete sau spre ușă? În sus sau în jos? Forța are nevoie de direcție și sens. E o mărime vectorială.</p></div></div>
+  </div>
+</div></section>
+
+<section id="scalare"><div class="wrap">
+  <h2 class="in-view">Scalare și vectoriale</h2>
+  <div class="duo">
+    <div class="ask" style="margin:0"><h3>Mărimi scalare</h3><p style="margin:0">Le descrii complet cu <b>un număr și o unitate</b>: masa (2 kg), timpul (5 s), temperatura (20 °C), volumul, densitatea, distanța, energia.</p></div>
+    <div class="ask" style="margin:0"><h3>Mărimi vectoriale</h3><p style="margin:0">Au nevoie și de <b>direcție și sens</b>: forța, viteza, deplasarea, greutatea. Le reprezinți printr-o săgeată și scrii o săgeată deasupra simbolului: F⃗, v⃗.</p></div>
+  </div>
+</div></section>
+
+<section id="vectorul"><div class="wrap">
+  <h2 class="in-view">Ce are un vector</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(4,1fr)">
+    <div class="case"><b>Punct de aplicație</b><span>unde începe săgeata: locul unde acționează forța.</span></div>
+    <div class="case"><b>Direcție</b><span>dreapta pe care stă săgeata: orizontală, verticală, oblică.</span></div>
+    <div class="case"><b>Sens</b><span>încotro arată vârful: pe aceeași direcție sunt două sensuri.</span></div>
+    <div class="case"><b>Modul</b><span>cât de mare e: lungimea săgeții, la scară.</span></div>
+  </div>
+  <p style="margin-top:18px">Ca să desenezi o forță, alegi o <b>scară</b>, de exemplu 1 cm = 10 N. O forță de 30 N devine o săgeată de 3 cm. Doi vectori sunt egali doar dacă au același modul, aceeași direcție și același sens.</p>
+  <div class="ask try">
+    <h3>Rândul tău: la scara 1 cm = 25 N, cât de lungă e săgeata pentru o forță de 150 N?</h3>
+    <div class="row" data-check="6" data-yes="Corect: 150 / 25 = 6 cm." data-no="Împarte forța la câți newtoni înseamnă un centimetru."><input class="num" type="text" inputmode="decimal" aria-label="Lungimea în centimetri"><span class="mute">cm</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: distanță sau deplasare?</h2>
+  <p class="lead in-view">Fă pași pe hartă. Linia gri e drumul tău, săgeata galbenă e deplasarea: de la start până unde ești acum.</p>
+  <div class="lab">
+    <div class="figure"><svg id="walk" viewBox="0 0 300 300" role="img" aria-label="Harta cu drumul parcurs și săgeata deplasării"></svg></div>
+    <div class="ctrl">
+      <b>Fă un pas de 100 m</b>
+      <div class="row"><button class="btn ghost" id="wN">↑ nord</button><button class="btn ghost" id="wS">↓ sud</button><button class="btn ghost" id="wE">→ est</button><button class="btn ghost" id="wV">← vest</button></div>
+      <div class="row"><button class="btn ghost" id="wR">↺ de la capăt</button></div>
+      <div class="formula" style="font-size:1.2rem;margin:4px 0" id="wRead" aria-live="polite"></div>
+      <div class="def" id="wTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="sorteaza"><div class="wrap">
+  <h2 class="in-view">Joc: scalar sau vector?</h2>
+  <p class="lead in-view">Atinge o mărime, apoi cutia potrivită.</p>
+  <div id="sortMv"></div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Distanța și deplasarea sunt același lucru.”</div><div class="b"><small>Corect</small>Distanța e drumul parcurs (scalar). Deplasarea e săgeata de la start la final (vector).</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Masa e vectorială, că apasă în jos.”</div><div class="b"><small>Corect</small>Masa e scalară. Greutatea, forța cu care Pământul trage corpul, e vectorială.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Direcția și sensul sunt același lucru.”</div><div class="b"><small>Corect</small>Direcția e dreapta (de exemplu verticala); sensul e încotro pe ea (în sus sau în jos).</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Scalară</b>: număr și unitate (masa, timpul, energia).</div>
+    <div><b>Vectorială</b>: număr, unitate, direcție și sens (forța, viteza, deplasarea).</div>
+    <div><b>Vectorul</b>: punct de aplicație, direcție, sens, modul. Se desenează la scară.</div>
+    <div><b>Distanța</b> e drumul parcurs; <b>deplasarea</b>, săgeata de la start la final.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>

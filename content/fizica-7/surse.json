@@ -82,5 +82,24 @@
   "statica-fluidelor": [
     "Manualul de fizică pentru clasa a VII-a, capitolul V „Statica fluidelor” (rezumat, activități de evaluare, teste de evaluare).",
     "Faptele suplimentare și sursele lor sunt în fiecare lecție a unității."
+  ],
+  "marimi-vectoriale": [
+    "Programa școlară de fizică pentru clasa a VII-a (Ministerul Educației, 2017), unitatea „Concepte și modele matematice de studiu în fizică”: mărimi scalare și vectoriale.",
+    "<a href=\"https://en.wikipedia.org/wiki/Euclidean_vector\">Euclidean vector</a> și <a href=\"https://en.wikipedia.org/wiki/Displacement_(geometry)\">Displacement</a> (Wikipedia): elementele vectorului, distanță și deplasare.",
+    "Desenele și laboratorul sunt făcute pentru această pagină și sunt schematice."
+  ],
+  "compunerea-vectorilor": [
+    "Programa școlară de fizică pentru clasa a VII-a (2017), unitatea 1: operații cu vectori (regula paralelogramului, a triunghiului, a poligonului).",
+    "<a href=\"https://en.wikipedia.org/wiki/Parallelogram_of_force\">Parallelogram of force</a> (Wikipedia).",
+    "Valorile din laborator sunt calculate în cod prin componente; desenele sunt schematice."
+  ],
+  "descompunerea-vectorilor": [
+    "Programa școlară de fizică pentru clasa a VII-a (2017), unitatea 1: descompunerea unui vector după două direcții perpendiculare.",
+    "<a href=\"https://en.wikipedia.org/wiki/Vector_projection\">Vector projection</a> (Wikipedia).",
+    "Componentele sunt calculate în cod; desenele sunt schematice."
+  ],
+  "concepte-fizica": [
+    "Programa școlară de fizică pentru clasa a VII-a (2017), unitatea 1 „Concepte și modele matematice de studiu în fizică”.",
+    "Faptele și sursele lor sunt în fiecare lecție a unității."
   ]
 }

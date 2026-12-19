@@ -51,6 +51,26 @@ UNITS = [
 ]
 
 FIZ_UNITS = [
+    ("Concepte și modele matematice", "Unitatea 1", [
+        ("marimi-vectoriale", "Mărimi scalare și vectoriale", "Ai mers 400 m și ai ajuns tot acasă. Cât te-ai deplasat?", "→"),
+        ("compunerea-vectorilor", "Compunerea vectorilor", "De ce doi oameni care trag cu 3 N și 4 N nu dau 7 N?", "+"),
+        ("descompunerea-vectorilor", "Descompunerea vectorilor", "De ce e mai ușor să tragi sania cu sfoara aproape de sol?", "x,y"),
+        ("concepte-fizica", "Recapitulare: vectori", "Ești gata de test?", "✓"),
+    ]),
+    ("Interacțiuni", "Unitatea 2", [
+        ("interactiunea", "Interacțiunea. Forța", "Cine împinge racheta în spațiu, unde n-are de ce să se sprijine?", "F"),
+        ("greutatea", "Greutatea", "Cât ai cântări pe Lună?", "G"),
+        ("forta-elastica", "Forța elastică", "Cum știe cântarul de bucătărie cât pui în el?", "k"),
+        ("frecarea", "Forța de frecare", "De ce alunecă pantofii pe gheață, dar nu pe asfalt?", "μ"),
+        ("interactiuni", "Recapitulare: interacțiuni", "Ești gata de test?", "✓"),
+    ]),
+    ("Lucrul mecanic. Energie", "Unitatea 3", [
+        ("lucrul-mecanic", "Lucrul mecanic", "Ții un ghiozdan greu o oră. Ai efectuat lucru mecanic?", "L"),
+        ("puterea", "Puterea mecanică", "De ce obosești mai tare urcând scările în fugă?", "W"),
+        ("randamentul", "Planul înclinat. Randamentul", "De ce drumurile de munte urcă în serpentine?", "η"),
+        ("energia-mecanica", "Energia mecanică", "De unde ia viteză vagonetul din montagne russe?", "E"),
+        ("lucrul-energie", "Recapitulare: lucru mecanic și energie", "Ești gata de test?", "✓"),
+    ]),
     ("Echilibrul corpurilor", "Unitatea 4", [
         ("translatie", "Echilibrul de translație", "De ce stă inelul pe loc când trei oameni îl trag?", "R=0"),
         ("momentul-fortei", "Momentul forței. Echilibrul de rotație", "De ce clanța e departe de balamale?", "M"),
@@ -68,6 +88,13 @@ FIZ_UNITS = [
         ("legea-arhimede", "Legea lui Arhimede. Aplicații", "Cum plutește un vapor de oțel?", "FA"),
         ("statica-fluidelor", "Recapitulare: statica fluidelor", "Ești gata de test?", "✓"),
         ("teste-u5", "Teste recapitulative, unitatea 5", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+    ("Unde mecanice. Sunetul", "Unitatea 6", [
+        ("oscilatii", "Oscilații mecanice", "De ce un leagăn are propriul lui ritm?", "T"),
+        ("undele", "Unde mecanice", "Ce pleacă din locul unde arunci pietricica în lac?", "λ"),
+        ("sunetul", "Sunetul. Propagarea", "Cât de departe a căzut fulgerul?", "v"),
+        ("caracteristicile-sunetului", "Caracteristicile sunetului", "De ce sună altfel aceeași notă la pian și la vioară?", "Hz"),
+        ("sunetul-recap", "Recapitulare: unde și sunet", "Ești gata de test?", "✓"),
     ]),
 ]
 
@@ -138,9 +165,17 @@ ICONS = {
     # pârghie pe reazem, cu două greutăți
     "parghie": '<path d="M6 30l52-10"/><path d="M32 25l-8 20h16z"/><rect x="8" y="20" width="10" height="10" rx="2"/><rect x="44" y="9" width="12" height="12" rx="2"/><path d="M14 52h36"/>',
     # pahar cu lichid și corp care plutește
+    # două săgeți și rezultanta lor
+    "vector": '<path d="M10 54L50 14"/><path d="M36 14h14v14"/><path d="M10 54h30" opacity=".6"/><path d="M40 54V24" opacity=".6"/>',
+    # resort cu greutate
+    "resort": '<path d="M32 4v8l-10 4 20 6-20 6 20 6-20 6 10 4v6"/><rect x="20" y="50" width="24" height="10" rx="2"/>',
+    # fulger: energie
+    "energie": '<path d="M36 4L14 36h16l-4 24 24-34H34z"/>',
+    # undă sinusoidală
+    "unda": '<path d="M4 32c6-18 10-18 14 0s8 18 14 0 8-18 14 0 8 18 14 0"/>',
     "fluid": '<path d="M12 10l4 46h32l4-46"/><path d="M14 30c6-3 12 3 18 0s12-3 18 0"/><rect x="24" y="22" width="16" height="14" rx="2"/><path d="M32 44v8M28 48l4 4 4-4"/>',
 }
-COLORS = ["var(--e)", "var(--acc)", "var(--p)", "var(--ok)"]
+COLORS = ["var(--e)", "var(--acc)", "var(--p)", "var(--ok)", "var(--e)", "var(--acc)"]
 
 ELEMENTS_BONUS = """<section class="bonus">
     <h2>Primele 20 de elemente</h2>
@@ -159,10 +194,10 @@ SUBJECTS = {
         desc="Lecții interactive gratuite de chimie pentru clasa a VII-a: laboratorul, substanțe și amestecuri, aerul, apa, solul, soluții, atomul, tabelul periodic, ioni, molecule și calcule, cu modele 3D, laboratoare și misiuni."),
     "fizica-7": dict(
         name="Fizică", short="Fizică 7", grade="clasa a VII-a", src=ROOT / "content" / "fizica-7", js="fizica/", units=FIZ_UNITS,
-        icons=["parghie", "fluid"],
-        lead="Echilibrul corpurilor și statica fluidelor, ca în manual. Celelalte unități urmează.",
-        search="Caută: pârghie, presiune, Arhimede…", bonus="",
-        tagline="Pârghii, scripeți, presiune și plutire, cu laboratoare în care tragi și scufunzi.",
+        icons=["vector", "resort", "energie", "parghie", "fluid", "unda"],
+        lead="Șase unități, ca în manual. Alege una sau caută direct ce te interesează.",
+        search="Caută: forță, energie, presiune, sunet…", bonus="",
+        tagline="Vectori, forțe, energie, echilibru, fluide și sunet, cu laboratoare în care tragi, scufunzi și asculți.",
         desc="Lecții interactive gratuite de fizică pentru clasa a VII-a: echilibrul de translație și de rotație, pârghia, scripetele, centrul de greutate, presiunea, legea lui Pascal și legea lui Arhimede, cu laboratoare și teste."),
 }
 for S in SUBJECTS.values():

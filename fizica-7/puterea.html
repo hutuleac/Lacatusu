@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Puterea mecanică · Fizică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de fizică, clasa a VII-a: puterea mecanică P = L / t, wattul, calul-putere, P = F · v, kilowatt-ora. Cu animație în pași și laborator în care urci scările și îți calculezi puterea.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Fizică 7 <span class="crumb">/ Puterea mecanică</span></a>
+  <nav aria-label="Secțiuni"><a href="#definitie">P = L / t</a><a href="#laborator">Laborator</a><a href="#viteza">P = F · v</a><a href="#unitati">Unități</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce obosești mai tare urcând scările în fugă?</h1>
+      <p class="lead">Ajungi la același etaj, deci faci același lucru mecanic. Dar îl faci în mai puțin timp. Cât de repede efectuezi lucru mecanic spune <b>puterea</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="heroPu" viewBox="0 0 400 320" role="img" aria-label="Doi copii urcă aceleași scări: unul în 15 secunde, altul în 5 secunde; lucrul mecanic e același, puterea e de trei ori mai mare"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Un lift urcă 10 persoane la etajul 5 în 20 s. Altul urcă tot 10 persoane la etajul 5 în 40 s. Ce au diferit?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Lucrul mecanic</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Puterea</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Nimic</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Aceeași greutate, aceeași înălțime: același lucru mecanic. Primul lift îl face în jumătate din timp, deci are puterea dublă.</p></div></div>
+  </div>
+</div></section>
+
+<section id="definitie"><div class="wrap">
+  <h2 class="in-view">P = L / t</h2>
+  <div class="formula in-view" style="font-size:clamp(1.6rem,5vw,2.6rem);margin:18px 0">P = L / t</div>
+  <p>Unitatea în SI e <b>wattul</b> (W): <b>1 W = 1 J / 1 s</b>. Se numește după James Watt (1736–1819), inginerul scoțian care a îmbunătățit motorul cu abur. Tot el a introdus calul-putere, ca să compare motoarele cu caii pe care îi înlocuiau.</p>
+  <div class="ask try">
+    <h3>Rândul tău: o macara ridică 4 000 N la 15 m în 20 s. Ce putere are?</h3>
+    <div class="row" data-check="3000" data-yes="Corect: L = 4 000 · 15 = 60 000 J; P = 60 000 / 20 = 3 000 W." data-no="Calculează întâi L = G · h, apoi împarte la timp."><input class="num" type="text" inputmode="decimal" aria-label="Puterea în wați"><span class="mute">W</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: cât de puternic ești pe scări?</h2>
+  <p class="lead in-view">Alege masa, câte etaje urci (3 m fiecare) și în cât timp.</p>
+  <div class="lab">
+    <div class="figure"><svg id="puLab" viewBox="0 0 320 240" role="img" aria-label="Scări și bara puterii, comparată cu un bec și un cal"></svg></div>
+    <div class="ctrl">
+      <b>Masa ta</b>
+      <div class="seg" id="puM" role="group" aria-label="Masa"><button data-v="40" aria-pressed="true">40 kg</button><button data-v="50">50 kg</button><button data-v="60">60 kg</button></div>
+      <b>Etaje</b>
+      <div class="seg" id="puE" role="group" aria-label="Etaje"><button data-v="1">1</button><button data-v="2" aria-pressed="true">2</button><button data-v="4">4</button></div>
+      <div class="row"><button class="btn ghost" id="puTm">− 2 s</button><span class="zread" id="puT" style="font-size:1.6rem;min-width:4ch;text-align:center"></span><button class="btn ghost" id="puTp">+ 2 s</button></div>
+      <div class="formula" style="font-size:1.15rem;margin:4px 0" id="puRead" aria-live="polite"></div>
+      <div class="def" id="puTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">g = 10 N/kg. Socotim doar lucrul făcut împotriva greutății; corpul mai consumă energie și pe altele.</p>
+</div></section>
+
+<section id="viteza"><div class="wrap">
+  <h2 class="in-view">P = F · v</h2>
+  <p>Dacă forța împinge corpul cu viteză constantă, L = F · d și d = v · t, deci <b>P = F · v</b>. De aceea camioanele urcă rampele încet: motorul are o putere limitată, iar pentru o forță mare trebuie să scadă viteza.</p>
+  <div data-steps><ol class="steps">
+    <li>O mașină merge uniform cu 72 km/h = 20 m/s.</li>
+    <li>Rezistența aerului și frecările însumează 1 500 N, deci motorul trage cu 1 500 N.</li>
+    <li>P = 1 500 · 20 = <b>30 000 W = 30 kW</b>, adică circa <b id="pCP"></b> cai-putere.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+</div></section>
+
+<section id="unitati"><div class="wrap">
+  <h2 class="in-view">Unități</h2>
+  <div class="scroll-x"><table class="tbl">
+    <thead><tr><th>Unitatea</th><th>Cât face</th><th>Unde o întâlnești</th></tr></thead>
+    <tbody>
+      <tr><td>watt (W)</td><td>1 J/s</td><td>becuri, încărcătoare</td></tr>
+      <tr><td>kilowatt (kW)</td><td>1 000 W</td><td>motoare, aragaze electrice</td></tr>
+      <tr><td>cal-putere (CP)</td><td>≈ 735,5 W</td><td>mașini</td></tr>
+      <tr><td>kilowatt-oră (kWh)</td><td>3 600 000 J</td><td>e <b>energie</b>, nu putere: factura de curent</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Cine urcă mai repede face mai mult lucru mecanic.”</div><div class="b"><small>Corect</small>Același lucru mecanic; doar puterea e mai mare.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„kWh e o unitate de putere.”</div><div class="b"><small>Corect</small>E energie: putere ori timp.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Timpul se pune în minute.”</div><div class="b"><small>Corect</small>Pentru wați, timpul trebuie în secunde.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>P = L / t</b>, în wați: 1 W = 1 J/s.</div>
+    <div>La viteză constantă: <b>P = F · v</b>.</div>
+    <div>1 CP ≈ 735,5 W; 1 kWh = 3 600 000 J (energie).</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="randamentul.html">Mai departe: Planul înclinat. Randamentul →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Lucrul mecanic. Energie”: puterea mecanică.</li><li><a href="https://en.wikipedia.org/wiki/James_Watt">James Watt</a> (Wikipedia): 1736–1819, motorul cu abur și calul-putere.</li><li><a href="https://en.wikipedia.org/wiki/Horsepower">Horsepower</a> (Wikipedia): calul-putere metric ≈ 735,5 W.</li><li>Valorile din laborator sunt calculate în cod cu g = 10 N/kg.</li></ul></div></footer>
+<script type="module" src="../assets/js/fizica/puterea.js"></script>
+</body>
+</html>

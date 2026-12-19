@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recapitulare: lucru mecanic și energie · Fizică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Recapitulare de fizică, clasa a VII-a, unitatea Lucrul mecanic. Energie: lucrul mecanic, puterea, planul înclinat, randamentul, energia cinetică și potențială, conservarea energiei. Cu hartă animată, joc de sortare, problemă rezolvată și misiune.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Fizică 7 <span class="crumb">/ Recapitulare U3</span></a>
+  <nav aria-label="Secțiuni"><a href="#tabel">Tot, într-un tabel</a><a href="#sorteaza">Sortează</a><a href="#exemplu">Exemplu</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ești gata de test?</h1>
+      <p class="lead">Unitatea 3 leagă forța de mișcare: cât lucru mecanic faci, cât de repede, cu ce randament și unde se duce energia.</p>
+    </div>
+    <div class="panel figure"><svg id="heroRec" viewBox="0 0 400 320" role="img" aria-label="Harta unității: lucrul mecanic, puterea, randamentul, energia"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Care afirmație este <b>falsă</b>?</p>
+    <div class="opts" data-predict><button class="opt" data-ok="0"><span class="k">A</span>Ții o ladă nemișcată: L = 0</button><button class="opt" data-ok="1"><span class="k">B</span>Planul înclinat fără frecare îți micșorează lucrul mecanic</button><button class="opt" data-ok="0"><span class="k">C</span>La viteză dublă, energia cinetică crește de 4 ori</button></div>
+    <div class="reveal"><div><p><b>B.</b> Îți micșorează forța, nu lucrul mecanic: drumul e mai lung.</p></div></div>
+  </div>
+</div></section>
+
+<section id="tabel"><div class="wrap">
+  <h2 class="in-view">Tot ce trebuie să știi, într-un tabel</h2>
+  <div class="scroll-x"><table class="tbl">
+    <thead><tr><th>Noțiunea</th><th>Ce trebuie să știi</th><th>Lecția</th></tr></thead>
+    <tbody><tr><td>Lucrul mecanic</td><td>L = F · d (în general F · d · cos α), în J; motor, rezistent sau zero.</td><td><a href="lucrul-mecanic.html">Lucrul mecanic</a></td></tr><tr><td>Lucrul greutății</td><td>± m · g · h; depinde doar de diferența de înălțime.</td><td><a href="lucrul-mecanic.html">Lucrul mecanic</a></td></tr><tr><td>Puterea</td><td>P = L / t, în W; la viteză constantă P = F · v; 1 CP ≈ 735,5 W.</td><td><a href="puterea.html">Puterea</a></td></tr><tr><td>Planul înclinat</td><td>F = G · h / l fără frecare; câștigi la forță, pierzi la drum.</td><td><a href="randamentul.html">Randamentul</a></td></tr><tr><td>Randamentul</td><td>η = L<sub>u</sub> / L<sub>c</sub> &lt; 100%.</td><td><a href="randamentul.html">Randamentul</a></td></tr><tr><td>Energia cinetică</td><td>E<sub>c</sub> = m v² / 2.</td><td><a href="energia-mecanica.html">Energia</a></td></tr><tr><td>Energia potențială</td><td>E<sub>p</sub> = m g h; elastică k x² / 2.</td><td><a href="energia-mecanica.html">Energia</a></td></tr><tr><td>Conservarea</td><td>E<sub>c</sub> + E<sub>p</sub> = constant fără frecări.</td><td><a href="energia-mecanica.html">Energia</a></td></tr></tbody>
+  </table></div>
+</div></section>
+
+<section id="sorteaza"><div class="wrap">
+  <h2 class="in-view">Joc: unde se potrivește?</h2>
+  <p class="lead in-view">Atinge o carte, apoi cutia în care se potrivește.</p>
+  <div id="sortRec"></div>
+</div></section>
+
+<section id="exemplu"><div class="wrap">
+  <h2 class="in-view">Problemă rezolvată: macaraua</h2>
+  <p>O macara ridică uniform o grindă de 400 kg la 15 m în 30 s. Motorul consumă 80 kJ. Află lucrul util, puterea utilă și randamentul. (g = 10 N/kg)</p>
+  <div data-steps><ol class="steps"><li>Greutatea: G = 400 · 10 = 4 000 N.</li><li>Lucrul util: L<sub>u</sub> = 4 000 · 15 = 60 000 J = 60 kJ.</li><li>Puterea utilă: P = 60 000 / 30 = 2 000 W = 2 kW.</li><li>Randamentul: η = 60 / 80 = 0,75 = <b>75%</b>. Restul de 20 kJ s-a pierdut prin frecări, ca și căldură.</li></ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips"><button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Cine urcă mai repede face mai mult lucru mecanic.”</div><div class="b"><small>Corect</small>Același lucru; puterea e mai mare.</div></div></button><button class="flip"><div class="in"><div class="f"><small>Greșit</small>„kWh e unitate de putere.”</div><div class="b"><small>Corect</small>E unitate de energie.</div></div></button><button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Corpul greu cade mai repede.”</div><div class="b"><small>Corect</small>Fără aer, v = √(2gh), fără masă.</div></div></button></div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Opt lacăte, din toată unitatea. La fiecare rundă primești alte întrebări.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap"><div><b>L = F · d</b>; <b>P = L / t</b>; <b>η = L<sub>u</sub> / L<sub>c</sub></b>.</div><div><b>E<sub>c</sub> = m v² / 2</b>, <b>E<sub>p</sub> = m g h</b>.</div><div>Fără frecări, <b>E<sub>c</sub> + E<sub>p</sub></b> se conservă.</div></div>
+  <p class="note" style="margin-top:18px">Recapitulare scrisă independent după programa școlară de clasa a VII-a. Nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="translatie.html">Mai departe: Echilibrul de translație →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Lucrul mecanic. Energie”.</li><li>Faptele și sursele lor sunt în fiecare lecție a unității.</li></ul></div></footer>
+<script type="module" src="../assets/js/fizica/lucrul-energie.js"></script>
+</body>
+</html>

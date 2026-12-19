@@ -79,3 +79,43 @@ Object.assign(MORE, {
  {"id":"ir1","t":"match","q":"Potrivește forța cu formula ei.","pairs":[["greutatea","G = m · g"],["forța elastică","F = k · Δl"],["forța de frecare","F = μ · N"]],"e":"Cele trei formule ale unității."},
  {"id":"ir2","t":"mcq","q":"Un corp de 2 kg atârnă de un resort cu k = 100 N/m. Ce alungire are? (g = 10 N/kg)","o":["2 cm","20 cm","0,2 cm","200 cm"],"a":1,"e":"Δl = m g / k = 20 / 100 = 0,2 m = 20 cm."}
 ]});
+Object.assign(MORE, {
+"lucrul-mecanic": [
+ {"id":"lm1","t":"num","q":"Împingi o ladă cu 50 N pe 4 m, în sensul mișcării. Cât lucru mecanic efectuezi, în J?","a":200,"u":"J","e":"L = F · d = 50 · 4 = 200 J."},
+ {"id":"lm2","t":"mcq","q":"1 J este lucrul mecanic al unei forțe de:","o":["1 N pe 1 m","1 kg pe 1 m","1 N în 1 s","1 W pe 1 m"],"a":0,"e":"1 J = 1 N · 1 m."},
+ {"id":"lm3","t":"tf","q":"Ții un ghiozdan nemișcat în mână: forța ta nu efectuează lucru mecanic.","a":true,"e":"Fără deplasare, L = 0, oricât de obosit ai fi."},
+ {"id":"lm4","t":"tf","q":"Forța de frecare efectuează un lucru mecanic rezistent (negativ).","a":true,"e":"Are sens opus deplasării."},
+ {"id":"lm5","t":"num","q":"Ridici uniform un corp de 3 kg la 2 m. Cât lucru mecanic efectuezi tu, în J? (g = 10 N/kg)","a":60,"u":"J","e":"Tragi cu F = G = 30 N pe 2 m: L = 60 J. Greutatea face în același timp −60 J."},
+ {"id":"lm6","t":"mcq","q":"Cărați un geamantan pe orizontală, ținându-l de mâner. Ce lucru face forța care îl ține?","o":["pozitiv","negativ","zero","depinde de viteză"],"a":2,"e":"Forța e verticală, deplasarea orizontală: unghi de 90°, L = 0."},
+ {"id":"lm7","t":"num","q":"Tragi o sanie cu 100 N la 60° față de orizontală, pe 10 m. Cât e lucrul mecanic, în J? (cos 60° = 0,5)","a":500,"u":"J","e":"L = F · d · cos 60° = 100 · 10 · 0,5 = 500 J."}
+],
+"puterea": [
+ {"id":"pu1","t":"num","q":"Un motor efectuează 6 000 J în 30 s. Ce putere are, în W?","a":200,"u":"W","e":"P = L / t = 6 000 / 30 = 200 W."},
+ {"id":"pu2","t":"mcq","q":"1 W înseamnă:","o":["1 J în fiecare secundă","1 N pe 1 m","1 J în fiecare oră","1 N în 1 s"],"a":0,"e":"1 W = 1 J/s."},
+ {"id":"pu3","t":"num","q":"Un elev de 50 kg urcă 3 m de scări în 5 s. Ce putere dezvoltă, în W? (g = 10 N/kg)","a":300,"u":"W","e":"L = 500 · 3 = 1 500 J; P = 1 500 / 5 = 300 W."},
+ {"id":"pu4","t":"tf","q":"Două macarale ridică aceeași greutate la aceeași înălțime. Cea mai rapidă are puterea mai mare.","a":true,"e":"Același lucru mecanic, în timp mai scurt."},
+ {"id":"pu5","t":"num","q":"Un bec de 60 W funcționează 10 s. Câtă energie folosește, în J?","a":600,"u":"J","e":"E = P · t = 60 · 10 = 600 J."},
+ {"id":"pu6","t":"mcq","q":"Un cal-putere (CP) este aproximativ:","o":["1 W","100 W","736 W","10 000 W"],"a":2,"e":"Calul-putere metric are circa 735,5 W."},
+ {"id":"pu7","t":"num","q":"O mașină trage cu 2 000 N la viteza de 20 m/s. Ce putere are, în kW?","a":40,"u":"kW","e":"P = F · v = 2 000 · 20 = 40 000 W = 40 kW."}
+],
+"randamentul": [
+ {"id":"ra1","t":"num","q":"Lucrul util e 300 J, lucrul consumat 400 J. Cât e randamentul, în %?","a":75,"u":"%","e":"η = 300 / 400 = 0,75 = 75%."},
+ {"id":"ra2","t":"tf","q":"Randamentul unei mașini reale este mai mic de 100%.","a":true,"e":"O parte din lucru se pierde prin frecare, sub formă de căldură."},
+ {"id":"ra3","t":"num","q":"Pe un plan înclinat fără frecare, lung de 5 m și înalt de 1 m, urci uniform un corp de 50 kg. Cu ce forță tragi, în N? (g = 10 N/kg)","a":100,"u":"N","e":"F · l = G · h, deci F = 500 · 1 / 5 = 100 N."},
+ {"id":"ra4","t":"mcq","q":"Planul înclinat fără frecare:","o":["îți micșorează lucrul mecanic","îți micșorează forța, dar crește drumul","îți micșorează și forța, și drumul","nu ajută deloc"],"a":1,"e":"Lucrul mecanic e același; câștigi la forță, pierzi la drum."},
+ {"id":"ra5","t":"num","q":"Urci un corp de 200 N la 2 m, pe un plan lung de 5 m, trăgând cu 100 N. Cât e randamentul, în %?","a":80,"u":"%","e":"Lu = 200 · 2 = 400 J; Lc = 100 · 5 = 500 J; η = 80%."},
+ {"id":"ra6","t":"mcq","q":"Lucrul mecanic util la ridicarea unui corp pe planul înclinat este:","o":["F · l","G · h","G · l","F · h"],"a":1,"e":"Util e să ridici corpul la înălțimea h: G · h."}
+],
+"energia-mecanica": [
+ {"id":"em1","t":"num","q":"Ce energie cinetică are un corp de 4 kg care se mișcă cu 5 m/s, în J?","a":50,"u":"J","e":"Ec = m v² / 2 = 4 · 25 / 2 = 50 J."},
+ {"id":"em2","t":"num","q":"Ce energie potențială are un corp de 2 kg la 10 m înălțime, în J? (g = 10 N/kg)","a":200,"u":"J","e":"Ep = m g h = 2 · 10 · 10 = 200 J."},
+ {"id":"em3","t":"mcq","q":"Dacă viteza unui corp se dublează, energia lui cinetică:","o":["se dublează","crește de 4 ori","rămâne la fel","scade la jumătate"],"a":1,"e":"Ec depinde de pătratul vitezei: 2² = 4."},
+ {"id":"em4","t":"tf","q":"Fără frecări, energia mecanică totală a unui corp care cade rămâne constantă.","a":true,"e":"Ep se transformă în Ec, dar suma e aceeași."},
+ {"id":"em5","t":"num","q":"O bilă de 1 kg cade liber de la 5 m. Ce energie cinetică are jos, în J? (g = 10 N/kg, fără frecări)","a":50,"u":"J","e":"Toată Ep = 1 · 10 · 5 = 50 J devine Ec."},
+ {"id":"em6","t":"num","q":"Un resort cu k = 200 N/m e comprimat cu 0,1 m. Ce energie elastică are, în J?","a":1,"u":"J","e":"Ee = k x² / 2 = 200 · 0,01 / 2 = 1 J."},
+ {"id":"em7","t":"mcq","q":"La punctul cel mai de sus al traiectoriei, o minge aruncată vertical are:","o":["Ec maximă","Ep maximă","Ep zero","ambele zero"],"a":1,"e":"Acolo se oprește o clipă: Ec = 0, Ep maximă."}
+],
+"lucrul-energie": [
+ {"id":"le1","t":"match","q":"Potrivește mărimea cu formula.","pairs":[["lucrul mecanic","L = F · d"],["puterea","P = L / t"],["randamentul","η = Lu / Lc"],["energia cinetică","Ec = m v² / 2"]],"e":"Formulele unității 3."},
+ {"id":"le2","t":"mcq","q":"Care unitate NU e a energiei sau a lucrului mecanic?","o":["J","kJ","W","N · m"],"a":2,"e":"Wattul e unitatea puterii."}
+]});

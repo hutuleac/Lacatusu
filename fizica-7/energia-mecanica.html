@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Energia mecanică · Fizică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de fizică, clasa a VII-a: energia cinetică Ec = m v² / 2, energia potențială gravitațională Ep = m g h și elastică, energia mecanică totală și conservarea ei. Cu animație în pași și laborator în care lași o bilă să cadă.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Fizică 7 <span class="crumb">/ Energia mecanică</span></a>
+  <nav aria-label="Secțiuni"><a href="#cinetica">Cinetică</a><a href="#potentiala">Potențială</a><a href="#conservarea">Conservarea</a><a href="#laborator">Laborator</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De unde ia viteză vagonetul din montagne russe?</h1>
+      <p class="lead">N-are motor pe coborâre. Sus, are <b>energie potențială</b>, din cauza înălțimii. Când coboară, ea se transformă în <b>energie cinetică</b>, de mișcare. Suma lor, energia mecanică, rămâne aceeași dacă nu sunt frecări.</p>
+    </div>
+    <div class="panel figure"><svg id="heroEm" viewBox="0 0 400 320" role="img" aria-label="O bilă cade de la 5 m: bara energiei potențiale scade, bara energiei cinetice crește, suma rămâne constantă"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">O mașină merge cu 50 km/h, apoi cu 100 km/h. De câte ori crește energia ei cinetică?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>De 2 ori</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>De 4 ori</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Rămâne la fel</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Energia cinetică depinde de pătratul vitezei. De aceea, la viteză dublă, drumul de frânare e de circa 4 ori mai lung.</p></div></div>
+  </div>
+</div></section>
+
+<section id="cinetica"><div class="wrap">
+  <h2 class="in-view">Energia cinetică</h2>
+  <p><b>Energia</b> e capacitatea unui corp de a efectua lucru mecanic; se măsoară tot în jouli. Un corp în mișcare are <b>energie cinetică</b>:</p>
+  <div class="formula in-view" style="font-size:clamp(1.6rem,5vw,2.6rem);margin:18px 0">E<sub>c</sub> = m · v² / 2</div>
+  <div class="ask try">
+    <h3>Rândul tău: o minge de 0,4 kg zboară cu 10 m/s. Ce energie cinetică are?</h3>
+    <div class="row" data-check="20" data-yes="Corect: 0,4 · 100 / 2 = 20 J." data-no="Ridică viteza la pătrat, înmulțește cu masa, împarte la 2."><input class="num" type="text" inputmode="decimal" aria-label="Energia în jouli"><span class="mute">J</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="potentiala"><div class="wrap">
+  <h2 class="in-view">Energia potențială</h2>
+  <div class="duo">
+    <div class="ask" style="margin:0"><h3>Gravitațională</h3><p style="margin:0">Un corp ridicat la înălțimea h: <b>E<sub>p</sub> = m · g · h</b>. Înălțimea se măsoară de la un nivel ales de tine (de obicei solul).</p></div>
+    <div class="ask" style="margin:0"><h3>Elastică</h3><p style="margin:0">Un resort deformat cu x: <b>E<sub>e</sub> = k · x² / 2</b>. Arcul întins, trambulina, mingea turtită.</p></div>
+  </div>
+  <p style="margin-top:16px">Vezi și lecția despre <a href="echilibru-energie.html">echilibru și energie potențială</a>.</p>
+</div></section>
+
+<section id="conservarea"><div class="wrap">
+  <h2 class="in-view">Conservarea energiei mecanice</h2>
+  <div class="formula in-view" style="font-size:clamp(1.4rem,4.5vw,2.2rem);margin:18px 0">E = E<sub>c</sub> + E<sub>p</sub> = constant</div>
+  <p>Fără frecări, energia mecanică totală a unui corp rămâne aceeași: doar se transformă dintr-o formă în alta. Cu frecări, o parte se transformă în căldură, iar energia mecanică scade. Energia totală (cu tot cu căldura) se conservă mereu.</p>
+  <div data-steps><ol class="steps">
+    <li>O bilă de 0,5 kg cade de la 20 m. Sus: E<sub>p</sub> = 0,5 · 10 · 20 = 100 J, E<sub>c</sub> = 0.</li>
+    <li>La jumătatea drumului (10 m): E<sub>p</sub> = 50 J, deci E<sub>c</sub> = 50 J.</li>
+    <li>Jos: E<sub>c</sub> = 100 J, deci 0,5 · v² / 2 = 100 și v = <b id="vJos"></b>.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: lasă bila să cadă</h2>
+  <p class="lead in-view">Alege masa și înălțimea, apoi lasă bila. Urmărește barele: albastră e potențială, roșie cinetică.</p>
+  <div class="lab">
+    <div class="figure"><svg id="emLab" viewBox="0 0 320 280" role="img" aria-label="Bilă care cade și barele energiilor"></svg></div>
+    <div class="ctrl">
+      <b>Masa</b>
+      <div class="seg" id="emM" role="group" aria-label="Masa"><button data-v="0.5" aria-pressed="true">0,5 kg</button><button data-v="2">2 kg</button></div>
+      <b>Înălțimea</b>
+      <div class="seg" id="emH" role="group" aria-label="Înălțimea"><button data-v="5">5 m</button><button data-v="10" aria-pressed="true">10 m</button><button data-v="20">20 m</button></div>
+      <div class="row"><button class="btn" id="emGo">▶ lasă bila</button></div>
+      <div class="formula" style="font-size:1.15rem;margin:4px 0" id="emRead" aria-live="polite"></div>
+      <div class="def" id="emTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">g = 10 N/kg, fără rezistența aerului.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Viteză dublă, energie dublă.”</div><div class="b"><small>Corect</small>Viteză dublă, energie cinetică de 4 ori mai mare.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Cu frecare, energia dispare.”</div><div class="b"><small>Corect</small>Se transformă în căldură. Energia mecanică scade, cea totală se conservă.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Corpul greu cade mai repede.”</div><div class="b"><small>Corect</small>Fără aer, cad la fel: v = √(2gh), fără masă în formulă.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>E<sub>c</sub> = m v² / 2</b>; <b>E<sub>p</sub> = m g h</b>; <b>E<sub>e</sub> = k x² / 2</b>; toate în J.</div>
+    <div><b>E = E<sub>c</sub> + E<sub>p</sub></b> se conservă fără frecări.</div>
+    <div>Cu frecări, o parte devine căldură.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="lucrul-energie.html">Mai departe: Recapitulare: lucru mecanic și energie →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Lucrul mecanic. Energie”: energia cinetică, potențială, conservarea energiei mecanice.</li><li><a href="https://en.wikipedia.org/wiki/Mechanical_energy">Mechanical energy</a> și <a href="https://en.wikipedia.org/wiki/Kinetic_energy">Kinetic energy</a> (Wikipedia).</li><li><a href="https://en.wikipedia.org/wiki/Braking_distance">Braking distance</a> (Wikipedia): distanța de frânare crește cu pătratul vitezei.</li><li>Valorile din laborator sunt calculate în cod cu g = 10 N/kg, fără rezistența aerului; căderea e animată în timp real.</li></ul></div></footer>
+<script type="module" src="../assets/js/fizica/energia-mecanica.js"></script>
+</body>
+</html>

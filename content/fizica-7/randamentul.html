@@ -1,0 +1,91 @@
+<!--{"gsap":true,"short":"Planul înclinat. Randamentul","desc":"Lecție interactivă de fizică, clasa a VII-a: planul înclinat ca mașină simplă, forța de urcare F = G · h / l, lucrul mecanic util și consumat, randamentul η = Lu / Lc. Cu animație în pași și laborator cu planuri de lungimi și frecări diferite.","nav":[["planul","Planul înclinat"],["randament","Randamentul"],["laborator","Laborator"],["masini","Mașini reale"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce drumurile de munte urcă în serpentine?</h1>
+      <p class="lead">Un drum drept în sus ar fi scurt, dar prea abrupt. Serpentina e un <b>plan înclinat</b> lung: urci la aceeași înălțime cu o forță mult mai mică. Prețul: drumul mai lung și, din cauza frecării, puțin lucru mecanic pierdut.</p>
+    </div>
+    <div class="panel figure"><svg id="heroRa" viewBox="0 0 400 320" role="img" aria-label="Un sac de 500 N ridicat vertical la 1 m sau tras pe un plan înclinat lung de 5 m cu doar 100 N"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Urci un butoi în camion pe o scândură, în loc să-l ridici direct. Fără frecare, ce economisești?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span>Forță</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>Lucru mecanic</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Și forță, și lucru mecanic</button>
+    </div>
+    <div class="reveal"><div><p><b>A.</b> Tragi mai puțin, dar pe un drum mai lung. Lucrul mecanic e același (sau mai mare, cu frecare). Nicio mașină simplă nu economisește lucru mecanic.</p></div></div>
+  </div>
+</div></section>
+
+<section id="planul"><div class="wrap">
+  <h2 class="in-view">Planul înclinat</h2>
+  <p>O suprafață plană înclinată, cu lungimea <b>l</b> și înălțimea <b>h</b>. Ca să urci uniform un corp de greutate G, fără frecare, lucrul tău e egal cu cel de ridicare directă:</p>
+  <div class="formula in-view" style="font-size:clamp(1.4rem,4.5vw,2.2rem);margin:18px 0">F · l = G · h  →  F = G · h / l</div>
+  <p>Cu cât planul e mai lung față de înălțime, cu atât forța e mai mică. Rampele pentru cărucioare, scările, șuruburile și panta de la parcare sunt plane înclinate.</p>
+</div></section>
+
+<section id="randament"><div class="wrap">
+  <h2 class="in-view">Randamentul</h2>
+  <div class="duo">
+    <div class="ask" style="margin:0"><h3>Lucrul util, L<sub>u</sub></h3><p style="margin:0">Ce voiai să obții: ridicarea corpului, G · h.</p></div>
+    <div class="ask" style="margin:0"><h3>Lucrul consumat, L<sub>c</sub></h3><p style="margin:0">Ce ai cheltuit de fapt: F · l. Cu frecare, F e mai mare decât G · h / l.</p></div>
+  </div>
+  <div class="formula in-view" style="font-size:clamp(1.6rem,5vw,2.6rem);margin:18px 0">η = L<sub>u</sub> / L<sub>c</sub></div>
+  <p>Randamentul (eta) n-are unitate; se dă și în procente. E mereu mai mic de 1 (100%) la o mașină reală: diferența se pierde prin frecare, mai ales sub formă de căldură.</p>
+  <div class="ask try">
+    <h3>Rândul tău: urci un corp de 600 N la 1,5 m, pe o rampă de 4 m, trăgând cu 300 N. Cât e randamentul, în %?</h3>
+    <div class="row" data-check="75" data-yes="Corect: Lu = 600 · 1,5 = 900 J; Lc = 300 · 4 = 1 200 J; η = 75%." data-no="Lu = G · h, Lc = F · l, apoi împarte."><input class="num" type="text" inputmode="decimal" aria-label="Randamentul în procente"><span class="mute">%</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: urcă sacul de 50 kg la 1 m</h2>
+  <p class="lead in-view">Alege lungimea rampei și cât de aspră e. Urmărește forța și randamentul.</p>
+  <div class="lab">
+    <div class="figure"><svg id="raLab" viewBox="0 0 340 220" role="img" aria-label="Plan înclinat cu un sac, forța de tracțiune și randamentul"></svg></div>
+    <div class="ctrl">
+      <b>Lungimea rampei</b>
+      <div class="seg" id="raL" role="group" aria-label="Lungimea"><button data-v="1.5">1,5 m</button><button data-v="2" aria-pressed="true">2 m</button><button data-v="4">4 m</button><button data-v="6">6 m</button></div>
+      <b>Suprafața</b>
+      <div class="seg" id="raU" role="group" aria-label="Frecarea"><button data-v="0" aria-pressed="true">fără frecare</button><button data-v="0.1">netedă, μ = 0,1</button><button data-v="0.4">aspră, μ = 0,4</button></div>
+      <div class="formula" style="font-size:1.15rem;margin:4px 0" id="raRead" aria-live="polite"></div>
+      <div class="def" id="raTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">g = 10 N/kg. Sacul e tras uniform, paralel cu rampa. Forța se calculează cu greutatea descompusă pe rampă: F = G (sin α + μ cos α).</p>
+</div></section>
+
+<section id="masini"><div class="wrap">
+  <h2 class="in-view">Mașini reale</h2>
+  <p>Orice mașină pierde o parte din lucru mecanic. Pârghia, scripetele și presa hidraulică (din unitățile 4 și 5) au și ele randamentul sub 100%. O mașină care ar avea randamentul de 100% sau mai mare ar crea energie din nimic: un perpetuum mobile, care nu poate exista.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Planul înclinat economisește lucru mecanic.”</div><div class="b"><small>Corect</small>Economisește forță. Lucrul e același sau mai mare.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Lu = F · l.”</div><div class="b"><small>Corect</small>F · l e lucrul consumat; util e G · h.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Randamentul poate fi 120%.”</div><div class="b"><small>Corect</small>Nu poate depăși 100%.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Plan înclinat</b> fără frecare: <b>F = G · h / l</b>.</div>
+    <div><b>L<sub>u</sub> = G · h</b>, <b>L<sub>c</sub> = F · l</b>.</div>
+    <div><b>η = L<sub>u</sub> / L<sub>c</sub></b> &lt; 100% la mașinile reale.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>

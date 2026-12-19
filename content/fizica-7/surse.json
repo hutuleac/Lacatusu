@@ -127,5 +127,32 @@
   "interactiuni": [
     "Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Interacțiuni”.",
     "Faptele și sursele lor sunt în fiecare lecție a unității."
+  ],
+  "lucrul-mecanic": [
+    "Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Lucrul mecanic. Energie”: lucrul mecanic.",
+    "<a href=\"https://en.wikipedia.org/wiki/Work_(physics)\">Work (physics)</a> (Wikipedia): definiția, semnul, lucrul greutății.",
+    "<a href=\"https://en.wikipedia.org/wiki/James_Prescott_Joule\">James Prescott Joule</a> (Wikipedia): 1818–1889."
+  ],
+  "puterea": [
+    "Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Lucrul mecanic. Energie”: puterea mecanică.",
+    "<a href=\"https://en.wikipedia.org/wiki/James_Watt\">James Watt</a> (Wikipedia): 1736–1819, motorul cu abur și calul-putere.",
+    "<a href=\"https://en.wikipedia.org/wiki/Horsepower\">Horsepower</a> (Wikipedia): calul-putere metric ≈ 735,5 W.",
+    "Valorile din laborator sunt calculate în cod cu g = 10 N/kg."
+  ],
+  "randamentul": [
+    "Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Lucrul mecanic. Energie”: planul înclinat, randamentul.",
+    "<a href=\"https://en.wikipedia.org/wiki/Inclined_plane\">Inclined plane</a> (Wikipedia): avantajul mecanic și randamentul planului înclinat cu frecare.",
+    "<a href=\"https://en.wikipedia.org/wiki/Perpetual_motion\">Perpetual motion</a> (Wikipedia).",
+    "Valorile din laborator sunt calculate în cod cu g = 10 N/kg."
+  ],
+  "energia-mecanica": [
+    "Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Lucrul mecanic. Energie”: energia cinetică, potențială, conservarea energiei mecanice.",
+    "<a href=\"https://en.wikipedia.org/wiki/Mechanical_energy\">Mechanical energy</a> și <a href=\"https://en.wikipedia.org/wiki/Kinetic_energy\">Kinetic energy</a> (Wikipedia).",
+    "<a href=\"https://en.wikipedia.org/wiki/Braking_distance\">Braking distance</a> (Wikipedia): distanța de frânare crește cu pătratul vitezei.",
+    "Valorile din laborator sunt calculate în cod cu g = 10 N/kg, fără rezistența aerului; căderea e animată în timp real."
+  ],
+  "lucrul-energie": [
+    "Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Lucrul mecanic. Energie”.",
+    "Faptele și sursele lor sunt în fiecare lecție a unității."
   ]
 }

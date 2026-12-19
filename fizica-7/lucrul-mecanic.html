@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lucrul mecanic · Fizică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de fizică, clasa a VII-a: lucrul mecanic L = F · d, joule-ul, lucru motor și rezistent, forța perpendiculară pe deplasare, lucrul greutății. Cu animație în pași și laborator cu sania trasă sub diferite unghiuri.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Fizică 7 <span class="crumb">/ Lucrul mecanic</span></a>
+  <nav aria-label="Secțiuni"><a href="#definitie">L = F · d</a><a href="#semn">Motor sau rezistent</a><a href="#laborator">Laborator</a><a href="#greutatea">Lucrul greutății</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ții un ghiozdan greu o oră. Ai efectuat lucru mecanic?</h1>
+      <p class="lead">Mâna obosește, dar ghiozdanul nu s-a mișcat. În fizică, <b>lucrul mecanic</b> apare doar când o forță deplasează un corp. Fără deplasare, lucrul e zero, oricât te-ai chinui.</p>
+    </div>
+    <div class="panel figure"><svg id="heroLm" viewBox="0 0 400 320" role="img" aria-label="O forță împinge o ladă pe o distanță; aria dreptunghiului forță ori distanță e lucrul mecanic"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Cari ghiozdanul pe hol, mergând drept, fără să-l ridici sau să-l cobori. Ce lucru face forța cu care îl ții?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Pozitiv: ghiozdanul se mișcă</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Zero</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Negativ</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Forța e verticală, în sus; deplasarea e orizontală. O forță perpendiculară pe deplasare nu efectuează lucru mecanic. (Ce obosește sunt mușchii tăi, din alte motive.)</p></div></div>
+  </div>
+</div></section>
+
+<section id="definitie"><div class="wrap">
+  <h2 class="in-view">L = F · d</h2>
+  <div class="formula in-view" style="font-size:clamp(1.6rem,5vw,2.6rem);margin:18px 0">L = F · d</div>
+  <p>Când forța are direcția și sensul deplasării, lucrul mecanic e forța înmulțită cu distanța. Unitatea în SI e <b>joule-ul</b> (J), după James Prescott Joule (1818–1889): <b>1 J = 1 N · 1 m</b>. Lucrul mecanic e o mărime scalară.</p>
+  <p>Dacă forța e înclinată cu unghiul α față de deplasare, lucrează doar componenta ei de-a lungul deplasării: <b>L = F · d · cos α</b>. Vezi lecția despre <a href="descompunerea-vectorilor.html">descompunerea vectorilor</a>.</p>
+  <div class="ask try">
+    <h3>Rândul tău: un cal trage o căruță cu 800 N pe 250 m. Cât lucru mecanic efectuează, în kJ?</h3>
+    <div class="row" data-check="200" data-yes="Corect: 800 · 250 = 200 000 J = 200 kJ." data-no="L = F · d, apoi împarte la 1 000."><input class="num" type="text" inputmode="decimal" aria-label="Lucrul mecanic în kilojouli"><span class="mute">kJ</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="semn"><div class="wrap">
+  <h2 class="in-view">Motor sau rezistent</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Motor (L &gt; 0)</b><span>forța ajută mișcarea: tracțiunea motorului, mâna care împinge.</span></div>
+    <div class="case"><b>Zero</b><span>forța e perpendiculară pe deplasare sau nu există deplasare.</span></div>
+    <div class="case"><b>Rezistent (L &lt; 0)</b><span>forța se opune mișcării: frecarea, frânele, greutatea când urci.</span></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: tragi sania 10 m</h2>
+  <p class="lead in-view">Forța e de 100 N. Schimbă unghiul sforii și vezi cât lucrează.</p>
+  <div class="lab">
+    <div class="figure"><svg id="lmLab" viewBox="0 0 320 220" role="img" aria-label="Sania trasă cu o forță înclinată și graficul lucrului mecanic"></svg></div>
+    <div class="ctrl">
+      <b>Unghiul forței față de deplasare</b>
+      <div class="seg" id="lmA" role="group" aria-label="Unghiul"><button data-v="0" aria-pressed="true">0°</button><button data-v="60">60°</button><button data-v="90">90°</button><button data-v="180">180°</button></div>
+      <div class="row"><button class="btn" id="lmGo">▶ trage 10 m</button></div>
+      <div class="formula" style="font-size:1.2rem;margin:4px 0" id="lmRead" aria-live="polite"></div>
+      <div class="def" id="lmTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="greutatea"><div class="wrap">
+  <h2 class="in-view">Lucrul greutății</h2>
+  <p>Când un corp coboară de la înălțimea h, greutatea face lucru motor: <b>L = m · g · h</b>. Când urcă, același lucru, dar rezistent: −m · g · h. Contează doar diferența de înălțime, nu drumul: pe scară sau pe rampă, lucrul greutății e același.</p>
+  <div data-steps><ol class="steps">
+    <li>Un elev de 45 kg urcă la etajul 2, cu 6 m mai sus.</li>
+    <li>Greutatea lui: G = 45 · 10 = 450 N.</li>
+    <li>Lucrul greutății: L = −450 · 6 = <b>−2 700 J</b>. Picioarele lui au efectuat cel puțin 2 700 J.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Dacă obosesc, fac lucru mecanic.”</div><div class="b"><small>Corect</small>Doar dacă forța deplasează corpul.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Lucrul mecanic e vectorial.”</div><div class="b"><small>Corect</small>E scalar: un număr de jouli, pozitiv, negativ sau zero.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Lucrul greutății depinde de drum.”</div><div class="b"><small>Corect</small>Doar de diferența de înălțime.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>L = F · d</b> (forța în sensul deplasării); în general <b>F · d · cos α</b>.</div>
+    <div><b>1 J = 1 N · 1 m</b>; lucrul mecanic e scalar.</div>
+    <div><b>Motor</b> &gt; 0, <b>rezistent</b> &lt; 0, <b>zero</b> la 90° sau fără deplasare.</div>
+    <div>Lucrul greutății: <b>± m · g · h</b>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="puterea.html">Mai departe: Puterea mecanică →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Lucrul mecanic. Energie”: lucrul mecanic.</li><li><a href="https://en.wikipedia.org/wiki/Work_(physics)">Work (physics)</a> (Wikipedia): definiția, semnul, lucrul greutății.</li><li><a href="https://en.wikipedia.org/wiki/James_Prescott_Joule">James Prescott Joule</a> (Wikipedia): 1818–1889.</li></ul></div></footer>
+<script type="module" src="../assets/js/fizica/lucrul-mecanic.js"></script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Echilibrul corpurilor și energia potențială · Fizică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de fizică, clasa a VII-a: echilibrul stabil, instabil și indiferent și legătura lor cu energia potențială gravitațională. Cu animație în pași cu un pendul și o bilă pe care o împingi în vale, pe deal sau pe masă.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Fizică 7 <span class="crumb">/ Echilibru și energie</span></a>
+  <nav aria-label="Secțiuni"><a href="#feluri">Trei feluri</a><a href="#bila">Laborator</a><a href="#energie">Energia</a><a href="#curioase">Echilibre curioase</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce revine hopa-mitica în picioare?</h1>
+      <p class="lead">Un pendul stă cuminte jos, dar nu și în sus. O bilă se oprește în fundul castronului, niciodată pe margine. Corpurile caută singure poziția în care centrul lor de greutate e cât mai jos: <b>energia potențială minimă</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="heroEe" viewBox="0 0 400 320" role="img" aria-label="Un pendul împins ușor revine când e jos și cade când e sus; energia potențială e minimă jos și maximă sus"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Un pendul de ceas oprit poate sta, teoretic, în echilibru în două poziții: drept în jos sau drept în sus. Care e stabilă?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Drept în sus</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Drept în jos</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Amândouă la fel</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Jos, centrul de greutate e cel mai coborât și energia potențială e minimă: împins puțin, pendulul revine. Sus, energia e maximă: cea mai mică abatere îl face să cadă.</p></div></div>
+  </div>
+</div></section>
+
+<section id="feluri"><div class="wrap">
+  <h2 class="in-view">Trei feluri de echilibru</h2>
+  <p class="lead in-view">Un corp e în echilibru când R = 0 și M = 0. Dar ce se întâmplă dacă îl deviezi puțin?</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Stabil</b><span>revine singur. Tabloul pe cui, lustra, leagănul, bila în fundul castronului.</span></div>
+    <div class="case"><b>Instabil</b><span>nu mai revine. Creionul pe vârf, turnul din pietre, bila pe castronul întors.</span></div>
+    <div class="case"><b>Indiferent</b><span>rămâne în echilibru oriunde îl muți. Bila pe o masă orizontală, roata pe axul din centru.</span></div>
+  </div>
+  <div class="duo">
+    <div class="ask" style="margin:0"><h3>Ce cere testul</h3><p style="margin:0">Manualul dă ca exemplu de echilibru indiferent o carte pe masă: oriunde o muți pe masă, rămâne în echilibru.</p></div>
+    <div class="ask" style="margin:0"><h3>Ce știe știința azi</h3><p style="margin:0">E adevărat doar dacă o glisezi. Dacă îi ridici o margine, cartea cade înapoi: față de înclinare e în echilibru stabil. Exemplul curat e bila pe o masă orizontală.</p></div>
+  </div>
+</div></section>
+
+<section id="bila"><div class="wrap">
+  <h2 class="in-view">Laborator: împinge bila</h2>
+  <p class="lead in-view">Alege suprafața, apoi împinge puțin bila. Bara din dreapta arată energia potențială: cât de sus e bila.</p>
+  <div class="lab">
+    <div class="figure"><svg id="ball" viewBox="0 0 340 240" role="img" aria-label="Bilă pe o suprafață, cu bara energiei potențiale"></svg></div>
+    <div class="ctrl">
+      <b>Suprafața</b>
+      <div class="seg" id="bSurf" role="group" aria-label="Suprafața"><button data-v="1" aria-pressed="true">vale (castron)</button><button data-v="-1">deal (castron întors)</button><button data-v="0">masă orizontală</button></div>
+      <div class="row"><button class="btn" id="bPush">Împinge puțin bila</button><button class="btn ghost" id="bReset">Pune bila la loc</button></div>
+      <div class="def" id="bTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">Model simplificat: bila se rostogolește cu puțină frecare. g = 10 N/kg, bila are 0,1 kg.</p>
+</div></section>
+
+<section id="energie"><div class="wrap">
+  <h2 class="in-view">Echilibrul și energia potențială</h2>
+  <p class="lead in-view">Un corp are energie potențială gravitațională E<sub>p</sub> = m · g · h, care depinde de înălțime. Alegem E<sub>p</sub> = 0 la poziția cea mai joasă.</p>
+  <div class="scroll-x"><table class="tbl">
+    <thead><tr><th>Echilibrul</th><th>Centrul de greutate</th><th>Energia potențială</th></tr></thead>
+    <tbody>
+      <tr><td>stabil</td><td>cel mai jos posibil</td><td>minimă</td></tr>
+      <tr><td>instabil</td><td>cel mai sus</td><td>maximă</td></tr>
+      <tr><td>indiferent</td><td>la aceeași înălțime oriunde</td><td>constantă</td></tr>
+    </tbody>
+  </table></div>
+  <div class="ask in-view" style="margin-top:20px"><p style="margin:0;font-size:1.15rem">Corpurile ajung de la sine în poziția cu <b>energie potențială minimă</b>, adică în echilibru stabil. De aceea apa curge la vale, bila se oprește în cea mai joasă groapă și pendulul se oprește jos.</p></div>
+  <div class="ask try">
+    <h3>Rândul tău: pendulul are o bilă de 1 kg pe o tijă de 0,5 m. Cu câți jouli are mai multă energie sus decât jos?</h3>
+    <div class="row" data-check="10" data-yes="Corect: bila urcă 2 · 0,5 = 1 m, deci ΔEp = 1 · 10 · 1 = 10 J." data-no="Nu chiar. De jos până sus, bila urcă de două ori lungimea tijei. Ep = m · g · h."><input class="num" type="text" inputmode="decimal" aria-label="Diferența de energie în jouli"><span class="mute">J</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask" style="margin-top:32px">
+    <h3>Cel mai mare clopot al Catedralei Naționale</h3>
+    <p style="margin:0">În turnul Catedralei Mântuirii Neamului din București au fost montate în 2018 șase clopote turnate la Innsbruck. Cel mare cântărește 25 de tone și are înălțimea și diametrul de 3 m; TVR scrie că e cel mai mare clopot cu balans liber din lume. Atârnat, e în echilibru stabil: centrul lui de greutate e sub ax. Când e balansat, urcă puțin, apoi revine mereu spre poziția cea mai joasă.</p>
+  </div>
+</div></section>
+
+<section id="curioase"><div class="wrap">
+  <h2 class="in-view">Echilibre curioase</h2>
+  <div class="duo">
+    <div>
+      <p>Uneori un corp pare să stea „imposibil”. Secretul e mereu același: centrul de greutate ajunge <b>sub</b> punctul de sprijin.</p>
+      <p>În 1890, francezul Arthur Good, cu pseudonimul Tom Tit, a publicat la Paris cartea <i>La Science amusante</i>, cu experimente din obiecte de prin casă. Unul dintre ele: o farfurie pe vârful unui ac. Furculițele grele atârnă mult sub marginea farfuriei, așa că centrul de greutate al sistemului coboară sub vârful acului: echilibru stabil.</p>
+      <h3>Experiment acasă: furculițele echilibriste</h3>
+      <ol class="steps" style="list-style:decimal;padding-left:22px">
+        <li class="on">Împletește dinții a două furculițe, cu mânerele în jos.</li>
+        <li class="on">Înfige o scobitoare între dinții din mijloc.</li>
+        <li class="on">Așază vârful scobitorii pe marginea unui pahar și caută echilibrul.</li>
+        <li class="on">Atinge-le ușor: se leagănă și revin. Fă experimentul cu un adult, cu un pahar care nu se sparge ușor.</li>
+      </ol>
+    </div>
+    <figure class="photo" style="margin:0"><img src="../assets/img/fizica/tom-tit-farfuria.webp" alt="Gravură veche: o farfurie cu furculițe înfipte, în echilibru pe vârful unui ac" loading="lazy" width="235" height="370" style="max-width:260px;margin:auto;object-fit:contain"><figcaption>„Farfuria pe un ac”, din <i>La Science amusante</i> de Tom Tit (1890). Domeniu public, prin Wikimedia Commons.</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„În echilibru instabil, E<sub>p</sub> e minimă.”</div><div class="b"><small>Corect</small>În echilibru instabil E<sub>p</sub> e maximă; minimă e în cel stabil.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Creionul pe vârf nu e în echilibru deloc.”</div><div class="b"><small>Corect</small>E în echilibru, dar instabil: orice abatere îl face să cadă.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Corpurile tind spre E<sub>p</sub> maximă.”</div><div class="b"><small>Corect</small>Tind spre energia potențială minimă.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Echilibru stabil = corpul nu se poate mișca.”</div><div class="b"><small>Corect</small>Se poate mișca puțin, dar revine singur.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Stabil</b>: revine; E<sub>p</sub> minimă (tabloul pe cui, pendulul jos).</div>
+    <div><b>Instabil</b>: nu revine; E<sub>p</sub> maximă (creionul pe vârf).</div>
+    <div><b>Indiferent</b>: rămâne oriunde; E<sub>p</sub> constantă (bila pe masă).</div>
+    <div>Corpurile tind spre <b>E<sub>p</sub> minimă</b>. Suspendat, e stabil cu C sub punctul de suspensie.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="echilibrul-corpurilor.html">Mai departe: Recapitulare: echilibrul corpurilor →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Manualul de fizică pentru clasa a VII-a, capitolul IV, lecția „Echilibrul corpurilor și energia potențială” (tipurile de echilibru, legătura cu energia potențială).</li><li><a href="https://en.wikipedia.org/wiki/Mechanical_equilibrium">Mechanical equilibrium</a> (Wikipedia): echilibru stabil, instabil și indiferent și minimul energiei potențiale.</li><li><a href="https://en.wikipedia.org/wiki/Arthur_Good">Arthur Good</a> (Wikipedia): Tom Tit, <i>La Science amusante</i>, Paris, 1890.</li><li><a href="https://tvrinfo.ro/?p=641632">Catedrala Națională are cel mai mare clopot cu balans liber din lume</a> (TVR Info): clopotul de 25 t, înalt și lat de 3 m, turnat la Innsbruck, cele șase clopote montate în 2018.</li><li>Gravura: <a href="https://commons.wikimedia.org/wiki/File:La_Science_Amusante_L%27assiette_sur_une_aiguille_Tom_Tit.png">Wikimedia Commons</a>, domeniu public. Desenele și laboratorul sunt schematice.</li></ul></div></footer>
+<script type="module" src="../assets/js/fizica/echilibru-energie.js"></script>
+</body>
+</html>

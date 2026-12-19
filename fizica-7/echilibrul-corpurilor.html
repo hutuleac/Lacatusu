@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recapitulare: echilibrul corpurilor · Fizică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Recapitulare de fizică, clasa a VII-a, unitatea Echilibrul corpurilor: echilibrul de translație și de rotație, momentul forței, pârghia, scripetele, centrul de greutate și tipurile de echilibru. Cu hartă animată, joc de sortare, întrebări de test rezolvate și misiune.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Fizică 7 <span class="crumb">/ Recapitulare U4</span></a>
+  <nav aria-label="Secțiuni"><a href="#tabel">Tot, într-un tabel</a><a href="#sorteaza">Sortează</a><a href="#test">Ca la test</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ești gata de test?</h1>
+      <p class="lead">Unitatea „Echilibrul corpurilor” are o singură idee mare: un corp stă în echilibru când forțele nu-l mai împing (R = 0) și nu-l mai rotesc (M = 0). Restul sunt aplicații ale ei.</p>
+    </div>
+    <div class="panel figure"><svg id="heroRec" viewBox="0 0 400 320" role="img" aria-label="Harta unității: echilibrul de translație și de rotație, legate de moment, pârghie, scripete, centrul de greutate și energie"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Care afirmație este <b>falsă</b>?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Un corp care merge rectiliniu uniform e în echilibru de translație</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Scripetele fix ideal înjumătățește forța</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Centrul de greutate al unui inel e în afara materialului</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Scripetele fix ideal are F<sub>a</sub> = R: doar schimbă direcția. Cel mobil înjumătățește forța. Dacă ai ezitat, recitește tabelul de mai jos.</p></div></div>
+  </div>
+</div></section>
+
+<section id="tabel"><div class="wrap">
+  <h2 class="in-view">Tot ce trebuie să știi, într-un tabel</h2>
+  <div class="scroll-x"><table class="tbl">
+    <thead><tr><th>Noțiunea</th><th>Ce trebuie să știi</th><th>Lecția</th></tr></thead>
+    <tbody>
+      <tr><td>Echilibru de translație</td><td>R = 0: corpul stă sau merge rectiliniu uniform. Două forțe: aceeași direcție, mărime, sensuri contrare. Trei forțe: F₃ = −F₁₂.</td><td><a href="translatie.html">Translația</a></td></tr>
+      <tr><td>Momentul forței</td><td>M = F · b, în N · m; b = distanța perpendiculară de la ax la dreapta forței.</td><td><a href="momentul-fortei.html">Momentul</a></td></tr>
+      <tr><td>Echilibru de rotație</td><td>M = 0. Un corp care se poate roti: R = 0 și M = 0.</td><td><a href="momentul-fortei.html">Momentul</a></td></tr>
+      <tr><td>Pârghia</td><td>I: sprijinul la mijloc; II: rezistența; III: forța activă. F<sub>a</sub> · b<sub>F</sub> = R · b<sub>R</sub>.</td><td><a href="parghia.html">Pârghia</a></td></tr>
+      <tr><td>Scripetele</td><td>Fix: F<sub>a</sub> = R, d<sub>a</sub> = d<sub>r</sub>. Mobil: F<sub>a</sub> = R / 2, d<sub>a</sub> = 2d<sub>r</sub>. η = L<sub>u</sub> / L<sub>c</sub>.</td><td><a href="scripetele.html">Scripetele</a></td></tr>
+      <tr><td>Centrul de greutate</td><td>Suspendat: verticala prin punctul de suspensie trece prin C. Sprijinit: verticala prin C cade în baza de sprijin.</td><td><a href="centrul-greutate.html">Centrul de greutate</a></td></tr>
+      <tr><td>Tipuri de echilibru</td><td>Stabil: E<sub>p</sub> minimă. Instabil: E<sub>p</sub> maximă. Indiferent: E<sub>p</sub> constantă.</td><td><a href="echilibru-energie.html">Echilibru și energie</a></td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section id="sorteaza"><div class="wrap">
+  <h2 class="in-view">Joc: unde se potrivește?</h2>
+  <p class="lead in-view">Atinge o relație sau o idee, apoi cutia în care se potrivește.</p>
+  <div id="sortRec"></div>
+</div></section>
+
+<section id="test"><div class="wrap">
+  <h2 class="in-view">Cum arată testul din manual</h2>
+  <p class="lead in-view">Testul de la sfârșitul unității are 9 întrebări cu alegere, câte 1 punct, plus 1 punct din oficiu. Iată trei întrebări de acest tip, rezolvate:</p>
+  <div data-steps><ol class="steps">
+    <li>Un dinamometru orizontal trage uniform un corp și arată 3 N. Frecarea e: a) 1,5 N b) 3 N c) 6 N d) 0 N. → <b>b)</b> Uniform înseamnă R = 0, deci frecarea e egală cu tracțiunea.</li>
+    <li>Două forțe paralele, egale, de sens contrar, pe drepte diferite. Corpul: a) e în echilibru de rotație b) face o translație c) se rotește d) urcă. → <b>c)</b> R = 0, dar momentele nu se anulează: ca la volan.</li>
+    <li>Randamentul unui scripete fix ideal e: a) 0,5 b) 1 c) 2 d) 0. → <b>b)</b> Fără frecări, lucrul util e egal cu cel consumat.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <h3 style="margin-top:28px">Problemă combinată</h3>
+  <p>Un muncitor ridică uniform o ladă de 60 kg cu un scripete mobil cu randamentul de 75%. Cu ce forță trage? Apoi o ridică cu o rangă de genul I cu brațele de 1,5 m (al lui) și 0,5 m (al lăzii).</p>
+  <div data-steps><ol class="steps">
+    <li>R = 60 · 10 = 600 N. La scripetele mobil, η = R / (2 · F<sub>a</sub>).</li>
+    <li>F<sub>a</sub> = R / (2 · η) = 600 / 1,5 = <b id="recF"></b>. Ideal ar fi fost 300 N; restul învinge frecările.</li>
+    <li>Cu ranga: F<sub>a</sub> = R · b<sub>R</sub> / b<sub>F</sub> = 600 · 0,5 / 1,5 = <b id="recL"></b> (fără frecări).</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <div class="ask" style="margin-top:28px">
+    <h3>Testele cu notă</h3>
+    <p style="margin:0">Ai 10 teste recapitulative, a câte 10 întrebări, notate ca la școală: alegere, adevărat/fals, completare, asociere și o aplicație. <a href="teste-u4.html">Mergi la teste →</a></p>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Echilibru = corpul stă pe loc.”</div><div class="b"><small>Corect</small>Și mișcarea rectilinie uniformă e echilibru: R = 0.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Brațul e distanța până unde apeși.”</div><div class="b"><small>Corect</small>E distanța perpendiculară până la dreapta forței.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Scripetele fix înjumătățește forța.”</div><div class="b"><small>Corect</small>Doar cel mobil; cel fix schimbă direcția.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„În echilibru stabil E<sub>p</sub> e maximă.”</div><div class="b"><small>Corect</small>E minimă; maximă e în echilibrul instabil.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Opt lacăte, din toată unitatea. La fiecare rundă primești alte întrebări.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>R = 0</b> și <b>M = 0</b>: un corp care se poate roti e în echilibru doar dacă le îndeplinește pe amândouă.</div>
+    <div><b>M = F · b</b>, în N · m. <b>Pârghia</b>: F<sub>a</sub> · b<sub>F</sub> = R · b<sub>R</sub>.</div>
+    <div><b>Scripete</b> fix: F<sub>a</sub> = R. Mobil: F<sub>a</sub> = R / 2, d<sub>a</sub> = 2d<sub>r</sub>. η = L<sub>u</sub> / L<sub>c</sub>.</div>
+    <div><b>C</b> în baza de sprijin = stă. Stabil = E<sub>p</sub> minimă.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Recapitulare scrisă independent după programa școlară și manualul de clasa a VII-a. Nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="teste-u4.html">Mai departe: Teste recapitulative, unitatea 4 →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Manualul de fizică pentru clasa a VII-a, capitolul IV „Echilibrul corpurilor” (rezumat, activități de evaluare, test de evaluare).</li><li>Faptele suplimentare și sursele lor sunt în fiecare lecție a unității.</li></ul></div></footer>
+<script type="module" src="../assets/js/fizica/echilibrul-corpurilor.js"></script>
+</body>
+</html>

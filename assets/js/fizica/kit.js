@@ -24,7 +24,8 @@ export const cap = (id, t, c, o = 0, x = 200, y = 34) => `<text id="${id}" x="${
 // trecere între două titluri, în cronologia GSAP
 export const swap = (tl, out, inn, at) => tl.to(out, { opacity: 0, duration: .3 }, at).to(inn, { opacity: 1, duration: .3 }, at + '+=.2');
 export const setAttrs = (sel, attrs) => $$(sel).forEach(el => Object.entries(attrs).forEach(([k, v]) => el.setAttribute(k, v)));
-export function lesson(slug, n = 7) {
+// slugs: lecțiile din care vin întrebările (la recapitulare, toată unitatea)
+export function lesson(slug, n = 7, slugs = [slug]) {
   initPage();
-  return () => mountQuest($('#quest'), slug, () => pickQuestions(BANK[slug], n));
+  return () => mountQuest($('#quest'), slug, () => pickQuestions(slugs.flatMap(s => BANK[s]), n));
 }

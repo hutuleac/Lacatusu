@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perimetre și arii · Matematică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de matematică, clasa a VII-a: perimetrul și aria pătratului, dreptunghiului, triunghiului, paralelogramului, rombului și trapezului. Cu animație în pași, paralelogram care se înclină fără să-și schimbe aria și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm", "jsxgraph": "https://cdn.jsdelivr.net/npm/jsxgraph@1.14.4/distrib/jsxgraphcore.mjs"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Matematică 7 <span class="crumb">/ Perimetre și arii</span></a>
+  <nav aria-label="Secțiuni"><a href="#perimetre">Perimetre</a><a href="#formule">Formulele de arie</a><a href="#laborator">Laboratorul</a><a href="#probleme">Probleme</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce un paralelogram „strâmb” are aceeași arie ca un dreptunghi?</h1>
+      <p class="lead">Taie triunghiul de la un capăt al paralelogramului și mută-l la celălalt capăt: obții un dreptunghi cu aceeași bază și aceeași înălțime. Nimic nu s-a pierdut, nimic nu s-a adăugat. Din acest truc ies aproape toate formulele de arie.</p>
+    </div>
+    <div class="panel figure"><svg id="heroA" viewBox="0 0 400 320" role="img" aria-label="Un paralelogram din care se taie un triunghi, mutat la capătul celălalt ca să formeze un dreptunghi"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Un dreptunghi și un paralelogram au aceeași bază, 8 cm, și aceeași înălțime, 5 cm. Paralelogramul are laturile oblice de 6 cm. Care are aria mai mare?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Dreptunghiul</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>Paralelogramul, are laturile oblice mai lungi</button>
+      <button class="opt" data-ok="1"><span class="k">C</span>Au aceeași arie, 40 cm²</button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> Aria paralelogramului e baza ori înălțimea, nu baza ori latura oblică: 8 · 5 = 40 cm². Perimetrele diferă însă: 26 cm la dreptunghi, 28 cm la paralelogram.</p></div></div>
+  </div>
+</div></section>
+
+<section id="perimetre"><div class="wrap">
+  <h2 class="in-view">Perimetrul: suma laturilor</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Pătrat, romb</b><span>P = 4 · l</span></div>
+    <div class="case"><b>Dreptunghi, paralelogram</b><span>P = 2 · (L + l)</span></div>
+    <div class="case"><b>Trapez, oarecare</b><span>suma celor patru laturi</span></div>
+  </div>
+</div></section>
+
+<section id="formule"><div class="wrap">
+  <h2 class="in-view">Formulele de arie</h2>
+  <p class="lead in-view">Fiecare formulă vine din cea a dreptunghiului: tai, muți sau dublezi figura. Întoarce cartonașele ca să vezi de unde.</p>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Dreptunghi</small>A = L · l</div><div class="b"><small>Pătrat</small>A = l². Pătratul e dreptunghiul cu L = l.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Paralelogram</small>A = b · h</div><div class="b"><small>De ce</small>tai triunghiul de la un capăt și îl muți: dreptunghi b × h.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Triunghi</small>A = b · h : 2</div><div class="b"><small>De ce</small>două triunghiuri la fel fac un paralelogram b × h.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Romb</small>A = d₁ · d₂ : 2</div><div class="b"><small>De ce</small>diagonalele perpendiculare îl taie în 4 triunghiuri: jumătate din dreptunghiul d₁ × d₂.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Trapez</small>A = (B + b) · h : 2</div><div class="b"><small>De ce</small>două trapeze la fel, unul rotit, fac un paralelogram (B + b) × h.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Triunghi dreptunghic</small>A = c₁ · c₂ : 2</div><div class="b"><small>De ce</small>o catetă e baza, cealaltă e înălțimea.</div></div></button>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: înclină paralelogramul</h2>
+  <p class="lead in-view">Trage vârful D stânga-dreapta: paralelogramul se înclină. Trage-l în sus sau în jos: se schimbă înălțimea. Ce se schimbă la arie și ce la perimetru?</p>
+  <div class="lab">
+    <div class="figure"><div class="jxgbox" id="aLab" data-fallback="Figura interactivă nu s-a putut încărca. Aria paralelogramului e baza ori înălțimea, oricât de înclinat ar fi."></div></div>
+    <div class="ctrl">
+      <div class="formula" style="font-size:1.2rem;margin:4px 0" id="aRead1" aria-live="polite"></div>
+      <div class="formula" style="font-size:1.2rem;margin:4px 0" id="aRead2"></div>
+      <div class="def" id="aTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">Baza AB are 5 cm. Vârful D se prinde din 0,5 în 0,5 cm. Aria e calculată de program din coordonatele vârfurilor, nu din formulă.</p>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: o distanță aflată cu aria</h3>
+    <p>Rombul ABCD are diagonalele de 12 cm și 16 cm, iar latura de 10 cm. Cât e înălțimea rombului?</p>
+    <div data-steps><ol class="steps">
+      <li>Aria cu diagonalele: 12 · 16 : 2 = 96 cm².</li>
+      <li>Rombul e paralelogram, deci aria e și latură ori înălțime: 10 · h = 96, adică <b>h = 9,6 cm</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: un trapez are bazele de 14 cm și 6 cm și înălțimea de 5 cm. Ce arie are, în cm²?</h3>
+    <div class="row" data-check="50" data-yes="Corect: (14 + 6) · 5 : 2 = 50 cm²." data-no="Nu chiar. A = (B + b) · h : 2."><input class="num" type="text" inputmode="decimal" aria-label="Aria în centimetri pătrați"><span class="mute">cm²</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Dreptunghi</b>: L · l. <b>Pătrat</b>: l².</div>
+    <div><b>Paralelogram</b>: b · h. <b>Triunghi</b>: b · h : 2.</div>
+    <div><b>Romb</b>: d₁ · d₂ : 2. <b>Trapez</b>: (B + b) · h : 2.</div>
+    <div><b>Înclinarea</b> păstrează aria, dacă baza și înălțimea rămân aceleași, dar schimbă perimetrul.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul></ul></div></footer>
+<script type="module" src="../assets/js/matematica/perimetre-arii.js"></script>
+</body>
+</html>

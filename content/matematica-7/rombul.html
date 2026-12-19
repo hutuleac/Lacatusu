@@ -1,0 +1,95 @@
+<!--{"gsap":true,"jsxgraph":true,"short":"Rombul","desc":"Lecție interactivă de matematică, clasa a VII-a: rombul, toate laturile congruente, diagonale perpendiculare care sunt și bisectoare. Cu animație în pași, romb articulat și exerciții.","nav":[["ce-e","Ce e"],["diagonale","Diagonalele"],["laborator","Laboratorul"],["romania","Motive românești"],["probleme","Probleme"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ce au în comun Coloana Infinită, zmeul și un covor oltenesc?</h1>
+      <p class="lead">Rombul. Brâncuși a construit coloana din module cu profil de romburi, zmeul are formă de romb sau de deltoid, iar covoarele oltenești sunt pline de romburi. Animația îți arată de ce diagonalele rombului se taie mereu în unghi drept.</p>
+    </div>
+    <div class="panel figure"><svg id="heroR" viewBox="0 0 400 320" role="img" aria-label="Un romb care se înclină: diagonalele rămân perpendiculare și împart unghiurile în două"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Patru bețe de aceeași lungime, prinse la capete, formează un patrulater. Ce figură obții, oricum l-ai înclina?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Mereu un pătrat</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Mereu un romb</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Uneori un trapez</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Un patrulater convex cu toate laturile egale e romb. Pătratul e doar cazul în care unghiurile devin drepte.</p></div></div>
+  </div>
+</div></section>
+
+<section id="ce-e"><div class="wrap">
+  <h2 class="in-view">Ce este rombul</h2>
+  <div class="def in-view"><b>Definiția.</b> Rombul este paralelogramul care are două laturi consecutive congruente.</div>
+  <p class="lead in-view">Laturile opuse ale paralelogramului sunt deja egale. Dacă și două alăturate sunt egale, atunci <b>toate patru</b> sunt egale: AB = BC = CD = DA. Reciproc, patrulaterul convex cu toate laturile egale e romb.</p>
+</div></section>
+
+<section id="diagonale"><div class="wrap">
+  <h2 class="in-view">Diagonalele: perpendiculare și bisectoare</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Perpendiculare</b><span>AC ⊥ BD. B și D sunt la aceeași distanță de A și C, deci ambele stau pe mediatoarea lui AC: BD este chiar mediatoarea.</span></div>
+    <div class="case"><b>Bisectoare</b><span>Fiecare diagonală împarte în două unghiurile din care pleacă: AC e bisectoarea lui ∢A și a lui ∢C.</span></div>
+    <div class="case"><b>Reciproca 1</b><span>Paralelogramul cu diagonalele perpendiculare e romb.</span></div>
+    <div class="case"><b>Reciproca 2</b><span>Paralelogramul în care o diagonală e bisectoare e romb.</span></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: rombul articulat</h2>
+  <p class="lead in-view">Trage de vârful D. Laturile rămân egale, rombul se înclină. Unghiul dintre diagonale se schimbă?</p>
+  <div class="lab">
+    <div class="figure"><div class="jxgbox" id="rLab" data-fallback="Figura interactivă nu s-a putut încărca. În orice romb, diagonalele se taie în unghi drept și împart unghiurile în jumătăți."></div></div>
+    <div class="ctrl">
+      <div class="formula" style="font-size:1.15rem;margin:4px 0" id="rRead1" aria-live="polite"></div>
+      <div class="formula" style="font-size:1.15rem;margin:4px 0" id="rRead2"></div>
+      <div class="def" id="rTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">Unghiurile sunt măsurate de program și rotunjite la grad. Latura e de 4 cm.</p>
+</div></section>
+
+<section id="romania"><div class="wrap">
+  <h2 class="in-view">Rombul în jurul tău</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Coloana Infinită</b><span>Târgu Jiu, 1938: Constantin Brâncuși a înșirat module de fontă pe un ax de oțel, peste 29 m în înălțime.</span></div>
+    <div class="case"><b>Covoare și ii</b><span>Rombul e unul dintre cele mai vechi motive din țesăturile și cusăturile populare românești.</span></div>
+    <div class="case"><b>Pavele</b><span>Romburile egale acoperă un plan fără goluri, ca plăcile de pe un trotuar.</span></div>
+  </div>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: rombul cu un unghi de 120°</h3>
+    <p>Rombul ABCD are latura de 6 cm și ∢B = 120°. Cât e diagonala BD?</p>
+    <div data-steps><ol class="steps">
+      <li>∢A = 180° − 120° = 60°. În △ABD, AB = AD, iar unghiul dintre ele are 60°: triunghiul e echilateral.</li>
+      <li>Deci <b>BD = 6 cm</b>, cât latura. Diagonala AC e mai lungă; o calculezi în unitatea 7, cu teorema lui Pitagora.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: rombul are perimetrul 36 cm. Cât e latura, în centimetri?</h3>
+    <div class="row" data-check="9" data-yes="Corect: patru laturi egale, 36 : 4 = 9 cm." data-no="Nu chiar. Toate cele patru laturi ale rombului sunt egale."><input class="num" type="text" inputmode="decimal" aria-label="Latura în centimetri"><span class="mute">cm</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Rombul</b>: paralelogram cu două laturi consecutive egale; atunci toate laturile sunt egale.</div>
+    <div><b>Diagonalele</b> sunt perpendiculare și sunt bisectoarele unghiurilor.</div>
+    <div><b>Ca să arăți</b> că un paralelogram e romb: laturi consecutive egale, diagonale perpendiculare sau o diagonală bisectoare.</div>
+    <div><b>Pătratul</b> e un romb cu unghiuri drepte.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>

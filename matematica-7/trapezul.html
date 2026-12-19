@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trapezul. Linia mijlocie în trapez · Matematică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de matematică, clasa a VII-a: trapezul, trapezul isoscel și cel dreptunghic, linia mijlocie egală cu semisuma bazelor. Cu animație în pași, trapez pe care îl tragi și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm", "jsxgraph": "https://cdn.jsdelivr.net/npm/jsxgraph@1.14.4/distrib/jsxgraphcore.mjs"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Matematică 7 <span class="crumb">/ Trapezul</span></a>
+  <nav aria-label="Secțiuni"><a href="#ce-e">Ce e</a><a href="#tipuri">Tipuri</a><a href="#isoscel">Isoscelul</a><a href="#linia">Linia mijlocie</a><a href="#laborator">Laboratorul</a><a href="#probleme">Probleme</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ce legătură are aparatul acrobaților de la circ cu geometria?</h1>
+      <p class="lead">Aparatul se numește chiar <b>trapez</b>: o bară și două corzi agățate de tavan. Privit din față, are două laturi paralele, bara și tavanul, și două care nu sunt. Animația arată de ce linia lui mijlocie e media bazelor.</p>
+    </div>
+    <div class="panel figure"><svg id="heroT" viewBox="0 0 400 320" role="img" aria-label="Un trapez și copia lui rotită formează un paralelogram; linia mijlocie, dublată, e cât suma bazelor"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Un trapez are bazele de 18 cm și 12 cm. Unești mijloacele laturilor neparalele. Cât de lung e segmentul?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>6 cm</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>15 cm</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>30 cm</button>
+    </div>
+    <div class="reveal"><div><p><b>B. 15 cm.</b> Linia mijlocie e media bazelor: (18 + 12) : 2 = 15 cm. Capcanele sunt diferența (6) și suma (30).</p></div></div>
+  </div>
+</div></section>
+
+<section id="ce-e"><div class="wrap">
+  <h2 class="in-view">Ce este trapezul</h2>
+  <div class="def in-view"><b>Definiția (ca în manual).</b> Trapezul este patrulaterul convex care are două laturi paralele și celelalte două neparalele.</div>
+  <p class="lead in-view">Laturile paralele sunt <b>bazele</b> (baza mare B și baza mică b), iar celelalte două sunt <b>laturile neparalele</b>. Distanța dintre baze e <b>înălțimea</b>. Unghiurile de pe aceeași latură neparalelă sunt suplementare: ∢A + ∢D = 180°.</p>
+  <p class="note in-view">În unele cărți de matematică, un trapez are „cel puțin” două laturi paralele, deci paralelogramul ar fi și el trapez. La test folosește definiția din manual: exact o pereche.</p>
+</div></section>
+
+<section id="tipuri"><div class="wrap">
+  <h2 class="in-view">Trapezul dreptunghic și trapezul isoscel</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Dreptunghic</b><span>o latură neparalelă e perpendiculară pe baze; are două unghiuri drepte.</span></div>
+    <div class="case"><b>Isoscel</b><span>laturile neparalele sunt congruente, ca la aparatul de circ cu corzi egale.</span></div>
+  </div>
+</div></section>
+
+<section id="isoscel"><div class="wrap">
+  <h2 class="in-view">Proprietățile trapezului isoscel</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Unghiurile</small>de la aceeași bază</div><div class="b"><small>Sunt congruente</small>∢A = ∢B și ∢C = ∢D</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Diagonalele</small>AC și BD</div><div class="b"><small>Sunt congruente</small>AC = BD</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Proiecțiile</small>laturilor neparalele pe baza mare</div><div class="b"><small>Sunt egale</small>fiecare = (B − b) : 2</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Reciproc</small>unghiuri egale la o bază sau diagonale egale</div><div class="b"><small>Atunci</small>trapezul e isoscel</div></div></button>
+  </div>
+</div></section>
+
+<section id="linia"><div class="wrap">
+  <h2 class="in-view">Linia mijlocie a trapezului</h2>
+  <div class="formula in-view">EF = (B + b) : 2</div>
+  <p class="lead in-view">Linia mijlocie unește mijloacele laturilor neparalele. E paralelă cu bazele și egală cu semisuma lor. Segmentul dintre mijloacele diagonalelor, pe aceeași linie, are (B − b) : 2.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: mută bazele</h2>
+  <p class="lead in-view">Trage de vârfuri. Baza de sus rămâne paralelă cu cea de jos. Programul îți spune tipul trapezului și calculează linia mijlocie.</p>
+  <div class="lab">
+    <div class="figure"><div class="jxgbox" id="tLab" data-fallback="Figura interactivă nu s-a putut încărca. Linia mijlocie a trapezului e (B + b) : 2."></div></div>
+    <div class="ctrl">
+      <div class="formula" style="font-size:1.15rem;margin:4px 0" id="tRead" aria-live="polite"></div>
+      <div class="def" id="tTxt" style="margin:0" aria-live="polite"></div>
+      <div class="row"><button class="btn ghost" id="tIso">Fă-l isoscel</button><button class="btn ghost" id="tRight">Fă-l dreptunghic</button></div>
+    </div>
+  </div>
+  <p class="note">Vârfurile se prind din 0,5 în 0,5 cm, ca să poți obține ușor figuri exacte.</p>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: proiecțiile în trapezul isoscel</h3>
+    <p>Trapezul isoscel ABCD are AB = 20 cm, CD = 8 cm și ∢A = 60°. Află latura AD.</p>
+    <div data-steps><ol class="steps">
+      <li>Ducem înălțimea DE. Proiecția AE = (20 − 8) : 2 = 6 cm.</li>
+      <li>În △ADE, dreptunghic în E, ∢ADE = 30°, iar cateta opusă lui e jumătate din ipotenuză: AD = 2 · AE = <b>12 cm</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: linia mijlocie a unui trapez are 11 cm, iar baza mare are 16 cm. Cât e baza mică, în centimetri?</h3>
+    <div class="row" data-check="6" data-yes="Corect: B + b = 22 cm, deci b = 22 − 16 = 6 cm." data-no="Nu chiar. (B + b) : 2 = 11, deci B + b = 22."><input class="num" type="text" inputmode="decimal" aria-label="Baza mică în centimetri"><span class="mute">cm</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Trapezul</b>: exact o pereche de laturi paralele, bazele.</div>
+    <div><b>Isoscel</b>: laturi neparalele egale, unghiuri egale la baze, diagonale egale.</div>
+    <div><b>Dreptunghic</b>: o latură neparalelă perpendiculară pe baze.</div>
+    <div><b>Linia mijlocie</b> = (B + b) : 2; între mijloacele diagonalelor: (B − b) : 2.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="perimetre-arii.html">Mai departe: Perimetre și arii →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul></ul></div></footer>
+<script type="module" src="../assets/js/matematica/trapezul.js"></script>
+</body>
+</html>

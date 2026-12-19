@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pătratul. Proprietăți · Matematică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de matematică, clasa a VII-a: pătratul, dreptunghi și romb în același timp, diagonale congruente și perpendiculare, patru axe de simetrie. Cu animație în pași, laborator care recunoaște patrulaterele și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm", "jsxgraph": "https://cdn.jsdelivr.net/npm/jsxgraph@1.14.4/distrib/jsxgraphcore.mjs"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Matematică 7 <span class="crumb">/ Pătratul</span></a>
+  <nav aria-label="Secțiuni"><a href="#ce-e">Ce e</a><a href="#proprietati">Proprietățile</a><a href="#laborator">Laboratorul</a><a href="#familia">Familia</a><a href="#probleme">Probleme</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Indicatorul galben „Drum cu prioritate” e romb sau pătrat?</h1>
+      <p class="lead">Pare un romb, pentru că stă pe vârf. Dar unghiurile lui sunt drepte: e un <b>pătrat rotit</b>. Convenția de la Viena privind semnalizarea rutieră îl descrie chiar așa, ca un pătrat cu o diagonală verticală. Și, surpriză: pătratul e și romb, și dreptunghi.</p>
+    </div>
+    <div class="panel figure"><svg id="heroS" viewBox="0 0 400 320" role="img" aria-label="Un pătrat se rotește cu 45 de grade și devine indicatorul Drum cu prioritate; unghiurile rămân drepte, laturile egale"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Indicatorul are toate laturile egale și e așezat „pe vârf”. Ce figură este conturul lui?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Un romb care nu e pătrat</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Un pătrat rotit</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Un trapez</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Poziția nu schimbă figura: unghiurile lui sunt tot drepte. Un pătrat rămâne pătrat oricum l-ai roti.</p></div></div>
+  </div>
+</div></section>
+
+<section id="ce-e"><div class="wrap">
+  <h2 class="in-view">Ce este pătratul</h2>
+  <div class="def in-view"><b>Definiția.</b> Pătratul este dreptunghiul care are două laturi consecutive congruente.</div>
+  <p class="lead in-view">Altfel spus, pătratul e un dreptunghi care e și romb. Are deci tot ce au paralelogramul, dreptunghiul și rombul.</p>
+</div></section>
+
+<section id="proprietati"><div class="wrap">
+  <h2 class="in-view">Pătratul are toate proprietățile</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Laturile</b><span>toate patru congruente, iar cele opuse paralele.</span></div>
+    <div class="case"><b>Unghiurile</b><span>toate patru drepte.</span></div>
+    <div class="case"><b>Diagonalele</b><span>congruente, perpendiculare, se înjumătățesc și sunt bisectoare: fac unghiuri de 45° cu laturile.</span></div>
+    <div class="case"><b>Simetria</b><span>4 axe de simetrie (cele două diagonale și cele două mediatoare ale laturilor) și un centru de simetrie.</span></div>
+  </div>
+  <div class="def in-view" style="margin-top:18px"><b>Cum arăți că e pătrat.</b> Arăți că e dreptunghi și romb în același timp. De exemplu: paralelogram cu diagonalele congruente <i>și</i> perpendiculare.</div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: ce patrulater ai construit?</h2>
+  <p class="lead in-view">Mută vârfurile pe rețea. Programul recunoaște figura pe loc. Alege o provocare și construiește-o.</p>
+  <div class="seg in-view" id="sGoal" role="group" aria-label="Provocarea">
+    <button data-v="0" aria-pressed="true">Liber</button><button data-v="1" aria-pressed="false">Romb</button><button data-v="2" aria-pressed="false">Dreptunghi</button><button data-v="3" aria-pressed="false">Pătrat</button><button data-v="4" aria-pressed="false">Trapez</button>
+  </div>
+  <div class="lab">
+    <div class="figure"><div class="jxgbox" id="sLab" data-fallback="Figura interactivă nu s-a putut încărca."></div></div>
+    <div class="ctrl">
+      <div class="formula" style="font-size:1.4rem;margin:4px 0" id="sName" aria-live="polite"></div>
+      <div class="def" id="sTxt" style="margin:0" aria-live="polite"></div>
+      <div class="row"><button class="btn ghost" id="sReset">Pornește din nou</button></div>
+    </div>
+  </div>
+  <p class="note">Vârfurile se prind de nodurile rețelei, ca lungimile și paralelele să poată fi exacte.</p>
+</div></section>
+
+<section id="familia"><div class="wrap">
+  <h2 class="in-view">Familia paralelogramului</h2>
+  <p class="lead in-view">Fiecare figură din dreapta e un caz particular al celei din stânga. Întoarce cartonașele.</p>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Paralelogram</small>+ un unghi drept</div><div class="b"><small>Devine</small>dreptunghi</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Paralelogram</small>+ două laturi consecutive egale</div><div class="b"><small>Devine</small>romb</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Dreptunghi</small>+ două laturi consecutive egale</div><div class="b"><small>Devine</small>pătrat</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Romb</small>+ un unghi drept</div><div class="b"><small>Devine</small>pătrat</div></div></button>
+  </div>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: triunghi echilateral în pătrat</h3>
+    <p>ABCD e pătrat, iar în interiorul lui △ABE e echilateral. Cât măsoară ∢EAD?</p>
+    <div data-steps><ol class="steps">
+      <li>∢DAB = 90°, iar ∢EAB = 60°, fiindcă △ABE e echilateral.</li>
+      <li>∢EAD = 90° − 60° = <b>30°</b>. Cum AE = AB = AD, △ADE e isoscel, cu unghiurile de la bază de (180° − 30°) : 2 = 75°.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: cinci pătrate cu latura de 3 cm, puse unul lângă altul, formează un dreptunghi. Ce perimetru are, în centimetri?</h3>
+    <div class="row" data-check="36" data-yes="Corect: dreptunghiul are 15 cm pe 3 cm, deci P = 2 · (15 + 3) = 36 cm." data-no="Nu chiar. Dreptunghiul are lungimea 5 · 3 = 15 cm și lățimea 3 cm."><input class="num" type="text" inputmode="decimal" aria-label="Perimetrul în centimetri"><span class="mute">cm</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Pătratul</b>: dreptunghi cu două laturi consecutive egale; e și romb.</div>
+    <div><b>Laturi</b> egale, <b>unghiuri</b> drepte.</div>
+    <div><b>Diagonalele</b>: egale, perpendiculare, se înjumătățesc, sunt bisectoare.</div>
+    <div><b>Simetria</b>: 4 axe și un centru.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="trapezul.html">Mai departe: Trapezul. Linia mijlocie în trapez →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul></ul></div></footer>
+<script type="module" src="../assets/js/matematica/patratul.js"></script>
+</body>
+</html>

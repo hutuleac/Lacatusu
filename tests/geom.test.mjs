@@ -49,3 +49,11 @@ test('fundița nu e patrulater', () => {
   assert.equal(isSimple([[0, 0], [1, 1], [1, 0], [0, 1]]), false);
   assert.equal(isSimple([[0, 0], [4, 0], [1, 1], [0, 4]]), true);
 });
+import { isKind } from '../assets/js/matematica/geom.js';
+test('pătratul e și romb, și dreptunghi; paralelogramul nu e trapez', () => {
+  assert.equal(isKind('pătrat', 'romb'), true);
+  assert.equal(isKind('pătrat', 'dreptunghi'), true);
+  assert.equal(isKind('romb', 'pătrat'), false);
+  assert.equal(isKind('paralelogram', 'trapez'), false);
+  assert.equal(isKind('trapez', 'trapez'), true);
+});

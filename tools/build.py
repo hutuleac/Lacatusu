@@ -56,6 +56,7 @@ FIZ_UNITS = [
         ("compunerea-vectorilor", "Compunerea vectorilor", "De ce doi oameni care trag cu 3 N și 4 N nu dau 7 N?", "+"),
         ("descompunerea-vectorilor", "Descompunerea vectorilor", "De ce e mai ușor să tragi sania cu sfoara aproape de sol?", "x,y"),
         ("concepte-fizica", "Recapitulare: vectori", "Ești gata de test?", "✓"),
+        ("teste-u1", "Teste recapitulative, unitatea 1", "10 teste cu notă, ca la sfârșitul unității", "10"),
     ]),
     ("Interacțiuni", "Unitatea 2", [
         ("interactiunea", "Interacțiunea. Forța", "Cine împinge racheta în spațiu, unde n-are de ce să se sprijine?", "F"),
@@ -63,6 +64,7 @@ FIZ_UNITS = [
         ("forta-elastica", "Forța elastică", "Cum știe cântarul de bucătărie cât pui în el?", "k"),
         ("frecarea", "Forța de frecare", "De ce alunecă pantofii pe gheață, dar nu pe asfalt?", "μ"),
         ("interactiuni", "Recapitulare: interacțiuni", "Ești gata de test?", "✓"),
+        ("teste-u2", "Teste recapitulative, unitatea 2", "10 teste cu notă, ca la sfârșitul unității", "10"),
     ]),
     ("Lucrul mecanic. Energie", "Unitatea 3", [
         ("lucrul-mecanic", "Lucrul mecanic", "Ții un ghiozdan greu o oră. Ai efectuat lucru mecanic?", "L"),
@@ -70,6 +72,7 @@ FIZ_UNITS = [
         ("randamentul", "Planul înclinat. Randamentul", "De ce drumurile de munte urcă în serpentine?", "η"),
         ("energia-mecanica", "Energia mecanică", "De unde ia viteză vagonetul din montagne russe?", "E"),
         ("lucrul-energie", "Recapitulare: lucru mecanic și energie", "Ești gata de test?", "✓"),
+        ("teste-u3", "Teste recapitulative, unitatea 3", "10 teste cu notă, ca la sfârșitul unității", "10"),
     ]),
     ("Echilibrul corpurilor", "Unitatea 4", [
         ("translatie", "Echilibrul de translație", "De ce stă inelul pe loc când trei oameni îl trag?", "R=0"),
@@ -95,6 +98,7 @@ FIZ_UNITS = [
         ("sunetul", "Sunetul. Propagarea", "Cât de departe a căzut fulgerul?", "v"),
         ("caracteristicile-sunetului", "Caracteristicile sunetului", "De ce sună altfel aceeași notă la pian și la vioară?", "Hz"),
         ("sunetul-recap", "Recapitulare: unde și sunet", "Ești gata de test?", "✓"),
+        ("teste-u6", "Teste recapitulative, unitatea 6", "10 teste cu notă, ca la sfârșitul unității", "10"),
     ]),
 ]
 

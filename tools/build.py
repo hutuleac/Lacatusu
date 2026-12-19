@@ -182,8 +182,12 @@ IST_UNITS = [
         ("teste-u2", "Teste recapitulative, unitatea 2", "10 teste cu notă, ca la sfârșitul unității", "10"),
     ]),
     ("Lumea în război", "Unitatea 3", [
+        ("agresiunea", "Relațiile internaționale. Agresiunea statelor totalitare", "Cum a cedat Europa în fața lui Hitler, pas cu pas?", "→"),
         ("al-doilea-razboi", "Al Doilea Război Mondial", "Cum a devenit războiul cu adevărat mondial?", "1939"),
-        ("holocaustul", "Holocaustul", "De ce ne amintim?", "✡"),
+        ("romania-al-doilea", "România în al Doilea Război Mondial", "Cum a pierdut România o treime din teritoriu într-o singură vară?", "RO"),
+        ("holocaustul", "Studiu de caz: Holocaustul", "De ce ne amintim?", "✡"),
+        ("lumea-in-razboi", "Recapitulare: lumea în război", "Ești gata de test?", "✓"),
+        ("teste-u3", "Teste recapitulative, unitatea 3", "10 teste cu notă, ca la sfârșitul unității", "10"),
     ]),
     ("Lumea postbelică", "Unitatea 4", [
         ("razboiul-rece", "Războiul Rece", "Cum poate fi un război „rece”?", "❄"),

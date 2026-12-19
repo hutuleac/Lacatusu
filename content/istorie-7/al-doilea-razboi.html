@@ -1,0 +1,84 @@
+<!--{"gsap":true,"leaflet":true,"short":"Al Doilea Război Mondial","desc":"Lecție interactivă de istorie, clasa a VII-a: Al Doilea Război Mondial (1939–1945), alianțele militare, fronturile de luptă din Europa, Africa și Pacific, noile mijloace de distrugere în masă, viața pe front și acasă, sfârșitul războiului și conferințele de pace, cu hartă a lumii pe ani.","nav":[["tabere","Taberele"],["harta","Fronturile"],["arme","Distrugerea în masă"],["acasa","Frontul de acasă"],["sfarsit","Sfârșitul"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum a devenit războiul cu adevărat mondial?</h1>
+      <p class="lead">A început în Europa, în 1939, dar în 1941 două atacuri l-au întins pe tot globul: Germania a invadat <b>URSS</b>, iar Japonia a atacat flota americană de la <b>Pearl Harbor</b>. S-a luptat pe trei continente și pe toate oceanele. Războiul a durat <b id="durata">șase ani</b> și a ucis, după estimări, între 70 și 85 de milioane de oameni, cei mai mulți civili.</p>
+    </div>
+    <div class="panel figure"><svg id="heroDr" viewBox="0 0 400 300" role="img" aria-label="Cele patru momente-cheie: 1939, 1941, 1943, 1945"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">În ce zi s-a terminat războiul în Europa?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>11 noiembrie 1918</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>8 mai 1945</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>1 decembrie 1945</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Germania a capitulat necondiționat pe 8 mai 1945 (în Moscova era deja 9 mai). În Asia, Japonia a mai luptat până pe 2 septembrie 1945.</p></div></div>
+  </div>
+</div></section>
+
+<section id="tabere"><div class="wrap">
+  <h2 class="in-view">Cele două tabere</h2>
+  <div class="cases" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Axa</b><span>Germania, Italia, Japonia; alături de ele, Ungaria, România, Bulgaria, Finlanda (pe frontul de est) și alții.</span></div>
+    <div class="case"><b>Aliații</b><span>Marea Britanie și Franța din 1939; URSS din 1941, după ce a fost atacată; SUA din decembrie 1941; China și multe alte state.</span></div>
+  </div>
+  <p style="margin-top:18px">Germania a folosit <b>războiul-fulger</b>: tancuri și avioane atacau împreună, repede, adânc în teritoriul inamic. Așa a cucerit Polonia în câteva săptămâni și Franța în șase săptămâni, în 1940.</p>
+</div></section>
+
+<section id="harta"><div class="wrap">
+  <h2 class="in-view">Fronturile, an cu an</h2>
+  <p class="lead in-view">Alege anul și atinge un punct. Harta arată lumea întreagă.</p>
+  <div class="seg" id="wAn" role="group" aria-label="Anul"><button data-v="1939" aria-pressed="true">1939</button><button data-v="1940">1940</button><button data-v="1941">1941</button><button data-v="1942">1942</button><button data-v="1943">1943</button><button data-v="1944">1944</button><button data-v="1945">1945</button></div>
+  <div class="map" id="wMap" style="margin-top:14px" aria-label="Harta lumii cu bătăliile celui de-al Doilea Război Mondial"></div>
+  <div class="def" id="wTxt" aria-live="polite" style="margin-top:14px"></div>
+</div></section>
+
+<section id="arme"><div class="wrap">
+  <h2 class="in-view">Studiu de caz: noile mijloace de distrugere în masă</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Bombardamentele</b><span>orașe întregi au fost distruse din aer: Varșovia, Rotterdam, Londra, Coventry, apoi Hamburg, Dresda, Tokyo. Mii de civili mureau într-o singură noapte.</span></div>
+    <div class="case"><b>Rachetele</b><span>Germania a lansat spre Londra rachetele V-2, primele rachete balistice, din 1944.</span></div>
+    <div class="case"><b>Bomba atomică</b><span>SUA au aruncat bombe atomice asupra orașelor <b>Hiroshima</b> (6 august 1945) și <b>Nagasaki</b> (9 august 1945). Zeci de mii de oameni au murit pe loc, iar mulți alții, mai târziu, din cauza radiațiilor.</span></div>
+  </div>
+</div></section>
+
+<section id="acasa"><div class="wrap">
+  <h2 class="in-view">Studiu de caz: viața pe front și acasă</h2>
+  <p>Soldații luptau în condiții extreme: zăpada și frigul de −30 °C de la Stalingrad, deșertul din Africa de Nord, junglele din Pacific. Acasă, mâncarea, hainele și combustibilul se dădeau pe <b>cartelă</b>. Femeile lucrau în fabricile de armament. Seara, ferestrele se acopereau („camuflaj”), ca orașele să nu fie văzute de avioanele inamice. Copiii din Londra au fost evacuați la țară, departe de bombe. În teritoriile ocupate, oamenii trăiau sub teroare: execuții, deportări, muncă forțată; unii au intrat în <b>mișcarea de rezistență</b>.</p>
+</div></section>
+
+<section id="sfarsit"><div class="wrap">
+  <h2 class="in-view">Sfârșitul războiului și pacea</h2>
+  <p>Liderii Aliaților, <b>Roosevelt</b>, <b>Churchill</b> și <b>Stalin</b>, s-au întâlnit la <b>Ialta</b>, în februarie 1945, și au hotărât soarta Europei de după război. După capitularea Germaniei, la <b>Potsdam</b> (iulie–august 1945), Germania a fost împărțită în patru zone de ocupație. În octombrie 1945 s-a înființat <b>Organizația Națiunilor Unite (ONU)</b>. <b>Conferința de pace de la Paris</b> (1946) a pregătit tratatele semnate pe <b>10 februarie 1947</b> cu Italia, România, Ungaria, Bulgaria și Finlanda.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„SUA au intrat în război în 1939.”</div><div class="b"><small>Corect</small>După atacul de la Pearl Harbor, în decembrie 1941.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Războiul s-a terminat peste tot în mai 1945.”</div><div class="b"><small>Corect</small>În Europa, da; în Asia, pe 2 septembrie 1945.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Debarcarea din Normandia a fost în 1943.”</div><div class="b"><small>Corect</small>Pe 6 iunie 1944, „Ziua Z”.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>1 septembrie 1939</b>: Polonia. <b>1941</b>: atacul asupra URSS și Pearl Harbor, războiul devine mondial.</div>
+    <div>Puncte de cotitură: <b>Stalingrad</b> (1942–1943), <b>Normandia</b> (6 iunie 1944).</div>
+    <div><b>8 mai 1945</b> în Europa, <b>2 septembrie 1945</b> în Asia; Ialta, Potsdam, ONU, tratatele din 1947.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de istorie.</p>
+</div></section>

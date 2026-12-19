@@ -1,7 +1,8 @@
+// lume: true → contururile întregii lumi (lume.json, Natural Earth 1:110m), pentru Pacific și Asia.
 // Hartă Leaflet cu puncte colorate, pe contururile țărilor de azi (Natural Earth, domeniu public, în assets/data/istorie/europa.json); fără Leaflet sau fără internet, o listă de butoane.
 // puncte: [lat, lng, nume, text, culoare, eticheta: 'top' (implicit) sau 'bottom']
 const CSS = 'https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css';
-export async function mountHarta(host, { center = [48, 15], zoom = 4, onPick }) {
+export async function mountHarta(host, { center = [48, 15], zoom = 4, onPick, lume = false }) {
   const pick = (n, t) => onPick?.(n, t);
   try {
     const L = await import('leaflet');
@@ -9,8 +10,8 @@ export async function mountHarta(host, { center = [48, 15], zoom = 4, onPick }) 
       const l = Object.assign(document.createElement('link'), { rel: 'stylesheet', href: CSS, onload: ok, onerror: ok });
       document.head.append(l);
     });
-    const map = L.map(host, { scrollWheelZoom: false, dragging: !L.Browser.mobile, minZoom: 3, maxZoom: 7 }).setView(center, zoom);
-    const geo = await fetch(new URL('../../data/istorie/europa.json', import.meta.url)).then(r => r.json());
+    const map = L.map(host, { scrollWheelZoom: false, dragging: !L.Browser.mobile, minZoom: lume ? 1 : 3, maxZoom: 7 }).setView(center, zoom);
+    const geo = await fetch(new URL(`../../data/istorie/${lume ? 'lume' : 'europa'}.json`, import.meta.url)).then(r => r.json());
     L.geoJSON(geo, { interactive: false, style: { color: '#2a3658', weight: 1, fillColor: '#1a2440', fillOpacity: 1 } }).addTo(map);
     map.attributionControl.addAttribution('<a href="https://www.naturalearthdata.com/">Natural Earth</a>');
     const g = L.layerGroup().addTo(map);

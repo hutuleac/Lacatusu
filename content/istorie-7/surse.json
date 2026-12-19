@@ -54,5 +54,33 @@
   ],
   "teste-u2": [
     "Întrebări scrise după programa școlară și după sursele lecțiilor unității 2."
+  ],
+  "agresiunea": [
+    "Programa școlară de istorie pentru clasele a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Lumea în război”.",
+    "<a href=\"https://ro.wikipedia.org/wiki/Acordul_de_la_München\">Wikipedia, Acordul de la München</a>, <a href=\"https://ro.wikipedia.org/wiki/Pactul_Ribbentrop-Molotov\">Wikipedia, Pactul Ribbentrop-Molotov</a>, <a href=\"https://ro.wikipedia.org/wiki/Anschluss\">Wikipedia, Anschluss</a>.",
+    "Harta: Leaflet, cu contururile țărilor din <a href=\"https://www.naturalearthdata.com/\">Natural Earth</a> (domeniu public)."
+  ],
+  "al-doilea-razboi": [
+    "Programa școlară de istorie pentru clasele a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Lumea în război”.",
+    "<a href=\"https://ro.wikipedia.org/wiki/Al_Doilea_Război_Mondial\">Wikipedia, Al Doilea Război Mondial</a>, <a href=\"https://ro.wikipedia.org/wiki/Bătălia_de_la_Stalingrad\">Wikipedia, Bătălia de la Stalingrad</a>, <a href=\"https://ro.wikipedia.org/wiki/Debarcarea_din_Normandia\">Wikipedia, Debarcarea din Normandia</a>; <a href=\"https://history.state.gov/milestones/1937-1945\">Office of the Historian (SUA), 1937–1945</a>.",
+    "Harta: Leaflet, cu contururile țărilor din <a href=\"https://www.naturalearthdata.com/\">Natural Earth</a> (domeniu public), la scara 1:110m pentru lume."
+  ],
+  "romania-al-doilea": [
+    "Programa școlară de istorie pentru clasele a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Lumea în război”.",
+    "<a href=\"https://ro.wikipedia.org/wiki/România_în_Al_Doilea_Război_Mondial\">Wikipedia, România în Al Doilea Război Mondial</a>, <a href=\"https://ro.wikipedia.org/wiki/Dictatul_de_la_Viena\">Wikipedia, Dictatul de la Viena</a>, <a href=\"https://ro.wikipedia.org/wiki/Lovitura_de_stat_de_la_23_august_1944\">Wikipedia, Lovitura de stat de la 23 august 1944</a>, <a href=\"https://ro.wikipedia.org/wiki/Tratatul_de_pace_de_la_Paris_(1947)\">Wikipedia, Tratatul de pace de la Paris (1947)</a>.",
+    "Harta: Leaflet, cu contururile țărilor din <a href=\"https://www.naturalearthdata.com/\">Natural Earth</a> (domeniu public)."
+  ],
+  "holocaustul": [
+    "Programa școlară de istorie pentru clasele a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Lumea în război”.",
+    "<a href=\"https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust\">United States Holocaust Memorial Museum, Introduction to the Holocaust</a>; <a href=\"https://encyclopedia.ushmm.org/content/en/article/romania\">USHMM, Romania</a>.",
+    "<a href=\"https://ro.wikipedia.org/wiki/Comisia_Internațională_pentru_Studierea_Holocaustului_în_România\">Wikipedia, Raportul Elie Wiesel</a>, <a href=\"https://ro.wikipedia.org/wiki/Holocaustul_în_România\">Wikipedia, Holocaustul în România</a> (280 000–380 000 de evrei, circa 11 000 de romi, circa 135 000 de evrei din nordul Transilvaniei), <a href=\"https://ro.wikipedia.org/wiki/Pogromul_de_la_Iași\">Wikipedia, Pogromul de la Iași</a>, <a href=\"https://ro.wikipedia.org/wiki/Traian_Popovici\">Wikipedia, Traian Popovici</a>, <a href=\"https://ro.wikipedia.org/wiki/Ziua_Națională_de_Comemorare_a_Holocaustului\">Wikipedia, Ziua Națională de Comemorare a Holocaustului</a>.",
+    "<a href=\"https://www.inshr-ew.ro/\">Institutul Național pentru Studierea Holocaustului din România „Elie Wiesel”</a>."
+  ],
+  "lumea-in-razboi": [
+    "Programa școlară de istorie pentru clasele a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Lumea în război”.",
+    "Sursele celor patru lecții ale unității."
+  ],
+  "teste-u3": [
+    "Întrebări scrise după programa școlară și după sursele lecțiilor unității 3."
   ]
 }

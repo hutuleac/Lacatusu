@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>România în al Doilea Război Mondial · Istorie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de istorie, clasa a VII-a: România în al Doilea Război Mondial, pierderile teritoriale din 1940, regimul Antonescu, războiul din est, actul de la 23 august 1944, lupta alături de Aliați și Tratatul de pace de la Paris din 1947, cu hartă.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm", "leaflet": "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet-src.esm.js"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Istorie 7 <span class="crumb">/ România în al Doilea Război Mondial</span></a>
+  <nav aria-label="Secțiuni"><a href="#vara1940">Vara lui 1940</a><a href="#harta">Harta</a><a href="#est">Războiul din est</a><a href="#august1944">23 august 1944</a><a href="#pacea">Pacea</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum a pierdut România o treime din teritoriu într-o singură vară?</h1>
+      <p class="lead">În 1940, după căderea Franței, România a rămas fără aliați puternici. Între iunie și septembrie, URSS a luat <b>Basarabia</b> și nordul Bucovinei, Ungaria <b>nordul Transilvaniei</b>, iar Bulgaria <b>Cadrilaterul</b>. Statul construit în 1918 a pierdut, fără luptă, aproape o treime din teritoriu și din populație.</p>
+    </div>
+    <div class="panel figure"><svg id="heroR2" viewBox="0 0 400 300" role="img" aria-label="România în război: 1940, 1941, 1944, 1947"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">De partea cui a luptat România în al Doilea Război Mondial?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Numai de partea Germaniei</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>Numai de partea Aliaților</button>
+      <button class="opt" data-ok="1"><span class="k">C</span>Întâi alături de Germania, apoi, din august 1944, alături de Aliați</button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> Din iunie 1941 până în august 1944, România a luptat alături de Germania; după 23 august 1944, împotriva ei.</p></div></div>
+  </div>
+</div></section>
+
+<section id="vara1940"><div class="wrap">
+  <h2 class="in-view">Vara lui 1940</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>26–28 iunie</b><span>după un ultimatum, URSS ocupă <b>Basarabia</b>, nordul <b>Bucovinei</b> și ținutul Herța, cum stabilise protocolul secret al Pactului Ribbentrop-Molotov.</span></div>
+    <div class="case"><b>30 august</b><span>prin <b>Dictatul de la Viena</b>, impus de Germania și Italia, nordul <b>Transilvaniei</b> e dat Ungariei.</span></div>
+    <div class="case"><b>7 septembrie</b><span>prin Tratatul de la Craiova, sudul Dobrogei (<b>Cadrilaterul</b>) revine Bulgariei.</span></div>
+  </div>
+  <p style="margin-top:18px">Pe 6 septembrie 1940, regele Carol al II-lea abdică în favoarea fiului său, <b>Mihai I</b>. Puterea reală o preia generalul <b>Ion Antonescu</b>, întâi împreună cu Mișcarea Legionară, apoi, din ianuarie 1941, singur, ca dictator.</p>
+</div></section>
+
+<section id="harta"><div class="wrap">
+  <h2 class="in-view">Harta</h2>
+  <p class="lead in-view">Alege perioada și atinge un loc.</p>
+  <div class="seg" id="r2An" role="group" aria-label="Perioada"><button data-v="0" aria-pressed="true">1940</button><button data-v="1">1941–1943</button><button data-v="2">1944–1945</button></div>
+  <div class="map" id="r2Map" style="margin-top:14px" aria-label="Harta României în al Doilea Război Mondial"></div>
+  <div class="def" id="r2Txt" aria-live="polite" style="margin-top:14px"></div>
+</div></section>
+
+<section id="est"><div class="wrap">
+  <h2 class="in-view">Războiul din est</h2>
+  <p>Pe <b>22 iunie 1941</b>, România a intrat în război alături de Germania, împotriva URSS, ca să recupereze Basarabia și nordul Bucovinei. Le-a recuperat în câteva săptămâni, dar armata a continuat dincolo de Nistru, a cucerit Odesa și a ajuns până la <b>Stalingrad</b>. Acolo, în iarna 1942–1943, două armate românești au fost aproape distruse. Între timp, regimul Antonescu a deportat și ucis sute de mii de evrei și romi; despre asta, în lecția <a href="holocaustul.html">Holocaustul</a>.</p>
+  <p>Acasă, rafinăriile din jurul Ploieștiului, care dădeau petrol Germaniei, au fost bombardate de aviația americană (1943–1944), iar Bucureștiul a fost bombardat în aprilie 1944.</p>
+</div></section>
+
+<section id="august1944"><div class="wrap">
+  <h2 class="in-view">23 august 1944</h2>
+  <p>Cu armata sovietică intrată în Moldova, regele <b>Mihai I</b>, sprijinit de partidele de opoziție, l-a arestat pe mareșalul Antonescu. România a ieșit din alianța cu Germania și a întors armele împotriva ei. Armata română a luptat apoi alături de armata sovietică în Transilvania, Ungaria și Cehoslovacia; nordul Transilvaniei a fost eliberat până la <b>25 octombrie 1944</b>, azi <b>Ziua Armatei Române</b>. Armistițiul cu Aliații, semnat la Moscova pe 12 septembrie 1944, lăsa însă țara sub ocupația armatei sovietice.</p>
+</div></section>
+
+<section id="pacea"><div class="wrap">
+  <h2 class="in-view">Pacea din 1947</h2>
+  <p>Prin <b>Tratatul de pace de la Paris</b>, din <b>10 februarie 1947</b>, România a primit înapoi nordul Transilvaniei. Basarabia și nordul Bucovinei au rămas URSS, iar Cadrilaterul, Bulgariei. Deși luptase aproape nouă luni alături de Aliați, România nu a fost recunoscută ca stat aliat. Prezența armatei sovietice a ajutat Partidul Comunist să preia puterea; regele Mihai a fost silit să abdice pe 30 decembrie 1947.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Dictatul de la Viena a dat Basarabia URSS.”</div><div class="b"><small>Corect</small>A dat nordul Transilvaniei Ungariei. Basarabia a fost luată de URSS prin ultimatum.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„În 1947, România a primit înapoi și Basarabia.”</div><div class="b"><small>Corect</small>Doar nordul Transilvaniei.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Pe 23 august 1944 a fost arestat regele.”</div><div class="b"><small>Corect</small>Regele Mihai l-a arestat pe Antonescu.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>1940</b>: Basarabia și nordul Bucovinei (URSS), nordul Transilvaniei (<b>Dictatul de la Viena</b>), Cadrilaterul (Bulgaria).</div>
+    <div><b>22 iunie 1941</b>: război alături de Germania; Stalingrad. Regimul <b>Antonescu</b>.</div>
+    <div><b>23 august 1944</b>: trecerea de partea Aliaților. <b>10 februarie 1947</b>: nordul Transilvaniei revine României.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de istorie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="holocaustul.html">Mai departe: Studiu de caz: Holocaustul →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de istorie pentru clasele a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Lumea în război”.</li><li><a href="https://ro.wikipedia.org/wiki/România_în_Al_Doilea_Război_Mondial">Wikipedia, România în Al Doilea Război Mondial</a>, <a href="https://ro.wikipedia.org/wiki/Dictatul_de_la_Viena">Wikipedia, Dictatul de la Viena</a>, <a href="https://ro.wikipedia.org/wiki/Lovitura_de_stat_de_la_23_august_1944">Wikipedia, Lovitura de stat de la 23 august 1944</a>, <a href="https://ro.wikipedia.org/wiki/Tratatul_de_pace_de_la_Paris_(1947)">Wikipedia, Tratatul de pace de la Paris (1947)</a>.</li><li>Harta: Leaflet, cu contururile țărilor din <a href="https://www.naturalearthdata.com/">Natural Earth</a> (domeniu public).</li></ul></div></footer>
+<script type="module" src="../assets/js/istorie/romania-al-doilea.js"></script>
+</body>
+</html>

@@ -37,3 +37,45 @@ Object.assign(MORE, {
  {"id":"cf1","t":"match","q":"Potrivește operația cu regula.","pairs":[["două forțe în același sens","R = F₁ + F₂"],["două forțe în sens opus","R = F₁ − F₂"],["două forțe perpendiculare","R = √(F₁² + F₂²)"]],"e":"Pe aceeași direcție aduni sau scazi; perpendicular, Pitagora."},
  {"id":"cf2","t":"mcq","q":"Care pereche conține doar mărimi vectoriale?","o":["masă și forță","viteză și greutate","timp și deplasare","volum și densitate"],"a":1,"e":"Viteza și greutatea au direcție și sens."}
 ]});
+Object.assign(MORE, {
+"interactiunea": [
+ {"id":"in1","t":"mcq","q":"Unitatea de măsură a forței în SI este:","o":["kilogramul","newtonul","joule-ul","pascalul"],"a":1,"e":"Newtonul (N), după Isaac Newton."},
+ {"id":"in2","t":"mcq","q":"O minge lovită își schimbă viteza. Ce efect are interacțiunea?","o":["static","dinamic","termic","niciunul"],"a":1,"e":"Schimbarea vitezei e efectul dinamic; deformarea e efectul static."},
+ {"id":"in3","t":"tf","q":"Forța de acțiune și forța de reacțiune acționează asupra aceluiași corp.","a":false,"e":"Acționează asupra unor corpuri diferite, de aceea nu se anulează."},
+ {"id":"in4","t":"tf","q":"Magnetul atrage cuiul fără să-l atingă: e o interacțiune la distanță.","a":true,"e":"Interacțiunile magnetice, electrice și gravitaționale se fac și la distanță."},
+ {"id":"in5","t":"mcq","q":"Pământul atrage un măr cu 2 N. Cu ce forță atrage mărul Pământul?","o":["0 N","mult mai puțin de 2 N","2 N","mult mai mult de 2 N"],"a":2,"e":"Principiul acțiunii și reacțiunii: forțe egale și opuse."},
+ {"id":"in6","t":"mcq","q":"Forța se măsoară cu:","o":["cântarul","dinamometrul","barometrul","rigla"],"a":1,"e":"Dinamometrul: un resort a cărui alungire arată forța."},
+ {"id":"in7","t":"tf","q":"Când apeși o minge de burete cu degetul, efectul interacțiunii este static.","a":true,"e":"Mingea se deformează."}
+],
+"greutatea": [
+ {"id":"gr1","t":"num","q":"Ce greutate are un corp de 5 kg pe Pământ? (g = 10 N/kg)","a":50,"u":"N","e":"G = m · g = 5 · 10 = 50 N."},
+ {"id":"gr2","t":"num","q":"Un corp are pe Pământ greutatea de 300 N (g = 10 N/kg). Ce masă are, în kg?","a":30,"u":"kg","e":"m = G / g = 300 / 10 = 30 kg."},
+ {"id":"gr3","t":"mcq","q":"Duci un corp de pe Pământ pe Lună. Ce se schimbă?","o":["masa","greutatea","amândouă","niciuna"],"a":1,"e":"Masa e aceeași; greutatea e de aproximativ 6 ori mai mică."},
+ {"id":"gr4","t":"tf","q":"Greutatea are direcția verticalei locului și sensul spre centrul Pământului.","a":true,"e":"De aceea firul cu plumb arată verticala."},
+ {"id":"gr5","t":"num","q":"Pe Lună g ≈ 1,6 N/kg. Ce greutate are acolo un astronaut cu echipament, de 150 kg, în N?","a":240,"u":"N","e":"G = 150 · 1,6 = 240 N."},
+ {"id":"gr6","t":"mcq","q":"Masa se măsoară în:","o":["N","kg","N/kg","m/s"],"a":1,"e":"Kilogram. Greutatea, fiind o forță, se măsoară în newtoni."},
+ {"id":"gr7","t":"tf","q":"Cântarul de baie îți arată, de fapt, greutatea, transformată în kilograme.","a":true,"e":"El măsoară cât apeși și împarte la g."}
+],
+"forta-elastica": [
+ {"id":"fe1","t":"num","q":"Un resort cu k = 200 N/m se alungește cu 0,05 m. Cât e forța elastică, în N?","a":10,"u":"N","e":"F = k · Δl = 200 · 0,05 = 10 N."},
+ {"id":"fe2","t":"num","q":"Un corp de 2 kg atârnă de un resort cu k = 400 N/m. Cu câți cm se alungește? (g = 10 N/kg)","a":5,"u":"cm","e":"Δl = m g / k = 20 / 400 = 0,05 m = 5 cm."},
+ {"id":"fe3","t":"mcq","q":"Constanta elastică k se măsoară în:","o":["N","N/m","N·m","m/N"],"a":1,"e":"k = F / Δl, deci N/m."},
+ {"id":"fe4","t":"tf","q":"Forța elastică are sensul opus deformării.","a":true,"e":"Resortul întins trage înapoi; cel comprimat împinge înapoi."},
+ {"id":"fe5","t":"tf","q":"Legea lui Hooke e valabilă oricât de tare întinzi resortul.","a":false,"e":"Doar până la limita de elasticitate; peste ea resortul rămâne deformat."},
+ {"id":"fe6","t":"mcq","q":"Două resorturi primesc aceeași forță. Cel cu k mai mare:","o":["se alungește mai mult","se alungește mai puțin","se alungește la fel","nu se alungește"],"a":1,"e":"Δl = F / k: k mare, alungire mică. Resortul e mai „tare”."},
+ {"id":"fe7","t":"num","q":"Un resort lung de 20 cm ajunge la 26 cm sub o forță de 3 N. Cât e k, în N/m?","a":50,"u":"N/m","e":"Δl = 6 cm = 0,06 m; k = 3 / 0,06 = 50 N/m."}
+],
+"frecarea": [
+ {"id":"fr1","t":"num","q":"O ladă de 20 kg alunecă pe podea, μ = 0,3. Cât e forța de frecare, în N? (g = 10 N/kg)","a":60,"u":"N","e":"Ff = μ · m · g = 0,3 · 200 = 60 N."},
+ {"id":"fr2","t":"mcq","q":"Forța de frecare la alunecare depinde de:","o":["aria suprafeței de contact","apăsarea normală și natura suprafețelor","culoarea corpului","doar de masă"],"a":1,"e":"Ff = μ · N. Aria, în modelul din manual, nu contează."},
+ {"id":"fr3","t":"tf","q":"Frecarea are sensul opus mișcării (sau tendinței de mișcare).","a":true,"e":"Se opune alunecării."},
+ {"id":"fr4","t":"tf","q":"Frecarea e mereu dăunătoare.","a":false,"e":"Fără ea n-ai putea merge, frâna sau ține un creion."},
+ {"id":"fr5","t":"num","q":"Tragi uniform o sanie de 40 kg cu 20 N, pe orizontală. Cât e μ? (g = 10 N/kg)","a":0.05,"e":"Mișcare uniformă: F = Ff, deci μ = 20 / 400 = 0,05."},
+ {"id":"fr6","t":"mcq","q":"Cum micșorezi frecarea?","o":["cu nisip pe gheață","prin lubrifiere sau rulmenți","cu crampoane","apăsând mai tare"],"a":1,"e":"Uleiul și rulmenții scad frecarea; nisipul și crampoanele o măresc."},
+ {"id":"fr7","t":"mcq","q":"Împingi o ladă cu 30 N și nu se mișcă. Cât e frecarea?","o":["0 N","30 N","mai mult de 30 N","nu se poate ști"],"a":1,"e":"Lada e în repaus: frecarea echilibrează exact forța ta, 30 N."}
+]});
+Object.assign(MORE, {
+"interactiuni": [
+ {"id":"ir1","t":"match","q":"Potrivește forța cu formula ei.","pairs":[["greutatea","G = m · g"],["forța elastică","F = k · Δl"],["forța de frecare","F = μ · N"]],"e":"Cele trei formule ale unității."},
+ {"id":"ir2","t":"mcq","q":"Un corp de 2 kg atârnă de un resort cu k = 100 N/m. Ce alungire are? (g = 10 N/kg)","o":["2 cm","20 cm","0,2 cm","200 cm"],"a":1,"e":"Δl = m g / k = 20 / 100 = 0,2 m = 20 cm."}
+]});

@@ -101,5 +101,31 @@
   "concepte-fizica": [
     "Programa școlară de fizică pentru clasa a VII-a (2017), unitatea 1 „Concepte și modele matematice de studiu în fizică”.",
     "Faptele și sursele lor sunt în fiecare lecție a unității."
+  ],
+  "interactiunea": [
+    "Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Interacțiuni”: interacțiunea, efectele ei, forța, principiul acțiunii și reacțiunii.",
+    "<a href=\"https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion\">Newton's laws of motion</a> (Wikipedia): al treilea principiu, publicat în Principia, 1687.",
+    "<a href=\"https://en.wikipedia.org/wiki/Newton_(unit)\">Newton (unit)</a> (Wikipedia): 1 N e aproximativ greutatea unui corp de 102 g la suprafața Pământului.",
+    "Desenele sunt schematice."
+  ],
+  "greutatea": [
+    "Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Interacțiuni”: greutatea.",
+    "<a href=\"https://nssdc.gsfc.nasa.gov/planetary/factsheet/\">Planetary Fact Sheet</a> (NASA): g la suprafața Pământului, Lunii, lui Marte și a lui Jupiter.",
+    "<a href=\"https://en.wikipedia.org/wiki/Gravity_of_Earth\">Gravity of Earth</a> (Wikipedia): g ≈ 9,78 N/kg la ecuator și ≈ 9,83 N/kg la poli.",
+    "<a href=\"https://en.wikipedia.org/wiki/Micro-g_environment\">Micro-g environment</a> (Wikipedia): la altitudinea stației spațiale, gravitația e încă aproape 90% din cea de la sol."
+  ],
+  "forta-elastica": [
+    "Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Interacțiuni”: forța elastică, legea lui Hooke.",
+    "<a href=\"https://en.wikipedia.org/wiki/Hooke%27s_law\">Hooke's law</a> (Wikipedia): anagrama din 1676 și soluția „ut tensio, sic vis”, publicată în 1678.",
+    "Valorile din laborator sunt calculate în cod cu g = 10 N/kg; desenele sunt schematice."
+  ],
+  "frecarea": [
+    "Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Interacțiuni”: forța de frecare.",
+    "<a href=\"https://en.wikipedia.org/wiki/Friction\">Friction</a> (Wikipedia): frecarea statică și la alunecare, legile lui Amontons (independența de aria de contact), coeficienți tipici.",
+    "Coeficienții din laborator sunt aproximativi și rotunjiți pentru exercițiu; valorile sunt calculate în cod cu g = 10 N/kg."
+  ],
+  "interactiuni": [
+    "Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Interacțiuni”.",
+    "Faptele și sursele lor sunt în fiecare lecție a unității."
   ]
 }

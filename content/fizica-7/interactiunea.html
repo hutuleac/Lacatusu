@@ -1,0 +1,83 @@
+<!--{"gsap":true,"short":"Interacțiunea. Forța","desc":"Lecție interactivă de fizică, clasa a VII-a: interacțiunea, efectele ei (static și dinamic), forța ca măsură a interacțiunii, newtonul, dinamometrul și principiul acțiunii și reacțiunii. Cu animație în pași și laborator cu perechi de forțe.","nav":[["efecte","Efecte"],["forta","Forța"],["reactiune","Acțiune și reacțiune"],["laborator","Laborator"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cine împinge racheta în spațiu?</h1>
+      <p class="lead">Acolo nu are de ce să se sprijine. Racheta împinge gazele în spate, iar gazele împing racheta în față, cu o forță la fel de mare. Forțele vin mereu în perechi: e <b>principiul acțiunii și reacțiunii</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="heroIn" viewBox="0 0 400 320" role="img" aria-label="Doi patinatori se împing: fiecare primește o forță egală și de sens opus și pornesc în direcții opuse"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Un camion se ciocnește de o muscă. Cine primește forța mai mare?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Musca</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>Camionul</button>
+      <button class="opt" data-ok="1"><span class="k">C</span>Amândoi la fel</button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> Forțele sunt egale și opuse. Musca are însă o masă minusculă, așa că efectul asupra ei e dramatic; asupra camionului, nici nu se simte.</p></div></div>
+  </div>
+</div></section>
+
+<section id="efecte"><div class="wrap">
+  <h2 class="in-view">Interacțiunea și efectele ei</h2>
+  <p class="lead in-view">Două corpuri <b>interacționează</b> când acționează unul asupra celuilalt. Se poate prin contact (lovești mingea) sau la distanță (magnetul trage cuiul, Pământul trage mărul).</p>
+  <div class="duo">
+    <div class="ask" style="margin:0"><h3>Efect static</h3><p style="margin:0">Corpul se <b>deformează</b>: mingea apăsată se turtește, resortul se întinde, plastilina își schimbă forma.</p></div>
+    <div class="ask" style="margin:0"><h3>Efect dinamic</h3><p style="margin:0">Corpul își <b>schimbă viteza</b>: pornește, se oprește, merge mai repede sau mai încet, sau își schimbă direcția.</p></div>
+  </div>
+</div></section>
+
+<section id="forta"><div class="wrap">
+  <h2 class="in-view">Forța</h2>
+  <p><b>Forța</b> măsoară cât de puternică e interacțiunea. E o mărime vectorială: contează unde se aplică, pe ce direcție și în ce sens. Unitatea ei în SI e <b>newtonul</b> (N), după Isaac Newton. Ca să-ți faci o idee, 1 N e cam greutatea unui măr mic, de 100 g.</p>
+  <p>Forța se măsoară cu <b>dinamometrul</b>: un resort cu scală. Cu cât tragi mai tare, cu atât resortul se lungește mai mult. Vei vedea de ce în lecția despre <a href="forta-elastica.html">forța elastică</a>.</p>
+</div></section>
+
+<section id="reactiune"><div class="wrap">
+  <h2 class="in-view">Principiul acțiunii și reacțiunii</h2>
+  <div class="ask in-view"><p style="margin:0;font-size:1.15rem">Când un corp acționează asupra altuia cu o forță, al doilea acționează asupra primului cu o forță <b>egală în modul și de sens opus</b>.</p></div>
+  <p style="margin-top:16px">Cele două forțe acționează asupra unor corpuri <b>diferite</b>, deci nu se anulează una pe alta. De aceea patinatorii pornesc amândoi. Principiul e al treilea dintre principiile lui Newton, publicate în 1687.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: găsește perechea</h2>
+  <p class="lead in-view">Alege o situație. Săgeata roșie e acțiunea, cea albastră reacțiunea. Uită-te pe ce corp stă fiecare.</p>
+  <div class="lab">
+    <div class="figure"><svg id="inLab" viewBox="0 0 320 260" role="img" aria-label="Perechea de forțe acțiune și reacțiune în situația aleasă"></svg></div>
+    <div class="ctrl">
+      <b>Situația</b>
+      <div class="seg" id="inS" role="group" aria-label="Situația"><button data-v="0" aria-pressed="true">racheta</button><button data-v="1">înotătorul</button><button data-v="2">mărul</button><button data-v="3">cartea</button></div>
+      <div class="def" id="inTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Acțiunea și reacțiunea se anulează.”</div><div class="b"><small>Corect</small>Nu: stau pe corpuri diferite. Se anulează doar forțele de pe același corp.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Corpul mai mare apasă mai tare.”</div><div class="b"><small>Corect</small>Forțele dintr-o pereche sunt mereu egale. Diferă doar efectele.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Fără contact nu există forță.”</div><div class="b"><small>Corect</small>Gravitația și magnetismul acționează la distanță.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Interacțiunea</b>: prin contact sau la distanță.</div>
+    <div><b>Efecte</b>: static (deformare) și dinamic (schimbarea vitezei).</div>
+    <div><b>Forța</b>: vectorială, în newtoni, măsurată cu dinamometrul.</div>
+    <div><b>Acțiune și reacțiune</b>: egale, opuse, pe corpuri diferite.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forța de frecare · Fizică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de fizică, clasa a VII-a: forța de frecare, frecarea statică și la alunecare, Ff = μ · N, coeficientul de frecare, frecarea utilă și dăunătoare, rulmenții. Cu animație în pași și laborator în care tragi o ladă pe gheață, lemn și asfalt.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Fizică 7 <span class="crumb">/ Forța de frecare</span></a>
+  <nav aria-label="Secțiuni"><a href="#frecarea">Ce e frecarea</a><a href="#formula">Ff = μ · N</a><a href="#laborator">Laborator</a><a href="#utila">Utilă sau nu</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce alunecă pantofii pe gheață, dar nu pe asfalt?</h1>
+      <p class="lead">Între talpă și sol apare o forță care se opune alunecării: <b>frecarea</b>. Pe asfalt e mare, pe gheață e foarte mică. Fără ea n-ai putea nici să mergi, nici să te oprești.</p>
+    </div>
+    <div class="panel figure"><svg id="heroFr" viewBox="0 0 400 320" role="img" aria-label="Tragi o ladă tot mai tare: frecarea crește odată cu forța ta, până la o limită, apoi lada pornește"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Împingi un dulap cu 50 N și nu se mișcă. Cât e forța de frecare?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Zero, că nu se mișcă</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Exact 50 N</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Mai mult de 50 N</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Dulapul stă pe loc, deci forțele se echilibrează: frecarea statică e exact cât împingi tu. Dacă împingi mai tare, crește și ea, dar doar până la o valoare maximă.</p></div></div>
+  </div>
+</div></section>
+
+<section id="frecarea"><div class="wrap">
+  <h2 class="in-view">Ce e frecarea</h2>
+  <p>Suprafețele nu sunt perfect netede: la microscop au asperități care se agață unele de altele. Forța de frecare acționează pe suprafața de contact și are <b>sensul opus mișcării</b>, sau tendinței de mișcare.</p>
+  <div class="duo">
+    <div class="ask" style="margin:0"><h3>Frecarea statică</h3><p style="margin:0">Corpul stă pe loc. Frecarea e cât forța care încearcă să-l miște, până la o valoare maximă.</p></div>
+    <div class="ask" style="margin:0"><h3>Frecarea la alunecare</h3><p style="margin:0">Corpul alunecă. Frecarea are o valoare aproape constantă, puțin mai mică decât maximul static: de aceea, odată pornit, dulapul se împinge mai ușor.</p></div>
+  </div>
+</div></section>
+
+<section id="formula"><div class="wrap">
+  <h2 class="in-view">F<sub>f</sub> = μ · N</h2>
+  <div class="formula in-view" style="font-size:clamp(1.6rem,5vw,2.6rem);margin:18px 0">F<sub>f</sub> = μ · N</div>
+  <p>N e forța de apăsare normală: pe o suprafață orizontală, cât greutatea, N = m · g. μ (miu) e <b>coeficientul de frecare</b>, fără unitate de măsură. Depinde de natura și de starea suprafețelor, nu de aria lor de contact.</p>
+  <p>La mișcare uniformă (viteză constantă), forța de tracțiune echilibrează frecarea: F = F<sub>f</sub>. Așa se măsoară μ: tragi corpul uniform cu dinamometrul și împarți la greutate.</p>
+  <div class="ask try">
+    <h3>Rândul tău: tragi uniform o ladă de 25 kg cu 75 N. Cât e μ? (g = 10 N/kg)</h3>
+    <div class="row" data-check="0.3" data-yes="Corect: μ = 75 / 250 = 0,3." data-no="μ = F / (m · g)."><input class="num" type="text" inputmode="decimal" aria-label="Coeficientul de frecare"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: trage lada</h2>
+  <p class="lead in-view">O ladă de 20 kg. Alege suprafața și mărește forța până pornește.</p>
+  <div class="lab">
+    <div class="figure"><svg id="frLab" viewBox="0 0 320 220" role="img" aria-label="Ladă pe o suprafață, cu forța de tracțiune și forța de frecare"></svg></div>
+    <div class="ctrl">
+      <b>Suprafața</b>
+      <div class="seg" id="frS" role="group" aria-label="Suprafața"><button data-v="0">gheață</button><button data-v="1" aria-pressed="true">lemn</button><button data-v="2">asfalt</button></div>
+      <div class="row"><button class="btn ghost" id="frM">− 10 N</button><span class="zread" id="frF" style="font-size:1.6rem;min-width:5ch;text-align:center"></span><button class="btn ghost" id="frP">+ 10 N</button></div>
+      <div class="formula" style="font-size:1.2rem;margin:4px 0" id="frRead" aria-live="polite"></div>
+      <div class="def" id="frTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">Coeficienți aproximativi, aleși pentru exercițiu: oțel pe gheață 0,05; lemn pe lemn 0,3; cauciuc pe asfalt uscat 0,7. În realitate depind de umezeală, temperatură și cât de lustruite sunt suprafețele. Modelul folosește același μ și la pornire, și la alunecare.</p>
+</div></section>
+
+<section id="utila"><div class="wrap">
+  <h2 class="in-view">Utilă sau dăunătoare</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Utilă</b><span>mersul, frânele, nodurile, chibritul aprins, creionul care scrie, roțile care nu patinează.</span></div>
+    <div class="case"><b>Dăunătoare</b><span>uzura pieselor, încălzirea motoarelor, energia pierdută în mașini.</span></div>
+    <div class="case"><b>Cum o schimbi</b><span>o micșorezi cu ulei, rulmenți, suprafețe lustruite; o mărești cu nisip pe gheață, anvelope de iarnă, crampoane.</span></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Frecarea depinde de aria de contact.”</div><div class="b"><small>Corect</small>În modelul de la școală, nu: doar de μ și de apăsarea normală.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Dacă nu se mișcă, nu e frecare.”</div><div class="b"><small>Corect</small>E frecare statică, exact cât forța care încearcă să-l miște.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„μ se măsoară în newtoni.”</div><div class="b"><small>Corect</small>μ n-are unitate: e raportul a două forțe.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Frecarea</b> se opune alunecării; apare la suprafața de contact.</div>
+    <div><b>Statică</b>: cât forța aplicată, până la un maxim. <b>La alunecare</b>: F<sub>f</sub> = μ · N.</div>
+    <div>Pe orizontală <b>N = m · g</b>; μ n-are unitate.</div>
+    <div>Mișcare uniformă: <b>F = F<sub>f</sub></b>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="interactiuni.html">Mai departe: Recapitulare: interacțiuni →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Interacțiuni”: forța de frecare.</li><li><a href="https://en.wikipedia.org/wiki/Friction">Friction</a> (Wikipedia): frecarea statică și la alunecare, legile lui Amontons (independența de aria de contact), coeficienți tipici.</li><li>Coeficienții din laborator sunt aproximativi și rotunjiți pentru exercițiu; valorile sunt calculate în cod cu g = 10 N/kg.</li></ul></div></footer>
+<script type="module" src="../assets/js/fizica/frecarea.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forța elastică · Fizică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de fizică, clasa a VII-a: deformări elastice și plastice, forța elastică, legea lui Hooke F = k · Δl, constanta elastică, graficul forței în funcție de alungire, dinamometrul. Cu animație în pași și resort cu greutăți.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Fizică 7 <span class="crumb">/ Forța elastică</span></a>
+  <nav aria-label="Secțiuni"><a href="#deformari">Deformări</a><a href="#hooke">Legea lui Hooke</a><a href="#laborator">Laborator</a><a href="#dinamometrul">Dinamometrul</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum știe cântarul de bucătărie cât pui în el?</h1>
+      <p class="lead">Înăuntru, un resort se deformează. Dublezi greutatea și resortul se deformează de două ori mai mult. Regula asta simplă, descoperită de Robert Hooke, stă în fiecare dinamometru.</p>
+    </div>
+    <div class="panel figure"><svg id="heroFe" viewBox="0 0 400 320" role="img" aria-label="Pe un resort se agață una, două și trei greutăți egale; alungirea crește de fiecare dată cu aceeași valoare"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Un resort se lungește cu 2 cm sub o greutate. Agăți trei greutăți la fel. Cu cât se lungește?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Tot 2 cm</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>6 cm</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>8 cm</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Alungirea e proporțională cu forța: de trei ori forța, de trei ori alungirea. Cât timp nu-l întinzi peste limita lui.</p></div></div>
+  </div>
+</div></section>
+
+<section id="deformari"><div class="wrap">
+  <h2 class="in-view">Elastic sau plastic</h2>
+  <div class="duo">
+    <div class="ask" style="margin:0"><h3>Deformare elastică</h3><p style="margin:0">Corpul revine la forma inițială când forța dispare: resortul, mingea, coarda de chitară, elasticul.</p></div>
+    <div class="ask" style="margin:0"><h3>Deformare plastică</h3><p style="margin:0">Corpul rămâne deformat: plastilina, o tablă îndoită, un resort întins prea tare.</p></div>
+  </div>
+  <p style="margin-top:16px">Un corp deformat elastic apasă înapoi spre forma lui: forța aceasta se numește <b>forță elastică</b>. Are sensul opus deformării.</p>
+</div></section>
+
+<section id="hooke"><div class="wrap">
+  <h2 class="in-view">Legea lui Hooke</h2>
+  <div class="formula in-view" style="font-size:clamp(1.6rem,5vw,2.6rem);margin:18px 0">F<sub>e</sub> = k · Δl</div>
+  <p>Δl e alungirea (lungimea finală minus cea inițială), în metri. <b>k</b> e <b>constanta elastică</b>, în N/m: cu cât e mai mare, cu atât resortul e mai „tare”. Legea e valabilă doar până la <b>limita de elasticitate</b>.</p>
+  <p class="mute">Robert Hooke a publicat-o în 1678, sub forma latinească „ut tensio, sic vis”: cât e întinderea, atâta e forța. Doi ani mai devreme o ascunsese într-o anagramă, ca nimeni să nu i-o fure.</p>
+  <div class="ask try">
+    <h3>Rândul tău: un resort cu k = 250 N/m e întins cu 4 cm. Cât e forța elastică?</h3>
+    <div class="row" data-check="10" data-yes="Corect: 250 · 0,04 = 10 N." data-no="Transformă întâi alungirea în metri: 4 cm = 0,04 m."><input class="num" type="text" inputmode="decimal" aria-label="Forța în newtoni"><span class="mute">N</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: resortul și graficul</h2>
+  <p class="lead in-view">Agață greutăți de câte 100 g. Fiecare măsurătoare apare ca punct pe grafic. Schimbă resortul și compară pantele.</p>
+  <div class="lab">
+    <div class="figure"><svg id="feLab" viewBox="0 0 340 280" role="img" aria-label="Resort cu greutăți și graficul forței în funcție de alungire"></svg></div>
+    <div class="ctrl">
+      <b>Resortul</b>
+      <div class="seg" id="feK" role="group" aria-label="Constanta elastică"><button data-v="20">moale, 20 N/m</button><button data-v="50" aria-pressed="true">mediu, 50 N/m</button><button data-v="100">tare, 100 N/m</button></div>
+      <div class="row"><button class="btn ghost" id="feM">− greutate</button><button class="btn" id="feP">+ greutate de 100 g</button></div>
+      <div class="formula" style="font-size:1.2rem;margin:4px 0" id="feRead" aria-live="polite"></div>
+      <div class="def" id="feTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">g = 10 N/kg. Fiecare greutate de 100 g trage cu 1 N.</p>
+</div></section>
+
+<section id="dinamometrul"><div class="wrap">
+  <h2 class="in-view">Dinamometrul</h2>
+  <p>E un resort cu o scală. Pentru că alungirea e proporțională cu forța, gradațiile sunt la distanțe egale: citești forța direct, în newtoni. Când corpul atârnat stă în echilibru, forța elastică echilibrează greutatea: k · Δl = m · g.</p>
+  <div data-steps><ol class="steps">
+    <li>Un corp de 300 g atârnă de un resort cu k = 60 N/m. Greutatea: G = 0,3 · 10 = 3 N.</li>
+    <li>În echilibru, F<sub>e</sub> = G, deci k · Δl = 3 N.</li>
+    <li>Δl = 3 / 60 = 0,05 m = <b>5 cm</b>.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Δl e lungimea resortului.”</div><div class="b"><small>Corect</small>Δl e alungirea: lungimea finală minus cea inițială.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„k mare înseamnă resort moale.”</div><div class="b"><small>Corect</small>k mare înseamnă resort tare: se alungește puțin.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Am pus Δl în cm direct în formulă.”</div><div class="b"><small>Corect</small>Cu k în N/m, Δl trebuie în metri.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Elastică</b>: revine; <b>plastică</b>: rămâne deformat.</div>
+    <div><b>F<sub>e</sub> = k · Δl</b>, opusă deformării, până la limita de elasticitate.</div>
+    <div><b>k</b> în N/m: mare = resort tare.</div>
+    <div>În echilibru: <b>k · Δl = m · g</b>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="frecarea.html">Mai departe: Forța de frecare →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Interacțiuni”: forța elastică, legea lui Hooke.</li><li><a href="https://en.wikipedia.org/wiki/Hooke%27s_law">Hooke's law</a> (Wikipedia): anagrama din 1676 și soluția „ut tensio, sic vis”, publicată în 1678.</li><li>Valorile din laborator sunt calculate în cod cu g = 10 N/kg; desenele sunt schematice.</li></ul></div></footer>
+<script type="module" src="../assets/js/fizica/forta-elastica.js"></script>
+</body>
+</html>

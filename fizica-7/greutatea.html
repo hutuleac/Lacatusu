@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Greutatea · Fizică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de fizică, clasa a VII-a: greutatea G = m · g, diferența dintre masă și greutate, accelerația gravitațională pe Pământ, Lună, Marte și Jupiter, firul cu plumb. Cu animație în pași și dinamometru pe alte planete.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Fizică 7 <span class="crumb">/ Greutatea</span></a>
+  <nav aria-label="Secțiuni"><a href="#masa">Masă și greutate</a><a href="#formula">G = m · g</a><a href="#laborator">Pe alte planete</a><a href="#verticala">Verticala</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cât ai cântări pe Lună?</h1>
+      <p class="lead">Ai avea aceeași masă, dar Luna te-ar trage de aproape 6 ori mai slab. Forța cu care o planetă trage un corp se numește <b>greutate</b>, și se schimbă de la o lume la alta.</p>
+    </div>
+    <div class="panel figure"><svg id="heroGr" viewBox="0 0 400 320" role="img" aria-label="Același corp de 1 kg atârnă de un dinamometru pe Pământ și pe Lună: dinamometrul arată 9,8 N, apoi 1,6 N"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Un astronaut ia pe Lună un cântar de baie de pe Pământ. Cântărește 72 kg acasă. Ce arată cântarul pe Lună?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Tot 72 kg</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Cam 12 kg</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>0 kg</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Cântarul măsoară cât apeși, adică greutatea, și o împarte la g-ul de pe Pământ. Pe Lună apeși de circa 6 ori mai puțin: arată cam 12 kg. Masa adevărată a rămas 72 kg.</p></div></div>
+  </div>
+</div></section>
+
+<section id="masa"><div class="wrap">
+  <h2 class="in-view">Masa nu e greutate</h2>
+  <div class="duo">
+    <div class="ask" style="margin:0"><h3>Masa, m</h3><p style="margin:0">Cât de greu pornești sau oprești corpul (inerția). Scalară, în <b>kilograme</b>. Aceeași oriunde în Univers.</p></div>
+    <div class="ask" style="margin:0"><h3>Greutatea, G</h3><p style="margin:0">Forța cu care planeta atrage corpul. Vectorială, în <b>newtoni</b>, verticală, în jos. Depinde de loc.</p></div>
+  </div>
+</div></section>
+
+<section id="formula"><div class="wrap">
+  <h2 class="in-view">G = m · g</h2>
+  <div class="formula in-view" style="font-size:clamp(1.6rem,5vw,2.6rem);margin:18px 0">G = m · g</div>
+  <p><b>g</b> se numește accelerație gravitațională și se măsoară în N/kg. Pe Pământ e circa 9,8 N/kg; la probleme folosești de obicei g = 10 N/kg. Nici pe Pământ nu e peste tot la fel: la ecuator e puțin mai mic (≈ 9,78) decât la poli (≈ 9,83).</p>
+  <div class="ask try">
+    <h3>Rândul tău: ce greutate are un ghiozdan de 6,5 kg? (g = 10 N/kg)</h3>
+    <div class="row" data-check="65" data-yes="Corect: 6,5 · 10 = 65 N." data-no="Înmulțește masa cu g."><input class="num" type="text" inputmode="decimal" aria-label="Greutatea în newtoni"><span class="mute">N</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: dinamometrul pe alte planete</h2>
+  <p class="lead in-view">Alege corpul și planeta. Dinamometrul arată greutatea; masa rămâne aceeași.</p>
+  <div class="lab">
+    <div class="figure"><svg id="grLab" viewBox="0 0 300 300" role="img" aria-label="Dinamometru cu un corp atârnat"></svg></div>
+    <div class="ctrl">
+      <b>Corpul</b>
+      <div class="seg" id="grM" role="group" aria-label="Masa"><button data-v="1" aria-pressed="true">1 kg</button><button data-v="5">ghiozdan 5 kg</button><button data-v="40">tu, 40 kg</button></div>
+      <b>Unde</b>
+      <div class="seg" id="grP" role="group" aria-label="Planeta"><button data-v="0" aria-pressed="true">Pământ</button><button data-v="1">Luna</button><button data-v="2">Marte</button><button data-v="3">Jupiter</button></div>
+      <div class="formula" style="font-size:1.25rem;margin:4px 0" id="grRead" aria-live="polite"></div>
+      <div class="def" id="grTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">g la suprafață, după NASA: Pământ 9,8; Luna 1,62; Marte 3,71; Jupiter 24,79 N/kg (Jupiter nu are suprafață solidă; valoarea e la nivelul norilor).</p>
+</div></section>
+
+<section id="verticala"><div class="wrap">
+  <h2 class="in-view">Verticala locului</h2>
+  <p>Greutatea are direcția <b>verticalei locului</b> și sensul spre centrul Pământului. Un fir cu plumb îți arată verticala: așa verifică zidarii că un perete e drept. La noi și la antipozi „în jos” înseamnă sensuri opuse, dar mereu spre centrul Pământului.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Am o greutate de 40 kg.”</div><div class="b"><small>Corect</small>Ai o masă de 40 kg și o greutate de circa 400 N.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Pe Lună masa scade.”</div><div class="b"><small>Corect</small>Masa e aceeași; scade greutatea.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„În spațiu nu există gravitație.”</div><div class="b"><small>Corect</small>Pe stația spațială, la 400 km, g e încă aproape 90% din cel de pe sol. Astronauții plutesc pentru că sunt în cădere liberă în jurul Pământului.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Masa</b> (kg) e aceeași peste tot; <b>greutatea</b> (N) depinde de loc.</div>
+    <div><b>G = m · g</b>; pe Pământ g ≈ 9,8 N/kg (la probleme, 10).</div>
+    <div>Greutatea e pe <b>verticala locului</b>, spre centrul Pământului.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="forta-elastica.html">Mai departe: Forța elastică →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Interacțiuni”: greutatea.</li><li><a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/">Planetary Fact Sheet</a> (NASA): g la suprafața Pământului, Lunii, lui Marte și a lui Jupiter.</li><li><a href="https://en.wikipedia.org/wiki/Gravity_of_Earth">Gravity of Earth</a> (Wikipedia): g ≈ 9,78 N/kg la ecuator și ≈ 9,83 N/kg la poli.</li><li><a href="https://en.wikipedia.org/wiki/Micro-g_environment">Micro-g environment</a> (Wikipedia): la altitudinea stației spațiale, gravitația e încă aproape 90% din cea de la sol.</li></ul></div></footer>
+<script type="module" src="../assets/js/fizica/greutatea.js"></script>
+</body>
+</html>

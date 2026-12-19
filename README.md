@@ -77,6 +77,6 @@ Progresul elevului (scoruri, note) se salvează doar în browser (`localStorage`
 
 | Unitate | Lecții |
 |---|---|
-| 1 · Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea | Marile alianțe, Primul Război Mondial, România în război, Tratatele de pace, Recapitulare |
+| 1 · Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea | Marile alianțe, Primul Război Mondial, România în război, Tratatele de pace, Recapitulare, Teste U1 |
 
 Hărți Leaflet pe contururi Natural Earth (`assets/data/istorie/europa.json`), cronologie și convertor stil vechi / stil nou (`assets/js/istorie/timp.js`). Unitățile 2–4 sunt „În lucru”.

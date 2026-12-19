@@ -171,6 +171,7 @@ IST_UNITS = [
         ("romania-razboi", "România în Primul Război Mondial", "De ce are 1 decembrie două date?", "RO"),
         ("tratatele", "Tratatele de pace. Noua hartă a Europei", "Cum s-a schimbat harta Europei după 1918?", "✎"),
         ("lumea-1914", "Recapitulare: lumea la începutul secolului XX", "Ești gata de test?", "✓"),
+        ("teste-u1", "Teste recapitulative, unitatea 1", "10 teste cu notă, ca la sfârșitul unității", "10"),
     ]),
     ("Perioada interbelică: o lume în schimbare", "Unitatea 2", [
         ("viata-cotidiana", "Viața cotidiană între războaie", "Cum arăta o zi în 1930?", "☼"),

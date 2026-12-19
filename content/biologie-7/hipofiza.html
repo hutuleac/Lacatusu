@@ -1,0 +1,99 @@
+<!--{"gsap":true,"short":"Hipofiza","desc":"Lecție interactivă de biologie, clasa a VII-a: glandele exocrine, endocrine și mixte, hormonii și organele-țintă, hipofiza și hipotalamusul, hormonul de creștere, nanismul hipofizar, gigantismul și acromegalia, vasopresina și diabetul insipid.","nav":[["glande","Trei feluri de glande"],["hormonii","Hormonii"],["hipofiza","Hipofiza"],["laborator","Laborator"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum ajunge cineva la 2,5 metri înălțime?</h1>
+      <p class="lead">Dintr-o glandă cât un bob de mazăre, la baza creierului: <b>hipofiza</b>. Dacă în copilărie trimite în sânge prea mult hormon de creștere, oasele cresc și tot cresc. Hipofiza conduce și alte glande, așa că i se spune „dirijorul” sistemului endocrin.</p>
+    </div>
+    <div class="panel figure"><svg id="heroHi" viewBox="0 0 400 300" role="img" aria-label="Hipotalamusul comandă hipofiza, care trimite hormoni prin sânge spre organele-țintă"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Un adult începe să primească prea mult hormon de creștere. Ce se întâmplă?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Crește în înălțime până trece de 2 m</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Nu mai crește în înălțime, dar i se măresc mâinile, picioarele, nasul și falca</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Nu se întâmplă nimic: la adult hormonul nu mai are efect</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> La adult, cartilajele de creștere ale oaselor lungi s-au închis, deci înălțimea rămâne aceeași. Cresc însă oasele mâinilor, ale picioarelor și ale feței: boala se numește <b>acromegalie</b>.</p></div></div>
+  </div>
+</div></section>
+
+<section id="glande"><div class="wrap">
+  <h2 class="in-view">Trei feluri de glande</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Exocrine</b><span>au un canal prin care varsă produsul afară sau într-o cavitate: glandele sudoripare, sebacee, salivare, lacrimale.</span></div>
+    <div class="case"><b>Endocrine</b><span>n-au canal: varsă <b>hormonii</b> direct în sânge. Hipofiza, tiroida, suprarenalele.</span></div>
+    <div class="case"><b>Mixte</b><span>fac și una, și alta: pancreasul și glandele sexuale.</span></div>
+  </div>
+  <p class="lead in-view" style="margin-top:28px">Joc: atinge o glandă, apoi cutia ei.</p>
+  <div id="sortGl"></div>
+</div></section>
+
+<section id="hormonii"><div class="wrap">
+  <h2 class="in-view">Hormonii: mesaje prin sânge</h2>
+  <p>Un <b>hormon</b> e o substanță chimică produsă în cantitate foarte mică de o glandă endocrină. Sângele îl duce prin tot corpul, dar el lucrează doar pe <b>organele-țintă</b>, ale căror celule au „broasca” potrivită pentru „cheia” lui: un <b>receptor</b>.</p>
+  <div class="cases" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Hiposecreție</b><span>glanda face prea puțin hormon.</span></div>
+    <div class="case"><b>Hipersecreție</b><span>glanda face prea mult hormon.</span></div>
+  </div>
+  <p style="margin-top:18px">Sistemul nervos trimite mesaje repede, pe nervi, și ele durează puțin. Sistemul endocrin lucrează mai încet, prin sânge, dar efectele țin mult: creșterea, de exemplu, durează ani. Împreună țin corpul în echilibru (<b>homeostazie</b>).</p>
+</div></section>
+
+<section id="hipofiza"><div class="wrap">
+  <h2 class="in-view">Hipofiza, dirijorul</h2>
+  <p>Hipofiza stă într-o mică adâncitură a osului de la baza craniului și e legată printr-o tijă de <b>hipotalamus</b>, o parte a creierului. Hipotalamusul îi dă comenzile; așa se leagă sistemul nervos de cel endocrin.</p>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Hormonul de creștere</b><span>face oasele și mușchii să crească, mai ales în copilărie.</span></div>
+    <div class="case"><b>Hormonii stimulatori</b><span>pornesc alte glande: tiroida, suprarenalele, glandele sexuale.</span></div>
+    <div class="case"><b>Vasopresina</b><span>făcută de hipotalamus și păstrată în hipofiză: rinichii rețin apa. Dacă lipsește apare <b>diabetul insipid</b>: urină multă, diluată, și sete mare.</span></div>
+  </div>
+  <p style="margin-top:18px">Tot din hipofiză se eliberează <b>oxitocina</b>, care declanșează nașterea și ajută la eliminarea laptelui.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: hormonul de creștere</h2>
+  <p class="lead in-view">Alege vârsta și cât hormon face hipofiza. Vezi omul după câțiva ani.</p>
+  <div class="lab">
+    <div class="figure"><svg id="gLab" viewBox="0 0 400 300" role="img" aria-label="Un om la scară, lângă liniile de 1 m și 2 m"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="gVar" role="group" aria-label="Vârsta"><button data-v="copil" aria-pressed="true">Copil</button><button data-v="adult">Adult</button></div>
+      <div class="seg" id="gCant" role="group" aria-label="Cantitatea de hormon"><button data-v="putin">Prea puțin</button><button data-v="normal" aria-pressed="true">Normal</button><button data-v="mult">Prea mult</button></div>
+      <div class="def" id="gTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+  <p class="note">Înălțimile din desen sunt exemple, la scară. Omul gri, punctat, arată cum ar fi fost cu hormon normal.</p>
+</div></section>
+
+<section id="istorie"><div class="wrap">
+  <h2 class="in-view">Un român la începuturile endocrinologiei</h2>
+  <p><b>Constantin I. Parhon</b> și Moise Goldstein au scris „Secrețiile interne”, socotit unul dintre primele tratate de endocrinologie. Institutul de Endocrinologie din București îi poartă azi numele.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Hipersecreția hormonului de creștere la copil dă nanism.”</div><div class="b"><small>Corect</small>Dă gigantism. Nanismul hipofizar vine din hiposecreție.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Piticul hipofizar are și întârziere mintală.”</div><div class="b"><small>Corect</small>Nu: e mic, dar proporționat și cu inteligență normală. Întârzierea apare la nanismul tiroidian.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Diabetul insipid e tot o problemă cu zahărul.”</div><div class="b"><small>Corect</small>E lipsa vasopresinei: multă urină diluată, fără zahăr în ea.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Glandele <b>endocrine</b> n-au canal și varsă <b>hormoni</b> în sânge; hormonii lucrează pe <b>organele-țintă</b>.</div>
+    <div><b>Hipofiza</b>, comandată de hipotalamus, conduce tiroida, suprarenalele și glandele sexuale.</div>
+    <div>Hormonul de creștere: puțin la copil, <b>nanism</b>; mult la copil, <b>gigantism</b>; mult la adult, <b>acromegalie</b>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>

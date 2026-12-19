@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pancreasul endocrin · Biologie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de biologie, clasa a VII-a: pancreasul ca glandă mixtă, insulele lui Langerhans, insulina și glucagonul, glicemia, diabetul zaharat de tip 1 și 2, Nicolae Paulescu, cu laboratorul „Tu ești pancreasul”.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/", "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Biologie 7 <span class="crumb">/ Pancreasul</span></a>
+  <nav aria-label="Secțiuni"><a href="#model">Unde e</a><a href="#hormonii">Insulina și glucagonul</a><a href="#laborator">Laborator</a><a href="#diabetul">Diabetul</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ce s-a întâmplat cu zahărul din prăjitură?</h1>
+      <p class="lead">A ajuns în sânge, ca glucoză, și a urcat <b>glicemia</b>. Imediat, pancreasul a trimis <b>insulină</b>, iar glucoza a intrat în celule și în ficat. Într-o oră sau două, glicemia revine la normal. La un om cu <b>diabet</b>, insulina lipsește sau nu lucrează bine.</p>
+    </div>
+    <div class="panel figure"><svg id="heroPa" viewBox="0 0 400 300" role="img" aria-label="După masă glicemia urcă, pancreasul trimite insulină, glucoza intră în celule și glicemia coboară"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Ce parte din pancreas face hormoni?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Aproape tot pancreasul</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>Cam jumătate</button>
+      <button class="opt" data-ok="1"><span class="k">C</span>O parte mică, cam 1–2%, împrăștiată în „insule”</button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> Cea mai mare parte face suc digestiv, care curge printr-un canal în duoden (partea exocrină). Hormonii vin din <b>insulele lui Langerhans</b>, grupuri mici de celule printre celelalte.</p></div></div>
+  </div>
+</div></section>
+
+<section id="model"><div class="wrap">
+  <h2 class="in-view">Unde e pancreasul</h2>
+  <p class="lead in-view">În spatele stomacului, între duoden și splină. Stomacul e desenat transparent.</p>
+  <div class="lab">
+    <div class="big3d" id="pa3d" style="aspect-ratio:3/4" aria-label="Pancreas, stomac, rinichi și suprarenale în 3D. Trage ca să rotești, atinge un organ ca să afli ce e."><span class="hint">Trage ca să rotești</span></div>
+    <div class="ctrl">
+      <div class="picker" id="paParts" aria-label="Organele din model"></div>
+      <div class="def" id="paTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+  <p class="note">Model: BodyParts3D, © The Database Center for Life Science, licența CC BY 4.0.</p>
+</div></section>
+
+<section id="hormonii"><div class="wrap">
+  <h2 class="in-view">Doi hormoni care trag în sens opus</h2>
+  <div class="cases" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Insulina: coboară glicemia</b><span>după masă, ajută glucoza să intre în celule; ficatul și mușchii o păstrează ca glicogen.</span></div>
+    <div class="case"><b>Glucagonul: urcă glicemia</b><span>între mese sau la efort, face ficatul să elibereze glucoză.</span></div>
+  </div>
+  <p style="margin-top:18px">Manualul dă glicemia normală între <b>0,8 și 1 g</b> de glucoză la un litru de sânge. Medicii o măsoară în mg/dl: pe nemâncate, normal e între <b>70 și 99 mg/dl</b>. Cum 1 g/l = 100 mg/dl, sunt aproape aceleași valori.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: tu ești pancreasul</h2>
+  <p class="lead in-view">Ține glicemia în zona verde. Mănânci, alergi, iar tu trimiți insulină sau glucagon.</p>
+  <div class="lab">
+    <div class="figure"><svg id="pLab" viewBox="0 0 400 260" role="img" aria-label="Glicemia pe o scală cu zonele scăzută, normală, prediabet și diabet"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="pMod" role="group" aria-label="Pancreasul"><button data-v="0" aria-pressed="true">Sănătos</button><button data-v="1">Diabet de tip 1</button></div>
+      <div class="opts" id="pAct" style="grid-template-columns:repeat(2,1fr)">
+        <button class="opt" data-d="70">Mănânci o prăjitură</button><button class="opt" data-d="-25">Alergi 15 minute</button>
+        <button class="opt" data-d="-35">Trimiți insulină</button><button class="opt" data-d="25">Trimiți glucagon</button>
+      </div>
+      <div class="def" id="pTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+  <p class="note">Simulare: pașii sunt aleși ca exemplu, nu sunt valori măsurate. Zonele colorate sunt pragurile pe nemâncate.</p>
+</div></section>
+
+<section id="diabetul"><div class="wrap">
+  <h2 class="in-view">Diabetul zaharat</h2>
+  <p>Când insulina lipsește sau nu lucrează, glucoza rămâne în sânge: glicemia e mare, apare <b>glucoză în urină</b>, iar bolnavul are sete mare, foame și oboseală. Pe nemâncate, de la <b>126 mg/dl</b> în sus, medicii pun de obicei diagnosticul de diabet.</p>
+  <div class="cases" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Tipul 1</b><span>pancreasul nu mai face insulină. Apare des la copii; se tratează cu insulină.</span></div>
+    <div class="case"><b>Tipul 2</b><span>insulina nu mai lucrează bine. Cam 9 cazuri din 10; e legat de kilogramele în plus și de lipsa mișcării.</span></div>
+  </div>
+  <p style="margin-top:18px">Invers, prea multă insulină coboară glicemia prea mult (<b>hipoglicemie</b>): neliniște, tremur, transpirație.</p>
+  <h3 style="margin-top:24px">Nicolae Paulescu</h3>
+  <p>Medicul român <b>Nicolae C. Paulescu</b> a publicat în 1921, la Paris, rezultatele obținute cu un extract de pancreas, numit de el „pancreină”, care scădea glicemia la câinii fără pancreas. În aprilie 1922 a primit un brevet românesc. Premiul Nobel din 1923 pentru descoperirea insulinei l-au primit Frederick Banting și John Macleod, din Canada. Paulescu a avut și idei antisemite, condamnate azi.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Insulina crește glicemia.”</div><div class="b"><small>Corect</small>O scade. Glucagonul o crește.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Pancreasul e glandă endocrină.”</div><div class="b"><small>Corect</small>E mixtă: și exocrină (suc digestiv), și endocrină (insulină, glucagon).</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Diabetul zaharat apare când e prea multă insulină.”</div><div class="b"><small>Corect</small>Când e prea puțină sau nu lucrează. Prea multă dă hipoglicemie.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Pancreasul</b> e glandă mixtă; partea endocrină sunt <b>insulele lui Langerhans</b>.</div>
+    <div><b>Insulina</b> scade glicemia, <b>glucagonul</b> o crește. Normal: 0,8–1 g/l.</div>
+    <div>Prea puțină insulină: <b>diabet zaharat</b>; prea multă: <b>hipoglicemie</b>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="glandele.html">Mai departe: Recapitulare: glandele endocrine →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Glandele endocrine”.</li><li><a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/">BodyParts3D</a>, © The Database Center for Life Science, licența CC BY 4.0: modelul 3D cu rinichii, suprarenalele, pancreasul, timusul și traheea.</li><li><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas">OpenStax, Anatomy and Physiology 2e, 17.9</a>: insulele lui Langerhans, insulina, glucagonul.</li><li><a href="https://medlineplus.gov/lab-tests/blood-glucose-test/">MedlinePlus, Blood Glucose Test</a>: pragurile de 70–99, 100–125 și 126 mg/dl pe nemâncate.</li><li><a href="https://www.cdc.gov/mmwr/volumes/67/wr/mm6712a2.htm">CDC MMWR, 2018</a>: proporția cazurilor de diabet de tip 1 și de tip 2.</li><li><a href="https://en.wikipedia.org/wiki/Nicolae_Paulescu">Nicolae Paulescu</a> (Wikipedia): pancreina, 1921, brevetul din 1922, Premiul Nobel din 1923.</li></ul></div></footer>
+<script type="module" src="../assets/js/biologie/pancreasul.js"></script>
+</body>
+</html>

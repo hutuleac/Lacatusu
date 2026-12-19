@@ -18,6 +18,10 @@ MODELS = {
             "cartilaj-alar-d": "FJ2554", "cartilaj-alar-s": "FJ2555", "sept": "FJ2557", "vomer": "FJ3395",
             "cornet-d": "FJ3369", "cornet-s": "FJ3263", "etmoid": "FJ3199"},
     "limba": {"limba": "FJ2761"},
+    # BodyParts3D nu are tiroida, epifiza și gonadele; hipofiza (FJ1796) e prea mică la scara trunchiului
+    "glande": {"rinichi-d": "FJ3147", "rinichi-s": "FJ3145", "suprarenala-d": "FJ3130", "suprarenala-s": "FJ3129",
+               "pancreas": ["FJ1895", "FJ1896", "FJ2629", "FJ2630"], "timus-d": "FJ3150", "timus-s": "FJ3151",
+               "trahee": "FJ2541", "stomac": "FJ2564"},
 }
 # scheletul: fișierele grupate pe regiuni (tools/schelet.json) și simplificate prin unirea vârfurilor apropiate
 SCHELET = json.loads((ROOT / "tools" / "schelet.json").read_text())

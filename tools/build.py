@@ -114,10 +114,12 @@ BIO_UNITS = [
         ("teste-u3", "Teste recapitulative, unitatea 3", "10 teste cu notă, ca la sfârșitul unității", "10"),
     ]),
     ("Glandele endocrine", "Unitatea 4", [
-        ("hipofiza", "Glandele endocrine. Hipofiza", "", "⬤"),
-        ("tiroida", "Glanda tiroidă", "", "⬤"),
-        ("suprarenalele", "Glandele suprarenale", "", "⬤"),
-        ("pancreasul", "Pancreasul endocrin", "", "⬤"),
+        ("hipofiza", "Glandele endocrine. Hipofiza", "Cum ajunge cineva la 2,5 metri înălțime?", "H"),
+        ("tiroida", "Glanda tiroidă", "De ce se pune iod în sarea de bucătărie?", "I"),
+        ("suprarenalele", "Glandele suprarenale", "Ce se întâmplă în corpul tău când vezi un urs?", "A"),
+        ("pancreasul", "Pancreasul endocrin", "Ce s-a întâmplat cu zahărul din prăjitură?", "◈"),
+        ("glandele", "Recapitulare: glandele endocrine", "Ești gata de test?", "✓"),
+        ("teste-u4", "Teste recapitulative, unitatea 4", "10 teste cu notă, ca la sfârșitul unității", "10"),
     ]),
     ("Locomoția și sistemul locomotor", "Unitatea 5", [
         ("oasele", "Sistemul osos", "De ce nu se rupe femurul când sari?", "Os"),
@@ -241,10 +243,10 @@ SUBJECTS = {
     "biologie-7": dict(
         name="Biologie", short="Biologie 7", grade="clasa a VII-a", src=ROOT / "content" / "biologie-7", js="biologie/", units=BIO_UNITS,
         icons=["ochi", "glanda", "os"],
-        lead="Organele de simț și locomoția, cu modele 3D reale. Glandele endocrine urmează.",
-        search="Caută: ochi, ureche, os, mușchi…", bonus="",
-        tagline="Simțurile, oasele, mușchii și articulațiile, cu modele 3D reale pe care le întorci și le tai.",
-        desc="Lecții interactive gratuite de biologie pentru clasa a VII-a: ochiul, urechea, nasul, gustul, pielea și simțurile vertebratelor, cu modele 3D, laboratoare și teste."),
+        lead="Organele de simț, glandele endocrine și locomoția, cu modele 3D reale.",
+        search="Caută: ochi, ureche, hormon, os…", bonus="",
+        tagline="Simțurile, hormonii, oasele și mușchii, cu modele 3D reale pe care le întorci și le tai.",
+        desc="Lecții interactive gratuite de biologie pentru clasa a VII-a: ochiul, urechea, nasul, gustul, pielea, simțurile vertebratelor, glandele endocrine, oasele și mușchii, cu modele 3D, laboratoare și teste."),
 }
 for S in SUBJECTS.values():
     built = {p.stem for p in S["src"].glob("*.html")}

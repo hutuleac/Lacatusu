@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glandele suprarenale · Biologie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de biologie, clasa a VII-a: glandele suprarenale în 3D, corticala și medulara, cortizolul și adrenalina, reacția „luptă sau fugi”, boala Cushing și boala Addison, cu laborator despre puls.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/", "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Biologie 7 <span class="crumb">/ Suprarenalele</span></a>
+  <nav aria-label="Secțiuni"><a href="#model">Modelul 3D</a><a href="#hormonii">Doi hormoni</a><a href="#laborator">Laborator</a><a href="#bolile">Boli</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ce se întâmplă în corpul tău când vezi un urs?</h1>
+      <p class="lead">În câteva secunde, inima bate mai repede, respiri adânc, pupilele se lărgesc și mușchii primesc mai mult zahăr. Ordinul pleacă din creier pe nervi, dar o parte din treabă o face un hormon: <b>adrenalina</b>, din glandele <b>suprarenale</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="heroSr" viewBox="0 0 400 300" role="img" aria-label="Ochii văd ursul, suprarenalele eliberează adrenalină, inima și mușchii se pregătesc"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Unde stau glandele suprarenale?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Lângă inimă</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Deasupra rinichilor</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Sub stomac, lângă intestin</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> „Supra-renal” înseamnă chiar „deasupra rinichiului”. Le vezi mai jos, în 3D.</p></div></div>
+  </div>
+</div></section>
+
+<section id="model"><div class="wrap">
+  <h2 class="in-view">Glandele trunchiului, în 3D</h2>
+  <p class="lead in-view">Organe reale, scanate. Rotește modelul și atinge o glandă.</p>
+  <div class="lab">
+    <div class="big3d" id="gl3d" style="aspect-ratio:3/4" aria-label="Rinichi, suprarenale, pancreas, timus și trahee în 3D. Trage ca să rotești, atinge un organ ca să afli ce e."><span class="hint">Trage ca să rotești</span></div>
+    <div class="ctrl">
+      <div class="picker" id="glParts" aria-label="Organele din model"></div>
+      <div class="def" id="glTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+  <p class="note">Modelul nu are hipofiza (e prea mică la această scară) și nici tiroida. Model: BodyParts3D, © The Database Center for Life Science, licența CC BY 4.0.</p>
+</div></section>
+
+<section id="hormonii"><div class="wrap">
+  <h2 class="in-view">O glandă, două părți, doi hormoni</h2>
+  <div class="cases" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Corticala (exterior): cortizolul</b><span>hormonul stresului de zi cu zi. Ajută ficatul să elibereze glucoză, controlează folosirea grăsimilor și proteinelor și tensiunea arterială. E mai mult dimineața și mai puțin seara.</span></div>
+    <div class="case"><b>Medulara (centru): adrenalina</b><span>hormonul urgenței, „luptă sau fugi”: inimă și respirație mai rapide, pupile dilatate, mai multă glucoză și oxigen pentru mușchi.</span></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: apare un urs!</h2>
+  <p class="lead in-view">Apasă și urmărește ce face adrenalina.</p>
+  <div class="lab">
+    <div class="figure"><svg id="uLab" viewBox="0 0 400 260" role="img" aria-label="Pulsul, respirația, pupila și mușchii, înainte și după adrenalină"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="uMod" role="group" aria-label="Situația"><button data-v="0" aria-pressed="true">Liniște</button><button data-v="1">Apare un urs!</button></div>
+      <div class="def" id="uTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+  <p class="note">Valorile de repaus sunt orientative pentru un adolescent; cele de alarmă sunt un exemplu.</p>
+  <h3 style="margin-top:28px">Măsoară-ți pulsul</h3>
+  <p>Pune două degete pe încheietura mâinii, sub degetul mare. Numără bătăile timp de 15 secunde.</p>
+  <div class="row"><input class="num" id="pIn" type="text" inputmode="numeric" aria-label="Bătăi în 15 secunde"><span class="mute">bătăi în 15 s</span><button class="btn" id="pGo">Calculează</button><div class="fb" id="pOut" aria-live="polite" style="flex-basis:100%"></div></div>
+</div></section>
+
+<section id="bolile"><div class="wrap">
+  <h2 class="in-view">Când cortizolul nu e cât trebuie</h2>
+  <div class="cases" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Prea mult: boala Cushing</b><span>tensiune mare, zahăr mult în sânge, grăsime pe trunchi și pe față.</span></div>
+    <div class="case"><b>Prea puțin: boala Addison</b><span>oboseală, deshidratare, tensiune mică, piele mai închisă la culoare. Fără tratament poate fi foarte gravă.</span></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Suprarenalele sunt o parte a rinichilor.”</div><div class="b"><small>Corect</small>Sunt glande separate, doar așezate deasupra rinichilor.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Adrenalina micșorează pupilele.”</div><div class="b"><small>Corect</small>Le dilată, ca să intre mai multă lumină.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Adrenalina vine din corticală.”</div><div class="b"><small>Corect</small>Din medulară, partea din centru. Corticala face cortizolul.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Două <b>suprarenale</b>, câte una deasupra fiecărui rinichi.</div>
+    <div><b>Corticala</b> face cortizolul; <b>medulara</b> face adrenalina, pentru „luptă sau fugi”.</div>
+    <div>Prea mult cortizol: <b>boala Cushing</b>; prea puțin: <b>boala Addison</b>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="pancreasul.html">Mai departe: Pancreasul endocrin →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Glandele endocrine”.</li><li><a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/">BodyParts3D</a>, © The Database Center for Life Science, licența CC BY 4.0: modelul 3D cu rinichii, suprarenalele, pancreasul, timusul și traheea.</li><li><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands">OpenStax, Anatomy and Physiology 2e, 17.6</a>: corticala și medulara, cortizolul, adrenalina, bolile Cushing și Addison.</li><li><a href="https://medlineplus.gov/ency/article/003399.htm">MedlinePlus, Pulse</a>: pulsul normal în repaus pe vârste și măsurarea lui.</li></ul></div></footer>
+<script type="module" src="../assets/js/biologie/suprarenalele.js"></script>
+</body>
+</html>

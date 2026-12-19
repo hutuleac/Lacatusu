@@ -1,0 +1,77 @@
+<!--{"gsap":true,"short":"Tiroida","desc":"Lecție interactivă de biologie, clasa a VII-a: glanda tiroidă, hormonii tiroidieni și iodul, metabolismul, nanismul tiroidian și cretinismul, mixedemul, boala Basedow-Graves, gușa endemică, sarea iodată și glandele paratiroide.","nav":[["tiroida","Unde e"],["laborator","Laborator"],["iodul","Iodul și gușa"],["paratiroide","Paratiroidele"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce se pune iod în sarea de bucătărie?</h1>
+      <p class="lead">Pentru că <b>tiroida</b> nu-și poate face hormonii fără iod. Fără ei, metabolismul încetinește, iar la copii creierul nu se dezvoltă cum trebuie. În zonele de munte, unde apa și solul au puțin iod, mulți oameni aveau gât umflat: <b>gușă</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="heroTi" viewBox="0 0 400 300" role="img" aria-label="Iodul din sare ajunge la tiroidă, care face hormoni ce grăbesc metabolismul celulelor"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Gușa, adică tiroida mărită, apare când tiroida face:</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Doar prea puțin hormon</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>Doar prea mult hormon</button>
+      <button class="opt" data-ok="1"><span class="k">C</span>Și prea puțin, și prea mult, în boli diferite</button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> Când lipsește iodul, tiroida crește ca să prindă tot iodul care trece prin ea. În boala Basedow-Graves, tiroida e prea activă și crește și ea.</p></div></div>
+  </div>
+</div></section>
+
+<section id="tiroida"><div class="wrap">
+  <h2 class="in-view">Unde e tiroida și ce face</h2>
+  <p>Tiroida are forma unui fluture și stă în fața traheii, sub cartilajul tiroid, „mărul lui Adam”. Face <b>hormonii tiroidieni</b>, care conțin iod. Ei hotărăsc cât de repede ard celulele hrana, adică <b>metabolismul</b>, și sunt esențiali pentru dezvoltarea creierului la copii. Tiroida e pornită de un hormon al hipofizei.</p>
+  <p class="note">Modelul 3D BodyParts3D nu conține tiroida, așa că aici folosim un desen.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: tiroida ca un cuptor</h2>
+  <p class="lead in-view">Hormonii tiroidieni sunt ca focul dintr-un cuptor: puțin înseamnă frig și încetineală, mult înseamnă căldură și grabă.</p>
+  <div class="lab">
+    <div class="figure"><svg id="tLab" viewBox="0 0 400 300" role="img" aria-label="Flacăra metabolismului și ritmul inimii"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="tVar" role="group" aria-label="Vârsta"><button data-v="copil">Copil</button><button data-v="adult" aria-pressed="true">Adult</button></div>
+      <div class="seg" id="tCant" role="group" aria-label="Cât hormon face tiroida"><button data-v="putin">Prea puțin</button><button data-v="normal" aria-pressed="true">Normal</button><button data-v="mult">Prea mult</button></div>
+      <div class="def" id="tTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="iodul"><div class="wrap">
+  <h2 class="in-view">Iodul și gușa endemică</h2>
+  <p>„Endemică” înseamnă că boala apare la mulți oameni din aceeași zonă. În România, gușa endemică era frecventă mai ales în Carpați și Subcarpați, unde solul și apa au puțin iod. Remediul e simplu: <b>sarea iodată</b>. În România, Hotărârea de Guvern 568/2002 cere ca sarea de bucătărie să fie iodată.</p>
+</div></section>
+
+<section id="paratiroide"><div class="wrap">
+  <h2 class="in-view">Paratiroidele</h2>
+  <p>În spatele tiroidei stau de obicei patru glande mici, <b>paratiroidele</b>. Hormonul lor, parathormonul, crește calciul din sânge, scoțându-l la nevoie din oase.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Gușa înseamnă întotdeauna prea mult hormon.”</div><div class="b"><small>Corect</small>Gușa e doar tiroida mărită: apare și la prea puțin, și la prea mult.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Nanismul tiroidian e la fel cu cel hipofizar.”</div><div class="b"><small>Corect</small>Cel tiroidian e disproporționat și vine cu întârziere mintală (cretinism).</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Exoftalmia apare în mixedem.”</div><div class="b"><small>Corect</small>Ochii ieșiți în afară apar în boala Basedow-Graves, la prea mult hormon.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Tiroida</b>, în fața traheii, face hormoni cu <b>iod</b> care controlează metabolismul și dezvoltarea creierului.</div>
+    <div>Prea puțin: la copil <b>nanism tiroidian cu cretinism</b>, la adult <b>mixedem</b>. Prea mult: <b>boala Basedow-Graves</b>.</div>
+    <div><b>Gușa endemică</b> vine din lipsa iodului și se previne cu sare iodată.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>

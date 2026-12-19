@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sistemul muscular · Biologie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de biologie, clasa a VII-a: sistemul muscular, mușchi striați, netezi și cardiac, structura mușchiului scheletic, tendoanele, mușchii antagoniști biceps și triceps, antebrațul ca pârghie, proprietățile mușchilor, oboseala musculară.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Biologie 7 <span class="crumb">/ Mușchii</span></a>
+  <nav aria-label="Secțiuni"><a href="#tipuri">Tipuri</a><a href="#structura">Structura</a><a href="#laborator">Laborator</a><a href="#grupe">Grupe</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce n-ai niciun mușchi care să împingă?</h1>
+      <p class="lead">Un mușchi știe să facă un singur lucru: să se <b>contracte</b>, adică să se scurteze și să tragă. Nu poate împinge. De aceea mușchii lucrează în perechi: unul îndoaie cotul, altul îl întinde. Se numesc mușchi <b>antagoniști</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="heroMu" viewBox="0 0 400 300" role="img" aria-label="De la mușchi la fibra musculară, în pași"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Ții în palmă o sticlă de 2 kg, cu antebrațul orizontal. Cu ce forță trage bicepsul?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Cam 20 N, cât cântărește sticla</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>Cam 10 N, jumătate</button>
+      <button class="opt" data-ok="1"><span class="k">C</span>Cam 175 N, de câteva ori mai mult</button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> Bicepsul se prinde de antebraț la circa 4 cm de cot, iar sticla e la circa 35 cm. Antebrațul e o pârghie care „pierde” forță ca să câștige viteză și amplitudine. Calculul e în laborator.</p></div></div>
+  </div>
+</div></section>
+
+<section id="tipuri"><div class="wrap">
+  <h2 class="in-view">Trei feluri de țesut muscular</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Striat scheletic</b><span>mușchii prinși de oase. Lucrează când vrei tu (voluntar), repede, dar obosesc.</span></div>
+    <div class="case"><b>Neted</b><span>în pereții stomacului, intestinelor, vaselor de sânge. Lucrează singur (involuntar), încet.</span></div>
+    <div class="case"><b>Cardiac</b><span>doar în inimă. E striat, dar involuntar, și nu obosește.</span></div>
+  </div>
+  <p style="margin-top:16px">Omul are peste 600 de mușchi scheletici. La un adult, ei pot fi până la circa 40% din masa corpului. Mușchii sunt partea <b>activă</b> a sistemului locomotor; oasele sunt partea pasivă.</p>
+</div></section>
+
+<section id="structura"><div class="wrap">
+  <h2 class="in-view">Cum e făcut un mușchi scheletic</h2>
+  <p>Mușchiul are un <b>corp</b> (pântec) și, la capete, <b>tendoane</b>, cordoane albe și foarte rezistente, prinse de oase. Corpul e învelit într-o <b>fascie</b> și e format din <b>fascicule</b>, iar fiecare fascicul din multe <b>fibre musculare</b>, celule lungi cu mulți nuclei. Fiecare fibră primește comanda printr-un nerv.</p>
+  <div class="cases">
+    <div class="case"><b>Excitabilitate</b><span>răspunde la impulsul nervos.</span></div>
+    <div class="case"><b>Contractilitate</b><span>se scurtează și trage.</span></div>
+    <div class="case"><b>Elasticitate</b><span>revine la forma inițială.</span></div>
+    <div class="case"><b>Tonicitate</b><span>chiar în repaus stă puțin încordat: tonusul muscular.</span></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: bicepsul și tricepsul</h2>
+  <p class="lead in-view">Îndoaie sau întinde cotul și alege ce ții în palmă.</p>
+  <div class="lab">
+    <div class="figure"><svg id="muLab" viewBox="0 0 320 240" role="img" aria-label="Brațul cu bicepsul și tricepsul; antebrațul se îndoaie din cot"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="muPos" role="group" aria-label="Cotul"><button data-v="1" aria-pressed="true">Îndoaie cotul</button><button data-v="0">Întinde cotul</button></div>
+      <div class="seg" id="muMass" role="group" aria-label="Masa din palmă"><button data-v="0">nimic</button><button data-v="1">1 kg</button><button data-v="2" aria-pressed="true">2 kg</button><button data-v="5">5 kg</button></div>
+      <div class="formula" id="muRead" style="font-size:1.1rem;margin:4px 0" aria-live="polite"></div>
+      <div class="def" id="muTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">Model simplificat: antebraț orizontal, fără greutatea lui, bicepsul la 4 cm de cot, palma la 35 cm, g = 10 N/kg. Aceeași regulă a pârghiei ai învățat-o la fizică: F · d₁ = G · d₂.</p>
+</div></section>
+
+<section id="grupe"><div class="wrap">
+  <h2 class="in-view">Câțiva mușchi de știut</h2>
+  <div class="scroll-x"><table class="tbl">
+    <thead><tr><th>Regiunea</th><th>Mușchi</th><th>Ce fac</th></tr></thead>
+    <tbody>
+      <tr><td>cap</td><td>mușchii mimicii, maseterii</td><td>expresiile feței, mestecatul</td></tr>
+      <tr><td>trunchi</td><td>pectoralii, abdominalii, diafragma</td><td>mișcă brațele, apără organele, respirația</td></tr>
+      <tr><td>membrul superior</td><td>deltoidul, bicepsul, tricepsul</td><td>ridică brațul, îndoaie și întinde cotul</td></tr>
+      <tr><td>membrul inferior</td><td>fesierii, cvadricepsul, gambierii</td><td>ridică piciorul, întind genunchiul, ridică pe vârfuri</td></tr>
+    </tbody>
+  </table></div>
+  <p style="margin-top:14px">La efort lung, fibrele rămân fără energie și se adună produși ai arderilor: apare <b>oboseala musculară</b>. Odihna, apa și antrenamentul treptat o întârzie.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Tricepsul împinge antebrațul în sus.”</div><div class="b"><small>Corect</small>Tricepsul trage și întinde cotul; bicepsul îl îndoaie.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Inima e un mușchi neted.”</div><div class="b"><small>Corect</small>E mușchi cardiac: striat, dar involuntar.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Tendonul e un mușchi mic.”</div><div class="b"><small>Corect</small>E țesut conjunctiv care leagă mușchiul de os.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Mușchi <b>striați scheletici</b> (voluntari), <b>netezi</b> (organe) și <b>cardiac</b> (inima).</div>
+    <div>Mușchiul: corp din fascicule de <b>fibre</b>, prins de oase prin <b>tendoane</b>.</div>
+    <div>Mușchii doar trag; lucrează în perechi <b>antagoniste</b>: biceps îndoaie, triceps întinde.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="articulatiile.html">Mai departe: Articulațiile →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Funcțiile de relație: locomoția”.</li><li><a href="https://en.wikipedia.org/wiki/Skeletal_muscle">Skeletal muscle</a>, <a href="https://en.wikipedia.org/wiki/Muscle">Muscle</a> și <a href="https://en.wikipedia.org/wiki/Anatomical_terms_of_muscle">Antagonist (muscle)</a> (Wikipedia): tipuri de țesut, structură, antagoniști, ponderea în masa corpului.</li><li><a href="https://en.wikipedia.org/wiki/Lever">Lever</a> (Wikipedia): antebrațul ca pârghie de gradul III.</li></ul></div></footer>
+<script type="module" src="../assets/js/biologie/muschii.js"></script>
+</body>
+</html>

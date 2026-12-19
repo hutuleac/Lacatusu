@@ -33,5 +33,36 @@
   ],
   "simturile": [
     "Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Funcțiile de relație: organe de simț”."
+  ],
+  "oasele": [
+    "Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Funcțiile de relație: locomoția”.",
+    "<a href=\"https://dbarchive.biosciencedbc.jp/en/bodyparts3d/\">BodyParts3D</a>, © The Database Center for Life Science, licența CC BY 4.0: modelul 3D al scheletului, simplificat cu tools/obj2glb.py.",
+    "<a href=\"https://en.wikipedia.org/wiki/Human_skeleton\">Human skeleton</a>, <a href=\"https://en.wikipedia.org/wiki/Bone\">Bone</a> și <a href=\"https://en.wikipedia.org/wiki/Epiphyseal_plate\">Epiphyseal plate</a> (Wikipedia): numărul de oase, structura și compoziția osului, cartilajul de creștere."
+  ],
+  "muschii": [
+    "Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Funcțiile de relație: locomoția”.",
+    "<a href=\"https://en.wikipedia.org/wiki/Skeletal_muscle\">Skeletal muscle</a>, <a href=\"https://en.wikipedia.org/wiki/Muscle\">Muscle</a> și <a href=\"https://en.wikipedia.org/wiki/Anatomical_terms_of_muscle\">Antagonist (muscle)</a> (Wikipedia): tipuri de țesut, structură, antagoniști, ponderea în masa corpului.",
+    "<a href=\"https://en.wikipedia.org/wiki/Lever\">Lever</a> (Wikipedia): antebrațul ca pârghie de gradul III."
+  ],
+  "articulatiile": [
+    "Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Funcțiile de relație: locomoția”.",
+    "<a href=\"https://en.wikipedia.org/wiki/Joint\">Joint</a>, <a href=\"https://en.wikipedia.org/wiki/Synovial_joint\">Synovial joint</a> și <a href=\"https://en.wikipedia.org/wiki/Hyaline_cartilage\">Articular cartilage</a> (Wikipedia): tipuri de articulații, frecarea foarte mică a cartilajului."
+  ],
+  "igiena-locomotor": [
+    "Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Funcțiile de relație: locomoția”.",
+    "<a href=\"https://orthoinfo.aaos.org/en/staying-healthy/backpack-safety/\">American Academy of Orthopaedic Surgeons: Backpack Safety</a>: ghiozdanul de cel mult 10% din greutatea copilului (alte ghiduri: 10–15%).",
+    "<a href=\"https://en.wikipedia.org/wiki/Scoliosis\">Scoliosis</a>, <a href=\"https://en.wikipedia.org/wiki/Kyphosis\">Kyphosis</a>, <a href=\"https://en.wikipedia.org/wiki/Sprain\">Sprain</a> și <a href=\"https://en.wikipedia.org/wiki/Joint_dislocation\">Joint dislocation</a> (Wikipedia)."
+  ],
+  "locomotia-vertebrate": [
+    "Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Funcțiile de relație: locomoția”.",
+    "<a href=\"https://en.wikipedia.org/wiki/Plantigrade\">Plantigrade</a>, <a href=\"https://en.wikipedia.org/wiki/Digitigrade\">Digitigrade</a> și <a href=\"https://en.wikipedia.org/wiki/Ungulate\">Ungulate</a> (Wikipedia). <a href=\"https://en.wikipedia.org/wiki/Skeletal_pneumaticity\">Pneumatised bone</a> și <a href=\"https://en.wikipedia.org/wiki/Bird_anatomy\">Bird anatomy</a>: scheletul păsărilor."
+  ],
+  "integrarea": [
+    "Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Funcțiile de relație: locomoția”.",
+    "<a href=\"https://en.wikipedia.org/wiki/Reflex_arc\">Reflex arc</a> și <a href=\"https://en.wikipedia.org/wiki/Mental_chronometry\">Mental chronometry</a> (Wikipedia): arcul reflex, timpul de reacție la stimuli vizuali (circa 0,2–0,25 s).",
+    "<a href=\"https://en.wikipedia.org/wiki/Free_fall\">Free fall</a>: d = g · t² / 2."
+  ],
+  "locomotia": [
+    "Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Funcțiile de relație: locomoția”."
   ]
 }

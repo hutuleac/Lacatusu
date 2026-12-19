@@ -19,6 +19,9 @@ MODELS = {
             "cornet-d": "FJ3369", "cornet-s": "FJ3263", "etmoid": "FJ3199"},
     "limba": {"limba": "FJ2761"},
 }
+# scheletul: fișierele grupate pe regiuni (tools/schelet.json) și simplificate prin unirea vârfurilor apropiate
+SCHELET = json.loads((ROOT / "tools" / "schelet.json").read_text())
+CELL = {"schelet": .006}
 
 
 def read_obj(p):
@@ -32,12 +35,35 @@ def read_obj(p):
     return v, f
 
 
+def merge(objs):
+    v, f = [], []
+    for ov, of in objs:
+        f += [[i + len(v) for i in t] for t in of]
+        v += ov
+    return v, f
+
+
+def cluster(v, f, cell):
+    """Unește vârfurile din aceeași celulă a unei grile; triunghiurile turtite dispar."""
+    key, nv, idx = {}, [], []
+    for p in v:
+        k = tuple(round(x / cell) for x in p)
+        if k not in key:
+            key[k] = len(nv)
+            nv.append(p)
+        idx.append(key[k])
+    nf = {tuple(sorted(t)): t for t in ([idx[i] for i in t] for t in f) if len(set(t)) == 3}
+    return nv, list(nf.values())
+
+
 def build(name, parts, src):
-    meshes = {k: read_obj(src / f"{fj}.obj") for k, fj in parts.items()}
+    meshes = {k: merge([read_obj(src / f"{x}.obj") for x in ([fj] if isinstance(fj, str) else fj)]) for k, fj in parts.items()}
     allv = [p for v, _ in meshes.values() for p in v]
     c = [(min(p[i] for p in allv) + max(p[i] for p in allv)) / 2 for i in range(3)]
     r = max(sum((p[i] - c[i]) ** 2 for i in range(3)) ** .5 for p in allv)
     blob, views, accs, gmeshes, nodes = b"", [], [], [], []
+    if name in CELL:
+        meshes = {k: cluster(v, f, CELL[name] * r) for k, (v, f) in meshes.items()}
     for k, (v, f) in meshes.items():
         # BodyParts3D: z în sus; glTF: y în sus
         pts = [((p[0] - c[0]) / r, (p[2] - c[2]) / r, -(p[1] - c[1]) / r) for p in v]
@@ -67,5 +93,5 @@ def build(name, parts, src):
 
 
 if __name__ == "__main__":
-    for name, parts in MODELS.items():
+    for name, parts in {**MODELS, "schelet": SCHELET}.items():
         build(name, parts, Path(sys.argv[1]))

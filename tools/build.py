@@ -120,10 +120,14 @@ BIO_UNITS = [
         ("pancreasul", "Pancreasul endocrin", "", "⬤"),
     ]),
     ("Locomoția și sistemul locomotor", "Unitatea 5", [
-        ("oasele", "Sistemul osos", "", "⬤"),
-        ("muschii", "Sistemul muscular", "", "⬤"),
-        ("articulatiile", "Articulațiile", "", "⬤"),
-        ("locomotia-vertebrate", "Locomoția la vertebrate", "", "⬤"),
+        ("oasele", "Sistemul osos", "De ce nu se rupe femurul când sari?", "Os"),
+        ("muschii", "Sistemul muscular", "De ce n-ai niciun mușchi care să împingă?", "M"),
+        ("articulatiile", "Articulațiile", "De ce cotul se îndoaie doar într-o parte?", "◠"),
+        ("igiena-locomotor", "Igiena sistemului locomotor", "Cât de greu are voie să fie ghiozdanul tău?", "+"),
+        ("locomotia-vertebrate", "Locomoția la vertebrate", "Pe ce deget calcă un cal?", "V"),
+        ("integrarea", "Integrarea funcțiilor de relație", "Cât de repede prinzi o riglă care cade?", "⟲"),
+        ("locomotia", "Recapitulare: locomoția", "Ești gata de test?", "✓"),
+        ("teste-u5", "Teste recapitulative, unitatea 5", "10 teste cu notă, ca la sfârșitul unității", "10"),
     ]),
 ]
 
@@ -237,9 +241,9 @@ SUBJECTS = {
     "biologie-7": dict(
         name="Biologie", short="Biologie 7", grade="clasa a VII-a", src=ROOT / "content" / "biologie-7", js="biologie/", units=BIO_UNITS,
         icons=["ochi", "glanda", "os"],
-        lead="Începem cu organele de simț. Glandele și locomoția urmează.",
-        search="Caută: ochi, ureche, piele, gust…", bonus="",
-        tagline="Ochiul, urechea, nasul, limba și pielea, cu modele 3D reale pe care le întorci și le tai.",
+        lead="Organele de simț și locomoția, cu modele 3D reale. Glandele endocrine urmează.",
+        search="Caută: ochi, ureche, os, mușchi…", bonus="",
+        tagline="Simțurile, oasele, mușchii și articulațiile, cu modele 3D reale pe care le întorci și le tai.",
         desc="Lecții interactive gratuite de biologie pentru clasa a VII-a: ochiul, urechea, nasul, gustul, pielea și simțurile vertebratelor, cu modele 3D, laboratoare și teste."),
 }
 for S in SUBJECTS.values():

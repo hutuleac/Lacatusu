@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recapitulare: locomoția · Biologie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Recapitulare de biologie, clasa a VII-a, unitatea Locomoția: oasele, mușchii, articulațiile, igiena sistemului locomotor, locomoția vertebratelor și integrarea funcțiilor de relație. Cu animație, joc de sortare, exemplu rezolvat și misiune.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Biologie 7 <span class="crumb">/ Recapitulare U5</span></a>
+  <nav aria-label="Secțiuni"><a href="#tabel">Tot, într-un tabel</a><a href="#sorteaza">Sortează</a><a href="#exemplu">Exemplu</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ești gata de test?</h1>
+      <p class="lead">O mișcare are nevoie de patru actori: <b>osul</b> (pârghia), <b>articulația</b> (balamaua), <b>mușchiul</b> (motorul) și <b>nervul</b> (comanda). Dacă îi știi pe toți patru, știi unitatea.</p>
+    </div>
+    <div class="panel figure"><svg id="heroLo" viewBox="0 0 400 300" role="img" aria-label="Brațul: os, articulație, mușchi și nerv, pe rând"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Care afirmație este <b>falsă</b>?</p>
+    <div class="opts" data-predict><button class="opt" data-ok="0"><span class="k">A</span>Ligamentele leagă oasele între ele</button><button class="opt" data-ok="1"><span class="k">B</span>Mușchii pot și să tragă, și să împingă</button><button class="opt" data-ok="0"><span class="k">C</span>Măduva roșie produce celulele sângelui</button></div>
+    <div class="reveal"><div><p><b>B.</b> Mușchii doar trag; de aceea lucrează în perechi antagoniste.</p></div></div>
+  </div>
+</div></section>
+
+<section id="tabel"><div class="wrap">
+  <h2 class="in-view">Tot ce trebuie să știi, într-un tabel</h2>
+  <div class="scroll-x"><table class="tbl">
+    <thead><tr><th>Noțiunea</th><th>Ce trebuie să știi</th><th>Lecția</th></tr></thead>
+    <tbody>
+      <tr><td>Scheletul</td><td>206 oase; craniu, coloană (33–34 vertebre), cutie toracică, centuri, membre.</td><td><a href="oasele.html">Oasele</a></td></tr>
+      <tr><td>Osul lung</td><td>periost, os compact, os spongios cu măduvă roșie, canal cu măduvă galbenă; crește din cartilajul de creștere.</td><td><a href="oasele.html">Oasele</a></td></tr>
+      <tr><td>Compoziția osului</td><td>oseina (organică) dă elasticitate, sărurile minerale dau duritate.</td><td><a href="oasele.html">Oasele</a></td></tr>
+      <tr><td>Mușchii</td><td>striați scheletici, netezi, cardiac; tendoane; antagoniști (biceps, triceps).</td><td><a href="muschii.html">Mușchii</a></td></tr>
+      <tr><td>Articulațiile</td><td>fixe, semimobile, mobile; cartilaj, capsulă, lichid sinovial, ligamente.</td><td><a href="articulatiile.html">Articulațiile</a></td></tr>
+      <tr><td>Igiena</td><td>scolioză, cifoză, lordoză; fractură, entorsă, luxație; ghiozdan ≤ circa 10%.</td><td><a href="igiena-locomotor.html">Igiena</a></td></tr>
+      <tr><td>Vertebratele</td><td>înot, salt, târâre, zbor; plantigrad, digitigrad, unguligrad.</td><td><a href="locomotia-vertebrate.html">Vertebrate</a></td></tr>
+      <tr><td>Integrarea</td><td>arcul reflex: receptor, cale aferentă, centru, cale eferentă, efector.</td><td><a href="integrarea.html">Integrarea</a></td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section id="sorteaza"><div class="wrap">
+  <h2 class="in-view">Joc: os, mușchi sau articulație?</h2>
+  <p class="lead in-view">Atinge un cuvânt, apoi cutia în care se potrivește.</p>
+  <div id="sortLo"></div>
+</div></section>
+
+<section id="exemplu"><div class="wrap">
+  <h2 class="in-view">Exemplu rezolvat: un șut la minge</h2>
+  <p>Ce se întâmplă în corpul tău, de la primul gând până la șut?</p>
+  <div data-steps><ol class="steps"><li>Ochii văd mingea; imaginea ajunge în lobul occipital. Decizia de a șuta pornește din scoarța cerebrală: e o mișcare voluntară.</li><li>Comanda coboară prin măduva spinării și pe nervi motori până la mușchii piciorului.</li><li>Cvadricepsul se contractă și întinde genunchiul (articulație de tip balama); mușchii antagoniști din spatele coapsei se relaxează.</li><li>Femurul și tibia funcționează ca pârghii. Ligamentele genunchiului țin oasele la locul lor, iar cartilajul și lichidul sinovial reduc frecarea.</li></ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Zece lacăte, cu întrebări din toată unitatea.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Mai departe</h2>
+  <p>Încearcă <a href="teste-u5.html">testele cu notă</a>: zece teste ca la sfârșitul unității.</p>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="teste-u5.html">Mai departe: Teste recapitulative, unitatea 5 →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Funcțiile de relație: locomoția”.</li></ul></div></footer>
+<script type="module" src="../assets/js/biologie/locomotia.js"></script>
+</body>
+</html>

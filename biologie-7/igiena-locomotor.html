@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Igiena sistemului locomotor · Biologie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de biologie, clasa a VII-a: igiena sistemului locomotor, postura, deformările coloanei (scolioză, cifoză, lordoză), piciorul plat, fractura, entorsa și luxația, primul ajutor, ghiozdanul și greutatea lui.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Biologie 7 <span class="crumb">/ Igiena locomotorului</span></a>
+  <nav aria-label="Secțiuni"><a href="#postura">Postura</a><a href="#laborator">Ghiozdanul</a><a href="#accidente">Accidente</a><a href="#sanatate">Oase sănătoase</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cât de greu are voie să fie ghiozdanul tău?</h1>
+      <p class="lead">Medicii recomandă ca ghiozdanul să nu depășească circa <b>10%</b> din greutatea ta; unele ghiduri acceptă până la 15%. Purtat zilnic pe un singur umăr, un ghiozdan prea greu te face să te apleci și să-ți strâmbi spatele. Coloana ta încă crește.</p>
+    </div>
+    <div class="panel figure"><svg id="heroIg" viewBox="0 0 400 300" role="img" aria-label="Coloana normală și deformările ei: cifoză, lordoză, scolioză"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Privită din profil, o coloană sănătoasă este:</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Perfect dreaptă</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Ușor ondulată, cu patru curburi</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Curbată într-o parte</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Curburile (cervicală, toracală, lombară, sacrală) fac din coloană un arc care amortizează pașii și săriturile. Problemele apar când o curbură se accentuează sau când coloana se curbează lateral.</p></div></div>
+  </div>
+</div></section>
+
+<section id="postura"><div class="wrap">
+  <h2 class="in-view">Postura și deformările</h2>
+  <div class="cases">
+    <div class="case"><b>Scolioza</b><span>coloana se curbează lateral, ca un S, privită din spate.</span></div>
+    <div class="case"><b>Cifoza</b><span>curbura toracală e prea accentuată: spatele cocoșat.</span></div>
+    <div class="case"><b>Lordoza</b><span>curbura lombară e prea accentuată: burta împinsă în față.</span></div>
+    <div class="case"><b>Piciorul plat</b><span>bolta tălpii coboară; mersul obosește mai repede.</span></div>
+  </div>
+  <p style="margin-top:16px">Stai cu spatele drept, cu tălpile pe podea și ecranul la nivelul ochilor. Poartă ghiozdanul pe ambii umeri, aproape de spate, cu lucrurile grele lângă spate. Fă mișcare zilnic.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: cântărește-ți ghiozdanul</h2>
+  <p class="lead in-view">Alege cât cântărești tu și cât cântărește ghiozdanul.</p>
+  <div class="lab">
+    <div class="figure"><svg id="igLab" viewBox="0 0 320 200" role="img" aria-label="Bară care arată ce procent din greutatea ta e ghiozdanul"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="igKid" role="group" aria-label="Masa ta"><button data-v="35">35 kg</button><button data-v="45" aria-pressed="true">45 kg</button><button data-v="55">55 kg</button></div>
+      <div class="seg" id="igBag" role="group" aria-label="Masa ghiozdanului"><button data-v="3">3 kg</button><button data-v="5" aria-pressed="true">5 kg</button><button data-v="7">7 kg</button><button data-v="9">9 kg</button></div>
+      <div class="formula" id="igRead" style="font-size:1.2rem;margin:4px 0" aria-live="polite"></div>
+      <div class="def" id="igTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="accidente"><div class="wrap">
+  <h2 class="in-view">Accidente și prim ajutor</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Fractura</b><span>osul se rupe. Durere mare, umflare, uneori o formă nefirească. Nu încerca să-l îndrepți.</span></div>
+    <div class="case"><b>Entorsa</b><span>ligamentele unei articulații se întind sau se rup, de obicei la gleznă, când „îți scrântești” piciorul.</span></div>
+    <div class="case"><b>Luxația</b><span>un os iese din articulație, de exemplu umărul. Îl pune la loc doar medicul.</span></div>
+  </div>
+  <p style="margin-top:16px"><b>Ce faci:</b> oprești mișcarea, imobilizezi zona așa cum e, pui ceva rece învelit într-un prosop și chemi un adult sau suni la <b>112</b>.</p>
+</div></section>
+
+<section id="sanatate"><div class="wrap">
+  <h2 class="in-view">Oase și mușchi sănătoși</h2>
+  <div class="cases">
+    <div class="case"><b>Calciu</b><span>lapte, iaurt, brânză, legume verzi.</span></div>
+    <div class="case"><b>Vitamina D</b><span>se formează în piele la soare și ajută la fixarea calciului în oase.</span></div>
+    <div class="case"><b>Mișcare</b><span>sportul întărește oasele și mușchii; încălzește-te înainte de efort.</span></div>
+    <div class="case"><b>Somn</b><span>în somn se eliberează hormonul de creștere.</span></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Entorsa e un os rupt.”</div><div class="b"><small>Corect</small>Entorsa afectează ligamentele; osul rupt e fractură.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Cifoza e curbura laterală.”</div><div class="b"><small>Corect</small>Curbura laterală e scolioza.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Luxația o pui la loc singur.”</div><div class="b"><small>Corect</small>Doar medicul; tu imobilizezi și ceri ajutor.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Deformări: <b>scolioză</b> (laterală), <b>cifoză</b> (toracală), <b>lordoză</b> (lombară), <b>picior plat</b>.</div>
+    <div><b>Fractură</b>: os rupt. <b>Entorsă</b>: ligamente. <b>Luxație</b>: os ieșit din articulație. Imobilizezi și suni la 112.</div>
+    <div>Ghiozdan de cel mult circa 10% din greutatea ta, pe ambii umeri.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="locomotia-vertebrate.html">Mai departe: Locomoția la vertebrate →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Funcțiile de relație: locomoția”.</li><li><a href="https://orthoinfo.aaos.org/en/staying-healthy/backpack-safety/">American Academy of Orthopaedic Surgeons: Backpack Safety</a>: ghiozdanul de cel mult 10% din greutatea copilului (alte ghiduri: 10–15%).</li><li><a href="https://en.wikipedia.org/wiki/Scoliosis">Scoliosis</a>, <a href="https://en.wikipedia.org/wiki/Kyphosis">Kyphosis</a>, <a href="https://en.wikipedia.org/wiki/Sprain">Sprain</a> și <a href="https://en.wikipedia.org/wiki/Joint_dislocation">Joint dislocation</a> (Wikipedia).</li></ul></div></footer>
+<script type="module" src="../assets/js/biologie/igiena-locomotor.js"></script>
+</body>
+</html>

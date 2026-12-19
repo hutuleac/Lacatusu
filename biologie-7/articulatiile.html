@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Articulațiile · Biologie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de biologie, clasa a VII-a: articulații fixe, semimobile și mobile, structura unei articulații mobile (cartilaj articular, capsulă, lichid sinovial, ligamente), tipuri de articulații mobile: sferică, balama, pivot, în șa.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Biologie 7 <span class="crumb">/ Articulațiile</span></a>
+  <nav aria-label="Secțiuni"><a href="#tipuri">Tipuri</a><a href="#structura">Structura</a><a href="#laborator">Laborator</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce cotul se îndoaie doar într-o parte?</h1>
+      <p class="lead">Cotul e o articulație de tip <b>balama</b>: capetele oaselor se potrivesc ca o ușă în țâțâni și permit mișcarea într-un singur plan. Umărul, în schimb, e o bilă într-o cupă și se rotește în toate direcțiile. Forma capetelor osoase decide mișcarea.</p>
+    </div>
+    <div class="panel figure"><svg id="heroAr" viewBox="0 0 400 300" role="img" aria-label="Structura unei articulații mobile, pas cu pas"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">De ce nu scârțâie genunchiul, deși se mișcă de mii de ori pe zi?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Oasele nu se ating deloc</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Capetele oaselor au cartilaj neted, „uns” cu lichid sinovial</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Mușchii țin oasele la distanță</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Cartilajul articular e lucios și elastic, iar lichidul sinovial îl unge. Frecarea dintre ele e mai mică decât între două bucăți de gheață.</p></div></div>
+  </div>
+</div></section>
+
+<section id="tipuri"><div class="wrap">
+  <h2 class="in-view">Fixe, semimobile, mobile</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Fixe</b><span>oasele sunt sudate sau prinse strâns: între oasele cutiei craniene (suturi).</span></div>
+    <div class="case"><b>Semimobile</b><span>între oase e un cartilaj care permite mișcări mici: între vertebre (discurile intervertebrale), între oasele pubiene.</span></div>
+    <div class="case"><b>Mobile</b><span>oasele se mișcă liber unul față de altul: umărul, cotul, genunchiul, șoldul, degetele.</span></div>
+  </div>
+</div></section>
+
+<section id="structura"><div class="wrap">
+  <h2 class="in-view">Cum e făcută o articulație mobilă</h2>
+  <div class="cases">
+    <div class="case"><b>Cartilajul articular</b><span>acoperă capetele oaselor; neted, elastic, amortizează.</span></div>
+    <div class="case"><b>Capsula articulară</b><span>un manșon care închide articulația.</span></div>
+    <div class="case"><b>Lichidul sinovial</b><span>produs de membrana sinovială, din interiorul capsulei; unge și hrănește cartilajul.</span></div>
+    <div class="case"><b>Ligamentele</b><span>benzi rezistente care țin oasele împreună. Genunchiul mai are și meniscuri.</span></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: ce mișcare permite?</h2>
+  <p class="lead in-view">Alege tipul de articulație mobilă și urmărește cum se mișcă osul.</p>
+  <div class="lab">
+    <div class="figure"><svg id="arLab" viewBox="0 0 320 240" role="img" aria-label="Două oase legate printr-o articulație; osul de jos se mișcă după tipul articulației"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="arType" role="group" aria-label="Tipul articulației"><button data-v="sfera" aria-pressed="true">Sferică</button><button data-v="balama">Balama</button><button data-v="pivot">Pivot</button><button data-v="sa">În șa</button></div>
+      <div class="def" id="arTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Vertebrele sunt legate prin articulații fixe.”</div><div class="b"><small>Corect</small>Prin articulații semimobile, cu discuri intervertebrale.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Tendoanele leagă oasele între ele.”</div><div class="b"><small>Corect</small>Ligamentele leagă os de os; tendoanele, mușchi de os.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Genunchiul e o articulație sferică.”</div><div class="b"><small>Corect</small>Genunchiul funcționează mai ales ca balama.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Articulații <b>fixe</b> (craniu), <b>semimobile</b> (vertebre) și <b>mobile</b> (membre).</div>
+    <div>Articulația mobilă: <b>cartilaj articular</b>, <b>capsulă</b>, <b>lichid sinovial</b>, <b>ligamente</b>.</div>
+    <div><b>Sferică</b>: umăr, șold. <b>Balama</b>: cot, genunchi. <b>Pivot</b>: atlas–axis, radius–ulnă. <b>În șa</b>: baza policelui.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="igiena-locomotor.html">Mai departe: Igiena sistemului locomotor →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Funcțiile de relație: locomoția”.</li><li><a href="https://en.wikipedia.org/wiki/Joint">Joint</a>, <a href="https://en.wikipedia.org/wiki/Synovial_joint">Synovial joint</a> și <a href="https://en.wikipedia.org/wiki/Hyaline_cartilage">Articular cartilage</a> (Wikipedia): tipuri de articulații, frecarea foarte mică a cartilajului.</li></ul></div></footer>
+<script type="module" src="../assets/js/biologie/articulatiile.js"></script>
+</body>
+</html>

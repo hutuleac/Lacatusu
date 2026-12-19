@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Integrarea funcțiilor de relație · Biologie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de biologie, clasa a VII-a: integrarea funcțiilor de relație, sensibilitate, coordonare și mișcare, arcul reflex, reflexe și mișcări voluntare, testul riglei pentru timpul de reacție.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Biologie 7 <span class="crumb">/ Integrarea funcțiilor</span></a>
+  <nav aria-label="Secțiuni"><a href="#functii">Trei funcții</a><a href="#arc">Arcul reflex</a><a href="#laborator">Testul riglei</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cât de repede prinzi o riglă care cade?</h1>
+      <p class="lead">Ochii văd rigla plecând, creierul decide, mușchii degetelor strâng. Drumul durează cam <b>două zecimi de secundă</b>, iar în timpul ăsta rigla cade circa 20 cm. Prinsul riglei leagă toate funcțiile de relație: un simț, sistemul nervos și sistemul locomotor.</p>
+    </div>
+    <div class="panel figure"><svg id="heroIn" viewBox="0 0 400 300" role="img" aria-label="Arcul reflex: mâna atinge un obiect fierbinte și se retrage"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Atingi o oală fierbinte. Ce se întâmplă întâi?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Simți durerea, apoi decizi să retragi mâna</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Mâna se retrage, iar durerea o simți puțin după</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Amândouă în aceeași clipă</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Retragerea mâinii e un <b>reflex</b>: comanda pleacă din măduva spinării, fără să aștepte creierul. Semnalul de durere urcă în paralel spre scoarța cerebrală și ajunge puțin mai târziu.</p></div></div>
+  </div>
+</div></section>
+
+<section id="functii"><div class="wrap">
+  <h2 class="in-view">Trei funcții care lucrează împreună</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Sensibilitatea</b><span>organele de simț primesc informații din mediu și din corp.</span></div>
+    <div class="case"><b>Coordonarea</b><span>sistemul nervos (și cel endocrin) interpretează și decide răspunsul.</span></div>
+    <div class="case"><b>Mișcarea</b><span>sistemul locomotor, oase și mușchi, execută răspunsul.</span></div>
+  </div>
+</div></section>
+
+<section id="arc"><div class="wrap">
+  <h2 class="in-view">Arcul reflex</h2>
+  <p>Drumul unui reflex are cinci părți: <b>receptorul</b> (din piele), <b>calea aferentă</b> (un neuron senzitiv, care duce impulsul spre centru), <b>centrul nervos</b> (în măduva spinării sau în creier), <b>calea eferentă</b> (un neuron motor, care duce comanda) și <b>efectorul</b> (un mușchi sau o glandă). Animația de sus le parcurge pe rând.</p>
+  <div class="cases" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Reflexul</b><span>automat, rapid, la fel de fiecare dată: retragerea mâinii, clipitul, reflexul rotulian.</span></div>
+    <div class="case"><b>Mișcarea voluntară</b><span>o decizi tu, cu scoarța cerebrală. E mai lentă și se poate învăța: prinsul mingii, scrisul.</span></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: testul riglei</h2>
+  <p class="lead in-view">Apasă <b>Pregătit</b>. După o pauză la întâmplare, rigla cade. Apasă <b>Prinde!</b> cât poți de repede.</p>
+  <div class="lab">
+    <div class="figure"><svg id="inLab" viewBox="0 0 200 320" role="img" aria-label="O riglă cade între degete"></svg></div>
+    <div class="ctrl">
+      <div class="row"><button class="btn ghost" id="inGo">Pregătit</button><button class="btn" id="inCatch">Prinde!</button></div>
+      <div class="formula" id="inRead" style="font-size:1.2rem;margin:4px 0" aria-live="polite"></div>
+      <div class="def" id="inTxt" style="margin:0" aria-live="polite">Rigla are 30 cm.</div>
+    </div>
+  </div>
+  <p class="note">Pe ecran, timpul include și întârzierea ecranului și a tastaturii sau a degetului pe ecran, deci iese puțin mai mare. Cu o riglă adevărată: un coleg o ține de sus, tu ții degetele deschise la gradația 0 și o prinzi când o scapă. t = √(2d / g).</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Toate reflexele trec prin creier.”</div><div class="b"><small>Corect</small>Multe au centrul în măduva spinării.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Calea aferentă duce comanda la mușchi.”</div><div class="b"><small>Corect</small>Aferentă: spre centru. Eferentă: spre mușchi.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Efectorul e întotdeauna un mușchi.”</div><div class="b"><small>Corect</small>Poate fi și o glandă (de exemplu, salivația).</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Funcțiile de relație: <b>sensibilitate</b>, <b>coordonare</b>, <b>mișcare</b>.</div>
+    <div>Arcul reflex: <b>receptor → cale aferentă → centru → cale eferentă → efector</b>.</div>
+    <div>Reflexele sunt automate și rapide; mișcările voluntare pornesc din scoarța cerebrală.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="locomotia.html">Mai departe: Recapitulare: locomoția →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Funcțiile de relație: locomoția”.</li><li><a href="https://en.wikipedia.org/wiki/Reflex_arc">Reflex arc</a> și <a href="https://en.wikipedia.org/wiki/Mental_chronometry">Mental chronometry</a> (Wikipedia): arcul reflex, timpul de reacție la stimuli vizuali (circa 0,2–0,25 s).</li><li><a href="https://en.wikipedia.org/wiki/Free_fall">Free fall</a>: d = g · t² / 2.</li></ul></div></footer>
+<script type="module" src="../assets/js/biologie/integrarea.js"></script>
+</body>
+</html>

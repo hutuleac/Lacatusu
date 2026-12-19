@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sistemul osos · Biologie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de biologie, clasa a VII-a: sistemul osos, scheletul omului în 3D pe regiuni, rolurile oaselor, oase lungi, scurte și late, structura osului lung, compoziția chimică și experimentul cu osul în oțet și osul ars.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/", "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Biologie 7 <span class="crumb">/ Oasele</span></a>
+  <nav aria-label="Secțiuni"><a href="#schelet">Scheletul 3D</a><a href="#roluri">Rolurile</a><a href="#structura">Osul lung</a><a href="#laborator">Laborator</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce nu se rupe femurul când sari?</h1>
+      <p class="lead">Femurul e un <b>tub</b>: pereți de os compact, tare, și un canal la mijloc. Un tub rezistă la îndoire aproape la fel de bine ca o bară plină, dar e mult mai ușor. Iar osul nu e doar tare: e și puțin <b>elastic</b>, datorită unei substanțe organice numite oseină.</p>
+    </div>
+    <div class="panel figure"><svg id="heroOs" viewBox="0 0 400 300" role="img" aria-label="Secțiune printr-un os lung: periost, os compact, os spongios, măduvă"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Un bebeluș are circa 300 de oase, un adult 206. Unde dispar celelalte?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Se dizolvă în sânge</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Unele se sudează între ele pe măsură ce crești</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Bebelușul are oase în plus care cad, ca dinții de lapte</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> De exemplu, oasele craniului sunt despărțite la naștere de zone moi, „fontanelele”, și se unesc treptat. La fel se sudează cele cinci vertebre ale sacrului.</p></div></div>
+  </div>
+</div></section>
+
+<section id="schelet"><div class="wrap">
+  <h2 class="in-view">Scheletul în 3D</h2>
+  <p class="lead in-view">Un schelet real, scanat. Rotește-l și atinge o regiune.</p>
+  <div class="lab">
+    <div class="big3d" id="sk3d" style="aspect-ratio:3/4" aria-label="Schelet 3D. Trage ca să-l rotești, atinge o regiune ca să afli ce e."><span class="hint">Trage ca să rotești</span></div>
+    <div class="ctrl">
+      <div class="picker" id="skParts" aria-label="Regiunile scheletului"></div>
+      <div class="def" id="skTxt" aria-live="polite" style="margin:0">Atinge o regiune pe model sau în listă.</div>
+    </div>
+  </div>
+  <p class="note">Modelul nu are oasele încheieturii mâinii și ale degetelor. Model: BodyParts3D, © The Database Center for Life Science, licența CC BY 4.0, simplificat ca să se încarce repede.</p>
+</div></section>
+
+<section id="roluri"><div class="wrap">
+  <h2 class="in-view">La ce folosesc oasele</h2>
+  <div class="cases">
+    <div class="case"><b>Susținere</b><span>scheletul e „schela” corpului; de el se prind mușchii.</span></div>
+    <div class="case"><b>Protecție</b><span>craniul apără creierul, cutia toracică inima și plămânii, coloana măduva spinării.</span></div>
+    <div class="case"><b>Mișcare</b><span>oasele sunt pârghii, puse în mișcare de mușchi. Ele sunt partea pasivă a locomoției.</span></div>
+    <div class="case"><b>Depozit și sânge</b><span>păstrează calciu și fosfor; măduva roșie produce celulele sângelui.</span></div>
+  </div>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Oase lungi</b><span>femurul, humerusul, tibia: un corp (diafiză) și două capete (epifize).</span></div>
+    <div class="case"><b>Oase scurte</b><span>vertebrele, oasele încheieturii mâinii și ale gleznei.</span></div>
+    <div class="case"><b>Oase late</b><span>oasele craniului, omoplatul, sternul, coastele.</span></div>
+  </div>
+</div></section>
+
+<section id="structura"><div class="wrap">
+  <h2 class="in-view">Cum e făcut un os lung</h2>
+  <p>La exterior, <b>periostul</b>, o membrană cu vase de sânge și nervi: hrănește osul și îl face să crească în grosime. Sub el, <b>osul compact</b>, dens și tare. La capete, <b>osul spongios</b>, cu goluri ca un burete, plin cu <b>măduvă roșie</b>. În canalul din mijloc, la adult, e <b>măduva galbenă</b>, bogată în grăsime. Între corp și capete, la copii, stă <b>cartilajul de creștere</b>: de aici osul crește în lungime.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: osul în oțet și osul ars</h2>
+  <p class="lead in-view">Experimentul clasic din manual. Alege ce faci cu un os subțire de pui și apoi încearcă să-l îndoi.</p>
+  <div class="lab">
+    <div class="figure"><svg id="osLab" viewBox="0 0 320 200" role="img" aria-label="Un os îndoit: proaspăt, după oțet sau după ardere"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="osMode" role="group" aria-label="Ce faci cu osul"><button data-v="proaspat" aria-pressed="true">Proaspăt</button><button data-v="otet">Câteva zile în oțet</button><button data-v="ars">Ars în flacără</button></div>
+      <button class="btn" id="osBend">Îndoaie osul</button>
+      <div class="def" id="osTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+  <p class="note">Oțetul dizolvă sărurile minerale, iar focul arde substanța organică. Osul are cam o treime substanțe organice și două treimi substanțe minerale, mai ales fosfat de calciu.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Oasele sunt organe moarte.”</div><div class="b"><small>Corect</small>Sunt vii: au vase, nervi, cresc și se refac după fracturi.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Osul crește în lungime din periost.”</div><div class="b"><small>Corect</small>Din cartilajul de creștere; periostul îl îngroașă.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Osul ars devine flexibil.”</div><div class="b"><small>Corect</small>Devine sfărâmicios. Flexibil devine osul ținut în acid.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Adultul are <b>206 oase</b>: craniu, coloană, cutie toracică, centuri și membre.</div>
+    <div>Osul lung: <b>periost</b>, os <b>compact</b>, os <b>spongios</b> cu măduvă roșie, canal cu măduvă galbenă.</div>
+    <div>Substanțele <b>organice</b> (oseina) dau elasticitate, cele <b>minerale</b> dau duritate.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="muschii.html">Mai departe: Sistemul muscular →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Funcțiile de relație: locomoția”.</li><li><a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/">BodyParts3D</a>, © The Database Center for Life Science, licența CC BY 4.0: modelul 3D al scheletului, simplificat cu tools/obj2glb.py.</li><li><a href="https://en.wikipedia.org/wiki/Human_skeleton">Human skeleton</a>, <a href="https://en.wikipedia.org/wiki/Bone">Bone</a> și <a href="https://en.wikipedia.org/wiki/Epiphyseal_plate">Epiphyseal plate</a> (Wikipedia): numărul de oase, structura și compoziția osului, cartilajul de creștere.</li></ul></div></footer>
+<script type="module" src="../assets/js/biologie/oasele.js"></script>
+</body>
+</html>

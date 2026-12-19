@@ -102,6 +102,31 @@ FIZ_UNITS = [
     ]),
 ]
 
+BIO_UNITS = [
+    ("Organele de simț și simțurile la om", "Unitatea 3", [
+        ("ochiul", "Ochiul și simțul văzului", "De ce nu vezi gaura din imaginea ta?", "◉"),
+        ("urechea", "Urechea. Auzul și echilibrul", "Cum ajunge o șoaptă la creier prin trei oscioare?", "♪"),
+        ("nasul", "Nasul și simțul mirosului", "De ce nu simți gustul mâncării când ești răcit?", "≈"),
+        ("gustul", "Limba și simțul gustului", "Simți dulcele doar cu vârful limbii?", "◔"),
+        ("pielea", "Pielea și sensibilitatea cutanată", "De ce simți cu degetul ce nu simți cu spatele?", "✋"),
+        ("vertebrate", "Simțurile la vertebrate", "Cum vede un șarpe un șoarece în întuneric?", "V"),
+        ("simturile", "Recapitulare: organele de simț", "Ești gata de test?", "✓"),
+        ("teste-u3", "Teste recapitulative, unitatea 3", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+    ("Glandele endocrine", "Unitatea 4", [
+        ("hipofiza", "Glandele endocrine. Hipofiza", "", "⬤"),
+        ("tiroida", "Glanda tiroidă", "", "⬤"),
+        ("suprarenalele", "Glandele suprarenale", "", "⬤"),
+        ("pancreasul", "Pancreasul endocrin", "", "⬤"),
+    ]),
+    ("Locomoția și sistemul locomotor", "Unitatea 5", [
+        ("oasele", "Sistemul osos", "", "⬤"),
+        ("muschii", "Sistemul muscular", "", "⬤"),
+        ("articulatiile", "Articulațiile", "", "⬤"),
+        ("locomotia-vertebrate", "Locomoția la vertebrate", "", "⬤"),
+    ]),
+]
+
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E"
            "%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E"
            "%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E")
@@ -177,6 +202,12 @@ ICONS = {
     "energie": '<path d="M36 4L14 36h16l-4 24 24-34H34z"/>',
     # undă sinusoidală
     "unda": '<path d="M4 32c6-18 10-18 14 0s8 18 14 0 8-18 14 0 8 18 14 0"/>',
+    # ochi
+    "ochi": '<path d="M4 32c8-12 17-18 28-18s20 6 28 18c-8 12-17 18-28 18S12 44 4 32z"/><circle cx="32" cy="32" r="9"/><circle cx="32" cy="32" r="3" fill="currentColor"/>',
+    # glandă cu picătură de hormon
+    "glanda": '<path d="M20 12c-10 4-12 22-4 30s24 8 30-2 2-28-10-30-10 0-16 2z"/><path d="M48 44c-3 5-4 8-4 10a4 4 0 0 0 8 0c0-2-1-5-4-10z"/>',
+    # os lung
+    "os": '<path d="M18 46L46 18"/><circle cx="14" cy="44" r="6"/><circle cx="20" cy="50" r="6"/><circle cx="44" cy="14" r="6"/><circle cx="50" cy="20" r="6"/>',
     "fluid": '<path d="M12 10l4 46h32l4-46"/><path d="M14 30c6-3 12 3 18 0s12-3 18 0"/><rect x="24" y="22" width="16" height="14" rx="2"/><path d="M32 44v8M28 48l4 4 4-4"/>',
 }
 COLORS = ["var(--e)", "var(--acc)", "var(--p)", "var(--ok)", "var(--e)", "var(--acc)"]
@@ -203,6 +234,13 @@ SUBJECTS = {
         search="Caută: forță, energie, presiune, sunet…", bonus="",
         tagline="Vectori, forțe, energie, echilibru, fluide și sunet, cu laboratoare în care tragi, scufunzi și asculți.",
         desc="Lecții interactive gratuite de fizică pentru clasa a VII-a: echilibrul de translație și de rotație, pârghia, scripetele, centrul de greutate, presiunea, legea lui Pascal și legea lui Arhimede, cu laboratoare și teste."),
+    "biologie-7": dict(
+        name="Biologie", short="Biologie 7", grade="clasa a VII-a", src=ROOT / "content" / "biologie-7", js="biologie/", units=BIO_UNITS,
+        icons=["ochi", "glanda", "os"],
+        lead="Începem cu organele de simț. Glandele și locomoția urmează.",
+        search="Caută: ochi, ureche, piele, gust…", bonus="",
+        tagline="Ochiul, urechea, nasul, limba și pielea, cu modele 3D reale pe care le întorci și le tai.",
+        desc="Lecții interactive gratuite de biologie pentru clasa a VII-a: ochiul, urechea, nasul, gustul, pielea și simțurile vertebratelor, cu modele 3D, laboratoare și teste."),
 }
 for S in SUBJECTS.values():
     built = {p.stem for p in S["src"].glob("*.html")}
@@ -278,7 +316,7 @@ def home_page():
         f'<span class="st">{lessons(S)}</span></a></li>\n'
         for d, S in SUBJECTS.items())
     return (head("Învață altfel: lecții interactive pentru gimnaziu",
-                 "Lecții interactive gratuite pentru gimnaziu, după manual: chimie și fizică pentru clasa a VII-a, cu laboratoare, animații și teste.")
+                 "Lecții interactive gratuite pentru gimnaziu, după manual: chimie, fizică și biologie pentru clasa a VII-a, cu laboratoare, animații și teste.")
             .replace('href="../assets', 'href="assets') +
             f"""<header class="top"><div class="wrap"><a href="index.html">Învață altfel</a></div></header>
 <main><div class="wrap">

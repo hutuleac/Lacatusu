@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pielea și sensibilitatea cutanată · Biologie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de biologie, clasa a VII-a: pielea și sensibilitatea cutanată, epiderma, derma și hipoderma, receptorii pentru tact, presiune, temperatură și durere, pragul de discriminare a două puncte, igiena pielii.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Biologie 7 <span class="crumb">/ Pielea</span></a>
+  <nav aria-label="Secțiuni"><a href="#straturi">Straturile</a><a href="#receptori">Receptorii</a><a href="#laborator">Laborator</a><a href="#igiena">Igiena</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce simți cu degetul ce nu simți cu spatele?</h1>
+      <p class="lead">Pielea e cel mai întins organ de simț. Dar receptorii nu sunt împărțiți la fel: în vârful degetelor stau înghesuiți, pe spate sunt rari. De aceea cu degetul citești literele în relief, iar pe spate nu deosebești două vârfuri de creion apropiate.</p>
+    </div>
+    <div class="panel figure"><svg id="heroPi" viewBox="0 0 400 300" role="img" aria-label="Secțiune prin piele: epidermă, dermă, hipodermă și receptorii din ele"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Atingi cu un deget o masă de metal și cu celălalt una de lemn, din aceeași cameră. Metalul pare mai rece. De ce?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Metalul are temperatura mai mică</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Metalul ia căldura din deget mai repede</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Lemnul încălzește degetul</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Au aceeași temperatură. Receptorii pielii simt cât de repede se răcește pielea, nu temperatura obiectului. Metalul conduce bine căldura și o ia repede.</p></div></div>
+  </div>
+</div></section>
+
+<section id="straturi"><div class="wrap">
+  <h2 class="in-view">Trei straturi</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Epiderma</b><span>la suprafață, fără vase de sânge. Celulele moarte de sus se descuamează; cele de jos se înmulțesc mereu. Are melanină, care o apără de razele ultraviolete.</span></div>
+    <div class="case"><b>Derma</b><span>vase de sânge, fire de păr, glande sudoripare și sebacee și cei mai mulți receptori.</span></div>
+    <div class="case"><b>Hipoderma</b><span>țesut cu grăsime: păstrează căldura, amortizează loviturile, e rezervă de energie.</span></div>
+  </div>
+</div></section>
+
+<section id="receptori"><div class="wrap">
+  <h2 class="in-view">Receptorii pielii</h2>
+  <div class="scroll-x"><table class="tbl">
+    <thead><tr><th>Receptorul</th><th>Ce simte</th><th>Unde</th></tr></thead>
+    <tbody>
+      <tr><td>corpusculii Meissner</td><td>atingerea fină</td><td>derma, sub epidermă; mulți în buricele degetelor</td></tr>
+      <tr><td>discurile Merkel</td><td>apăsarea ușoară, formele</td><td>la baza epidermei</td></tr>
+      <tr><td>corpusculii Pacini</td><td>presiunea și vibrațiile</td><td>adânc, în dermă și hipodermă</td></tr>
+      <tr><td>terminațiile nervoase libere</td><td>durerea, căldura, frigul</td><td>în toată pielea</td></tr>
+    </tbody>
+  </table></div>
+  <p style="margin-top:14px">Unele manuale leagă căldura de <b>corpusculii Ruffini</b> și frigul de <b>corpusculii Krause</b>. Cercetările mai noi arată că temperatura e simțită mai ales de terminațiile nervoase libere, iar corpusculii Ruffini simt întinderea pielii. Impulsurile ajung prin nervi și măduva spinării la centrul din <b>lobul parietal</b>.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: compasul cu două vârfuri</h2>
+  <p class="lead in-view">Atingi pielea cu două vârfuri deodată. Alege locul și distanța dintre ele. Simți unul sau două?</p>
+  <div class="lab">
+    <div class="figure"><svg id="piLab" viewBox="0 0 320 200" role="img" aria-label="Două vârfuri pe piele și zonele de receptori de sub ele"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="piZone" role="group" aria-label="Locul"><button data-v="deget" aria-pressed="true">Deget</button><button data-v="buza">Buză</button><button data-v="palma">Palmă</button><button data-v="antebrat">Antebraț</button><button data-v="spate">Spate</button></div>
+      <div class="seg" id="piDist" role="group" aria-label="Distanța dintre vârfuri"><button data-v="2">2 mm</button><button data-v="5" aria-pressed="true">5 mm</button><button data-v="15">15 mm</button><button data-v="45">45 mm</button></div>
+      <div class="def" id="piTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+  <p class="note">Pragurile sunt valori medii la adulți, rotunjite; la fiecare om diferă puțin. Încearcă acasă cu două creioane și un prieten care ține ochii închiși.</p>
+</div></section>
+
+<section id="igiena"><div class="wrap">
+  <h2 class="in-view">Igiena pielii</h2>
+  <div class="cases">
+    <div class="case"><b>Spălarea</b><span>apa și săpunul îndepărtează sebumul, transpirația și microbii.</span></div>
+    <div class="case"><b>Soarele</b><span>cremă cu factor de protecție și umbră la amiază: arsurile de soare cresc riscul de cancer de piele.</span></div>
+    <div class="case"><b>Rănile</b><span>spală zgârieturile cu apă curată și acoperă-le, ca să nu intre microbi.</span></div>
+    <div class="case"><b>Durerea</b><span>e un semnal de alarmă: te face să retragi mâna de pe obiectul fierbinte.</span></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Epiderma are vase de sânge.”</div><div class="b"><small>Corect</small>Nu are. De aceea o zgârietură superficială nu sângerează.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Receptorii sunt răspândiți la fel peste tot.”</div><div class="b"><small>Corect</small>Sunt mai deși pe degete, buze și limbă.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Corpusculii Pacini simt atingerea fină.”</div><div class="b"><small>Corect</small>Presiunea și vibrațiile. Atingerea fină: Meissner.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Pielea: <b>epidermă</b> (fără vase), <b>dermă</b> (receptori, glande, vase), <b>hipodermă</b> (grăsime).</div>
+    <div>Receptori: <b>Meissner</b> (tact fin), <b>Merkel</b>, <b>Pacini</b> (presiune), <b>terminații libere</b> (durere, temperatură).</div>
+    <div>Centrul: <b>lobul parietal</b>. Unde sunt mai mulți receptori, simțim mai fin.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="vertebrate.html">Mai departe: Simțurile la vertebrate →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Funcțiile de relație: organe de simț”.</li><li><a href="https://en.wikipedia.org/wiki/Mechanoreceptor">Mechanoreceptor</a>, <a href="https://en.wikipedia.org/wiki/Bulboid_corpuscle">Bulboid corpuscle</a> și <a href="https://en.wikipedia.org/wiki/Thermoreceptor">Thermoreceptor</a> (Wikipedia): receptorii pielii, discuția despre Ruffini și Krause.</li><li><a href="https://en.wikipedia.org/wiki/Two-point_discrimination">Two-point discrimination</a> (Wikipedia), după S. Weinstein, 1968: pragurile pe regiuni ale corpului.</li></ul></div></footer>
+<script type="module" src="../assets/js/biologie/pielea.js"></script>
+</body>
+</html>

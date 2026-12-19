@@ -1,0 +1,113 @@
+<!--{"gsap":true,"three":true,"short":"Ochiul","desc":"Lecție interactivă de biologie, clasa a VII-a: ochiul și simțul văzului, globul ocular în 3D cu cele trei tunici, retina, pata galbenă și pata oarbă, mediile transparente, acomodarea, miopia și hipermetropia, igiena ochiului.","nav":[["drum","Drumul luminii"],["glob","Ochiul 3D"],["retina","Retina"],["laborator","Laborator"],["igiena","Igiena"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce nu vezi gaura din imaginea ta?</h1>
+      <p class="lead">Fiecare ochi are pe retină un loc fără nicio celulă care să simtă lumina: <b>pata oarbă</b>. Acolo, imaginea are o gaură. N-o observi pentru că celălalt ochi o acoperă, iar creierul completează golul. Ochiul doar prinde lumina. Imaginea o face <b>creierul</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="heroOc" viewBox="0 0 400 320" role="img" aria-label="Drumul luminii prin ochi: cornee, pupilă, cristalin, imagine răsturnată pe retină, nervul optic, creierul"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Cum arată imaginea unui copac pe retina ta?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Exact ca copacul, dreaptă și la fel de mare</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Mică și răsturnată, cu vârful în jos</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Pe retină nu se formează nicio imagine</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Cristalinul e o lentilă convergentă: face pe retină o imagine reală, mai mică și răsturnată. Creierul o „întoarce” când o interpretează.</p></div></div>
+  </div>
+</div></section>
+
+<section id="drum"><div class="wrap">
+  <h2 class="in-view">Drumul luminii</h2>
+  <p>Văzul are trei părți, ca orice simț: <b>receptorul</b> (ochiul, cu celulele din retină), <b>calea de conducere</b> (nervul optic) și <b>centrul</b> din scoarța cerebrală, în <b>lobul occipital</b>, la ceafă. Animația de sus le parcurge pe rând.</p>
+  <p>Lumina trece prin <b>mediile transparente</b> ale ochiului: corneea, umoarea apoasă, cristalinul și corpul vitros. Ele o refractă și o strâng pe retină.</p>
+</div></section>
+
+<section id="glob"><div class="wrap">
+  <h2 class="in-view">Globul ocular în 3D</h2>
+  <p class="lead in-view">Un glob ocular real, scanat. Rotește-l, apasă <b>Secțiune</b> ca să-l tai în două, apoi atinge o parte.</p>
+  <div class="lab">
+    <div class="big3d" id="eye3d" aria-label="Glob ocular 3D. Trage ca să-l rotești, atinge o parte ca să afli ce e."><span class="hint">Trage ca să rotești</span></div>
+    <div class="ctrl">
+      <div class="row"><div class="seg" id="eyeCut"><button data-v="0" aria-pressed="true">Întreg</button><button data-v="1">Secțiune</button></div></div>
+      <div class="picker" id="eyeParts" aria-label="Părțile ochiului"></div>
+      <div class="def" id="eyeTxt" aria-live="polite" style="margin:0">Atinge o parte pe model sau în listă.</div>
+    </div>
+  </div>
+  <div class="cases" style="margin-top:18px">
+    <div class="case"><b>Tunica externă</b><span>sclerotica, albă, și corneea, transparentă, în față</span></div>
+    <div class="case"><b>Tunica mijlocie</b><span>coroida (vase de sânge), corpul ciliar și irisul, cu pupila</span></div>
+    <div class="case"><b>Tunica internă</b><span>retina, cu celulele care simt lumina</span></div>
+  </div>
+  <p class="note">Retina e atât de subțire încât în model nu apare separat: căptușește coroida pe dinăuntru. Model: BodyParts3D, © The Database Center for Life Science, licența CC BY 4.0.</p>
+</div></section>
+
+<section id="retina"><div class="wrap">
+  <h2 class="in-view">Retina: conuri și bastonașe</h2>
+  <div class="cases">
+    <div class="case"><b>Bastonașele</b><span>circa 100 de milioane; simt lumina slabă, dar nu culorile. Cu ele vezi noaptea.</span></div>
+    <div class="case"><b>Conurile</b><span>câteva milioane; au nevoie de lumină multă și deosebesc culorile și detaliile.</span></div>
+    <div class="case"><b>Pata galbenă</b><span>locul cu cele mai multe conuri, în dreptul pupilei. Aici vezi cel mai clar.</span></div>
+    <div class="case"><b>Pata oarbă</b><span>locul de unde pleacă nervul optic. Nu are nici conuri, nici bastonașe.</span></div>
+  </div>
+  <div class="ask try">
+    <h3>Experiment: găsește-ți pata oarbă</h3>
+    <p>Acoperă ochiul stâng și privește <b>crucea</b> cu ochiul drept, de la circa 30 cm. Apropie-te sau depărtează-te încet de ecran. La o anumită distanță, <b>punctul</b> dispare: imaginea lui a căzut pe pata oarbă.</p>
+    <div class="blind" aria-hidden="true"><span>+</span><span class="dot"></span></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: acomodarea, miopia și hipermetropia</h2>
+  <p class="lead in-view">Alege ochiul, distanța și ochelarii. Urmărește unde se strâng razele: pe retină, înaintea ei sau după ea.</p>
+  <div class="lab">
+    <div class="figure"><svg id="acLab" viewBox="0 0 400 220" role="img" aria-label="Razele de lumină trec prin cristalin și se strâng pe retină, înaintea ei sau după ea"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="acEye" role="group" aria-label="Ochiul"><button data-v="normal" aria-pressed="true">Normal</button><button data-v="miop">Miop</button><button data-v="hipermetrop">Hipermetrop</button></div>
+      <div class="seg" id="acDist" role="group" aria-label="Distanța"><button data-v="0" aria-pressed="true">Departe</button><button data-v="0.25">Carte, 25 cm</button></div>
+      <div class="seg" id="acLens" role="group" aria-label="Ochelarii"><button data-v="0" aria-pressed="true">Fără</button><button data-v="-3">Divergentă</button><button data-v="3">Convergentă</button></div>
+      <div class="def" id="acTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+  <p class="note">Când privești aproape, mușchiul ciliar se contractă și cristalinul se bombează: e mai convergent. Asta e <b>acomodarea</b>. La miop globul ocular e prea lung, la hipermetrop prea scurt.</p>
+</div></section>
+
+<section id="igiena"><div class="wrap">
+  <h2 class="in-view">Igiena ochiului</h2>
+  <div class="cases">
+    <div class="case"><b>Lumina</b><span>citește la lumină suficientă, venită din lateral, nu direct în ochi.</span></div>
+    <div class="case"><b>Ecranul</b><span>regula 20-20-20: la 20 de minute, privește 20 de secunde ceva aflat la 6 metri (20 de picioare).</span></div>
+    <div class="case"><b>Soarele</b><span>nu privi niciodată direct Soarele, nici prin ochelari obișnuiți: arde retina.</span></div>
+    <div class="case"><b>Afară</b><span>timpul petrecut la lumina zilei scade riscul de miopie la copii.</span></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Imaginea se formează pe cristalin.”</div><div class="b"><small>Corect</small>Pe retină. Cristalinul doar strânge razele.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Miopul poartă lentile convergente.”</div><div class="b"><small>Corect</small>Divergente. Hipermetropul poartă convergente.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Vedem cu ochii.”</div><div class="b"><small>Corect</small>Ochiul primește lumina; imaginea o formează lobul occipital.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Globul ocular are trei tunici: <b>externă</b> (sclerotică, cornee), <b>mijlocie</b> (coroidă, corp ciliar, iris) și <b>internă</b> (retina).</div>
+    <div>Pe retină: <b>bastonașe</b> (lumină slabă) și <b>conuri</b> (culori). Imaginea e mică și răsturnată.</div>
+    <div><b>Acomodarea</b>: cristalinul se bombează aproape. Miopie: lentile divergente; hipermetropie: convergente.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>

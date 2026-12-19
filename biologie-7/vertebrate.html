@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simțurile la vertebrate · Biologie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de biologie, clasa a VII-a: particularități ale organelor de simț la vertebrate: linia laterală la pești, organul lui Jacobson și gropițele termosensibile la șerpi, ochii păsărilor răpitoare, ecolocația la lilieci și delfini, mirosul la câine.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Biologie 7 <span class="crumb">/ Simțuri la vertebrate</span></a>
+  <nav aria-label="Secțiuni"><a href="#clase">Pe clase</a><a href="#ecolocatia">Ecolocația</a><a href="#sorteaza">Sortează</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum „vede” un șarpe un șoarece în întuneric?</h1>
+      <p class="lead">Unii șerpi, ca șarpele cu clopoței sau pitonii, au între ochi și nări niște <b>gropițe</b> care simt căldura. Corpul cald al șoarecelui radiază în infraroșu și șarpele îl localizează și pe întuneric. Fiecare vertebrat are simțurile potrivite pentru felul în care trăiește.</p>
+    </div>
+    <div class="panel figure"><svg id="heroVe" viewBox="0 0 400 260" role="img" aria-label="Un liliac trimite ultrasunete, ecoul se întoarce de la o insectă"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Un pește înoată în apă tulbure, fără să se lovească de pietre. Ce simț îl ajută?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Vede foarte bine prin apa tulbure</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Linia laterală simte mișcările apei din jur</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Gustul, cu toată pielea</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Linia laterală e un șir de receptori de-a lungul corpului. Simte curenții și vibrațiile apei care se lovește de obstacole sau de alte animale.</p></div></div>
+  </div>
+</div></section>
+
+<section id="clase"><div class="wrap">
+  <h2 class="in-view">Pe clase de vertebrate</h2>
+  <div class="cases">
+    <div class="case"><b>Pești</b><span><b>linia laterală</b> simte mișcarea apei. Ochii au cristalinul sferic, bun sub apă.</span></div>
+    <div class="case"><b>Amfibieni</b><span>mormolocii au linie laterală, ca peștii. Broasca adultă are timpan la vedere, în spatele ochiului.</span></div>
+    <div class="case"><b>Reptile</b><span>șerpii scot limba bifurcată, culeg molecule din aer și le duc la <b>organul lui Jacobson</b>, din cerul gurii. Unii au gropițe care simt căldura.</span></div>
+    <div class="case"><b>Păsări</b><span>răpitoarele văd foarte ascuțit, de departe. Bufnița are ochi mari, cu multe bastonașe, și își rotește capul cu circa 270°, pentru că ochii nu se mișcă în orbite.</span></div>
+    <div class="case"><b>Mamifere</b><span>câinele are mult mai multe celule olfactive decât omul. Liliecii și delfinii se orientează prin <b>ecolocație</b>.</span></div>
+  </div>
+</div></section>
+
+<section id="ecolocatia"><div class="wrap">
+  <h2 class="in-view">Laborator: ecolocația</h2>
+  <p class="lead in-view">Liliacul scoate un ultrasunet și ascultă ecoul. Alege cât durează până se întoarce și află cât de departe e insecta.</p>
+  <div class="lab">
+    <div class="figure"><svg id="veLab" viewBox="0 0 320 160" role="img" aria-label="Liliacul, unda trimisă și ecoul de la insectă"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="veT" role="group" aria-label="Timpul până la ecou"><button data-v="0.005">5 ms</button><button data-v="0.01" aria-pressed="true">10 ms</button><button data-v="0.02">20 ms</button><button data-v="0.04">40 ms</button></div>
+      <div class="formula" id="veRead" style="font-size:1.2rem;margin:4px 0" aria-live="polite"></div>
+      <div class="def" id="veTxt" style="margin:0"></div>
+    </div>
+  </div>
+  <p class="note">Sunetul merge până la insectă și înapoi: d = v · t / 2, cu v = 340 m/s în aer. Ai făcut același calcul la fizică, la ecou.</p>
+</div></section>
+
+<section id="sorteaza"><div class="wrap">
+  <h2 class="in-view">Joc: ce simț îl ajută?</h2>
+  <p class="lead in-view">Atinge un animal, apoi simțul pe care se bazează cel mai mult în situația descrisă.</p>
+  <div id="sortVe"></div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Liliecii sunt orbi.”</div><div class="b"><small>Corect</small>Au ochi funcționali; ecolocația îi ajută noaptea.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Șarpele gustă aerul cu vârful limbii.”</div><div class="b"><small>Corect</small>Limba culege molecule; organul lui Jacobson le simte.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Linia laterală o au mamiferele acvatice.”</div><div class="b"><small>Corect</small>Peștii și larvele de amfibieni.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Pești</b>: linia laterală. <b>Șerpi</b>: organul lui Jacobson, unii au gropițe pentru căldură.</div>
+    <div><b>Păsări răpitoare</b>: văz ascuțit. <b>Bufnița</b>: văz la lumină slabă.</div>
+    <div><b>Lilieci, delfini</b>: ecolocație cu ultrasunete. <b>Câinele</b>: miros foarte fin.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="simturile.html">Mai departe: Recapitulare: organele de simț →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Funcțiile de relație: organe de simț”.</li><li><a href="https://en.wikipedia.org/wiki/Lateral_line">Lateral line</a>, <a href="https://en.wikipedia.org/wiki/Vomeronasal_organ">Vomeronasal organ</a>, <a href="https://en.wikipedia.org/wiki/Infrared_sensing_in_snakes">Infrared sensing in snakes</a> și <a href="https://en.wikipedia.org/wiki/Animal_echolocation">Animal echolocation</a> (Wikipedia).</li><li><a href="https://en.wikipedia.org/wiki/Owl">Owl</a> (Wikipedia): rotația capului, de circa 270°.</li></ul></div></footer>
+<script type="module" src="../assets/js/biologie/vertebrate.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Limba și simțul gustului · Biologie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de biologie, clasa a VII-a: limba și simțul gustului, limba în 3D, papilele și mugurii gustativi, cele cinci gusturi de bază, mitul hărții limbii, calea gustativă și centrul din lobul parietal, igiena cavității bucale.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/", "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Biologie 7 <span class="crumb">/ Gustul</span></a>
+  <nav aria-label="Secțiuni"><a href="#limba">Limba 3D</a><a href="#papile">Papilele</a><a href="#harta">Harta limbii</a><a href="#sorteaza">Sortează</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Simți dulcele doar cu vârful limbii?</h1>
+      <p class="lead">Nu. Desenul cu „zona dulcelui” în față și „zona amarului” în spate a pornit de la o traducere greșită și a ajuns în manuale timp de decenii. Fiecare <b>mugur gustativ</b>, oriunde ar fi pe limbă, are celule pentru toate gusturile.</p>
+    </div>
+    <div class="panel figure"><svg id="heroGu" viewBox="0 0 400 300" role="img" aria-label="De la limbă la mugurul gustativ și la creier, în pași"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Îți ștergi bine limba cu un șervețel și pui pe ea un cristal de zahăr uscat. Ce simți în prima clipă?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Dulce, imediat</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Aproape nimic, până se umezește</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Sărat</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Substanța trebuie întâi să se <b>dizolve în salivă</b>, ca să ajungă prin porul gustativ la celulele din mugur. Pe o limbă uscată, gustul întârzie.</p></div></div>
+  </div>
+</div></section>
+
+<section id="limba"><div class="wrap">
+  <h2 class="in-view">Limba în 3D</h2>
+  <p class="lead in-view">O limbă reală, scanată. Limba e un organ musculos: te ajută să mesteci, să înghiți și să vorbești, iar pe fața de sus are papilele.</p>
+  <div class="lab">
+    <div class="big3d" id="tongue3d" aria-label="Limbă 3D. Trage ca să o rotești."><span class="hint">Trage ca să rotești</span></div>
+    <div class="ctrl">
+      <div class="cases" style="grid-template-columns:1fr;margin:0">
+        <div class="case"><b>Receptorul</b><span>celulele gustative din mugurii gustativi</span></div>
+        <div class="case"><b>Calea</b><span>nervi ai capului (cranieni)</span></div>
+        <div class="case"><b>Centrul</b><span>scoarța cerebrală: manualele îl așază la baza lobului parietal; studiile îl găsesc în insulă, o zonă ascunsă sub lobii frontal, parietal și temporal</span></div>
+      </div>
+    </div>
+  </div>
+  <p class="note">Model: BodyParts3D, © The Database Center for Life Science, licența CC BY 4.0. E o variantă simplificată, cu puține poligoane: papilele sunt prea mici ca să apară.</p>
+</div></section>
+
+<section id="papile"><div class="wrap">
+  <h2 class="in-view">Papilele</h2>
+  <div class="cases">
+    <div class="case"><b>Filiforme</b><span>cele mai multe, pe toată limba. N-au muguri gustativi: simt atingerea și textura.</span></div>
+    <div class="case"><b>Fungiforme</b><span>ca niște ciupercuțe, mai ales pe vârf și pe margini. Au muguri.</span></div>
+    <div class="case"><b>Circumvalate</b><span>mari, câteva, așezate în formă de V la baza limbii. Au mulți muguri.</span></div>
+    <div class="case"><b>Foliate</b><span>pliuri pe marginile din spate ale limbii. Au muguri.</span></div>
+  </div>
+  <p style="margin-top:16px">Gusturile de bază sunt <b>dulce, sărat, acru, amar</b> și <b>umami</b>, gustul de „supă de carne”, descris de chimistul japonez Kikunae Ikeda în 1908. Ce numim de obicei gustul mâncării e amestecul lor cu mirosul, textura și temperatura.</p>
+</div></section>
+
+<section id="harta"><div class="wrap">
+  <h2 class="in-view">Laborator: harta limbii</h2>
+  <p class="lead in-view">Comută între harta din cărțile vechi și ce știm azi.</p>
+  <div class="lab">
+    <div class="figure"><svg id="guLab" viewBox="0 0 320 260" role="img" aria-label="Limba văzută de sus, cu zonele gustului"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="guMap" role="group" aria-label="Harta"><button data-v="mit" aria-pressed="true">Harta veche</button><button data-v="azi">Ce știm azi</button></div>
+      <div class="def" id="guTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="sorteaza"><div class="wrap">
+  <h2 class="in-view">Joc: ce gust domină?</h2>
+  <p class="lead in-view">Atinge un aliment, apoi gustul care se simte cel mai tare.</p>
+  <div id="sortGu"></div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Fiecare gust are zona lui pe limbă.”</div><div class="b"><small>Corect</small>Toate gusturile se simt pe toate zonele cu muguri.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Papilele filiforme simt gustul.”</div><div class="b"><small>Corect</small>N-au muguri gustativi: simt atingerea.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Gustul se simte și pe limba uscată.”</div><div class="b"><small>Corect</small>Substanța trebuie dizolvată în salivă.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Receptorii: celulele din <b>mugurii gustativi</b>, aflați în papilele fungiforme, circumvalate și foliate.</div>
+    <div>Cinci gusturi de bază: <b>dulce, sărat, acru, amar, umami</b>. Substanța trebuie dizolvată în salivă.</div>
+    <div>Centrul gustului: <b>lobul parietal</b>. Harta limbii cu zone separate e un mit.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="pielea.html">Mai departe: Pielea și sensibilitatea cutanată →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Funcțiile de relație: organe de simț”.</li><li><a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/">BodyParts3D</a>, © The Database Center for Life Science, licența CC BY 4.0: modelul 3D.</li><li><a href="https://en.wikipedia.org/wiki/Tongue_map">Tongue map</a> (Wikipedia): Hänig, 1901, și Boring, 1942. <a href="https://en.wikipedia.org/wiki/Umami">Umami</a>: Kikunae Ikeda, 1908. <a href="https://en.wikipedia.org/wiki/Gustatory_cortex">Gustatory cortex</a>: insula.</li><li><a href="https://en.wikipedia.org/wiki/Lingual_papillae">Lingual papillae</a> (Wikipedia): tipurile de papile.</li></ul></div></footer>
+<script type="module" src="../assets/js/biologie/gustul.js"></script>
+</body>
+</html>

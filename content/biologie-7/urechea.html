@@ -1,0 +1,99 @@
+<!--{"gsap":true,"short":"Urechea","desc":"Lecție interactivă de biologie, clasa a VII-a: urechea externă, medie și internă, oscioarele, melcul și organul lui Corti, drumul sunetului până în lobul temporal, aparatul vestibular și echilibrul, igiena auzului.","nav":[["parti","Trei părți"],["laborator","Laborator"],["echilibru","Echilibrul"],["zgomot","Zgomotul"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum ajunge o șoaptă la creier prin trei oscioare?</h1>
+      <p class="lead">Sunetul e o vibrație a aerului. Urechea o preia cu o membrană, o trece prin cele mai mici trei oase din corp și o duce într-un tub cu lichid. Acolo, celule cu „perișori” o transformă în <b>impuls nervos</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="heroUr" viewBox="0 0 400 260" role="img" aria-label="Drumul sunetului prin ureche: pavilion, conduct, timpan, oscioare, melc, nervul auditiv, lobul temporal"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">De ce ți se „înfundă” urechile în avion sau în lift?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Pentru că intră aer rece în conductul auditiv</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Presiunea de o parte și de alta a timpanului devine diferită</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Pentru că se mișcă oscioarele din loc</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Aerul din urechea medie comunică cu faringele prin <b>trompa lui Eustachio</b>. Când înghiți sau caști, trompa se deschide și presiunea se egalează: urechile „se desfundă”.</p></div></div>
+  </div>
+</div></section>
+
+<section id="parti"><div class="wrap">
+  <h2 class="in-view">Trei părți</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Urechea externă</b><span>pavilionul și conductul auditiv, până la timpan</span></div>
+    <div class="case"><b>Urechea medie</b><span>casa timpanului, cu ciocanul, nicovala și scărița; trompa lui Eustachio</span></div>
+    <div class="case"><b>Urechea internă</b><span>labirintul: melcul (auzul), vestibulul și canalele semicirculare (echilibrul)</span></div>
+  </div>
+  <p style="margin-top:16px">Urechea omului aude sunete cu frecvența cuprinsă cam între <b>20 și 20 000 Hz</b> (unele manuale dau limita de jos 16 Hz). Odată cu vârsta, limita de sus scade.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: pune sunetul pe drum</h2>
+  <p class="lead in-view">Atinge părțile în ordinea în care trece sunetul, de la pavilion până la creier.</p>
+  <div class="lab">
+    <div class="figure"><svg id="urLab" viewBox="0 0 400 260" role="img" aria-label="Schema urechii; părțile puse în ordine se aprind"></svg></div>
+    <div class="ctrl">
+      <div class="picker" id="urChips" aria-label="Părțile urechii"></div>
+      <div class="def" id="urTxt" aria-live="polite" style="margin:0">Începe cu partea pe care o vezi din afară.</div>
+      <button class="btn ghost" id="urReset">Încă o dată</button>
+    </div>
+  </div>
+</div></section>
+
+<section id="echilibru"><div class="wrap">
+  <h2 class="in-view">Echilibrul</h2>
+  <p>Tot în urechea internă se află <b>aparatul vestibular</b>. <b>Utricula</b> și <b>sacula</b> simt poziția capului față de verticală, iar cele trei <b>canale semicirculare</b>, așezate în trei planuri, simt rotația. În ele se mișcă un lichid care apleacă perișorii celulelor senzoriale.</p>
+  <div class="ask try">
+    <h3>Rândul tău: te învârți repede, apoi te oprești. De ce pare că totul se mai rotește?</h3>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span>Lichidul din canalele semicirculare se mai mișcă puțin după ce te-ai oprit</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>Ochii obosesc și văd dublu</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Timpanul vibrează mai tare</button>
+    </div>
+    <div class="reveal"><div><p><b>A.</b> Lichidul are inerție: continuă să se miște și trimite creierului semnalul de rotație, deși tu stai pe loc.</p></div></div>
+  </div>
+</div></section>
+
+<section id="zgomot"><div class="wrap">
+  <h2 class="in-view">Zgomotul și auzul</h2>
+  <div class="scroll-x"><table class="tbl">
+    <thead><tr><th>Sursa</th><th>Nivel aproximativ</th></tr></thead>
+    <tbody>
+      <tr><td>șoaptă</td><td>30 dB</td></tr>
+      <tr><td>conversație</td><td>60 dB</td></tr>
+      <tr><td>trafic intens</td><td>85 dB</td></tr>
+      <tr><td>căști la volum maxim, concert</td><td>100–110 dB</td></tr>
+    </tbody>
+  </table></div>
+  <p style="margin-top:14px">Sunetele de peste circa <b>85 dB</b>, ascultate ore în șir, distrug treptat celulele cu perișori din melc. Ele nu se refac. Ține volumul căștilor sub jumătate și fă pauze. Nu curăța urechea cu bețișoare: împingi ceara spre timpan.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Oscioarele sunt în urechea internă.”</div><div class="b"><small>Corect</small>Ciocanul, nicovala și scărița sunt în urechea medie.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Urechea servește doar la auz.”</div><div class="b"><small>Corect</small>Urechea internă are și organul echilibrului.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Auzim în timpan.”</div><div class="b"><small>Corect</small>Receptorii sunt în organul lui Corti; sunetul îl „auzim” în lobul temporal.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Urechea: <b>externă</b> (pavilion, conduct), <b>medie</b> (timpan, ciocan, nicovală, scăriță) și <b>internă</b> (melc, vestibul, canale semicirculare).</div>
+    <div>Receptorii auzului: în <b>organul lui Corti</b>, din melc. Centrul auzului: <b>lobul temporal</b>.</div>
+    <div><b>Echilibrul</b>: utricula și sacula (poziția), canalele semicirculare (rotația).</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>

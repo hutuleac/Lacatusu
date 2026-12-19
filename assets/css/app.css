@@ -458,3 +458,6 @@ svg[data-tip],svg [data-tip],[data-tip]:not(.term){cursor:help}
 .photo figcaption{color:var(--dim);font-size:14px;margin-top:8px}
 /* laboratorul cu Matter.js: pânza ține locul lățimii */
 .mlab{width:100%;aspect-ratio:4/3;display:block;border-radius:14px;background:var(--s2);touch-action:none}
+/* biologie: experimentul petei oarbe; fondul alb e parte din experiment */
+.blind{display:flex;justify-content:space-between;align-items:center;max-width:360px;margin:18px auto 0;padding:34px 28px;background:#fff;border-radius:12px;color:#000;font:800 34px/1 sans-serif}
+.blind .dot{width:22px;height:22px;border-radius:50%;background:#000}

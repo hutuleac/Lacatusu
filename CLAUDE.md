@@ -1,4 +1,4 @@
-# Lacatusu · Învață altfel (Chimie 7, Fizică 7)
+# Lacatusu · Învață altfel (Chimie 7, Fizică 7, Biologie 7)
 
 Lecții interactive statice pentru clasa a VII-a. Publicul: copii de 12–13 ani. Tot textul de pe site e în română, cu diacritice (ș, ț).
 
@@ -22,6 +22,7 @@ Lecții interactive statice pentru clasa a VII-a. Publicul: copii de 12–13 ani
 - `SUBJECTS` din `tools/build.py` ține materiile. Chimia stă în `content/`, iar celelalte în `content/<materie>/` (de exemplu `content/fizica-7/`, cu `surse.json` propriu). JS-ul lor e în `assets/js/<prefix>/` (fizica: `assets/js/fizica/`), iar datele în `assets/data/fizica/`. Indexul comun de la rădăcină (`index.html`) e generat și el.
 - Lecțiile din `UNITS` care nu au încă fișier apar în index ca „În lucru”, fără link. Progresul se salvează separat pe fiecare materie (`ia-chimie7`, `ia-fizica7`, după folder). Testele de unitate primesc `data-dir="fizica/"` pe `#tests`.
 - Fizica 7 are toate cele șase unități. U4 și U5 sunt refăcute după lacatusu.com/invata-altfel/fizica-7/; U1–U3 și U6 sunt scrise după programa din 2017 (pe site-ul vechi erau „În lucru”), cu întrebări în `assets/data/fizica/bank-noi.js`. Testele cu notă ale U1–U3 și U6 se generează din băncile din `assets/data/fizica/teste-uN.js` (aceeași structură ca U4 și U5: 4 alegeri, 3 A/F, completare, asociere, aplicație). Fiecare lecție are o animație în pași GSAP în antet și un laborator SVG. Matter.js e folosit doar la bazinul din `legea-arhimede`, unde plutirea se calculează pe partea scufundată; în rest, GSAP și SVG, ca numerele să rămână exacte.
+- Biologie 7: deocamdată doar U3 (organele de simț), cu U4 și U5 „În lucru”, ca pe lacatusu.com. JS în `assets/js/biologie/` (`kit.js`, `organ3d.js`), întrebări în `assets/data/biologie/`. Modelele 3D (`assets/models/*.glb`: ochi, nas, limbă) vin din BodyParts3D (CC BY 4.0, cu atribuire pe pagină) și se refac cu `tools/obj2glb.py`. BodyParts3D nu are urechea internă sau straturile pielii: acolo folosim SVG + GSAP.
 - Lecțiile de fizică importă din `assets/js/fizica/kit.js` (`lesson`, `seg`, `val`, `arrow`, `cap`, `swap`, `fmt` cu 1 000, `mountSteps`). Formulele stau în `mech.js` (U1–U4), `fluids.js` (U5) și `waves.js` (U6), cu teste în `tests/`. Recapitulările dau la `lesson()` lista lecțiilor din care vin întrebările misiunii.
 
 ## Biblioteci: ce folosim și ce urmează

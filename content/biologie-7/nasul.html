@@ -1,0 +1,90 @@
+<!--{"gsap":true,"three":true,"short":"Nasul","desc":"Lecție interactivă de biologie, clasa a VII-a: nasul și simțul mirosului, scheletul nasului în 3D, mucoasa olfactivă, nervul olfactiv și lama ciuruită a etmoidului, centrul olfactiv, legătura dintre miros și gust, adaptarea, igiena.","nav":[["drum","Drumul mirosului"],["schelet","Nasul 3D"],["laborator","Laborator"],["adaptare","Adaptarea"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce nu simți gustul mâncării când ești răcit?</h1>
+      <p class="lead">Mare parte din ce numim „gust” e de fapt <b>miros</b>. Când mesteci, aromele urcă din gură spre nas. Dacă mucusul blochează partea de sus a nasului, ele nu mai ajung la celulele olfactive și mâncarea pare fără gust.</p>
+    </div>
+    <div class="panel figure"><svg id="heroNa" viewBox="0 0 400 300" role="img" aria-label="Drumul mirosului: molecule, mucoasa olfactivă, nervul olfactiv prin etmoid, bulbul olfactiv, creierul"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Unde se află celulele care simt mirosurile?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>În nări, chiar la intrare</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Sus, în tavanul cavității nazale</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>În gât</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Mucoasa olfactivă e o zonă mică, sus în fosele nazale, sub osul etmoid. De aceea tragi aer pe nas scurt și repetat când vrei să miroși ceva: aerul urcă până acolo.</p></div></div>
+  </div>
+</div></section>
+
+<section id="drum"><div class="wrap">
+  <h2 class="in-view">Drumul mirosului</h2>
+  <p>Moleculele mirositoare din aer se dizolvă în mucusul de pe <b>mucoasa olfactivă</b>. Aici sunt <b>celulele olfactive</b>, neuroni cu cili care recunosc moleculele. Prelungirile lor formează <b>nervul olfactiv</b>, trec prin găurile <b>lamei ciuruite</b> a osului etmoid și ajung în <b>bulbul olfactiv</b>. De acolo, impulsurile merg la centrul olfactiv din <b>lobul temporal</b>.</p>
+  <p>Restul nasului, <b>mucoasa respiratorie</b>, nu simte mirosuri: încălzește, umezește și curăță aerul.</p>
+</div></section>
+
+<section id="schelet"><div class="wrap">
+  <h2 class="in-view">Scheletul nasului în 3D</h2>
+  <p class="lead in-view">Oase și cartilaje reale, scanate. Rotește-le și atinge o parte. Galben e etmoidul: sub el stă mucoasa olfactivă.</p>
+  <div class="lab">
+    <div class="big3d" id="nose3d" aria-label="Scheletul nasului 3D. Trage ca să-l rotești, atinge o parte ca să afli ce e."><span class="hint">Trage ca să rotești</span></div>
+    <div class="ctrl">
+      <div class="picker" id="noseParts" aria-label="Părțile nasului"></div>
+      <div class="def" id="noseTxt" aria-live="polite" style="margin:0">Atinge o parte pe model sau în listă.</div>
+    </div>
+  </div>
+  <p class="note">Modelul arată doar oasele și cartilajele; mucoasa care le căptușește nu apare. Model: BodyParts3D, © The Database Center for Life Science, licența CC BY 4.0.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: gust fără miros</h2>
+  <p class="lead in-view">Experimentul clasic: legat la ochi, guști bucăți de măr, cartof crud și ceapă. Alege ce guști și dacă îți ții nasul astupat.</p>
+  <div class="lab">
+    <div class="figure"><svg id="naLab" viewBox="0 0 320 240" role="img" aria-label="Secțiune prin nas și gură: aromele urcă din gură spre mucoasa olfactivă, dacă nasul nu e astupat"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="naFood" role="group" aria-label="Alimentul"><button data-v="mar" aria-pressed="true">Măr</button><button data-v="cartof">Cartof crud</button><button data-v="ceapa">Ceapă</button></div>
+      <div class="seg" id="naNose" role="group" aria-label="Nasul"><button data-v="0" aria-pressed="true">Nas liber</button><button data-v="1">Nas astupat</button></div>
+      <div class="def" id="naTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+  <p class="note">Încearcă acasă, cu un adult. Cu nasul astupat, mărul și cartoful crud se deosebesc greu: rămân doar dulcele, acrul și textura.</p>
+</div></section>
+
+<section id="adaptare"><div class="wrap">
+  <h2 class="in-view">Adaptarea și igiena</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Adaptarea</b><span>după câteva minute într-o cameră, nu-i mai simți mirosul. Celulele olfactive răspund tot mai slab la același miros.</span></div>
+    <div class="case"><b>Respiră pe nas</b><span>aerul e încălzit, umezit și curățat de perii și mucusul din fosele nazale.</span></div>
+    <div class="case"><b>Atenție</b><span>nu mirosi direct substanțe necunoscute; în laborator, adu vaporii spre nas cu mâna.</span></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Toată mucoasa nazală simte mirosuri.”</div><div class="b"><small>Corect</small>Doar mucoasa olfactivă, sus în fosele nazale.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Nervul olfactiv trece prin osul nazal.”</div><div class="b"><small>Corect</small>Prin lama ciuruită a etmoidului.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Aroma mâncării o simte limba.”</div><div class="b"><small>Corect</small>Limba simte gusturile de bază; aroma vine de la nas.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Receptorii: <b>celulele olfactive</b> din mucoasa olfactivă, sus în fosele nazale.</div>
+    <div>Calea: <b>nervul olfactiv</b>, prin lama ciuruită a etmoidului, spre bulbul olfactiv. Centrul: <b>lobul temporal</b>.</div>
+    <div>Mirosul dă cea mai mare parte din aroma mâncării. La același miros, simțul se <b>adaptează</b>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>

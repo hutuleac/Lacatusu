@@ -1,0 +1,68 @@
+// Întrebări pe lecții de biologie, unitatea 3: organele de simț. Scrise după programa școlară.
+const mcq = (id, q, o, a, e) => ({ id, t: 'mcq', q, o, a, e });
+const tf = (id, q, a, e) => ({ id, t: 'tf', q, a, e });
+
+export const BANK = {
+  ochiul: [
+    mcq('oc1', 'Tunica externă a globului ocular este formată din:', ['coroidă și iris', 'sclerotică și cornee', 'retină', 'cristalin și corp vitros'], 1, 'Sclerotica, albă, și corneea, transparentă, în față.'),
+    mcq('oc2', 'Celulele care deosebesc culorile sunt:', ['bastonașele', 'conurile', 'celulele coroidei', 'fibrele nervului optic'], 1, 'Conurile au nevoie de lumină multă și deosebesc culorile.'),
+    mcq('oc3', 'Pata oarbă este locul în care:', ['sunt cele mai multe conuri', 'nervul optic iese din globul ocular', 'se află cristalinul', 'irisul e mai închis'], 1, 'Acolo pleacă nervul optic și nu există fotoreceptori.'),
+    mcq('oc4', 'Centrul văzului se află în lobul:', ['frontal', 'temporal', 'parietal', 'occipital'], 3, 'Lobul occipital, la ceafă.'),
+    mcq('oc5', 'Miopia se corectează cu:', ['lentile convergente', 'lentile divergente', 'picături pentru ochi', 'ochelari de soare'], 1, 'La miop razele se strâng înaintea retinei; lentila divergentă le împrăștie puțin.'),
+    mcq('oc6', 'Când privești o carte de aproape, cristalinul:', ['se aplatizează', 'se bombează', 'rămâne la fel', 'se mută spre retină'], 1, 'Acomodarea: mușchiul ciliar se contractă și cristalinul devine mai bombat.'),
+    mcq('oc7', 'Imaginea formată pe retină este:', ['mai mare și dreaptă', 'mai mică și răsturnată', 'virtuală', 'colorată doar în centru'], 1, 'Cristalinul, lentilă convergentă, dă o imagine reală, mică și răsturnată.'),
+    tf('oc8', 'Pata galbenă este locul în care vedem cel mai clar.', true, 'Are cea mai mare densitate de conuri.'),
+    tf('oc9', 'Bastonașele ne ajută să vedem la lumină slabă.', true, 'Sunt foarte sensibile, dar nu deosebesc culorile.'),
+    tf('oc10', 'Irisul face parte din tunica externă.', false, 'Irisul e în tunica mijlocie, alături de coroidă și corpul ciliar.'),
+    tf('oc11', 'Hipermetropul vede neclar obiectele apropiate.', true, 'Globul ocular e prea scurt: razele s-ar strânge după retină.'),
+  ],
+  urechea: [
+    mcq('ur1', 'Oscioarele urechii medii sunt, în ordine:', ['scărița, nicovala, ciocanul', 'ciocanul, nicovala, scărița', 'nicovala, ciocanul, scărița', 'melcul, ciocanul, scărița'], 1, 'Ciocanul e lipit de timpan, scărița de fereastra ovală.'),
+    mcq('ur2', 'Receptorii auzului se află în:', ['timpan', 'canalele semicirculare', 'organul lui Corti', 'pavilion'], 2, 'Organul lui Corti, din melc.'),
+    mcq('ur3', 'Trompa lui Eustachio leagă urechea medie de:', ['faringe', 'nas', 'melc', 'creier'], 0, 'Egalează presiunea de o parte și de alta a timpanului.'),
+    mcq('ur4', 'Centrul auzului se află în lobul:', ['occipital', 'temporal', 'frontal', 'parietal'], 1, 'Lobul temporal, deasupra urechii.'),
+    mcq('ur5', 'Rotația capului o simt:', ['utricula și sacula', 'canalele semicirculare', 'oscioarele', 'timpanul'], 1, 'Trei canale, în trei planuri.'),
+    mcq('ur6', 'Cel mai mic os din corpul omului este:', ['ciocanul', 'nicovala', 'scărița', 'osul nazal'], 2, 'Scărița are circa 3 mm.'),
+    tf('ur7', 'Timpanul desparte urechea externă de urechea medie.', true, 'E membrana de la capătul conductului auditiv.'),
+    tf('ur8', 'Melcul face parte din urechea medie.', false, 'Melcul e în urechea internă.'),
+    tf('ur9', 'Sunetele foarte puternice, ascultate des, pot distruge celulele cu perișori din melc.', true, 'Aceste celule nu se refac.'),
+  ],
+  nasul: [
+    mcq('na1', 'Celulele olfactive se află în:', ['nări', 'mucoasa olfactivă, sus în fosele nazale', 'cornetele inferioare', 'faringe'], 1, 'Zona mică din tavanul foselor nazale.'),
+    mcq('na2', 'Nervul olfactiv trece spre creier prin:', ['osul nazal', 'vomer', 'lama ciuruită a etmoidului', 'maxilar'], 2, 'Lama ciuruită are găuri pentru fibrele nervului.'),
+    mcq('na3', 'Centrul olfactiv se află în lobul:', ['temporal', 'occipital', 'frontal', 'parietal'], 0, 'Lobul temporal.'),
+    mcq('na4', 'Când ești răcit, mâncarea pare fără gust pentru că:', ['limba nu mai are papile', 'aromele nu mai ajung la mucoasa olfactivă', 'saliva dispare', 'nervul optic e obosit'], 1, 'Aroma e în mare parte miros.'),
+    mcq('na5', 'Cornetele nazale au rolul de a:', ['simți mirosurile', 'încălzi și umezi aerul', 'produce sunete', 'filtra sângele'], 1, 'Aerul se învârte printre ele.'),
+    tf('na6', 'Moleculele mirositoare trebuie să se dizolve în mucus ca să fie simțite.', true, 'Abia apoi ating cilii celulelor olfactive.'),
+    tf('na7', 'Mirosul nu se adaptează: un miros puternic îl simți la fel de tare oricât timp.', false, 'După câteva minute, îl simți tot mai slab: adaptarea.'),
+    tf('na8', 'Celulele olfactive sunt neuroni.', true, 'Prelungirile lor formează nervul olfactiv.'),
+  ],
+  gustul: [
+    mcq('gu1', 'Gusturile de bază sunt:', ['dulce, sărat, acru, amar, umami', 'dulce, picant, rece', 'doar dulce și amar', 'dulce, sărat, mentolat'], 0, 'Umami e gustul glutamatului.'),
+    mcq('gu2', 'Papilele fără muguri gustativi sunt:', ['fungiforme', 'circumvalate', 'filiforme', 'foliate'], 2, 'Ele simt atingerea și textura.'),
+    mcq('gu3', 'Papilele circumvalate sunt așezate:', ['pe vârful limbii', 'în formă de V, la baza limbii', 'pe toată limba', 'sub limbă'], 1, 'Sunt mari și puține.'),
+    mcq('gu4', 'Ca să fie gustată, o substanță trebuie:', ['să fie caldă', 'să fie dizolvată în salivă', 'să fie dulce', 'să fie mestecată 10 minute'], 1, 'Prin porul gustativ intră doar substanțele dizolvate.'),
+    tf('gu5', 'Fiecare gust se simte doar pe o anumită zonă a limbii.', false, 'Harta limbii e un mit: toți mugurii au receptori pentru toate gusturile.'),
+    tf('gu6', 'Umami este gustul glutamatului, din supa de carne sau brânzeturi.', true, 'Descris de Kikunae Ikeda în 1908.'),
+    tf('gu7', 'Mugurii gustativi se află în papilele fungiforme, circumvalate și foliate.', true, 'Filiformele nu au muguri.'),
+  ],
+  pielea: [
+    mcq('pi1', 'Stratul pielii fără vase de sânge este:', ['epiderma', 'derma', 'hipoderma', 'toate au vase'], 0, 'Epiderma e hrănită din dermă.'),
+    mcq('pi2', 'Corpusculii Meissner simt:', ['vibrațiile', 'atingerea fină', 'durerea', 'frigul'], 1, 'Sunt mulți în buricele degetelor.'),
+    mcq('pi3', 'Durerea este simțită de:', ['corpusculii Pacini', 'terminațiile nervoase libere', 'glandele sudoripare', 'melanină'], 1, 'Fire nervoase fără înveliș.'),
+    mcq('pi4', 'Centrul simțului tactil se află în lobul:', ['parietal', 'occipital', 'temporal', 'frontal'], 0, 'Lobul parietal.'),
+    mcq('pi5', 'Hipoderma conține mai ales:', ['receptori pentru lumină', 'țesut gras', 'melanină', 'fire de păr'], 1, 'Păstrează căldura și amortizează loviturile.'),
+    tf('pi6', 'Pragul de discriminare a două puncte e mai mic pe vârful degetului decât pe spate.', true, 'Circa 3 mm față de circa 40 mm.'),
+    tf('pi7', 'Corpusculii Pacini se află la suprafața epidermei.', false, 'Stau adânc, în dermă și hipodermă.'),
+    tf('pi8', 'Melanina apără pielea de razele ultraviolete.', true, 'E pigmentul din epidermă.'),
+  ],
+  vertebrate: [
+    mcq('ve1', 'Linia laterală a peștilor simte:', ['lumina', 'mișcarea și vibrațiile apei', 'gustul apei', 'temperatura aerului'], 1, 'Un șir de receptori de-a lungul corpului.'),
+    mcq('ve2', 'Organul lui Jacobson al șerpilor este un organ:', ['al auzului', 'olfactiv', 'al echilibrului', 'al văzului'], 1, 'Limba îi aduce molecule din aer.'),
+    mcq('ve3', 'Liliecii se orientează noaptea prin:', ['linia laterală', 'ecolocație', 'gropițe termosensibile', 'organul lui Jacobson'], 1, 'Ultrasunete și ecou.'),
+    mcq('ve4', 'Un liliac aude ecoul după 0,02 s. La ce distanță e insecta? (v = 340 m/s)', ['6,8 m', '3,4 m', '0,34 m', '34 m'], 1, 'd = 340 · 0,02 / 2 = 3,4 m.'),
+    tf('ve5', 'Bufnița își mișcă ochii în orbite la fel de ușor ca omul.', false, 'Ochii ei sunt aproape ficși; își rotește capul.'),
+    tf('ve6', 'Unii șerpi simt căldura corpului prăzii prin gropițe aflate între ochi și nări.', true, 'Ex.: șarpele cu clopoței, pitonii.'),
+    tf('ve7', 'Câinele are mai multe celule olfactive decât omul.', true, 'De aceea urmărește urme.'),
+  ],
+};

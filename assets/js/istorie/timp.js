@@ -9,3 +9,5 @@ export function stilNou(iso) {
   return d.toISOString().slice(0, 10);
 }
 export const scrie = iso => { const [y, m, d] = iso.split('-'); return `${+d} ${LUNI[m - 1]} ${y}`; };
+// scăderea procentuală de la a la b (ex. bursa: 381,17 → 41,22 puncte)
+export const scadere = (a, b) => Math.round((a - b) / a * 1000) / 10;

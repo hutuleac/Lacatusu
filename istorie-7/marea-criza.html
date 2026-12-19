@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marea Criză economică · Istorie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de istorie, clasa a VII-a: studiu de caz despre crizele economice, prăbușirea bursei din 1929, Marea Criză, șomajul, New Deal-ul lui Roosevelt, efectele în Europa și în România, cu grafic al șomajului din SUA.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Istorie 7 <span class="crumb">/ Marea Criză</span></a>
+  <nav aria-label="Secțiuni"><a href="#joia">Joia Neagră</a><a href="#laborator">Șomajul</a><a href="#lumea">În lume</a><a href="#newdeal">New Deal</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum poate pierde bursa 89% în trei ani?</h1>
+      <p class="lead">În anii 1920, în SUA, mulți oameni cumpărau acțiuni cu bani împrumutați, convinși că prețurile vor crește la nesfârșit. În octombrie 1929, încrederea s-a rupt și toți au vrut să vândă deodată. Indicele bursier Dow Jones a scăzut de la 381 de puncte, în septembrie 1929, la 41, în iulie 1932: o pierdere de <b id="pierdere">aproape 90%</b>. A urmat <b>Marea Criză</b>, cea mai gravă criză economică a secolului XX.</p>
+    </div>
+    <div class="panel figure"><svg id="heroMc" viewBox="0 0 400 300" role="img" aria-label="Spirala crizei: bursa, băncile, fabricile, șomajul"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Dacă oamenii își pierd locurile de muncă, ce se întâmplă cu fabricile?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Vând mai mult</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Vând mai puțin, deci concediază și mai mulți oameni</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Nu se schimbă nimic</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Asta e spirala crizei: mai puțini bani, mai puține cumpărături, mai puțină producție, mai mulți șomeri.</p></div></div>
+  </div>
+</div></section>
+
+<section id="joia"><div class="wrap">
+  <h2 class="in-view">Joia Neagră</h2>
+  <p>Pe <b>24 octombrie 1929</b>, la bursa de pe Wall Street, din New York, s-au vândut acțiuni în panică; scăderile au continuat în zilele următoare. Cei care cumpăraseră pe datorie nu-și mai puteau plăti împrumuturile. Băncile au dat faliment, iar oamenii și-au pierdut economiile. Fabricile au închis, iar fermierii nu-și mai puteau vinde recoltele.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Șomajul în SUA</h2>
+  <p class="lead in-view">Alege un an și urmărește cât din cei care voiau să muncească nu găseau de lucru.</p>
+  <div class="lab">
+    <div class="figure"><svg id="sLab" viewBox="0 0 400 230" role="img" aria-label="Rata șomajului în SUA, 1929–1934"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="sAn" role="group" aria-label="Anul"><button data-v="0">1929</button><button data-v="1">1930</button><button data-v="2">1931</button><button data-v="3">1932</button><button data-v="4" aria-pressed="true">1933</button><button data-v="5">1934</button></div>
+      <div class="def" id="sTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+  <p class="note">Estimări istorice ale ratei șomajului în SUA (Lebergott), rotunjite.</p>
+</div></section>
+
+<section id="lumea"><div class="wrap">
+  <h2 class="in-view">Criza ajunge în toată lumea</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Germania</b><span>depindea de împrumuturile americane. Când acestea au fost retrase, șomajul a sărit la circa 6 milioane de oameni în 1932. Mulți au ajuns să-l voteze pe Hitler.</span></div>
+    <div class="case"><b>Comerțul</b><span>statele și-au ridicat taxele vamale ca să-și apere producția, iar comerțul mondial s-a prăbușit.</span></div>
+    <div class="case"><b>România</b><span>trăia mai ales din exportul de cereale. Prețul lor a scăzut mult, iar țăranii îndatorați nu-și mai puteau plăti datoriile. Statul a votat legi de reducere a datoriilor agricole.</span></div>
+  </div>
+</div></section>
+
+<section id="newdeal"><div class="wrap">
+  <h2 class="in-view">New Deal</h2>
+  <p>Ales în 1932, președintele <b>Franklin D. Roosevelt</b> a lansat <b>New Deal</b>-ul („Noua Înțelegere”): statul a angajat oameni la construcția de drumuri, poduri și baraje, a controlat mai strict băncile și bursa și a introdus pensii și ajutoare de șomaj. Ideea nouă era că, într-o criză, statul trebuie să intervină în economie. SUA au rămas o democrație; alte state au ales, în criză, dictatura.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Criza a durat câteva zile.”</div><div class="b"><small>Corect</small>Prăbușirea bursei a fost începutul; criza a durat cam un deceniu.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Criza a lovit doar SUA.”</div><div class="b"><small>Corect</small>A fost mondială: Germania, Marea Britanie, România și multe altele.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„New Deal a fost un tratat de pace.”</div><div class="b"><small>Corect</small>A fost programul economic al lui Roosevelt.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>24 octombrie 1929</b>, Joia Neagră: prăbușirea bursei de pe Wall Street.</div>
+    <div>Spirala crizei: faliment al băncilor, fabrici închise, <b>șomaj</b> de circa un sfert în SUA.</div>
+    <div><b>Roosevelt</b> și <b>New Deal</b>; în Germania, criza ajută la ascensiunea lui Hitler.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de istorie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="democratie-totalitarism.html">Mai departe: Cetățean și stat: democrație și totalitarism →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de istorie pentru clasele a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Perioada interbelică: o lume în schimbare”.</li><li><a href="https://ro.wikipedia.org/wiki/Marea_Criză">Wikipedia, Marea criză economică</a>, <a href="https://ro.wikipedia.org/wiki/New_Deal">Wikipedia, New Deal</a>.</li><li><a href="https://en.wikipedia.org/wiki/Great_Depression">Wikipedia, Great Depression</a>: șomajul din SUA (estimările Lebergott).</li><li><a href="https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average">Wikipedia, Dow Jones Industrial Average</a>: 381,17 (3 septembrie 1929) și 41,22 (8 iulie 1932); scăderea e calculată în cod.</li></ul></div></footer>
+<script type="module" src="../assets/js/istorie/marea-criza.js"></script>
+</body>
+</html>

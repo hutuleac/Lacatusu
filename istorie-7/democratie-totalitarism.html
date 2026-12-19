@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cetățean și stat: democrație și totalitarism · Istorie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de istorie, clasa a VII-a: cetățean și stat în democrație și în totalitarism, separația puterilor, drepturile cetățenilor, studiu de caz despre SUA ca model democratic, regimurile din Europa în 1938 și România interbelică, cu hartă.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm", "leaflet": "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet-src.esm.js"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Istorie 7 <span class="crumb">/ Democrație și totalitarism</span></a>
+  <nav aria-label="Secțiuni"><a href="#democratia">Democrația</a><a href="#sua">SUA</a><a href="#totalitarism">Totalitarismul</a><a href="#harta">Europa în 1938</a><a href="#joc">Joc</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ce le lipsește oamenilor într-o dictatură?</h1>
+      <p class="lead">Libertatea de a alege și de a critica. Într-o <b>democrație</b>, cetățenii își aleg conducătorii în alegeri libere, iar puterea e împărțită, ca nimeni să nu o aibă pe toată. Într-un stat <b>totalitar</b>, un singur partid și un conducător controlează tot: presa, școala, economia, chiar și viața de familie. În 1938, în Europa erau mai multe dictaturi decât democrații.</p>
+    </div>
+    <div class="panel figure"><svg id="heroDt" viewBox="0 0 400 300" role="img" aria-label="Separația puterilor într-o democrație, față de puterea concentrată într-un stat totalitar"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Într-o democrație, cine face legile?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Președintele, singur</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Parlamentul ales de cetățeni</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Poliția</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Puterea legislativă e a parlamentului, cea executivă a guvernului, iar cea judecătorească a instanțelor. Se controlează una pe alta.</p></div></div>
+  </div>
+</div></section>
+
+<section id="democratia"><div class="wrap">
+  <h2 class="in-view">Democrația</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Alegeri libere</b><span>mai multe partide, vot secret; cine pierde alegerile pleacă de la putere.</span></div>
+    <div class="case"><b>Separația puterilor</b><span>legislativă (parlamentul), executivă (guvernul), judecătorească (instanțele).</span></div>
+    <div class="case"><b>Drepturi garantate</b><span>libertatea cuvântului, a presei, a credinței; egalitatea în fața legii, scrise în <b>constituție</b>.</span></div>
+  </div>
+</div></section>
+
+<section id="sua"><div class="wrap">
+  <h2 class="in-view">Studiu de caz: un model democratic, SUA</h2>
+  <p>Constituția SUA, din <b>1787</b>, e cea mai veche constituție scrisă încă în vigoare. Ea împarte puterea între <b>Congres</b> (legislativ), <b>președinte</b> (executiv) și <b>Curtea Supremă</b> (judecătoresc). În anii crizei, SUA au rămas o democrație: Roosevelt a fost ales și reales prin vot, presa l-a putut critica, iar Curtea Supremă a anulat unele dintre legile lui. Democrația americană avea însă și pete: în sudul țării, mulți cetățeni de culoare erau împiedicați să voteze și trăiau separat de albi, prin legi ale segregării.</p>
+</div></section>
+
+<section id="totalitarism"><div class="wrap">
+  <h2 class="in-view">Totalitarismul</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Partid unic și lider</b><span>celelalte partide sunt interzise; conducătorul e prezentat ca fiind mereu infailibil: <b>cultul personalității</b>.</span></div>
+    <div class="case"><b>Teroare</b><span>poliție politică, arestări fără judecată, lagăre; oamenii se tem să vorbească.</span></div>
+    <div class="case"><b>Propagandă și cenzură</b><span>presa, radioul, filmul și școala spun doar ce vrea partidul; copiii sunt înrolați în organizații ale partidului.</span></div>
+  </div>
+  <p style="margin-top:18px">Regimurile totalitare ale perioadei au fost <b>comunismul</b> din URSS, <b>fascismul</b> din Italia (Mussolini, din 1922) și <b>nazismul</b> din Germania (Hitler, din 1933). Alte state au avut regimuri <b>autoritare</b>: dictaturi fără controlul total al vieții oamenilor.</p>
+</div></section>
+
+<section id="harta"><div class="wrap">
+  <h2 class="in-view">Europa în 1938</h2>
+  <p class="lead in-view">Atinge o capitală și află ce fel de regim avea statul.</p>
+  <div class="map" id="dMap" aria-label="Harta regimurilor politice din Europa în 1938"></div>
+  <div class="def" id="dTxt" aria-live="polite" style="margin-top:14px"></div>
+  <p class="note"><span style="color:#3ddc84">●</span> democrație · <span style="color:#ffd23f">●</span> regim autoritar · <span style="color:#ff6b5e">●</span> regim totalitar</p>
+</div></section>
+
+<section id="romania"><div class="wrap">
+  <h2 class="in-view">România interbelică</h2>
+  <p>După Marea Unire, <b>Constituția din 1923</b> a făcut din România o monarhie constituțională, cu vot universal pentru bărbați. Viața politică a fost însă agitată: guverne care se schimbau des, corupție și o mișcare de extremă dreapta violentă, <b>Mișcarea Legionară</b>. În februarie 1938, regele <b>Carol al II-lea</b> a suspendat constituția democratică și a instaurat <b>dictatura regală</b>, cu un singur partid permis din 1938.</p>
+</div></section>
+
+<section id="joc"><div class="wrap">
+  <h2 class="in-view">Joc: democrație sau totalitarism?</h2>
+  <p class="lead in-view">Atinge o trăsătură, apoi regimul.</p>
+  <div id="sortDt"></div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Democrația</b>: alegeri libere, separația puterilor, drepturi garantate de constituție.</div>
+    <div><b>Totalitarismul</b>: partid unic, cultul liderului, teroare, propagandă, cenzură.</div>
+    <div>În 1938, Europa avea mai multe dictaturi decât democrații; România trece la <b>dictatura regală</b>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de istorie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="comunism-nazism.html">Mai departe: Studiu de caz: comunismul și nazismul →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de istorie pentru clasele a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Perioada interbelică: o lume în schimbare”.</li><li><a href="https://ro.wikipedia.org/wiki/Totalitarism">Wikipedia, Totalitarism</a>, <a href="https://ro.wikipedia.org/wiki/Constituția_României_din_1923">Wikipedia, Constituția României din 1923</a>, <a href="https://ro.wikipedia.org/wiki/Regimul_autoritar_al_regelui_Carol_al_II-lea">Wikipedia, Regimul autoritar al regelui Carol al II-lea</a>.</li><li>Harta: Leaflet, cu contururile țărilor din <a href="https://www.naturalearthdata.com/">Natural Earth</a> (domeniu public).</li></ul></div></footer>
+<script type="module" src="../assets/js/istorie/democratie-totalitarism.js"></script>
+</body>
+</html>

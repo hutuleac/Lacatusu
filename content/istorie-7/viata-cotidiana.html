@@ -1,0 +1,75 @@
+<!--{"gsap":true,"leaflet":true,"short":"Viața cotidiană","desc":"Lecție interactivă de istorie, clasa a VII-a: viața cotidiană în perioada interbelică, orașele și satele, invențiile din casă, radioul, sănătatea și cultura, cu studiile de caz despre femeia în viața publică și cinematograful, artă și industrie. Cu hartă a dreptului de vot al femeilor.","nav":[["orasul","Orașul"],["satul","Satul"],["femeia","Femeia"],["cinema","Cinematograful"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum arăta o zi în 1930?</h1>
+      <p class="lead">Depinde unde trăiai. Într-un oraș mare aveai curent electric, <b>radio</b>, tramvai și cinematograf cu sunet. La sat, unde trăiau atunci cam patru din cinci români, se mergea cu căruța, se lumina cu lampa cu gaz, iar munca se făcea ca acum o sută de ani. Perioada dintre cele două războaie mondiale a adus schimbări mari, dar nu tuturor la fel.</p>
+    </div>
+    <div class="panel figure"><svg id="heroVc" viewBox="0 0 400 300" role="img" aria-label="Noutățile anilor 1920–1930: electricitatea, radioul, automobilul, filmul cu sunet"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Când au votat femeile din România, pentru prima dată, la alegerile pentru parlament?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>1866</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>1918</button>
+      <button class="opt" data-ok="1"><span class="k">C</span>1946</button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> Din 1929, unele femei puteau vota la alegerile locale. Votul la alegerile parlamentare, pentru toate femeile, a venit abia în 1946.</p></div></div>
+  </div>
+</div></section>
+
+<section id="orasul"><div class="wrap">
+  <h2 class="in-view">Orașul</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Casa</b><span>în orașele mari se răspândesc curentul electric, apa curentă, telefonul, apoi aspiratorul și frigiderul, la început doar pentru cei bogați.</span></div>
+    <div class="case"><b>Radioul</b><span>aduce știrile și muzica în casă. În România, radioul public emite din <b>1 noiembrie 1928</b>.</span></div>
+    <div class="case"><b>Transportul</b><span>automobilul devine mai ieftin datorită producției pe bandă rulantă; avionul traversează oceane (Lindbergh zboară singur peste Atlantic în 1927).</span></div>
+  </div>
+  <p style="margin-top:18px">Bucureștiul, numit „Micul Paris”, primește clădiri moderne, ca Palatul Telefoanelor (1933). Tot atunci, <b>Alexander Fleming</b> descoperă penicilina (1928), primul antibiotic, folosit pe scară largă abia din anii 1940.</p>
+</div></section>
+
+<section id="satul"><div class="wrap">
+  <h2 class="in-view">Satul</h2>
+  <p>După <b>reforma agrară din 1921</b>, mulți țărani din România au primit pământ, dar loturi mici, lucrate cu unelte vechi și cu animale. Școala era obligatorie, însă mulți copii lipseau ca să ajute la muncă. Bolile, ca tuberculoza și pelagra, erau frecvente, iar medicii, puțini. Satul și orașul păreau două lumi diferite.</p>
+</div></section>
+
+<section id="femeia"><div class="wrap">
+  <h2 class="in-view">Studiu de caz: femeia în viața publică</h2>
+  <p>În Primul Război Mondial, femeile au lucrat în fabrici, spitale și transporturi, în locul bărbaților plecați pe front. După război, multe au cerut dreptul de a vota, de a studia și de a avea orice meserie. Hainele s-au schimbat și ele: fuste mai scurte, părul tuns scurt, haine comode.</p>
+  <p class="lead in-view">Harta: când au primit femeile dreptul de vot la alegerile naționale? Atinge un punct.</p>
+  <div class="map" id="vMap" aria-label="Harta anului în care femeile au primit dreptul de vot"></div>
+  <div class="def" id="vTxt" aria-live="polite" style="margin-top:14px"></div>
+  <p class="note"><span style="color:#3ddc84">●</span> înainte de 1920 · <span style="color:#ffd23f">●</span> 1920–1939 · <span style="color:#ff6b5e">●</span> după 1939. Unele țări au dat votul întâi doar unor femei; pe hartă e anul votului pentru toate.</p>
+</div></section>
+
+<section id="cinema"><div class="wrap">
+  <h2 class="in-view">Studiu de caz: cinematograful, artă și industrie</h2>
+  <p>Filmul a devenit distracția preferată a milioanelor. Până în 1927, filmele erau mute, cu un pianist în sală. <b>„Cântărețul de jazz”</b> (1927) a fost primul lung-metraj cu dialoguri sincronizate. La <b>Hollywood</b>, marile studiouri produceau filme ca într-o fabrică. <b>Charlie Chaplin</b> a devenit cel mai cunoscut actor al lumii, iar în 1928 a apărut Mickey Mouse, în „Steamboat Willie”.</p>
+  <p>Filmul a fost și o armă: regimurile totalitare l-au folosit pentru <b>propagandă</b>.</p>
+</div></section>
+
+<section id="joc"><div class="wrap">
+  <h2 class="in-view">Joc: oraș sau sat?</h2>
+  <p class="lead in-view">Unde întâlneai mai des, în România anilor 1930…</p>
+  <div id="sortVc"></div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Orașele: electricitate, <b>radio</b>, automobil, cinema. Satul: schimbări lente, după <b>reforma agrară din 1921</b>.</div>
+    <div>Femeile cer și obțin treptat <b>dreptul de vot</b>; în România, la alegerile parlamentare, în 1946.</div>
+    <div>Filmul cu sunet (1927), Hollywood: <b>artă</b>, <b>industrie</b> și, în dictaturi, <b>propagandă</b>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de istorie.</p>
+</div></section>

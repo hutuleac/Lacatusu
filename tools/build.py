@@ -175,7 +175,11 @@ IST_UNITS = [
     ]),
     ("Perioada interbelică: o lume în schimbare", "Unitatea 2", [
         ("viata-cotidiana", "Viața cotidiană între războaie", "Cum arăta o zi în 1930?", "☼"),
+        ("marea-criza", "Marea Criză economică", "Cum poate pierde bursa 89% în trei ani?", "↘"),
         ("democratie-totalitarism", "Cetățean și stat: democrație și totalitarism", "Ce le lipsește oamenilor într-o dictatură?", "⚖"),
+        ("comunism-nazism", "Studiu de caz: comunismul și nazismul", "Cum ajunge un stat să-și terorizeze propriii cetățeni?", "!"),
+        ("interbelica", "Recapitulare: perioada interbelică", "Ești gata de test?", "✓"),
+        ("teste-u2", "Teste recapitulative, unitatea 2", "10 teste cu notă, ca la sfârșitul unității", "10"),
     ]),
     ("Lumea în război", "Unitatea 3", [
         ("al-doilea-razboi", "Al Doilea Război Mondial", "Cum a devenit războiul cu adevărat mondial?", "1939"),
@@ -322,9 +326,9 @@ SUBJECTS = {
     "istorie-7": dict(
         name="Istorie", short="Istorie 7", grade="clasa a VII-a", src=ROOT / "content" / "istorie-7", js="istorie/", units=IST_UNITS,
         icons=["casca", "film", "avion", "glob"], icon="casca",
-        lead="Secolul XX, ca în programă. Pilot: prima unitate, cu hărți și cronologii; celelalte urmează.",
+        lead="Secolul XX, ca în programă, cu hărți, cronologii și teste. Alege o unitate sau caută direct ce te interesează.",
         search="Caută: alianțe, 1918, tratat, Unire…", bonus="",
-        tagline="Secolul XX pe hartă: alianțe, Primul Război Mondial, Marea Unire și noua Europă.",
+        tagline="Secolul XX pe hartă: războaie mondiale, Marea Unire, dictaturi și democrații, lumea de azi.",
         desc="Lecții interactive gratuite de istorie pentru clasa a VII-a: marile alianțe, Primul Război Mondial, România în război și Marea Unire, tratatele de pace și noua hartă a Europei, cu hărți, cronologii și misiuni."),
 }
 for S in SUBJECTS.values():

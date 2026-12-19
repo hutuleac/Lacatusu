@@ -13,3 +13,8 @@ test('stil vechi → stil nou, +13 zile', () => {
   assert.throws(() => stilNou('1850-01-01'));
 });
 test('data scrisă în română', () => assert.equal(scrie('1918-12-01'), '1 decembrie 1918'));
+import { scadere } from '../assets/js/istorie/timp.js';
+test('Dow Jones, septembrie 1929 → iulie 1932: −89,2%', () => {
+  // (381,17 − 41,22) / 381,17 = 0,8919
+  assert.equal(scadere(381.17, 41.22), 89.2);
+});

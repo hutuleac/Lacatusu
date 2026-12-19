@@ -26,5 +26,33 @@
   ],
   "teste-u1": [
     "Întrebări scrise după programa școlară și după sursele lecțiilor unității 1."
+  ],
+  "viata-cotidiana": [
+    "Programa școlară de istorie pentru clasele a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Perioada interbelică: o lume în schimbare”.",
+    "<a href=\"https://ro.wikipedia.org/wiki/Reforma_agrară_din_1921\">Wikipedia, Reforma agrară din 1921</a>, <a href=\"https://ro.wikipedia.org/wiki/Societatea_Română_de_Radiodifuziune\">Wikipedia, Societatea Română de Radiodifuziune</a>.",
+    "<a href=\"https://ro.wikipedia.org/wiki/Dreptul_de_vot_al_femeilor\">Wikipedia, Dreptul de vot al femeilor</a> și <a href=\"https://en.wikipedia.org/wiki/Women%27s_suffrage\">Wikipedia, Women’s suffrage</a>: anii de pe hartă.",
+    "Harta: Leaflet, cu contururile țărilor din <a href=\"https://www.naturalearthdata.com/\">Natural Earth</a> (domeniu public)."
+  ],
+  "marea-criza": [
+    "Programa școlară de istorie pentru clasele a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Perioada interbelică: o lume în schimbare”.",
+    "<a href=\"https://ro.wikipedia.org/wiki/Marea_Criză\">Wikipedia, Marea criză economică</a>, <a href=\"https://ro.wikipedia.org/wiki/New_Deal\">Wikipedia, New Deal</a>.",
+    "<a href=\"https://en.wikipedia.org/wiki/Great_Depression\">Wikipedia, Great Depression</a>: șomajul din SUA (estimările Lebergott).",
+    "<a href=\"https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average\">Wikipedia, Dow Jones Industrial Average</a>: 381,17 (3 septembrie 1929) și 41,22 (8 iulie 1932); scăderea e calculată în cod."
+  ],
+  "democratie-totalitarism": [
+    "Programa școlară de istorie pentru clasele a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Perioada interbelică: o lume în schimbare”.",
+    "<a href=\"https://ro.wikipedia.org/wiki/Totalitarism\">Wikipedia, Totalitarism</a>, <a href=\"https://ro.wikipedia.org/wiki/Constituția_României_din_1923\">Wikipedia, Constituția României din 1923</a>, <a href=\"https://ro.wikipedia.org/wiki/Regimul_autoritar_al_regelui_Carol_al_II-lea\">Wikipedia, Regimul autoritar al regelui Carol al II-lea</a>.",
+    "Harta: Leaflet, cu contururile țărilor din <a href=\"https://www.naturalearthdata.com/\">Natural Earth</a> (domeniu public)."
+  ],
+  "comunism-nazism": [
+    "Programa școlară de istorie pentru clasele a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Perioada interbelică: o lume în schimbare”.",
+    "<a href=\"https://ro.wikipedia.org/wiki/Gulag\">Wikipedia, Gulag</a>, <a href=\"https://ro.wikipedia.org/wiki/Holodomor\">Wikipedia, Holodomor</a>, <a href=\"https://ro.wikipedia.org/wiki/Marea_Epurare\">Wikipedia, Marea Epurare</a>, <a href=\"https://ro.wikipedia.org/wiki/Adolf_Hitler\">Wikipedia, Adolf Hitler</a>, <a href=\"https://ro.wikipedia.org/wiki/Legile_de_la_Nürnberg\">Wikipedia, Legile de la Nürnberg</a>, <a href=\"https://ro.wikipedia.org/wiki/Noaptea_de_cristal\">Wikipedia, Noaptea de cristal</a>."
+  ],
+  "interbelica": [
+    "Programa școlară de istorie pentru clasele a V-a – a VIII-a (anexa 2 la OMENCS 3393/2017), clasa a VII-a, unitatea „Perioada interbelică: o lume în schimbare”.",
+    "Sursele celor patru lecții ale unității."
+  ],
+  "teste-u2": [
+    "Întrebări scrise după programa școlară și după sursele lecțiilor unității 2."
   ]
 }

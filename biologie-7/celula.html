@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Celula și țesuturile · Biologie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de biologie, clasa a VII-a: celula umană (membrană, citoplasmă, nucleu, mitocondrii), mărimea celulelor, microscopul și mărirea, țesuturile epitelial, conjunctiv, muscular și nervos.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Biologie 7 <span class="crumb">/ Celula și țesuturile</span></a>
+  <nav aria-label="Secțiuni"><a href="#celula">Celula</a><a href="#laborator">La microscop</a><a href="#tesuturi">Țesuturile</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ce mare e o celulă?</h1>
+      <p class="lead">Cele mai multe celule ale corpului au între 10 și 100 de <b>micrometri</b>, adică sutimi de milimetru: nu le vezi fără <b>microscop</b>. Un globul roșu are cam 8 µm. Corpul unui adult are în jur de 30 de mii de miliarde de celule.</p>
+    </div>
+    <div class="panel figure"><svg id="heroCe" viewBox="0 0 400 300" role="img" aria-label="Celula: membrana, citoplasma, nucleul, mitocondriile"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Ce celulă a corpului omenesc se poate vedea, cu greu, chiar cu ochiul liber?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Globulul roșu</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Ovulul, de circa 0,1 mm</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Niciuna</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Ovulul e cea mai mare celulă din corpul omenesc, cam cât un punct făcut cu un creion foarte ascuțit.</p></div></div>
+  </div>
+</div></section>
+
+<section id="celula"><div class="wrap">
+  <h2 class="in-view">Celula</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Membrana</b><span>învelișul: alege ce intră și ce iese.</span></div>
+    <div class="case"><b>Citoplasma</b><span>interiorul, în care stau organitele; <b>mitocondriile</b> produc energie din hrană și oxigen.</span></div>
+    <div class="case"><b>Nucleul</b><span>„centrul de comandă”: are informația ereditară (ADN).</span></div>
+  </div>
+  <p style="margin-top:18px">Celula animală nu are perete celular și nici cloroplaste, ca cea vegetală. Globulele roșii ale omului adult n-au nucleu.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: la microscop</h2>
+  <p class="lead in-view">Alege preparatul și obiectivul. Mărirea totală e ocularul (10×) înmulțit cu obiectivul.</p>
+  <div class="lab">
+    <div class="figure"><svg id="mLab" viewBox="0 0 400 300" role="img" aria-label="Câmpul microscopului cu preparatul ales"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="mPrep" role="group" aria-label="Preparatul"><button data-v="ep" aria-pressed="true">Epiteliu din obraz</button><button data-v="sg">Sânge</button><button data-v="mu">Mușchi</button><button data-v="ne">Neuroni</button></div>
+      <div class="seg" id="mOb" role="group" aria-label="Obiectivul"><button data-v="4">4×</button><button data-v="10" aria-pressed="true">10×</button><button data-v="40">40×</button></div>
+      <div class="def" id="mTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+  <p class="note">Desene schematice, inspirate din preparate colorate. Celulele epiteliale din obraz le poți vedea și tu la școală: razi ușor interiorul obrazului cu o scobitoare curată.</p>
+</div></section>
+
+<section id="tesuturi"><div class="wrap">
+  <h2 class="in-view">Patru feluri de țesuturi</h2>
+  <div class="cases">
+    <div class="case"><b>Epitelial</b><span>acoperă și căptușește: pielea, interiorul gurii și al stomacului. Formează și glandele.</span></div>
+    <div class="case"><b>Conjunctiv</b><span>leagă și susține: osul, cartilajul, țesutul gras, sângele.</span></div>
+    <div class="case"><b>Muscular</b><span>se contractă: striat scheletic, neted (în stomac, vase), cardiac (inima).</span></div>
+    <div class="case"><b>Nervos</b><span>neuroni și celule care îi hrănesc și îi apără: primește și transmite impulsuri.</span></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Sângele nu e un țesut.”</div><div class="b"><small>Corect</small>E un țesut conjunctiv, cu substanța dintre celule lichidă: plasma.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Celula animală are perete celular.”</div><div class="b"><small>Corect</small>Doar membrană. Peretele îl au plantele, ciupercile, bacteriile.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Mărirea e doar cea scrisă pe obiectiv.”</div><div class="b"><small>Corect</small>Se înmulțește cu a ocularului: 10 × 40 = 400.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Celula: <b>membrană</b>, <b>citoplasmă</b> cu organite (mitocondrii), <b>nucleu</b>.</div>
+    <div>Mărirea microscopului = <b>ocular × obiectiv</b>.</div>
+    <div>Țesuturi: <b>epitelial</b>, <b>conjunctiv</b>, <b>muscular</b>, <b>nervos</b>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="functiile.html">Mai departe: Funcțiile organismului →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017).</li><li><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane">OpenStax, Anatomy and Physiology 2e, 3.1</a> și <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/4-1-types-of-tissues">OpenStax, Anatomy and Physiology 2e, 4.1</a>: celula, țesuturile.</li><li>Sender R., Fuchs S., Milo R., <a href="https://doi.org/10.1371/journal.pbio.1002533">PLOS Biology, 2016</a>: numărul de celule din corpul omenesc (circa 30 de mii de miliarde) și mărimea globulelor roșii.</li></ul></div></footer>
+<script type="module" src="../assets/js/biologie/celula.js"></script>
+</body>
+</html>

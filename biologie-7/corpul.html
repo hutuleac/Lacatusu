@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alcătuirea corpului omenesc · Biologie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de biologie, clasa a VII-a: nivelurile de organizare a corpului (celulă, țesut, organ, sistem, organism), regiunile corpului, cavitățile craniană, toracică, abdominală și pelviană, diafragma și harta organelor.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Biologie 7 <span class="crumb">/ Alcătuirea corpului</span></a>
+  <nav aria-label="Secțiuni"><a href="#niveluri">Niveluri</a><a href="#regiuni">Regiuni și cavități</a><a href="#harta">Harta organelor</a><a href="#sorteaza">Joc</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Unde e ficatul: în dreapta sau în stânga?</h1>
+      <p class="lead">În <b>dreapta</b> omului, sub coaste. Capcana: când te uiți la cineva din față, dreapta lui e în stânga ta. În biologie, „dreapta” și „stânga” sunt mereu ale corpului studiat. Corpul are o ordine precisă: fiecare organ stă într-o anumită <b>cavitate</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="heroCo" viewBox="0 0 400 300" role="img" aria-label="De la celulă la organism: celulă, țesut, organ, sistem, organism"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Ce desparte cavitatea toracică de cea abdominală?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Coastele</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Diafragma, un mușchi în formă de cupolă</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Stomacul</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Diafragma e și principalul mușchi al respirației: când se contractă, coboară și aerul intră în plămâni.</p></div></div>
+  </div>
+</div></section>
+
+<section id="niveluri"><div class="wrap">
+  <h2 class="in-view">De la celulă la organism</h2>
+  <div class="cases" style="grid-template-columns:repeat(5,1fr)">
+    <div class="case"><b>Celula</b><span>unitatea de bază a vieții.</span></div>
+    <div class="case"><b>Țesutul</b><span>celule asemănătoare, cu același rol.</span></div>
+    <div class="case"><b>Organul</b><span>mai multe țesuturi, cu o funcție: inima, stomacul.</span></div>
+    <div class="case"><b>Sistemul</b><span>organe care lucrează împreună: sistemul digestiv.</span></div>
+    <div class="case"><b>Organismul</b><span>toate sistemele, coordonate.</span></div>
+  </div>
+</div></section>
+
+<section id="regiuni"><div class="wrap">
+  <h2 class="in-view">Regiuni și cavități</h2>
+  <p>Corpul are patru regiuni: <b>capul</b>, <b>gâtul</b>, <b>trunchiul</b> și <b>membrele</b>. Organele stau în cavități:</p>
+  <div class="cases">
+    <div class="case"><b>Craniană</b><span>encefalul.</span></div>
+    <div class="case"><b>Toracică</b><span>inima, plămânii, traheea, esofagul, timusul. Apărată de cutia toracică.</span></div>
+    <div class="case"><b>Abdominală</b><span>stomacul, ficatul, pancreasul, splina, intestinele, rinichii.</span></div>
+    <div class="case"><b>Pelviană</b><span>vezica urinară, ultima parte a intestinului gros, organele reproducătoare interne.</span></div>
+  </div>
+  <p style="margin-top:18px">Toracele și abdomenul sunt despărțite de <b>diafragmă</b>. În canalul vertebral stă măduva spinării.</p>
+</div></section>
+
+<section id="harta"><div class="wrap">
+  <h2 class="in-view">Harta organelor</h2>
+  <p class="lead in-view">Atinge un organ pe desen sau în listă. Omul e privit din față: dreapta lui e în stânga ta.</p>
+  <div class="lab">
+    <div class="figure"><svg id="cHarta" viewBox="0 0 300 420" role="img" aria-label="Trunchiul privit din față, cu organele principale"></svg></div>
+    <div class="ctrl">
+      <div class="picker" id="cParts" aria-label="Organele"></div>
+      <div class="def" id="cTxt" aria-live="polite" style="margin:0">Atinge un organ.</div>
+    </div>
+  </div>
+  <p class="note">Desen schematic: mărimile și pozițiile sunt aproximative.</p>
+</div></section>
+
+<section id="sorteaza"><div class="wrap">
+  <h2 class="in-view">Joc: în ce cavitate stă?</h2>
+  <p class="lead in-view">Atinge un organ, apoi cavitatea lui.</p>
+  <div id="sortCa"></div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Inima e în partea stângă a pieptului.”</div><div class="b"><small>Corect</small>E aproape la mijloc, în spatele sternului, cu vârful spre stânga.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Rinichii sunt în cavitatea pelviană.”</div><div class="b"><small>Corect</small>Sunt în abdomen, lipiți de peretele din spate, de o parte și de alta a coloanei.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Un organ e făcut dintr-un singur țesut.”</div><div class="b"><small>Corect</small>Are mai multe: stomacul are țesut epitelial, muscular, conjunctiv și nervos.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Celulă → țesut → organ → sistem → organism.</b></div>
+    <div>Cavitățile: <b>craniană</b>, <b>toracică</b>, <b>abdominală</b>, <b>pelviană</b>; diafragma desparte toracele de abdomen.</div>
+    <div>Ficatul e în <b>dreapta</b>, stomacul și splina în <b>stânga</b> abdomenului.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="celula.html">Mai departe: Celula și țesuturile →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017).</li><li><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body">OpenStax, Anatomy and Physiology 2e, 1.2</a>: nivelurile de organizare. <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology">OpenStax, Anatomy and Physiology 2e, 1.6</a>: cavitățile corpului, dreapta și stânga anatomică.</li></ul></div></footer>
+<script type="module" src="../assets/js/biologie/corpul.js"></script>
+</body>
+</html>

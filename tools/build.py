@@ -103,6 +103,13 @@ FIZ_UNITS = [
 ]
 
 BIO_UNITS = [
+    ("Organismul uman. Funcțiile de relație", "Unitatea 1", [
+        ("corpul", "Alcătuirea corpului omenesc", "Unde e ficatul: în dreapta sau în stânga?", "◎"),
+        ("celula", "Celula și țesuturile", "Ce mare e o celulă?", "◌"),
+        ("functiile", "Funcțiile organismului", "Ce au în comun un ochi, un mușchi și o glandă?", "⇄"),
+        ("organismul", "Recapitulare: organismul uman", "Ești gata de test?", "✓"),
+        ("teste-u1", "Teste recapitulative, unitatea 1", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
     ("Sistemul nervos", "Unitatea 2", [
         ("neuronul", "Neuronul și impulsul nervos", "Cât de repede aleargă un semnal prin nervi?", "N"),
         ("maduva", "Măduva spinării", "De ce sare piciorul când medicul îți lovește genunchiul?", "M"),
@@ -221,6 +228,8 @@ ICONS = {
     "ochi": '<path d="M4 32c8-12 17-18 28-18s20 6 28 18c-8 12-17 18-28 18S12 44 4 32z"/><circle cx="32" cy="32" r="9"/><circle cx="32" cy="32" r="3" fill="currentColor"/>',
     # glandă cu picătură de hormon
     "glanda": '<path d="M20 12c-10 4-12 22-4 30s24 8 30-2 2-28-10-30-10 0-16 2z"/><path d="M48 44c-3 5-4 8-4 10a4 4 0 0 0 8 0c0-2-1-5-4-10z"/>',
+    # corp: siluetă
+    "corp": '<circle cx="32" cy="12" r="6"/><path d="M32 18v22M20 26l12 -4 12 4M26 58l6 -18 6 18"/>',
     # neuron: corp, dendrite, axon
     "neuron": '<circle cx="20" cy="22" r="7"/><path d="M14 17l-6-7M20 15v-8M26 17l6-6M14 27l-7 4"/><path d="M26 27l20 20"/><path d="M46 47l4 9M46 47l9 3M46 47l8-3"/>',
     # os lung
@@ -253,8 +262,8 @@ SUBJECTS = {
         desc="Lecții interactive gratuite de fizică pentru clasa a VII-a: echilibrul de translație și de rotație, pârghia, scripetele, centrul de greutate, presiunea, legea lui Pascal și legea lui Arhimede, cu laboratoare și teste."),
     "biologie-7": dict(
         name="Biologie", short="Biologie 7", grade="clasa a VII-a", src=ROOT / "content" / "biologie-7", js="biologie/", units=BIO_UNITS,
-        icons=["neuron", "ochi", "glanda", "os"],
-        lead="Sistemul nervos, organele de simț, glandele endocrine și locomoția, cu modele 3D reale.",
+        icons=["corp", "neuron", "ochi", "glanda", "os"],
+        lead="Corpul și celula, sistemul nervos, organele de simț, glandele endocrine și locomoția, cu modele 3D reale.",
         search="Caută: ochi, ureche, hormon, os…", bonus="",
         tagline="Simțurile, hormonii, oasele și mușchii, cu modele 3D reale pe care le întorci și le tai.",
         desc="Lecții interactive gratuite de biologie pentru clasa a VII-a: neuronul, măduva, encefalul, ochiul, urechea, nasul, gustul, pielea, simțurile vertebratelor, glandele endocrine, oasele și mușchii, cu modele 3D, laboratoare și teste."),

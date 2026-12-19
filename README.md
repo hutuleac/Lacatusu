@@ -28,10 +28,11 @@ U4 și U5 sunt refăcute după lacatusu.com/invata-altfel/fizica-7/. U1–U3 și
 
 ## Biologie 7
 
-Unitățile 2–5, cu modele 3D din BodyParts3D (CC BY 4.0). Testele cu notă se generează cu `tools/teste/teste_bio_uN.py`.
+Unitățile 1–5, cu modele 3D din BodyParts3D (CC BY 4.0). Testele cu notă se generează cu `tools/teste/teste_bio_uN.py`.
 
 | Unitatea | Lecții |
 |---|---|
+| 1 · Organismul uman | Alcătuirea corpului, Celula și țesuturile, Funcțiile organismului, Recapitulare, Teste U1 |
 | 2 · Sistemul nervos | Neuronul, Măduva spinării, Encefalul, Sistemul vegetativ, Igiena, Recapitulare, Teste U2 |
 | 3 · Organele de simț | Ochiul, Urechea, Nasul, Gustul, Pielea, Simțurile la vertebrate, Recapitulare, Teste U3 |
 | 4 · Glandele endocrine | Hipofiza, Tiroida, Suprarenalele, Pancreasul, Recapitulare, Teste U4 |

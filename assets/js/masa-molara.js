@@ -2,9 +2,42 @@ import { initPage, mountQuest, pickQuestions, $, $$ } from './common.js';
 import { BANK } from '../data/bank.js';
 import { MASS, molarMass, sub } from './elements.js';
 import { fmt, sci } from './fmt.js';
+import { mountSteps } from './steps.js';
 initPage();
 const SUBS = ['Fe', 'H₂O', 'NaCl', 'H₂', 'NH₃', 'CO₂'];
 const KIND = { Fe: 'atomi', 'H₂O': 'molecule', NaCl: 'perechi de ioni', 'H₂': 'molecule', 'NH₃': 'molecule', 'CO₂': 'molecule' };
+
+/* ---------- Pas cu pas: n = m / M pe 36 g de apă ---------- */
+{
+  const NA = 6.022e23, M = molarMass('H₂O'), m = 2 * M, n = m / M, X = 20, W = 520, w = W / n;
+  const T = (id, x, y, t, fill, size = 18, o = 0) => `<text id="${id}" x="${x}" y="${y}" text-anchor="middle" font-size="${size}" font-weight="800" fill="${fill}" opacity="${o}">${t}</text>`;
+  $('#molSvg').innerHTML = `<rect x="${X}" y="40" width="${W}" height="64" rx="10" fill="#1d4f7a" stroke="#5ad1ff" stroke-opacity=".5"/>` +
+    T('mw', 280, 80, `${m} g de apă`, '#eef1f8', 22, 1) +
+    T('mm', 280, 150, `M(H₂O) = 2 · ${MASS.H} + ${MASS.O} = ${M} g/mol`, '#ffd23f', 20) +
+    Array.from({ length: n - 1 }, (_, i) => `<line class="cut" x1="${X + w * (i + 1)}" y1="32" x2="${X + w * (i + 1)}" y2="112" stroke="#ffd23f" stroke-width="4" stroke-dasharray="8 6" opacity="0"/>`).join('') +
+    Array.from({ length: n }, (_, i) => T('p' + i, X + w * (i + .5), 80, `1 mol · ${M} g`, '#eef1f8', 20) + T('q' + i, X + w * (i + .5), 130, `${sci(NA)} molecule`, '#5ad1ff', 15)).join('') +
+    T('rn', 280, 196, `n = ${m} / ${M} = ${n} mol`, '#4ade9b', 24) +
+    T('rN', 280, 234, `N = ${n} · ${sci(NA)} = ${sci(n * NA)} molecule`, '#4ade9b', 18);
+  const parts = Array.from({ length: n }, (_, i) => `#p${i}`).join(', '), mols = Array.from({ length: n }, (_, i) => `#q${i}`).join(', ');
+  mountSteps($('#molSvg').parentElement, {
+    steps: [
+      ['Masa', `Avem ${m} g de apă. Vrem să aflăm câți moli sunt, adică n.`],
+      ['Masa molară', `Întâi masa molară: M(H₂O) = 2 · ${MASS.H} + ${MASS.O} = ${M} g/mol. Un mol de apă cântărește ${M} g.`],
+      ['Împarte', `Tăiem cele ${m} g în pachete de câte ${M} g. Ies ${n} pachete: n = m / M = ${m} / ${M} = ${n} mol.`],
+      ['Moleculele', `Fiecare mol are ${sci(NA)} molecule. Deci N = n · Nₐ = ${sci(n * NA)} molecule.`],
+    ],
+    build(tl) {
+      tl.addLabel('s0').to({}, { duration: .8 })
+        .addLabel('s1').to('#mm', { opacity: 1 }, 's1')
+        .addLabel('s2', '+=.6').to('#mm', { opacity: 0, duration: .3 }, 's2').to('#mw', { opacity: 0, duration: .3 }, 's2')
+        .to('#molSvg .cut', { opacity: 1, duration: .5 }, 's2+=.2').to(parts, { opacity: 1, stagger: .2 }).to('#rn', { opacity: 1 })
+        .addLabel('s3', '+=.5').to(mols, { opacity: 1, stagger: .2 }, 's3').to('#rN', { opacity: 1 })
+        .addLabel('s4', '+=.6');
+    },
+    final() { $$('#molSvg .cut').forEach(l => l.setAttribute('opacity', 1)); $('#mw').setAttribute('opacity', 0);
+      [...parts.split(', '), ...mols.split(', '), '#rn', '#rN'].forEach(id => $(id).setAttribute('opacity', 1)); },
+  });
+}
 
 /* ---------- Hero: cântarul ---------- */
 let left = 'Fe', right = 'H₂O';

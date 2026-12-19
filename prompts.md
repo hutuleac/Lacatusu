@@ -96,10 +96,13 @@ Drumul de la paginile vechi de pe lacatusu.com/invata-altfel/chimie-7 la lecții
 
 > update th documentation
 
+> continue with calcule, masa-molara, moleculele and separare
+
 **Decizii:**
 - Învelișul: o secțiune nouă în care calciul își umple straturile K, L, M, N (2, 8, 8, 2), calculate cu `shells()`. Calciul arată și că M se oprește la 8.
 - Valența: „mâinile” lui H, O, N, C, apoi H₂O legătură cu legătură. Apa e desenată îndoită (≈104,5°), nu în linie, ca să nu învețe copiii o formă greșită.
 - Contrast: butoanele cu gradient au acum fundal plin dedesubt, iar albul pe roz (3,3:1) a devenit text închis. Verificarea de design a rămas fără semnalări.
+- Calcule: antetul arată Fe₂O₃ (atomi față de masă, 70% fier, 700 kg dintr-o tonă de Fe₂O₃ pur). Masa molară: secțiune nouă, 36 g de apă împărțite în pachete de câte 18 g. Moleculele: HCl, de la electronii separați la liniuță. Separarea: antetul arată cristalizarea în pași.
 - Formulele: regula în cruce în 5 pași, cu alegere între Al₂O₃, CO₂ (C₂O₄ → CO₂) și CaO (Ca₂O₂ → CaO). Indicii vin din `crossFormula` și `gcd`.
 
 ## Reguli care au rămas din toate acestea
@@ -111,7 +114,7 @@ Drumul de la paginile vechi de pe lacatusu.com/invata-altfel/chimie-7 la lecții
 
 ## Ce a rămas de făcut
 
-Stare la 19 decembrie 2026: 23 de lecții și 4 pagini de teste. 6 lecții au animații în pași (`mountSteps`): compușii ionici, metalele, nemetalele, învelișul, valența și formulele. Celelalte 17 au antete statice sau animate doar cu CSS, deși au laboratoare, jocuri și misiune.
+Stare la 19 decembrie 2026: 23 de lecții și 4 pagini de teste. 10 lecții au animații în pași (`mountSteps`): compușii ionici, metalele, nemetalele, învelișul, valența, formulele, calculele, masa molară, moleculele și separarea. Celelalte 13 au antete statice sau animate doar cu CSS, deși au laboratoare, jocuri și misiune.
 
 ### 1. Animații în pași pe lecțiile rămase
 
@@ -119,10 +122,10 @@ Ordinea propusă pune primele lecțiile unde un proces se înțelege mai bine pa
 
 | Prioritate | Lecția | Ce ar arăta animația în pași |
 |---|---|---|
-| 1 | `calcule` | Masa moleculară a H₂O, apoi procentul de H, apoi fierul dintr-o tonă de Fe₂O₃. Numerele vin din `molarMass`. |
-| 1 | `masa-molara` | Un mol înseamnă 6,022·10²³ particule: 1 mol de C cântărește 12 g, iar 1 mol de H₂O 18 g. Apoi n = m / M pe exemplul cu 4 g de S. |
-| 1 | `moleculele` | Doi atomi de H își pun în comun electronii: dublet, apoi H₂. Același lucru pentru Cl₂ și HCl. Modelul 3D rămâne lângă animație. |
-| 1 | `separare` | Evaporarea apei sărate, picătură cu picătură, până rămân cristalele. Apoi filtrarea și decantarea. |
+| ✓ | `calcule` | Masa moleculară a H₂O, apoi procentul de H, apoi fierul dintr-o tonă de Fe₂O₃. Numerele vin din `molarMass`. |
+| ✓ | `masa-molara` | Un mol înseamnă 6,022·10²³ particule: 1 mol de C cântărește 12 g, iar 1 mol de H₂O 18 g. Apoi n = m / M pe exemplul cu 4 g de S. |
+| ✓ | `moleculele` | Doi atomi de H își pun în comun electronii: dublet, apoi H₂. Același lucru pentru Cl₂ și HCl. Modelul 3D rămâne lângă animație. |
+| ✓ | `separare` | Evaporarea apei sărate, picătură cu picătură, până rămân cristalele. Apoi filtrarea și decantarea. |
 | 2 | `solutii` | Zahărul se dizolvă: moleculele de apă desprind particulele de pe cub. La cald merge mai repede. |
 | 2 | `concentratia` | c = md / ms · 100, construită pe serul fiziologic (0,9 g în 100 g). Apoi diluarea. |
 | 2 | `fenomene` | Gheața se topește, dar moleculele rămân H₂O (fenomen fizic). Hârtia arde și apar substanțe noi (fenomen chimic). |
@@ -148,6 +151,6 @@ Pentru fiecare: `"gsap": true` în meta, apoi `mountSteps` cu pașii, `build(tl)
 ### 3. Conținut și verificări
 
 - **Programa:** de comparat lista lecțiilor cu programa școlară de clasa a VII-a și cu manualul, ca să vedem dacă lipsește vreun capitol (de exemplu, ce urmează după unitatea 4 în semestrul al doilea).
-- **Mișcarea redusă:** de verificat din nou pe `invelisul`, `valenta` și `formulele` (`formulele` doar după ultima schimbare).
+- **Mișcarea redusă:** de verificat din nou pe `invelisul`, `valenta` și `formulele` (`formulele` doar după ultima schimbare). La `calcule`, `masa-molara`, `moleculele` și `separare` e verificată.
 - **Testele:** paginile de teste nu au animații și nici nu au nevoie. Rămâne de verificat că fiecare unitate are cele 10 teste cu notă și că întrebările acoperă lecțiile noi.
 - **Sursele:** afirmațiile istorice și numerele din lecțiile noi trebuie să aibă sursă în `content/surse.json`.

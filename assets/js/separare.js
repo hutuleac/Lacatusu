@@ -1,5 +1,6 @@
 import { initPage, mountQuest, pickQuestions, $, $$ } from './common.js';
 import { BANK } from '../data/bank.js';
+import { mountSteps } from './steps.js';
 initPage();
 
 const ANIM = `<style>.drip{animation:drip 1s ease-in infinite}@keyframes drip{from{transform:translateY(0);opacity:1}to{transform:translateY(60px);opacity:0}}
@@ -10,12 +11,44 @@ const ANIM = `<style>.drip{animation:drip 1s ease-in infinite}@keyframes drip{fr
 const flame = (x, y) => `<path d="M${x} ${y} c10 12 9 24 0 30 c-9 -6 -10 -18 0 -30z" fill="#5ad1ff"/><path d="M${x} ${y + 12} c5 6 5 12 0 18 c-5 -6 -5 -12 0 -18z" fill="#c6ff3d"/>`;
 const crystals = (x, y, n) => Array.from({ length: n }, (_, i) => `<rect class="grow" style="animation-delay:${1 + i * .15}s" x="${x + (i % 6) * 14}" y="${y - Math.floor(i / 6) * 10}" width="9" height="9" fill="#eef1f8" transform="rotate(${i * 23} ${x + (i % 6) * 14 + 4} ${y - Math.floor(i / 6) * 10 + 4})"/>`).join('');
 
-// Hero: cristalizarea în buclă
-$('#heroSep').innerHTML = ANIM + `<path d="M140 150 q100 70 200 0" fill="#1a2440" stroke="#cfe8ff" stroke-width="3"/>
-  <path class="shrink" style="animation-iteration-count:infinite;animation-duration:5s" d="M150 156 q90 56 180 0z" fill="#5ad1ff" opacity=".6"/>
-  ${crystals(200, 176, 12)}${[0, 1, 2].map(i => `<circle class="rise" style="animation-delay:${i * .6}s" cx="${210 + i * 30}" cy="140" r="8" fill="#cfe8ff" opacity=".5"/>`).join('')}
-  <path d="M190 200 l-20 70 M290 200 l20 70 M180 230 h120" stroke="#7d88a6" stroke-width="5"/>${flame(240, 236)}
-  <text x="240" y="40" text-anchor="middle" fill="#ffd23f" font-weight="800" font-size="20">apa pleacă, sarea rămâne</text>`;
+/* ---------- Hero: cristalizarea, în pași ---------- */
+{
+  const SALT = 35; // g de săruri dintr-un kg de apă de mare, ca în exercițiul de la #sare
+  // particule de sare dizolvate, împrăștiate în apă (pseudoaleator, dar fix)
+  const ions = Array.from({ length: 14 }, (_, i) => `<circle class="ion" cx="${170 + (i * 37) % 140}" cy="${163 + (i * 7) % 14}" r="3" fill="#eef1f8"/>`).join('');
+  const crys = Array.from({ length: 12 }, (_, i) => { const x = 200 + (i % 6) * 14, y = 176 - Math.floor(i / 6) * 10;
+    return `<rect class="cr" x="${x}" y="${y}" width="9" height="9" fill="#eef1f8" opacity="0" transform="rotate(${i * 23} ${x + 4} ${y + 4})"/>`; }).join('');
+  const steam = [0, 1, 2].map(i => `<circle class="st" cx="${210 + i * 30}" cy="140" r="8" fill="#cfe8ff" opacity="0"/>`).join('');
+  const T = (id, t, c, o = 0) => `<text id="${id}" x="240" y="40" text-anchor="middle" fill="${c}" font-weight="800" font-size="20" opacity="${o}">${t}</text>`;
+  $('#heroSep').innerHTML = `<path d="M140 150 q100 70 200 0" fill="#1a2440" stroke="#cfe8ff" stroke-width="3"/>
+    <path id="sw" d="M150 156 q90 56 180 0z" fill="#5ad1ff" opacity=".6"/>${ions}${crys}${steam}
+    <path d="M190 200 l-20 70 M290 200 l20 70 M180 230 h120" stroke="#7d88a6" stroke-width="5"/><g id="fl" opacity="0">${flame(240, 236)}</g>` +
+    T('h0', 'apă de mare: apă + sare dizolvată', '#eef1f8', 1) + T('h1', 'apa se evaporă', '#5ad1ff') + T('h2', 'apa pleacă, sarea rămâne', '#ffd23f') + T('h3', `1 kg de apă de mare → cam ${SALT} g de săruri`, '#4ade9b');
+  mountSteps($('#heroSep').parentElement, {
+    steps: [
+      ['Apa de mare', 'În capsulă e apă de mare. Sarea e dizolvată: particulele ei sunt printre cele de apă și nu le vezi.'],
+      ['Încălzim', 'Aprindem becul de gaz. Apa începe să se evapore. Sarea nu se evaporă: rămâne în capsulă.'],
+      ['Apa pleacă', 'Apa scade. Particulele de sare rămân tot mai înghesuite în tot mai puțină apă.'],
+      ['Cristalele', 'Când nu mai e destulă apă, sarea se depune sub formă de cristale. Metoda se numește cristalizare.'],
+      ['Cât iese', `Dintr-un kilogram de apă de mare rămân cam ${SALT} g de săruri. În saline, căldura o dă soarele, nu becul de gaz.`],
+    ],
+    build(tl) {
+      tl.addLabel('s0').to({}, { duration: .8 })
+        .addLabel('s1').to('#fl', { opacity: 1, duration: .4 }, 's1')
+        .to('#heroSep .st', { opacity: .6, y: -60, stagger: .3, duration: 1, ease: 'power1.in' }, 's1+=.3').to('#heroSep .st', { opacity: 0, duration: .3 }, '>-.3')
+        .to('#h0', { opacity: 0, duration: .3 }, 's1').to('#h1', { opacity: 1, duration: .3 }, 's1+=.2')
+        .addLabel('s2', '+=.2').to('#sw', { scaleY: .25, transformOrigin: '50% 100%', duration: 1.6, ease: 'power1.inOut' }, 's2')
+        .to('#heroSep .ion', { y: (i, el) => 184 - +el.getAttribute('cy') - 4, duration: 1.6, ease: 'power1.inOut' }, 's2')
+        .addLabel('s3', '+=.3').to('#sw, #heroSep .ion', { opacity: 0, duration: .5 }, 's3')
+        .to('#heroSep .cr', { opacity: 1, scale: 1, startAt: { scale: 0 }, transformOrigin: '50% 50%', stagger: .08, duration: .4 }, 's3+=.2')
+        .to('#fl', { opacity: 0, duration: .4 }, 's3+=.6').to('#h1', { opacity: 0, duration: .3 }, 's3').to('#h2', { opacity: 1, duration: .3 }, 's3+=.2')
+        .addLabel('s4', '+=.5').to('#h2', { opacity: 0, duration: .3 }, 's4').to('#h3', { opacity: 1, duration: .3 }, 's4+=.2')
+        .addLabel('s5', '+=.6');
+    },
+    final() { $('#sw').setAttribute('opacity', 0); $$('#heroSep .ion').forEach(c => c.setAttribute('opacity', 0)); $$('#heroSep .cr').forEach(c => c.setAttribute('opacity', 1));
+      $('#h0').setAttribute('opacity', 0); $('#h3').setAttribute('opacity', 1); },
+  });
+}
 
 /* ---------- Stația de separare ---------- */
 const MET = { decantare: 'Decantare', filtrare: 'Filtrare', magnet: 'Magnet', palnie: 'Pâlnie de separare', cristalizare: 'Cristalizare', distilare: 'Distilare' };

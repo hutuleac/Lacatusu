@@ -10,6 +10,7 @@
 <script>document.documentElement.classList.add("js")</script>
 <link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -98,6 +99,10 @@
     <div class="case"><b class="formula" style="font-size:2rem">n = m / M</b><span>molii, din masă</span></div>
     <div class="case"><b class="formula" style="font-size:2rem">m = n · M</b><span>masa, din moli</span></div>
     <div class="case"><b class="formula" style="font-size:2rem">N = n · Nₐ</b><span>numărul de particule</span></div>
+  </div>
+  <div class="panel in-view" style="margin-top:24px">
+    <h3>Pas cu pas: câți moli sunt în 36 g de apă?</h3>
+    <svg id="molSvg" viewBox="0 0 560 250" role="img" aria-label="36 g de apă împărțite în pachete de câte 18 g: 2 moli, adică 2 · 6,022 · 10²³ molecule"></svg>
   </div>
   <div class="panel in-view" style="margin-top:24px">
     <h3>Cântarul molilor</h3>

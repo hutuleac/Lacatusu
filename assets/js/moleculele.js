@@ -1,6 +1,7 @@
 import { initPage, mountQuest, pickQuestions, $, $$, shuffle } from './common.js';
 import { BANK } from '../data/bank.js';
 import { COL } from './draw.js';
+import { mountSteps } from './steps.js';
 initPage();
 
 const SHOW = ['H2', 'Cl2', 'HCl', 'H2O', 'NH3', 'CH4', 'O2', 'N2'];
@@ -83,3 +84,43 @@ $$('[data-bin]').forEach(bin => bin.onclick = () => {
 });
 
 mountQuest($('#quest'), 'moleculele', () => pickQuestions(BANK.moleculele, 7));
+
+/* ---------- Pas cu pas: H și Cl pun în comun o pereche ---------- */
+{
+  const CL = [380, 130], HY = 139, HX0 = 110, R = 58;
+  // Cl: 3 perechi (sus, dreapta, jos) și electronul nepereche spre stânga; H își aduce electronul sub el
+  const clE = [[-100, -80], [-10, 10], [80, 100]].flat().map(d => [CL[0] + R * Math.cos(d * Math.PI / 180), CL[1] + R * Math.sin(d * Math.PI / 180)]);
+  const shared = [322, 121], HX = shared[0] - R; // electronul lui H ajunge la (322, 139)
+  const dot = (x, y, c, id = '') => `<circle ${id && `id="${id}"`} cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="7" fill="${c}"/>`;
+  const atom = (x, y, sym) => `<circle cx="${x}" cy="${y}" r="34" fill="#1a2440" stroke="${COL.acc}" stroke-opacity=".4"/><text x="${x}" y="${y + 12}" text-anchor="middle" font-size="32" font-weight="800" fill="#eef1f8">${sym}</text>`;
+  const T = (id, t, c, o = 0) => `<text id="${id}" x="260" y="244" text-anchor="middle" font-size="20" font-weight="800" fill="${c}" opacity="${o}">${t}</text>`;
+  // legat, perechea stă la x 322; mutăm desenul ca molecula să fie la mijloc (260)
+  $('#hclSvg').innerHTML = '<g transform="translate(-62 0)">' +
+    `<circle id="duH" cx="${HX}" cy="${HY}" r="74" fill="none" stroke="${COL.e}" stroke-width="2.5" stroke-dasharray="6 6" opacity="0"/>` +
+    `<circle id="ocCl" cx="${CL[0]}" cy="${CL[1]}" r="74" fill="none" stroke="#4ade9b" stroke-width="2.5" stroke-dasharray="6 6" opacity="0"/>` +
+    `<g id="clAt">${atom(...CL, 'Cl')}<g id="clE">${clE.map(([x, y]) => dot(x, y, COL.e)).join('')}</g>${dot(...shared, COL.e, 'eCl')}</g>` +
+    `<g id="hAt" transform="translate(${HX0 - HX} 0)">${atom(HX, HY, 'H')}${dot(HX + R, HY, '#ff6b5e', 'eH')}</g>` +
+    `<line id="bond" x1="${HX + 34}" y1="${HY - 4}" x2="${CL[0] - 34}" y2="${CL[1] + 4}" stroke="#eef1f8" stroke-width="6" stroke-linecap="round" opacity="0"/></g>` +
+    T('w0', 'H: 1 electron · Cl: 7 pe ultimul strat', '#eef1f8', 1) + T('w1', 'o pereche comună', COL.e) + T('w2', 'H: dublet · Cl: octet', '#4ade9b') + T('w3', 'H–Cl', '#eef1f8');
+  mountSteps($('#hclSvg').parentElement, {
+    steps: [
+      ['Atomii', 'H are un singur electron (roșu). Cl are 7 electroni pe ultimul strat (galbeni). Amândurora le lipsește câte unul.'],
+      ['Se apropie', 'Amândoi sunt nemetale și amândoi vor un electron. Niciunul nu cedează, așa că se apropie.'],
+      ['Perechea', 'Electronul lui H și electronul nepereche al lui Cl formează o pereche comună. Ea aparține ambilor atomi.'],
+      ['Dublet și octet', 'Cu perechea comună, H numără 2 electroni (dublet, ca heliul). Cl numără 8 (octet, ca argonul).'],
+      ['Liniuța', 'Perechea comună se desenează ca o liniuță: H–Cl. Așa s-a format molecula de acid clorhidric.'],
+    ],
+    build(tl) {
+      tl.addLabel('s0').to('#eH, #eCl', { attr: { r: 11 }, yoyo: true, repeat: 1, duration: .35 }, 's0')
+        .addLabel('s1', '+=.4').to('#hAt', { x: 0, duration: 1.2, ease: 'power2.inOut' }, 's1')
+        .addLabel('s2', '+=.3').to('#w0', { opacity: 0, duration: .3 }, 's2').to('#w1', { opacity: 1, duration: .3 }, 's2+=.2')
+        .to('#eH, #eCl', { attr: { r: 10 }, yoyo: true, repeat: 1, duration: .35 }, 's2')
+        .addLabel('s3', '+=.4').to('#duH', { opacity: 1 }, 's3').to('#ocCl', { opacity: 1 }, 's3+=.5')
+        .to('#w1', { opacity: 0, duration: .3 }, 's3').to('#w2', { opacity: 1, duration: .3 }, 's3+=.2')
+        .addLabel('s4', '+=.6').to('#duH, #ocCl, #eH, #eCl', { opacity: 0, duration: .4 }, 's4').to('#bond', { opacity: 1 }, 's4+=.3')
+        .to('#w2', { opacity: 0, duration: .3 }, 's4').to('#w3', { opacity: 1, duration: .3 }, 's4+=.3')
+        .addLabel('s5', '+=.6');
+    },
+    final() { $('#hAt').removeAttribute('transform'); ['eH', 'eCl', 'w0'].forEach(id => $('#' + id).setAttribute('opacity', 0)); ['bond', 'w3'].forEach(id => $('#' + id).setAttribute('opacity', 1)); },
+  });
+}

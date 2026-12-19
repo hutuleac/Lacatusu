@@ -2,20 +2,50 @@ import { initPage, mountQuest, pickQuestions, $, $$, shuffle } from './common.js
 import { BANK } from '../data/bank.js';
 import { MASS, molarMass, parseFormula, sub } from './elements.js';
 import { fmt } from './fmt.js';
+import { mountSteps } from './steps.js';
 initPage();
 const COLORS = { H: '#eef1f8', C: '#7d88a6', N: '#3a6dff', O: '#ff6b5e', S: '#ffd23f', Fe: '#d9823b', Al: '#a9b4c9', Ca: '#4ade9b', Cu: '#e07a5f', Mg: '#c08bff', Na: '#b48cff', Cl: '#3ddc84' };
 const ink = el => ['H', 'S', 'Al'].includes(el) ? '#0b1020' : '#fff';
 
-/* ---------- Hero: atomi vs masă în apă ---------- */
-$('#heroBar').innerHTML = `
-  <text x="20" y="30" fill="#a7b1c9" font-size="16">după numărul de atomi</text>
-  <rect x="20" y="42" width="347" height="48" rx="8" fill="${COLORS.H}"/><rect x="371" y="42" width="169" height="48" rx="8" fill="${COLORS.O}"/>
-  <text x="193" y="73" text-anchor="middle" font-weight="800" fill="#0b1020">H · 2 atomi</text><text x="455" y="73" text-anchor="middle" font-weight="800" fill="#fff">O · 1</text>
-  <text x="20" y="140" fill="#a7b1c9" font-size="16">după masă</text>
-  <rect x="20" y="152" width="58" height="48" rx="8" fill="${COLORS.H}"><animate attributeName="width" from="347" to="58" dur="1.6s" fill="freeze" calcMode="spline" keySplines=".16 1 .3 1"/></rect>
-  <rect x="82" y="152" width="458" height="48" rx="8" fill="${COLORS.O}"><animate attributeName="x" from="371" to="82" dur="1.6s" fill="freeze" calcMode="spline" keySplines=".16 1 .3 1"/><animate attributeName="width" from="169" to="458" dur="1.6s" fill="freeze" calcMode="spline" keySplines=".16 1 .3 1"/></rect>
-  <text x="311" y="183" text-anchor="middle" font-weight="800" fill="#fff">O · 16 g din 18 g = 88,9%</text>
-  <text x="20" y="232" fill="#eef1f8" font-weight="700">H: 2 g din 18 g = 11,1%</text>`;
+/* ---------- Hero: fierul dintr-o tonă de Fe₂O₃, în pași ---------- */
+{
+  const nFe = 2, nO = 3, mFe = nFe * MASS.Fe, mO = nO * MASS.O, M = mFe + mO, pc = mFe / M * 100, kg = 1000 * mFe / M;
+  const X = 20, W = 516, G = 4, wA = W * nFe / (nFe + nO), wM = W * mFe / M; // lățimi după atomi și după masă
+  const T = (id, x, y, t, o = 0, ex = '') => `<text id="${id}" x="${x}" y="${y}" opacity="${o}" ${ex}>${t}</text>`;
+  $('#heroBar').innerHTML = `<g font-weight="800" text-anchor="middle">
+    ${T('k0', X, 30, 'după numărul de atomi', 1, 'text-anchor="start" fill="#a7b1c9" font-size="16" font-weight="400"')}
+    <rect x="${X}" y="42" width="${wA}" height="48" rx="8" fill="${COLORS.Fe}"/><rect x="${X + wA + G}" y="42" width="${W - wA}" height="48" rx="8" fill="${COLORS.O}"/>
+    ${T('a1', X + wA / 2, 73, `Fe · ${nFe} atomi`, 1, 'fill="#0b1020"')}${T('a2', X + wA + G + (W - wA) / 2, 73, `O · ${nO} atomi`, 1, 'fill="#0b1020"')}
+    ${T('k1', X, 140, 'după masă', 0, 'text-anchor="start" fill="#a7b1c9" font-size="16" font-weight="400"')}
+    <rect id="mb1" x="${X}" y="152" width="${wA}" height="48" rx="8" fill="${COLORS.Fe}" opacity="0"/><rect id="mb2" x="${X + wA + G}" y="152" width="${W - wA}" height="48" rx="8" fill="${COLORS.O}" opacity="0"/>
+    ${T('m1', X + wM / 2, 183, `Fe · ${nFe} · ${MASS.Fe} = ${mFe} g`, 0, 'fill="#0b1020"')}${T('m2', X + wM + G + (W - wM) / 2, 183, `${mO} g`, 0, 'fill="#0b1020"')}
+    ${T('r0', 280, 236, `Fe₂O₃: ${mFe} + ${mO} = ${M} g`, 0, 'fill="#eef1f8" font-size="20"')}
+    ${T('r1', 280, 236, `Fe: ${mFe} / ${M} = ${fmt(pc)}%`, 0, 'fill="#ffd23f" font-size="20"')}
+    ${T('r2', 280, 236, `1 t Fe₂O₃ → ${fmt(kg)} kg de fier`, 0, 'fill="#4ade9b" font-size="20"')}</g>`;
+  $('#heroBar').setAttribute('aria-label', `Fe₂O₃ are ${nFe} atomi de fier și ${nO} de oxigen, dar fierul e ${fmt(pc)}% din masă: o tonă dă ${fmt(kg)} kg de fier`);
+  mountSteps($('#heroBar').parentElement, {
+    steps: [
+      ['Atomii', `Minereul de fier conține Fe₂O₃. În formulă sunt ${nFe} atomi de Fe și ${nO} de O: oxigenul pare mai mult.`],
+      ['Masa', `Dar un atom de Fe cântărește ${MASS.Fe}, iar unul de O doar ${MASS.O}. Fierul: ${nFe} · ${MASS.Fe} = ${mFe}. Oxigenul: ${nO} · ${MASS.O} = ${mO}.`],
+      ['Totalul', `Masa moleculară: ${mFe} + ${mO} = ${M}. Din ${M} g de Fe₂O₃, ${mFe} g sunt fier.`],
+      ['Procentul', `Fier: ${mFe} / ${M} · 100 = ${fmt(pc)}%. Cu numărătoarea atomilor ar fi ieșit doar ${fmt(nFe / (nFe + nO) * 100)}%.`],
+      ['O tonă', `Din 1000 kg de Fe₂O₃ pur scoți ${fmt(pc)}% din 1000 = ${fmt(kg)} kg de fier. Minereul adevărat are și steril, deci dă mai puțin.`],
+    ],
+    build(tl) {
+      tl.addLabel('s0').to({}, { duration: .8 })
+        .addLabel('s1').to('#k1, #mb1, #mb2', { opacity: 1, duration: .4 }, 's1')
+        .to('#mb1', { attr: { width: wM }, duration: 1.2, ease: 'power3.out' }, 's1+=.3')
+        .to('#mb2', { attr: { x: X + wM + G, width: W - wM }, duration: 1.2, ease: 'power3.out' }, '<')
+        .to('#m1, #m2', { opacity: 1, duration: .4 })
+        .addLabel('s2', '+=.4').to('#r0', { opacity: 1 }, 's2')
+        .addLabel('s3', '+=.6').to('#r0', { opacity: 0, duration: .3 }, 's3').to('#r1', { opacity: 1, duration: .4 }, 's3+=.2')
+        .addLabel('s4', '+=.6').to('#r1', { opacity: 0, duration: .3 }, 's4').to('#r2', { opacity: 1, duration: .4 }, 's4+=.2')
+        .addLabel('s5', '+=.6');
+    },
+    final() { ['k1', 'mb1', 'mb2', 'm1', 'm2', 'r2'].forEach(id => $('#' + id).setAttribute('opacity', 1));
+      $('#mb1').setAttribute('width', wM); $('#mb2').setAttribute('x', X + wM + G); $('#mb2').setAttribute('width', W - wM); },
+  });
+}
 
 /* ---------- Laborator: compoziție ---------- */
 const SUBS = ['H₂O', 'CO₂', 'Fe₂O₃', 'CaCO₃', 'Al₂S₃', 'CuO', 'MgO', 'H₂SO₄'];

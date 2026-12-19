@@ -469,3 +469,8 @@ svg[data-tip],svg [data-tip],[data-tip]:not(.term){cursor:help}
 .map .leaflet-control-attribution{background:rgba(11,16,32,.8);color:#a9b4c9}
 .map .leaflet-control-attribution a{color:#5ad1ff}
 @media (max-width:600px){.map{height:300px}}
+/* figuri JSXGraph (matematică): temă închisă, tragerea nu derulează pagina */
+main .jxgbox{width:100%;aspect-ratio:1;max-height:460px;background:var(--s1);border:1px solid var(--line);border-radius:var(--r);touch-action:none}
+main .jxgbox.wide{aspect-ratio:4/3}
+main .jxgbox.nojxg{display:grid;place-items:center;aspect-ratio:auto;min-height:120px;padding:20px;text-align:center}
+main .jxgbox .JXGtext{font-family:var(--font);font-weight:700}

@@ -199,6 +199,73 @@ IST_UNITS = [
     ]),
 ]
 
+# Programa de matematică, clasa a VII-a (OMEN 3393/2017). U4 și U5 păstrează lecțiile site-ului vechi.
+MAT_UNITS = [
+    ("Mulțimea numerelor reale", "Unitatea 1", [
+        ("radacina-patrata", "Rădăcina pătrată. Estimarea ei", "Ce latură are un pătrat cu aria de 2 m²?", "√"),
+        ("radicali", "Scoaterea și introducerea factorilor sub radical", "De ce √12 e totuna cu 2√3?", "√a"),
+        ("numere-reale", "Numere iraționale. Mulțimea numerelor reale", "Se poate scrie √2 ca fracție?", "ℝ"),
+        ("modul-ordonare", "Modulul. Compararea și ordonarea numerelor reale", "Care e mai mare: 3√2 sau 2√3?", "|x|"),
+        ("operatii-reale", "Operații cu numere reale. Raționalizarea", "Cum scapi de radical de la numitor?", "±"),
+        ("medii", "Media aritmetică ponderată și media geometrică", "Cum se calculează media la purtare… și la teză?", "x̄"),
+        ("reale-recap", "Recapitulare: numere reale", "Ești gata de test?", "✓"),
+        ("teste-u1", "Teste recapitulative, unitatea 1", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+    ("Ecuații și sisteme de ecuații liniare", "Unitatea 2", [
+        ("ecuatii", "Ecuații de forma ax + b = 0", "Ce număr ascunde x când 3x + 5 = 20?", "x"),
+        ("sisteme", "Sisteme de două ecuații. Substituția și reducerea", "Câte găini și câți iepuri sunt în curte?", "{"),
+        ("probleme-ecuatii", "Probleme rezolvate cu ecuații și sisteme", "Cum transformi o problemă în ecuație?", "?"),
+        ("ecuatii-recap", "Recapitulare: ecuații și sisteme", "Ești gata de test?", "✓"),
+        ("teste-u2", "Teste recapitulative, unitatea 2", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+    ("Elemente de organizare a datelor", "Unitatea 3", [
+        ("produs-cartezian", "Produsul cartezian. Sistemul de axe", "Cum găsești o navă în jocul de vapoare?", "×"),
+        ("distanta-puncte", "Distanța dintre două puncte în plan", "Cât de departe e școala, în linie dreaptă?", "↔"),
+        ("dependente", "Dependențe funcționale: tabele și grafice", "Cât costă 7 kg de mere, după grafic?", "↗"),
+        ("statistica", "Date statistice. Poligonul frecvențelor", "Ce notă a luat cea mai mare parte a clasei?", "▥"),
+        ("date-recap", "Recapitulare: organizarea datelor", "Ești gata de test?", "✓"),
+        ("teste-u3", "Teste recapitulative, unitatea 3", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+    ("Patrulaterul", "Unitatea 4", [
+        ("patrulaterul-convex", "Patrulaterul convex. Suma măsurilor unghiurilor", "De ce fac unghiurile oricărei foi rupte în patru colțuri tot 360°?", "360°"),
+        ("paralelogramul", "Paralelogramul. Proprietăți", "Ce figură apare când două linii de tramvai se încrucișează?", "▱"),
+        ("linia-mijlocie", "Linia mijlocie în triunghi. Centrul de greutate", "În ce punct ții un triunghi de carton în echilibru pe un creion?", "△"),
+        ("dreptunghiul", "Dreptunghiul. Proprietăți", "Cum verifică un tâmplar că o ramă are colțurile drepte, fără echer?", "▭"),
+        ("rombul", "Rombul. Proprietăți", "Ce au în comun Coloana Infinită, zmeul și un covor oltenesc?", "◇"),
+        ("patratul", "Pătratul. Proprietăți", "Indicatorul galben „Drum cu prioritate” e romb sau pătrat?", "□"),
+        ("trapezul", "Trapezul. Linia mijlocie în trapez", "Ce legătură are aparatul acrobaților de la circ cu geometria?", "⏢"),
+        ("perimetre-arii", "Perimetre și arii", "De ce un paralelogram „strâmb” are aceeași arie ca un dreptunghi?", "A"),
+        ("patrulaterul", "Recapitulare: Patrulaterul", "Ești gata de testul despre patrulatere?", "✓"),
+        ("teste-u4", "Teste recapitulative, unitatea 4", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+    ("Cercul", "Unitatea 5", [
+        ("coarde-arce", "Cercul. Coarde și arce. Proprietăți", "De ce o pizza tăiată „în stea” are felii egale?", "◯"),
+        ("unghi-inscris", "Unghi înscris în cerc", "De unde vezi poarta sub același unghi, oriunde ai sta pe un arc?", "∠"),
+        ("tangente", "Tangente la cerc", "În ce direcție zboară ciocanul când atletul îi dă drumul?", "⊥"),
+        ("poligoane-regulate", "Poligoane regulate înscrise în cerc", "Cum desenezi un hexagon perfect doar cu un compas?", "⬡"),
+        ("lungimea-aria", "Lungimea cercului și aria discului", "Ce pizza e mai avantajoasă: una mică sau una mare?", "π"),
+        ("cercul", "Recapitulare: Cercul", "Ești gata de testul despre cerc?", "✓"),
+        ("teste-u5", "Teste recapitulative, unitatea 5", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+    ("Asemănarea triunghiurilor", "Unitatea 6", [
+        ("segmente-proportionale", "Segmente proporționale. Paralele echidistante", "Cum împarți o scândură în 7 părți egale fără riglă gradată?", "a:b"),
+        ("thales", "Teorema lui Thales și reciproca", "Cum a măsurat Thales piramida după umbră?", "∥"),
+        ("triunghiuri-asemenea", "Triunghiuri asemenea. Teorema fundamentală", "De ce o fotografie mărită nu se deformează?", "∼"),
+        ("criterii-asemanare", "Criteriile de asemănare. Aplicații", "Cât de înalt e un copac, dacă știi cât e umbra ta?", "≈"),
+        ("asemanare-recap", "Recapitulare: asemănarea", "Ești gata de test?", "✓"),
+        ("teste-u6", "Teste recapitulative, unitatea 6", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+    ("Relații metrice în triunghiul dreptunghic", "Unitatea 7", [
+        ("proiectii", "Proiecții ortogonale. Teorema înălțimii", "Ce umbră lasă un băț la amiază?", "⊥"),
+        ("teorema-catetei", "Teorema catetei", "Ce legătură are o catetă cu proiecția ei?", "c²"),
+        ("pitagora", "Teorema lui Pitagora și reciproca", "Cum făceau egiptenii un unghi drept cu o sfoară cu noduri?", "a²+b²"),
+        ("trigonometrie", "Sinus, cosinus, tangentă, cotangentă", "Cât de abruptă e o pantă de 10%?", "sin"),
+        ("rezolvare-triunghi", "Rezolvarea triunghiului dreptunghic", "Cât de lungă trebuie să fie scara pompierilor?", "△"),
+        ("metrice-recap", "Recapitulare: relații metrice", "Ești gata de test?", "✓"),
+        ("teste-u7", "Teste recapitulative, unitatea 7", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+]
+
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E"
            "%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E"
            "%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E")
@@ -208,6 +275,8 @@ LIBS = {
     "gsap": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"},
     "leaflet": {"leaflet": "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet-src.esm.js"},
     "matter": {"matter-js": "https://cdn.jsdelivr.net/npm/matter-js@0.20.0/+esm"},
+    "jsxgraph": {"jsxgraph": "https://cdn.jsdelivr.net/npm/jsxgraph@1.14.4/distrib/jsxgraphcore.mjs"},
+    "katex": {"katex": "https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.mjs"},
 }
 
 
@@ -297,6 +366,14 @@ ICONS = {
     "avion": '<path d="M32 6v52M8 32l24-6 24 6M22 54l10-4 10 4"/>',
     # glob
     "glob": '<circle cx="32" cy="32" r="24"/><ellipse cx="32" cy="32" rx="10" ry="24"/><path d="M8 32h48M12 20h40M12 44h40"/>',
+    # matematică: radical, balanță-ecuație, grafic, patrulater, cerc, triunghiuri asemenea, triunghi dreptunghic
+    "radical": '<path d="M6 36l8-4 10 22L38 10h22"/>',
+    "ecuatie": '<path d="M32 10v44M18 54h28M10 20h44M10 20l-6 12h12zM54 20l-6 12h12z"/>',
+    "grafic": '<path d="M8 6v50h50"/><path d="M14 48l12-14 10 6 18-24"/>',
+    "patrulater": '<path d="M10 50L18 14h36l-8 36z"/><path d="M10 50L54 14" opacity=".5"/>',
+    "cerc": '<circle cx="32" cy="32" r="24"/><path d="M32 32l17-17M14 48l36-2" /><circle cx="32" cy="32" r="2" fill="currentColor"/>',
+    "asemanare": '<path d="M4 54l14-24 14 24z"/><path d="M28 54l14-44 18 44z" opacity=".7"/>',
+    "pitagora": '<path d="M12 52V16l36 36z"/><path d="M12 44h8v8"/>',
     "fluid": '<path d="M12 10l4 46h32l4-46"/><path d="M14 30c6-3 12 3 18 0s12-3 18 0"/><rect x="24" y="22" width="16" height="14" rx="2"/><path d="M32 44v8M28 48l4 4 4-4"/>',
 }
 COLORS = ["var(--e)", "var(--acc)", "var(--p)", "var(--ok)", "var(--e)", "var(--acc)", "var(--p)"]
@@ -337,6 +414,13 @@ SUBJECTS = {
         search="Caută: alianțe, 1918, tratat, Unire…", bonus="",
         tagline="Secolul XX pe hartă: războaie mondiale, Marea Unire, dictaturi și democrații, lumea de azi.",
         desc="Lecții interactive gratuite de istorie pentru clasa a VII-a: marile alianțe, Primul Război Mondial, România în război și Marea Unire, tratatele de pace și noua hartă a Europei, cu hărți, cronologii și misiuni."),
+    "matematica-7": dict(
+        name="Matematică", short="Matematică 7", grade="clasa a VII-a", src=ROOT / "content" / "matematica-7", js="matematica/", units=MAT_UNITS,
+        icons=["radical", "ecuatie", "grafic", "patrulater", "cerc", "asemanare", "pitagora"], icon="patrulater",
+        lead="Șapte unități, ca în programă. Alege una sau caută direct ce te interesează.",
+        search="Caută: romb, arie, trapez, unghi…", bonus="",
+        tagline="Numere reale, ecuații, patrulatere, cercul și asemănarea, cu figuri pe care le tragi cu degetul.",
+        desc="Lecții interactive gratuite de matematică pentru clasa a VII-a: patrulaterul convex, paralelogramul, dreptunghiul, rombul, pătratul, trapezul, perimetre și arii, cu figuri interactive, exerciții și teste."),
 }
 for S in SUBJECTS.values():
     built = {p.stem for p in S["src"].glob("*.html")}
@@ -412,7 +496,7 @@ def home_page():
         f'<span class="st">{lessons(S)}</span></a></li>\n'
         for d, S in SUBJECTS.items())
     return (head("Învață altfel: lecții interactive pentru gimnaziu",
-                 "Lecții interactive gratuite pentru gimnaziu, după manual: chimie, fizică, biologie și istorie pentru clasa a VII-a, cu laboratoare, animații și teste.")
+                 "Lecții interactive gratuite pentru gimnaziu, după manual: chimie, fizică, biologie, istorie și matematică pentru clasa a VII-a, cu laboratoare, animații și teste.")
             .replace('href="../assets', 'href="assets') +
             f"""<header class="top"><div class="wrap"><a href="index.html">Învață altfel</a></div></header>
 <main><div class="wrap">

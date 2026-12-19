@@ -1,0 +1,124 @@
+<!--{"gsap":true,"jsxgraph":true,"short":"Patrulaterul convex","desc":"Lecție interactivă de matematică, clasa a VII-a: patrulaterul, convex sau concav, laturi, unghiuri și diagonale, suma unghiurilor de 360°. Cu animație în pași, figură pe care o tragi cu degetul și exerciții.","nav":[["ce-e","Ce e"],["convex","Convex sau concav"],["laborator","Laboratorul"],["elemente","Elemente"],["suma","Suma de 360°"],["probleme","Probleme"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce fac unghiurile oricărei foi rupte în patru colțuri tot 360°?</h1>
+      <p class="lead">Ia o foaie, taie-o strâmb, în ce patru colțuri vrei. Rupe colțurile și lipește-le cu vârfurile în același punct: acoperă exact un cerc întreg. Nu e noroc, e o teoremă, și o demonstrezi cu o singură linie.</p>
+    </div>
+    <div class="panel figure"><svg id="heroQ" viewBox="0 0 400 320" role="img" aria-label="Un patrulater tăiat de diagonala AC în două triunghiuri; unghiurile lui se adună la 360 de grade"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Un patrulater convex are trei unghiuri de 70°, 80° și 100°. Cât măsoară al patrulea?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>90°</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>110°</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>290°</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Suma unghiurilor e 360°, deci al patrulea are 360° − (70° + 80° + 100°) = 360° − 250° = 110°. De ce 360°? Animația de sus îți arată pas cu pas.</p></div></div>
+  </div>
+</div></section>
+
+<section id="ce-e"><div class="wrap">
+  <h2 class="in-view">Ce este un patrulater</h2>
+  <p class="lead in-view">Ia patru puncte A, B, C, D, oricare trei necoliniare, și unește-le în ordine: AB, BC, CD, DA. Dacă laturile AB și CD nu se ating, iar BC și DA nici ele, ai obținut <b>patrulaterul ABCD</b>.</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Notarea</b><span>literele vârfurilor, în ordine circulară: ABCD = BCDA = DCBA. Ordinea spune ce vârfuri unești.</span></div>
+    <div class="case"><b>Nu e patrulater</b><span>dacă trei vârfuri sunt coliniare sau dacă două laturi se taie, ca o fundiță în formă de X.</span></div>
+    <div class="case"><b>Cuvântul</b><span>vine din latină: <i>quattuor</i> înseamnă „patru”, iar <i>latus</i> înseamnă „latură”.</span></div>
+  </div>
+</div></section>
+
+<section id="convex"><div class="wrap">
+  <h2 class="in-view">Convex sau concav</h2>
+  <p class="lead in-view">Prelungește o latură până devine dreaptă. Dacă, oricare latură ai alege, celelalte două vârfuri rămân de aceeași parte a dreptei, patrulaterul e <b>convex</b>.</p>
+  <div class="duo in-view">
+    <div class="def"><b>Convex</b> (latină <i>convexus</i>, „bombat”): dreapta oricăror două vârfuri alăturate nu separă celelalte două vârfuri. Diagonalele se taie în interior.</div>
+    <div class="def"><b>Concav</b> (latină <i>concavus</i>, „scobit”): are un colț „scobit”, cu unghiul de peste 180°. O diagonală iese în afara figurii.</div>
+  </div>
+  <p class="in-view">Toate patrulaterele din această unitate (paralelogram, dreptunghi, romb, pătrat, trapez) sunt convexe.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: trage de vârfuri</h2>
+  <p class="lead in-view">Mută punctele A, B, C, D. Programul măsoară unghiurile și le adună. Încearcă să faci un patrulater concav: ce se întâmplă cu suma?</p>
+  <div class="lab">
+    <div class="figure"><div class="jxgbox" id="qLab" data-fallback="Figura interactivă nu s-a putut încărca. Pentru un patrulater convex, suma unghiurilor e mereu 360°."></div></div>
+    <div class="ctrl">
+      <div class="formula" style="font-size:1.2rem;margin:4px 0" id="qSum" aria-live="polite"></div>
+      <div class="def" id="qTxt" style="margin:0" aria-live="polite"></div>
+      <div class="row"><button class="btn ghost" id="qDiag" aria-pressed="false">Arată diagonalele</button><button class="btn ghost" id="qReset">Pornește din nou</button></div>
+    </div>
+  </div>
+  <p class="note">Unghiurile sunt măsurate de program și rotunjite la grad. Un unghi mai mare de 180° apare doar la patrulaterele concave.</p>
+</div></section>
+
+<section id="elemente"><div class="wrap">
+  <h2 class="in-view">Laturi, unghiuri și diagonale</h2>
+  <p class="lead in-view">Un patrulater are 4 laturi, 4 unghiuri și 2 diagonale. Întoarce cartonașele.</p>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Laturi consecutive</small>au un vârf comun</div><div class="b"><small>În ABCD</small>AB și BC, BC și CD, CD și DA, DA și AB</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Laturi opuse</small>n-au niciun vârf comun</div><div class="b"><small>În ABCD</small>AB și CD; AD și BC</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Unghiuri opuse</small>n-au nicio latură comună</div><div class="b"><small>În ABCD</small>∢A și ∢C; ∢B și ∢D</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Diagonale</small>unesc două vârfuri opuse</div><div class="b"><small>În ABCD</small>AC și BD. Din greacă: <i>dia</i> = „prin”, <i>gonia</i> = „unghi”.</div></div></button>
+  </div>
+</div></section>
+
+<section id="suma"><div class="wrap">
+  <h2 class="in-view">Teorema: suma unghiurilor este 360°</h2>
+  <div class="formula in-view">∢A + ∢B + ∢C + ∢D = 360°</div>
+  <p class="lead in-view">De ce? Diagonala AC taie patrulaterul în două triunghiuri, iar în fiecare triunghi unghiurile fac 180°.</p>
+  <div data-steps><ol class="steps">
+    <li>În △ABC: ∢BAC + ∢B + ∢BCA = 180°.</li>
+    <li>În △ADC: ∢DAC + ∢D + ∢DCA = 180°.</li>
+    <li>Adunăm: (∢BAC + ∢DAC) + ∢B + (∢BCA + ∢DCA) + ∢D = 360°.</li>
+    <li>Dar ∢BAC + ∢DAC = ∢A și ∢BCA + ∢DCA = ∢C, deci <b>∢A + ∢B + ∢C + ∢D = 360°</b>.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: unghiuri direct proporționale cu 2, 3, 3 și 4</h3>
+    <div data-steps><ol class="steps">
+      <li>∢A/2 = ∢B/3 = ∢C/3 = ∢D/4 = 360°/(2 + 3 + 3 + 4) = 360°/12 = <b>30°</b>.</li>
+      <li>∢A = 60°, ∢B = ∢C = 90°, ∢D = 120°. Verificare: 60 + 90 + 90 + 120 = 360.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask in-view">
+    <h3>Exemplu: perimetre și diagonală</h3>
+    <p>În ABCD, P(ABD) = 30 cm, P(BCD) = 26 cm, iar perimetrul patrulaterului e 40 cm. Cât e BD?</p>
+    <div data-steps><ol class="steps">
+      <li>P(ABD) + P(BCD) = (AB + BC + CD + DA) + 2 · BD: diagonala apare în ambele triunghiuri.</li>
+      <li>30 + 26 = 40 + 2 · BD, deci 2 · BD = 16 cm și <b>BD = 8 cm</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: ∢A = x, ∢B = 2x, ∢C = x + 20°, ∢D = 2x − 20°. Cât măsoară ∢B?</h3>
+    <div class="row" data-check="120" data-yes="Corect: 6x = 360°, x = 60°, deci ∢B = 120°. Unghiurile sunt 60°, 120°, 80° și 100°." data-no="Nu chiar. Adună: x + 2x + x + 20 + 2x − 20 = 6x = 360°. Află x, apoi dublează-l."><input class="num" type="text" inputmode="decimal" aria-label="Unghiul B, în grade"><span class="mute">°</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask in-view" style="margin-top:32px">
+    <h3>Prima Olimpiadă Internațională de Matematică a fost în România</h3>
+    <p style="margin:0">În iulie 1959, la Brașov și București, s-au întâlnit elevi din șapte țări: România, Bulgaria, Cehoslovacia, Germania de Est, Polonia, Ungaria și URSS. De atunci, olimpiada se ține în fiecare an, în altă țară.</p>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Patrulaterul ABCD</b>: patru vârfuri, oricare trei necoliniare; laturile AB și CD, BC și DA nu se taie.</div>
+    <div><b>Convex</b>: dreapta oricărei laturi lasă celelalte vârfuri de aceeași parte. <b>Concav</b>: are un colț „scobit”.</div>
+    <div><b>Elemente</b>: 4 laturi, 4 unghiuri, 2 diagonale; laturi și unghiuri opuse sau consecutive.</div>
+    <div><b>Suma unghiurilor</b> unui patrulater convex: 360°, pentru că diagonala îl taie în două triunghiuri.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>

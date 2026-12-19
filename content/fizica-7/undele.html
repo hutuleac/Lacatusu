@@ -1,0 +1,89 @@
+<!--{"gsap":true,"short":"Unde mecanice","desc":"Lecție interactivă de fizică, clasa a VII-a: unda mecanică, unde transversale și longitudinale, lungimea de undă, viteza de propagare v = λ · ν, unda transportă energie, nu materie. Cu animație în pași și coardă cu frecvență reglabilă.","nav":[["unda","Unda"],["tipuri","Transversale și longitudinale"],["formula","λ și v"],["laborator","Laborator"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ce pleacă din locul unde arunci pietricica în lac?</h1>
+      <p class="lead">Cercurile fug spre mal, dar o frunză de pe apă doar urcă și coboară pe loc. Nu pleacă apa, pleacă <b>perturbația</b>, cu energia ei. Asta e o <b>undă mecanică</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="heroUn" viewBox="0 0 400 320" role="img" aria-label="O undă trece de-a lungul unei corzi; un punct marcat urcă și coboară pe loc, în timp ce unda înaintează"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Pe stadion, spectatorii fac „valul”: se ridică și se așază pe rând. Ce înaintează pe stadion?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Spectatorii</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Doar forma valului</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Aerul de pe stadion</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Fiecare om stă pe locul lui și doar se ridică și se așază. Înaintează mișcarea, transmisă de la vecin la vecin. Exact așa merge o undă.</p></div></div>
+  </div>
+</div></section>
+
+<section id="unda"><div class="wrap">
+  <h2 class="in-view">Ce e o undă</h2>
+  <p><b>Unda mecanică</b> e o oscilație care se propagă din aproape în aproape într-un mediu elastic: fiecare particulă o trage după ea pe vecina. Unda transportă <b>energie</b>, nu materie. Fără mediu, de exemplu în vid, unda mecanică nu se poate propaga.</p>
+</div></section>
+
+<section id="tipuri"><div class="wrap">
+  <h2 class="in-view">Transversale și longitudinale</h2>
+  <div class="duo">
+    <div class="ask" style="margin:0"><h3>Transversale</h3><p style="margin:0">Particulele oscilează <b>perpendicular</b> pe direcția de propagare: coarda scuturată, valurile de pe apă (în mare parte). Au creste și văi.</p></div>
+    <div class="ask" style="margin:0"><h3>Longitudinale</h3><p style="margin:0">Particulele oscilează <b>pe direcția</b> de propagare: un resort lung împins de la un capăt, sunetul în aer. Au comprimări și rarefieri.</p></div>
+  </div>
+</div></section>
+
+<section id="formula"><div class="wrap">
+  <h2 class="in-view">Lungimea de undă și viteza</h2>
+  <p><b>Lungimea de undă</b>, λ (lambda), e distanța parcursă de undă într-o perioadă: de exemplu, între două creste vecine. Într-o perioadă T unda înaintează cu λ, deci:</p>
+  <div class="formula in-view" style="font-size:clamp(1.6rem,5vw,2.6rem);margin:18px 0">v = λ / T = λ · ν</div>
+  <p>Viteza depinde de mediu, nu de cât de repede scuturi. Dacă scuturi mai des (ν mai mare), undele ies mai scurte (λ mai mic), iar viteza rămâne aceeași.</p>
+  <div class="ask try">
+    <h3>Rândul tău: sunetul de 680 Hz merge prin aer cu 340 m/s. Ce lungime de undă are, în cm?</h3>
+    <div class="row" data-check="50" data-yes="Corect: 340 / 680 = 0,5 m = 50 cm." data-no="λ = v / ν, apoi trece în centimetri."><input class="num" type="text" inputmode="decimal" aria-label="Lungimea de undă în centimetri"><span class="mute">cm</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: scutură coarda</h2>
+  <p class="lead in-view">Unda merge pe coardă cu 2 m/s. Alege cât de des scuturi și tipul undei. Urmărește punctul roșu.</p>
+  <div class="lab">
+    <div class="figure"><svg id="unLab" viewBox="0 0 320 220" role="img" aria-label="Coardă sau resort pe care se propagă o undă"></svg></div>
+    <div class="ctrl">
+      <b>Frecvența</b>
+      <div class="seg" id="unF" role="group" aria-label="Frecvența"><button data-v="0.5">0,5 Hz</button><button data-v="1" aria-pressed="true">1 Hz</button><button data-v="2">2 Hz</button></div>
+      <b>Tipul</b>
+      <div class="seg" id="unT" role="group" aria-label="Tipul undei"><button data-v="0" aria-pressed="true">transversală</button><button data-v="1">longitudinală</button></div>
+      <div class="formula" style="font-size:1.2rem;margin:4px 0" id="unRead" aria-live="polite"></div>
+      <div class="def" id="unTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">Desenul: 1 m = 50 px. Valorile sunt calculate cu λ = v / ν.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Unda duce apa la mal.”</div><div class="b"><small>Corect</small>Duce energia; apa oscilează aproape pe loc.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Scuturi mai des, unda merge mai repede.”</div><div class="b"><small>Corect</small>Viteza ține de mediu; se scurtează λ.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Sunetul e o undă transversală.”</div><div class="b"><small>Corect</small>În aer e longitudinală.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Unda mecanică</b>: oscilație propagată într-un mediu; transportă energie, nu materie.</div>
+    <div><b>Transversală</b>: perpendicular; <b>longitudinală</b>: pe direcția de propagare.</div>
+    <div><b>v = λ · ν = λ / T</b>; viteza depinde de mediu.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>

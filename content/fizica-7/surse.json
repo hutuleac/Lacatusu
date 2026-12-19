@@ -154,5 +154,33 @@
   "lucrul-energie": [
     "Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Lucrul mecanic. Energie”.",
     "Faptele și sursele lor sunt în fiecare lecție a unității."
+  ],
+  "oscilatii": [
+    "Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Unde mecanice. Sunetul”: oscilații mecanice, mărimi caracteristice.",
+    "<a href=\"https://en.wikipedia.org/wiki/Pendulum\">Pendulum</a> (Wikipedia): povestea candelabrului din Pisa, după Viviani, scrisoarea lui Galilei din 1602 și ceasul lui Huygens din 1656.",
+    "<a href=\"https://en.wikipedia.org/wiki/Pendulum_(mechanics)\">Pendulum (mechanics)</a> (Wikipedia): T = 2π√(l/g) pentru unghiuri mici.",
+    "Mișcarea din laborator e calculată în cod cu g = 9,8 N/kg."
+  ],
+  "undele": [
+    "Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Unde mecanice. Sunetul”: unde mecanice, mărimi caracteristice.",
+    "<a href=\"https://en.wikipedia.org/wiki/Mechanical_wave\">Mechanical wave</a>, <a href=\"https://en.wikipedia.org/wiki/Transverse_wave\">Transverse wave</a> și <a href=\"https://en.wikipedia.org/wiki/Longitudinal_wave\">Longitudinal wave</a> (Wikipedia).",
+    "Valorile din laborator sunt calculate în cod; desenele sunt schematice."
+  ],
+  "sunetul": [
+    "Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Unde mecanice. Sunetul”: producerea și propagarea sunetului, ecoul.",
+    "<a href=\"https://en.wikipedia.org/wiki/Speed_of_sound\">Speed of sound</a> (Wikipedia): 331 m/s la 0 °C, 343 m/s la 20 °C, circa 1 480 m/s în apă, circa 5 960 m/s în oțel.",
+    "<a href=\"https://en.wikipedia.org/wiki/Robert_Boyle\">Robert Boyle</a> (Wikipedia): experimentele cu pompa de vid din 1660, inclusiv sunetul care se stinge în vas.",
+    "<a href=\"https://en.wikipedia.org/wiki/Bell_X-1\">Bell X-1</a> (Wikipedia): primul zbor supersonic, Chuck Yeager, 14 octombrie 1947."
+  ],
+  "caracteristicile-sunetului": [
+    "Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Unde mecanice. Sunetul”: caracteristicile sunetului, infrasunete și ultrasunete.",
+    "<a href=\"https://en.wikipedia.org/wiki/Hearing_range\">Hearing range</a> (Wikipedia): omul circa 20–20 000 Hz, câinele 67–45 000 Hz, liliacul 2 000–110 000 Hz, elefantul 16–12 000 Hz.",
+    "<a href=\"https://en.wikipedia.org/wiki/Sound_pressure\">Sound pressure</a> (Wikipedia): niveluri sonore tipice, în decibeli.",
+    "<a href=\"https://en.wikipedia.org/wiki/A440_(pitch_standard)\">A440</a> (Wikipedia): nota La de 440 Hz.",
+    "Sunetele din laborator sunt generate în browser (Web Audio); desenele sunt schematice."
+  ],
+  "sunetul-recap": [
+    "Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Unde mecanice. Sunetul”.",
+    "Faptele și sursele lor sunt în fiecare lecție a unității."
   ]
 }

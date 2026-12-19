@@ -1,0 +1,98 @@
+<!--{"gsap":true,"short":"Sunetul. Propagarea","desc":"Lecție interactivă de fizică, clasa a VII-a: sunetul ca undă mecanică longitudinală, propagarea prin aer, apă și solide, viteza sunetului, sunetul nu trece prin vid, ecoul și sonarul, distanța până la fulger. Cu animație în pași și laborator.","nav":[["sursa","Sursa"],["vid","Prin vid?"],["viteza","Viteza"],["laborator","Laborator"],["ecoul","Ecoul"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cât de departe a căzut fulgerul?</h1>
+      <p class="lead">Lumina fulgerului ajunge la tine aproape instantaneu. Tunetul vine din urmă, cu circa 340 de metri în fiecare secundă. Numără secundele dintre ele și afli distanța. Sunetul e o <b>undă mecanică</b>, mult mai lentă decât lumina.</p>
+    </div>
+    <div class="panel figure"><svg id="heroSu" viewBox="0 0 400 320" role="img" aria-label="Un clopoțel sună sub un clopot de sticlă; când se scoate aerul, undele sonore dispar"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">În filme, navele care explodează în spațiu fac un zgomot puternic. Ar auzi asta un astronaut aflat în apropiere?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Da, și mai tare decât pe Pământ</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Nu, în vid sunetul nu se propagă</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Da, dar mai încet</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Sunetul are nevoie de un mediu: aer, apă sau un solid. Între nave e aproape vid. Explozia s-ar vedea, dar nu s-ar auzi.</p></div></div>
+  </div>
+</div></section>
+
+<section id="sursa"><div class="wrap">
+  <h2 class="in-view">De unde vine sunetul</h2>
+  <p>Orice sunet pornește de la un corp care <b>vibrează</b>: coarda de chitară, membrana difuzorului, corzile vocale. Corpul împinge și trage aerul de lângă el, iar aerul se comprimă și se rarefiază pe rând. Aceste comprimări și rarefieri ajung la timpanul tău: sunetul e o <b>undă longitudinală</b>.</p>
+</div></section>
+
+<section id="vid"><div class="wrap">
+  <h2 class="in-view">Sunetul prin vid</h2>
+  <p>În 1660, Robert Boyle a pus un ceas care ticăia într-un vas de sticlă și a scos aerul cu o pompă: ticăitul s-a auzit tot mai slab. Fără aer, sunetul n-are prin ce să meargă. Animația de sus arată experimentul, cu un clopoțel.</p>
+</div></section>
+
+<section id="viteza"><div class="wrap">
+  <h2 class="in-view">Viteza sunetului</h2>
+  <div class="scroll-x"><table class="tbl">
+    <thead><tr><th>Mediul</th><th>Viteza (aproximativ)</th></tr></thead>
+    <tbody>
+      <tr><td>aer, 0 °C</td><td>331 m/s</td></tr>
+      <tr><td>aer, 20 °C</td><td>343 m/s (la probleme: 340 m/s)</td></tr>
+      <tr><td>apă</td><td>1 480 m/s</td></tr>
+      <tr><td>oțel</td><td>circa 5 960 m/s</td></tr>
+    </tbody>
+  </table></div>
+  <p style="margin-top:14px">În solide sunetul e cel mai rapid, de aceea în filmele vechi se lipea urechea de șină ca să auzi trenul. Primul avion care a zburat mai repede decât sunetul a fost Bell X-1, pilotat de Chuck Yeager, la 14 octombrie 1947.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: numără după fulger</h2>
+  <p class="lead in-view">Ai văzut fulgerul. Alege câte secunde au trecut până la tunet.</p>
+  <div class="lab">
+    <div class="figure"><svg id="suLab" viewBox="0 0 320 200" role="img" aria-label="Distanța dintre tine și fulger, cu frontul undei sonore"></svg></div>
+    <div class="ctrl">
+      <div class="row"><button class="btn ghost" id="suM">− 1 s</button><span class="zread" id="suT" style="font-size:1.6rem;min-width:4ch;text-align:center"></span><button class="btn ghost" id="suP">+ 1 s</button></div>
+      <div class="row"><button class="btn" id="suGo">⚡ fulger</button></div>
+      <div class="formula" style="font-size:1.2rem;margin:4px 0" id="suRead" aria-live="polite"></div>
+      <div class="def" id="suTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">v = 340 m/s. Regula rapidă: împarte secundele la 3 și afli kilometrii.</p>
+</div></section>
+
+<section id="ecoul"><div class="wrap">
+  <h2 class="in-view">Ecoul</h2>
+  <p>Sunetul se <b>reflectă</b> pe obstacole mari: pereți de stâncă, clădiri. Sunetul reflectat, auzit separat de cel inițial, e <b>ecoul</b>. Sunetul merge până la obstacol și înapoi, deci:</p>
+  <div class="formula in-view" style="font-size:clamp(1.5rem,5vw,2.4rem);margin:18px 0">d = v · t / 2</div>
+  <p>Pe asta se bazează sonarul navelor, care măsoară adâncimea mării, și orientarea liliecilor și a delfinilor.</p>
+  <div class="ask try">
+    <h3>Rândul tău: auzi ecoul unui strigăt după 3 s. La câți metri e stânca? (v = 340 m/s)</h3>
+    <div class="row" data-check="510" data-yes="Corect: 340 · 3 / 2 = 510 m." data-no="Nu uita: sunetul face drumul de două ori."><input class="num" type="text" inputmode="decimal" aria-label="Distanța în metri"><span class="mute">m</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„La ecou, d = v · t.”</div><div class="b"><small>Corect</small>Dus-întors: d = v · t / 2.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Sunetul e mai rapid în aer, că e mai ușor.”</div><div class="b"><small>Corect</small>E mai rapid în solide și în lichide.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„În spațiu exploziile se aud.”</div><div class="b"><small>Corect</small>În vid sunetul nu se propagă.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Sunetul</b>: undă mecanică longitudinală, produsă de un corp care vibrează.</div>
+    <div>Nu trece prin <b>vid</b>; e mai rapid în solide (aer ≈ 340 m/s).</div>
+    <div><b>d = v · t</b>; la <b>ecou</b>, d = v · t / 2.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>

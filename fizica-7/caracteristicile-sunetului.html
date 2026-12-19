@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Caracteristicile sunetului · Fizică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de fizică, clasa a VII-a: înălțimea sunetului și frecvența, intensitatea și amplitudinea, decibelii, timbrul, domeniul de audibilitate, infrasunete și ultrasunete. Cu animație în pași și generator de sunet în pagină.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Fizică 7 <span class="crumb">/ Caracteristicile sunetului</span></a>
+  <nav aria-label="Secțiuni"><a href="#inaltimea">Înălțimea</a><a href="#intensitatea">Intensitatea</a><a href="#timbrul">Timbrul</a><a href="#laborator">Ascultă</a><a href="#auz">Ce auzim</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce sună altfel aceeași notă la pian și la vioară?</h1>
+      <p class="lead">Un sunet are trei „semnături”: <b>înălțimea</b> (gros sau subțire), <b>intensitatea</b> (încet sau tare) și <b>timbrul</b> (al cui e). Pianul și vioara cântă același La, de 440 Hz, dar cu timbre diferite.</p>
+    </div>
+    <div class="panel figure"><svg id="heroCs" viewBox="0 0 400 320" role="img" aria-label="Trei forme de undă: frecvență mai mare, amplitudine mai mare și o formă cu armonice, pentru înălțime, intensitate și timbru"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Un fluier pentru câini scoate un sunet de 25 000 Hz. Ce se întâmplă când suflă stăpânul?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Aud și stăpânul, și câinele</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Aude doar câinele</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Nu aude nimeni</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Omul aude până la circa 20 000 Hz; peste e ultrasunet. Câinii aud până la circa 45 000 Hz.</p></div></div>
+  </div>
+</div></section>
+
+<section id="inaltimea"><div class="wrap">
+  <h2 class="in-view">Înălțimea: frecvența</h2>
+  <p>Un sunet e cu atât mai <b>înalt</b> (subțire), cu cât frecvența lui e mai mare. Vocea unui copil e mai înaltă decât a unui adult; coarda scurtă și subțire a chitarei, mai înaltă decât cea groasă. Nota La după care se acordă instrumentele are 440 Hz.</p>
+</div></section>
+
+<section id="intensitatea"><div class="wrap">
+  <h2 class="in-view">Intensitatea: amplitudinea</h2>
+  <p>Un sunet e cu atât mai <b>tare</b>, cu cât amplitudinea oscilațiilor e mai mare: lovești mai tare toba, membrana ei vibrează mai larg. Nivelul sonor se măsoară în <b>decibeli</b> (dB).</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(4,1fr)">
+    <div class="case"><b>0 dB</b><span>pragul auzului</span></div>
+    <div class="case"><b>≈ 30 dB</b><span>șoaptă</span></div>
+    <div class="case"><b>≈ 60 dB</b><span>conversație</span></div>
+    <div class="case"><b>≈ 130 dB</b><span>pragul durerii</span></div>
+  </div>
+  <p class="mute" style="margin-top:12px">Zgomotul puternic și de durată (căștile date tare ore întregi) poate afecta auzul pentru totdeauna.</p>
+</div></section>
+
+<section id="timbrul"><div class="wrap">
+  <h2 class="in-view">Timbrul</h2>
+  <p>Un instrument nu scoate doar frecvența de bază, ci și <b>armonice</b>: frecvențe de 2, 3, 4… ori mai mari, mai slabe. Amestecul lor dă forma undei și <b>timbrul</b>: după el recunoști vocea unui prieten la telefon.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: generatorul de sunet</h2>
+  <p class="lead in-view">Alege frecvența, tăria și forma, apoi apasă „ascultă”. Pune volumul telefonului la mic.</p>
+  <div class="lab">
+    <div class="figure"><svg id="csLab" viewBox="0 0 320 200" role="img" aria-label="Forma undei sonore alese"></svg></div>
+    <div class="ctrl">
+      <b>Frecvența</b>
+      <div class="seg" id="csF" role="group" aria-label="Frecvența"><button data-v="110">110 Hz</button><button data-v="440" aria-pressed="true">440 Hz</button><button data-v="1760">1 760 Hz</button></div>
+      <b>Tăria</b>
+      <div class="seg" id="csA" role="group" aria-label="Tăria"><button data-v="0.04">încet</button><button data-v="0.12" aria-pressed="true">mai tare</button></div>
+      <b>Timbrul</b>
+      <div class="seg" id="csW" role="group" aria-label="Timbrul"><button data-v="0" aria-pressed="true">sinus, pur</button><button data-v="1">cu armonice</button></div>
+      <div class="row"><button class="btn" id="csGo">▶ ascultă 1 s</button></div>
+      <div class="def" id="csTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="auz"><div class="wrap">
+  <h2 class="in-view">Ce auzim și ce nu</h2>
+  <p>Omul aude, aproximativ, între <b>20 Hz și 20 000 Hz</b>: domeniul de audibilitate. Cu vârsta, limita de sus scade. Sub 20 Hz sunt <b>infrasunetele</b> (cutremure, elefanții care comunică), peste 20 000 Hz sunt <b>ultrasunetele</b> (liliecii, ecografia, sonarul).</p>
+  <div id="ranges"></div>
+  <p class="note">Domenii aproximative de auz, după Wikipedia („Hearing range”), pe scară logaritmică.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Sunetul înalt e sunetul tare.”</div><div class="b"><small>Corect</small>Înalt = frecvență mare; tare = amplitudine mare.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Ultrasunetele sunt sunete foarte tari.”</div><div class="b"><small>Corect</small>Sunt sunete cu frecvență peste 20 000 Hz.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Același La sună identic la orice instrument.”</div><div class="b"><small>Corect</small>Diferă timbrul, adică armonicele.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Înălțimea</b> ← frecvența. <b>Intensitatea</b> ← amplitudinea (dB). <b>Timbrul</b> ← armonicele.</div>
+    <div>Omul aude <b>20–20 000 Hz</b>.</div>
+    <div>Sub: <b>infrasunete</b>; peste: <b>ultrasunete</b>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="sunetul-recap.html">Mai departe: Recapitulare: unde și sunet →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de fizică pentru clasa a VII-a (2017), unitatea „Unde mecanice. Sunetul”: caracteristicile sunetului, infrasunete și ultrasunete.</li><li><a href="https://en.wikipedia.org/wiki/Hearing_range">Hearing range</a> (Wikipedia): omul circa 20–20 000 Hz, câinele 67–45 000 Hz, liliacul 2 000–110 000 Hz, elefantul 16–12 000 Hz.</li><li><a href="https://en.wikipedia.org/wiki/Sound_pressure">Sound pressure</a> (Wikipedia): niveluri sonore tipice, în decibeli.</li><li><a href="https://en.wikipedia.org/wiki/A440_(pitch_standard)">A440</a> (Wikipedia): nota La de 440 Hz.</li><li>Sunetele din laborator sunt generate în browser (Web Audio); desenele sunt schematice.</li></ul></div></footer>
+<script type="module" src="../assets/js/fizica/caracteristicile-sunetului.js"></script>
+</body>
+</html>

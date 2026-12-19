@@ -1,0 +1,92 @@
+<!--{"gsap":true,"short":"Oscilații mecanice","desc":"Lecție interactivă de fizică, clasa a VII-a: mișcarea oscilatorie, poziția de echilibru, elongația, amplitudinea, perioada și frecvența, pendulul gravitațional și cel elastic. Cu animație în pași și pendul cu cronometru.","nav":[["oscilatia","Oscilația"],["marimi","Mărimi"],["laborator","Laborator"],["pendulul","Pendulul"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce are un leagăn propriul lui ritm?</h1>
+      <p class="lead">Împinge-l mai tare sau mai încet: dus-întorsul durează cam la fel. Leagănul e un <b>pendul</b>, iar ritmul lui, <b>perioada</b>, depinde de lungimea lanțurilor, nu de cât de tare îl împingi.</p>
+    </div>
+    <div class="panel figure"><svg id="heroOs" viewBox="0 0 400 320" role="img" aria-label="Un pendul oscilează între două poziții extreme; se marchează poziția de echilibru, amplitudinea și o perioadă"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Pe un leagăn stă un copil ușor, apoi un adult greu. Lanțurile sunt aceleași. Cum e perioada?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Mai mare pentru adult</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>Mai mică pentru adult</button>
+      <button class="opt" data-ok="1"><span class="k">C</span>Aproape aceeași</button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> Perioada pendulului nu depinde de masă, doar de lungime (și de g). Verifică în laborator.</p></div></div>
+  </div>
+</div></section>
+
+<section id="oscilatia"><div class="wrap">
+  <h2 class="in-view">Mișcarea oscilatorie</h2>
+  <p>Un corp <b>oscilează</b> când se mișcă de o parte și de alta a unei <b>poziții de echilibru</b>, repetând mișcarea. Pendulul, greutatea atârnată de un resort, coarda de chitară, aripile unei albine.</p>
+  <p>Ce îl readuce mereu spre echilibru? La pendul, greutatea; la resort, forța elastică. Ajuns la echilibru, corpul are viteză și trece mai departe: de aceea oscilează.</p>
+</div></section>
+
+<section id="marimi"><div class="wrap">
+  <h2 class="in-view">Mărimile oscilației</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Elongația, y</b><span>depărtarea față de poziția de echilibru, la un moment dat.</span></div>
+    <div class="case"><b>Amplitudinea, A</b><span>elongația maximă.</span></div>
+    <div class="case"><b>Perioada, T</b><span>timpul unei oscilații complete (dus-întors), în secunde: T = t / n.</span></div>
+    <div class="case"><b>Frecvența, ν</b><span>numărul de oscilații pe secundă, în hertzi (Hz): ν = n / t = 1 / T.</span></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: aripile unei albine fac 2 300 de bătăi în 10 s. Ce frecvență au?</h3>
+    <div class="row" data-check="230" data-yes="Corect: 2 300 / 10 = 230 Hz. De aici bâzâitul." data-no="ν = n / t."><input class="num" type="text" inputmode="decimal" aria-label="Frecvența în hertzi"><span class="mute">Hz</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: pendulul și cronometrul</h2>
+  <p class="lead in-view">Alege lungimea firului și corpul. Pornește pendulul și numără oscilațiile.</p>
+  <div class="lab">
+    <div class="figure"><svg id="osLab" viewBox="0 0 300 300" role="img" aria-label="Pendul care oscilează, cu contorul de oscilații"></svg></div>
+    <div class="ctrl">
+      <b>Lungimea firului</b>
+      <div class="seg" id="osL" role="group" aria-label="Lungimea"><button data-v="0.25">25 cm</button><button data-v="1" aria-pressed="true">1 m</button><button data-v="2.25">2,25 m</button></div>
+      <b>Corpul</b>
+      <div class="seg" id="osM" role="group" aria-label="Corpul"><button data-v="0.1" aria-pressed="true">bilă de 100 g</button><button data-v="1">bilă de 1 kg</button></div>
+      <div class="row"><button class="btn" id="osGo">▶ pornește</button></div>
+      <div class="formula" style="font-size:1.2rem;margin:4px 0" id="osRead" aria-live="polite"></div>
+      <div class="def" id="osTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">Mișcarea e calculată cu T = 2π√(l / g), g = 9,8 N/kg, pentru unghiuri mici și fără frecări. Formula nu e în programă; o folosim doar ca să meargă desenul corect.</p>
+</div></section>
+
+<section id="pendulul"><div class="wrap">
+  <h2 class="in-view">Pendulul în istorie</h2>
+  <p>Potrivit lui Vincenzo Viviani, elevul său, tânărul Galileo Galilei a observat în catedrala din Pisa că un candelabru se legăna în același ritm, oricât de larg ar fi fost leagănul. A scris despre faptul că perioada nu depinde de amplitudine într-o scrisoare din 1602. În 1656, Christiaan Huygens a construit primul ceas cu pendul, de zeci de ori mai precis decât ceasurile de dinainte.</p>
+  <p>Pendulul elastic e un corp atârnat de un resort. Perioada lui crește dacă pui un corp mai greu sau un resort mai moale: aici masa contează.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„O oscilație = de la o margine la cealaltă.”</div><div class="b"><small>Corect</small>O oscilație completă e dus-întors: înapoi în aceeași poziție, mergând în același sens.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Pendulul greu are perioada mai mare.”</div><div class="b"><small>Corect</small>Perioada pendulului gravitațional nu depinde de masă.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Amplitudinea e distanța dintre margini.”</div><div class="b"><small>Corect</small>E de la echilibru până la o margine: jumătate din ea.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Oscilație</b>: mișcare dus-întors în jurul poziției de echilibru.</div>
+    <div><b>A</b> = elongația maximă; <b>T = t / n</b> (s); <b>ν = 1 / T</b> (Hz).</div>
+    <div>Perioada pendulului depinde de <b>lungime</b>, nu de masă.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>

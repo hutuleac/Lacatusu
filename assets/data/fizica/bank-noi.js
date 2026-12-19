@@ -119,3 +119,44 @@ Object.assign(MORE, {
  {"id":"le1","t":"match","q":"Potrivește mărimea cu formula.","pairs":[["lucrul mecanic","L = F · d"],["puterea","P = L / t"],["randamentul","η = Lu / Lc"],["energia cinetică","Ec = m v² / 2"]],"e":"Formulele unității 3."},
  {"id":"le2","t":"mcq","q":"Care unitate NU e a energiei sau a lucrului mecanic?","o":["J","kJ","W","N · m"],"a":2,"e":"Wattul e unitatea puterii."}
 ]});
+Object.assign(MORE, {
+"oscilatii": [
+ {"id":"os1","t":"num","q":"Un pendul face 20 de oscilații complete în 40 s. Cât e perioada, în s?","a":2,"u":"s","e":"T = t / n = 40 / 20 = 2 s."},
+ {"id":"os2","t":"num","q":"Perioada unei oscilații e 0,25 s. Cât e frecvența, în Hz?","a":4,"u":"Hz","e":"ν = 1 / T = 1 / 0,25 = 4 Hz."},
+ {"id":"os3","t":"mcq","q":"Amplitudinea este:","o":["timpul unei oscilații","numărul de oscilații pe secundă","depărtarea maximă față de poziția de echilibru","lungimea firului"],"a":2,"e":"Elongația maximă."},
+ {"id":"os4","t":"tf","q":"Perioada unui pendul (la unghiuri mici) nu depinde de masa corpului atârnat.","a":true,"e":"Depinde de lungimea firului și de g."},
+ {"id":"os5","t":"mcq","q":"Ca un pendul să oscileze mai încet (perioadă mai mare):","o":["scurtezi firul","lungești firul","pui un corp mai greu","îl împingi mai tare"],"a":1,"e":"Pendulul lung are perioada mai mare."},
+ {"id":"os6","t":"mcq","q":"Hertzul (Hz) înseamnă:","o":["o oscilație pe minut","o oscilație pe secundă","o secundă pe oscilație","un metru pe secundă"],"a":1,"e":"1 Hz = 1 oscilație/s."},
+ {"id":"os7","t":"tf","q":"Oscilațiile unui leagăn lăsat liber se sting din cauza frecărilor.","a":true,"e":"Energia se pierde treptat; sunt oscilații amortizate."}
+],
+"undele": [
+ {"id":"un1","t":"num","q":"O undă are viteza 340 m/s și frecvența 170 Hz. Cât e lungimea de undă, în m?","a":2,"u":"m","e":"λ = v / ν = 340 / 170 = 2 m."},
+ {"id":"un2","t":"mcq","q":"Unda transportă:","o":["materie","energie, fără să transporte materie","doar aer","doar apă"],"a":1,"e":"Particulele oscilează pe loc; energia pleacă mai departe."},
+ {"id":"un3","t":"mcq","q":"În unda longitudinală, particulele oscilează:","o":["perpendicular pe direcția de propagare","pe direcția de propagare","în cerc","deloc"],"a":1,"e":"Ca la un resort lung împins de la un capăt: comprimări și rarefieri."},
+ {"id":"un4","t":"tf","q":"Unda de pe o coardă scuturată în sus și în jos este transversală.","a":true,"e":"Coarda oscilează perpendicular pe direcția în care fuge unda."},
+ {"id":"un5","t":"num","q":"Pe un lac, crestele valurilor sunt la 0,5 m una de alta și trec 4 pe secundă. Ce viteză au valurile, în m/s?","a":2,"u":"m/s","e":"v = λ · ν = 0,5 · 4 = 2 m/s."},
+ {"id":"un6","t":"mcq","q":"Lungimea de undă este distanța:","o":["parcursă de undă într-o perioadă","dintre sursă și ureche","parcursă într-o secundă","dintre două valuri oarecare"],"a":0,"e":"λ = v · T: drumul undei într-o perioadă, de exemplu între două creste vecine."},
+ {"id":"un7","t":"tf","q":"Undele mecanice se pot propaga și în vid.","a":false,"e":"Au nevoie de un mediu: aer, apă, solid."}
+],
+"sunetul": [
+ {"id":"su1","t":"num","q":"Vezi fulgerul și auzi tunetul după 3 s. La ce distanță e, în m? (v = 340 m/s)","a":1020,"u":"m","e":"d = v · t = 340 · 3 = 1 020 m."},
+ {"id":"su2","t":"num","q":"Strigi spre un perete de stâncă și auzi ecoul după 2 s. La ce distanță e peretele, în m? (v = 340 m/s)","a":340,"u":"m","e":"Sunetul merge dus-întors: d = 340 · 2 / 2 = 340 m."},
+ {"id":"su3","t":"mcq","q":"În ce mediu sunetul e cel mai rapid?","o":["aer","apă","oțel","vid"],"a":2,"e":"În solide e cel mai rapid; în vid nu se propagă."},
+ {"id":"su4","t":"tf","q":"Sunetul se propagă prin vid.","a":false,"e":"E o undă mecanică: are nevoie de mediu."},
+ {"id":"su5","t":"mcq","q":"Sunetul în aer este o undă:","o":["transversală","longitudinală","electromagnetică","staționară"],"a":1,"e":"Aerul e comprimat și rarefiat pe direcția de propagare."},
+ {"id":"su6","t":"num","q":"Un sonar trimite un semnal în mare și primește ecoul după 4 s. Ce adâncime are marea, în m? (v în apă = 1 500 m/s)","a":3000,"u":"m","e":"d = 1 500 · 4 / 2 = 3 000 m."},
+ {"id":"su7","t":"tf","q":"Vezi fulgerul înaintea tunetului pentru că lumina e mult mai rapidă decât sunetul.","a":true,"e":"Lumina ajunge practic instantaneu; sunetul face circa 3 s pe kilometru."}
+],
+"caracteristicile-sunetului": [
+ {"id":"cs1","t":"mcq","q":"Înălțimea sunetului depinde de:","o":["amplitudine","frecvență","timbru","viteză"],"a":1,"e":"Frecvență mare: sunet înalt (subțire)."},
+ {"id":"cs2","t":"mcq","q":"Omul aude sunete cu frecvența între aproximativ:","o":["2 Hz și 2 000 Hz","20 Hz și 20 000 Hz","200 Hz și 200 000 Hz","0 și 100 Hz"],"a":1,"e":"Sub 20 Hz: infrasunete; peste 20 000 Hz: ultrasunete."},
+ {"id":"cs3","t":"tf","q":"Liliecii folosesc ultrasunete ca să se orienteze.","a":true,"e":"Ecolocația: ascultă ecoul propriilor strigăte."},
+ {"id":"cs4","t":"mcq","q":"Aceeași notă cântată la pian și la vioară diferă prin:","o":["înălțime","timbru","frecvența principală","viteza sunetului"],"a":1,"e":"Timbrul vine din armonicele care se adaugă notei de bază."},
+ {"id":"cs5","t":"mcq","q":"Intensitatea (tăria) sunetului depinde mai ales de:","o":["amplitudine","frecvență","culoare","perioadă"],"a":0,"e":"Amplitudine mare: sunet tare."},
+ {"id":"cs6","t":"tf","q":"Un sunet de 30 000 Hz este un infrasunet.","a":false,"e":"E un ultrasunet: peste 20 000 Hz."},
+ {"id":"cs7","t":"num","q":"Nota La are 440 Hz. Câte oscilații face membrana difuzorului în 5 s?","a":2200,"e":"440 · 5 = 2 200 oscilații."}
+],
+"sunetul-recap": [
+ {"id":"sr1","t":"match","q":"Potrivește mărimea cu formula.","pairs":[["frecvența","ν = 1 / T"],["lungimea de undă","λ = v / ν"],["distanța ecoului","d = v · t / 2"]],"e":"Formulele unității 6."},
+ {"id":"sr2","t":"mcq","q":"Care sunet NU îl auzi?","o":["440 Hz","5 000 Hz","15 Hz","15 000 Hz"],"a":2,"e":"15 Hz e infrasunet."}
+]});

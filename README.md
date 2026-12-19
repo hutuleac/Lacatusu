@@ -1,8 +1,8 @@
 # Învață altfel · clasa a VII-a
 
-Lecții interactive de chimie și fizică pentru clasa a VII-a (12–13 ani), după programa școlară. Fiecare lecție are o animație în pași, laboratoare, jocuri, probleme pas cu pas și o misiune finală. Fiecare unitate are 10 teste recapitulative care dau notă ca la școală.
+Lecții interactive de chimie, fizică, biologie și istorie pentru clasa a VII-a (12–13 ani), după programa școlară. Fiecare lecție are o animație în pași, laboratoare, jocuri, probleme pas cu pas și o misiune finală. Fiecare unitate are 10 teste recapitulative care dau notă ca la școală.
 
-**Online:** https://hutuleac.github.io/Lacatusu/ (index comun), [Chimie 7](https://hutuleac.github.io/Lacatusu/chimie-7/), [Fizică 7](https://hutuleac.github.io/Lacatusu/fizica-7/)
+**Online:** https://hutuleac.github.io/Lacatusu/ (index comun), [Chimie 7](https://hutuleac.github.io/Lacatusu/chimie-7/), [Fizică 7](https://hutuleac.github.io/Lacatusu/fizica-7/), [Biologie 7](https://hutuleac.github.io/Lacatusu/biologie-7/), [Istorie 7](https://hutuleac.github.io/Lacatusu/istorie-7/)
 
 ## Chimie 7
 
@@ -40,6 +40,17 @@ Toate cele șapte unități, cu modele 3D din BodyParts3D (CC BY 4.0). Testele c
 | 6 · Reproducerea | Sistemul reproducător, Pubertatea, Dezvoltarea, Igiena, Recapitulare, Teste U6 |
 | 7 · Mecanisme de autoreglare | Homeostazia, Termoreglarea, Reglarea nervoasă și umorală, Recapitulare, Teste U7 |
 
+## Istorie 7
+
+| Unitate | Lecții |
+|---|---|
+| 1 · Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea | Marile alianțe, Primul Război Mondial, România în război, Tratatele de pace, Recapitulare, Teste U1 |
+| 2 · Perioada interbelică: o lume în schimbare | Viața cotidiană, Marea Criză, Democrație și totalitarism, Comunismul și nazismul, Recapitulare, Teste U2 |
+| 3 · Lumea în război | Agresiunea statelor totalitare, Al Doilea Război Mondial, România în război, Holocaustul, Recapitulare, Teste U3 |
+| 4 · Lumea postbelică | Reconstrucția, Războiul Rece, Uniunea Europeană, Lumea contemporană, Recapitulare, Teste U4 |
+
+Toate cele patru unități, după programa din 2017 (clasa a VII-a = secolul XX). Hărți Leaflet pe contururi Natural Earth (`assets/data/istorie/europa.json`, `lume.json`), cronologii și joc de ordonare în recapitulări (`recap.js`), calcule de date în `timp.js` și membrii UE în `ue.js`, cu teste. Testele cu notă se generează cu `tools/teste/teste_ist_uN.py`.
+
 ## Cum lucrezi
 
 ```sh
@@ -54,10 +65,14 @@ Site static: HTML, JavaScript fără framework, Three.js și GSAP de pe CDN (Mat
 
 - `content/<lecție>.html`: conținutul lecției, cu un comentariu JSON de metadate pe primul rând (`short`, `desc`, `nav`, opțional `three`, `gsap`, `js`).
 - `content/fizica-7/<lecție>.html` și `content/fizica-7/surse.json`: lecțiile de fizică și sursele lor.
-- `chimie-7/`, `fizica-7/`, `index.html`: pagini generate. Nu le edita direct, se suprascriu.
-- `tools/build.py`: materiile (`SUBJECTS`), lista lecțiilor (`UNITS`, `FIZ_UNITS`), antetul, navigarea, butonul spre lecția următoare, cuprinsul fiecărei materii și indexul comun.
+- `content/biologie-7/`, `content/istorie-7/`: lecțiile de biologie și istorie, cu `surse.json` proprii.
+- `chimie-7/`, `fizica-7/`, `biologie-7/`, `istorie-7/`, `index.html`: pagini generate. Nu le edita direct, se suprascriu.
+- `tools/build.py`: materiile (`SUBJECTS`), lista lecțiilor (`UNITS`, `FIZ_UNITS`, `BIO_UNITS`, `IST_UNITS`), antetul, navigarea, butonul spre lecția următoare, cuprinsul fiecărei materii și indexul comun.
 - `assets/js/fizica/`: lecțiile de fizică, `kit.js` (unelte comune) și formulele testate: `mech.js` (U1–U4), `fluids.js` (U5), `waves.js` (U6).
 - `assets/data/fizica/`: `bank.js` + `bank-noi.js` (misiunile), `teste-u1.js` … `teste-u6.js`.
+- `assets/js/biologie/`, `assets/data/biologie/`: lecțiile, modelele 3D (`assets/models/*.glb`), misiunile și testele U1–U7.
+- `assets/js/istorie/`, `assets/data/istorie/`: lecțiile, `harta.js`, `recap.js`, misiunile, testele U1–U4 și contururile hărților.
+- `tools/teste/`: generatoarele testelor cu notă de biologie și istorie.
 - `assets/js/<lecție>.js`: interacțiunile fiecărei lecții.
 - `assets/js/` module comune: `common.js` (pași, predicții, verificări, carduri, misiunea), `fx.js` (indicii proactive, confetti, animații de intrare, efect la apăsare), `explain.js` (explicații pentru termeni și particule, text SVG lizibil pe mobil), `steps.js` (`mountSteps`: animații în pași cu GSAP, cu butoane pe pași, glisor și stare de rezervă; în compușii ionici, metale, nemetale, învelișul de electroni, valență și formule), `elements.js` (date și calcule chimice), `draw.js` (SVG), `atom3d.js`, `crystal3d.js`, `molecule3d.js`, `ptable.js`, `ionlab.js`, `teste.js`.
 - `assets/data/`: `bank.js` (întrebările misiunilor; unitățile 1–2 în `bank-u12.js`), `teste-u1.js` … `teste-u4.js`, `tips.js` (explicațiile desenelor și graficelor, pe lecții).
@@ -71,15 +86,13 @@ Site static: HTML, JavaScript fără framework, Three.js și GSAP de pe CDN (Mat
 - Termenii subliniați punctat, particulele, desenele și graficele arată o explicație la atingere.
 - Textul din desene nu coboară sub 12 px.
 
-Progresul elevului (scoruri, note) se salvează doar în browser (`localStorage`), separat pe materie: `ia-chimie7`, `ia-fizica7`.
+Progresul elevului (scoruri, note) se salvează doar în browser (`localStorage`), separat pe materie: `ia-chimie7`, `ia-fizica7`, `ia-biologie7`, `ia-istorie7`.
 
-## Istorie 7
+## Backlog
 
-| Unitate | Lecții |
-|---|---|
-| 1 · Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea | Marile alianțe, Primul Război Mondial, România în război, Tratatele de pace, Recapitulare, Teste U1 |
-| 2 · Perioada interbelică: o lume în schimbare | Viața cotidiană, Marea Criză, Democrație și totalitarism, Comunismul și nazismul, Recapitulare, Teste U2 |
-| 3 · Lumea în război | Agresiunea statelor totalitare, Al Doilea Război Mondial, România în război, Holocaustul, Recapitulare, Teste U3 |
-| 4 · Lumea postbelică | Reconstrucția, Războiul Rece, Uniunea Europeană, Lumea contemporană, Recapitulare, Teste U4 |
+Toate lecțiile din programă sunt construite pentru cele patru materii. Rămân:
 
-Hărți Leaflet pe contururi Natural Earth (`assets/data/istorie/europa.json`), cronologie și convertor stil vechi / stil nou (`assets/js/istorie/timp.js`).
+1. **Verificare de specialitate.** Lecțiile de biologie și istorie nu au fost încă citite de un profesor (fiecare pagină o spune). Prioritar: Holocaustul, reproducerea, România în cele două războaie.
+2. **Programa de istorie.** Unitățile sunt luate din planificarea Corint 2024, făcută după programa din 2017; de comparat cu textul oficial al programei (anexa 2 la OMENCS 3393/2017).
+3. **Indexurile materiilor.** Verificarea de design semnalează iconițele așezate deasupra titlurilor; s-a decis să rămână. O schimbare se face o singură dată, în `index_page` din `tools/build.py`, pentru toate materiile.
+4. **Biblioteci, doar la nevoie:** KaTeX + mhchem, 3Dmol.js, JSXGraph (pentru o materie nouă, de exemplu matematica).

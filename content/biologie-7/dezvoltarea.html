@@ -1,0 +1,81 @@
+<!--{"gsap":true,"short":"De la o celulă la un bebeluș","desc":"Lecție interactivă de biologie, clasa a VII-a: dezvoltarea intrauterină, celula-ou, embrionul și fătul, placenta, cordonul ombilical și lichidul amniotic, durata sarcinii și nașterea, cu o cronologie pe săptămâni.","nav":[["etape","Etapele"],["placenta","Placenta"],["laborator","Cronologia"],["nasterea","Nașterea"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cât timp crește un copil înainte să se nască?</h1>
+      <p class="lead">Cam <b>38 de săptămâni</b> de la fecundație, adică vreo nouă luni. Medicii spun „40 de săptămâni”, pentru că numără de la ultima menstruație, cu două săptămâni mai devreme. În acest timp, o singură celulă ajunge un bebeluș de circa 50 cm.</p>
+    </div>
+    <div class="panel figure"><svg id="heroDe" viewBox="0 0 400 300" role="img" aria-label="Celula-ou, embrionul, fătul, bebelușul"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Cum respiră copilul în uter?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Respiră aer prin nas</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Primește oxigen din sângele mamei, prin placentă</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Nu are nevoie de oxigen</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Plămânii lui sunt plini cu lichid până la naștere. Oxigenul și hrana trec din sângele mamei în al lui prin placentă, fără ca cele două sânguri să se amestece.</p></div></div>
+  </div>
+</div></section>
+
+<section id="etape"><div class="wrap">
+  <h2 class="in-view">Etapele</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Celula-ou</b><span>se divide în timp ce coboară prin trompă și se fixează în peretele uterului.</span></div>
+    <div class="case"><b>Embrionul</b><span>primele opt săptămâni: se formează schițele tuturor organelor; inima începe să bată în a patra săptămână.</span></div>
+    <div class="case"><b>Fătul</b><span>de la a noua săptămână până la naștere: organele cresc și se maturizează.</span></div>
+  </div>
+</div></section>
+
+<section id="placenta"><div class="wrap">
+  <h2 class="in-view">Placenta și cordonul ombilical</h2>
+  <p><b>Placenta</b> e un organ care se formează în sarcină, lipit de peretele uterului. Prin ea trec din sângele mamei oxigen și hrană, iar înapoi pleacă dioxidul de carbon și deșeurile. Fătul e legat de placentă prin <b>cordonul ombilical</b>; ombilicul („buricul”) e locul unde a fost prins. Fătul plutește în <b>lichidul amniotic</b>, care îl apără de lovituri.</p>
+  <p>Unele substanțe trec și ele prin placentă: alcoolul, nicotina, unele medicamente și viruși. De aceea, în sarcină, mama trebuie să le evite.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Cronologia sarcinii</h2>
+  <p class="lead in-view">Trage glisorul prin săptămânile de la fecundație.</p>
+  <div class="lab">
+    <div class="figure"><svg id="dLab" viewBox="0 0 400 220" role="img" aria-label="Uterul și copilul, la săptămâna aleasă"></svg></div>
+    <div class="ctrl">
+      <input type="range" id="dSap" min="0" max="38" step="1" value="8" aria-label="Săptămâni de la fecundație">
+      <div class="def" id="dTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+  <p class="note">Desen schematic, nu la scară. Mărimile sunt rotunjite.</p>
+</div></section>
+
+<section id="nasterea"><div class="wrap">
+  <h2 class="in-view">Nașterea</h2>
+  <p>La termen, mușchii uterului încep să se contracte ritmic; hormonul <b>oxitocina</b>, eliberat de hipofiză, întărește contracțiile. Copilul iese, iar la primul plâns plămânii se umplu cu aer. Cordonul ombilical e tăiat, iar placenta se elimină puțin mai târziu. Laptele mamei hrănește apoi copilul și îi dă și anticorpi.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Sângele mamei curge prin vasele copilului.”</div><div class="b"><small>Corect</small>Nu se amestecă; substanțele trec prin peretele subțire al placentei.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Embrion și făt sunt același lucru.”</div><div class="b"><small>Corect</small>Embrion în primele 8 săptămâni, apoi făt.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Un pahar de vin nu-i face nimic fătului.”</div><div class="b"><small>Corect</small>Alcoolul trece prin placentă; în sarcină nu există o cantitate sigură.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Celula-ou → embrion</b> (8 săptămâni) <b>→ făt → naștere</b>, la circa 38 de săptămâni de la fecundație.</div>
+    <div><b>Placenta</b> și <b>cordonul ombilical</b>: oxigen și hrană de la mamă, deșeuri înapoi.</div>
+    <div><b>Lichidul amniotic</b> apără fătul; <b>oxitocina</b> întărește contracțiile la naștere.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>

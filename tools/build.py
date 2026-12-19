@@ -147,6 +147,14 @@ BIO_UNITS = [
         ("locomotia", "Recapitulare: locomoția", "Ești gata de test?", "✓"),
         ("teste-u5", "Teste recapitulative, unitatea 5", "10 teste cu notă, ca la sfârșitul unității", "10"),
     ]),
+    ("Reproducerea", "Unitatea 6", [
+        ("reproducerea", "Sistemul reproducător", "De ce sunt ovarele și testiculele și glande?", "⚭"),
+        ("pubertatea", "Pubertatea", "De ce crești 10 cm într-un an?", "↑"),
+        ("dezvoltarea", "De la o celulă la un bebeluș", "Cât timp crește un copil înainte să se nască?", "◔"),
+        ("igiena-reproducerii", "Igiena sistemului reproducător", "Ce vaccin te apără de un cancer?", "+"),
+        ("reproducere", "Recapitulare: reproducerea", "Ești gata de test?", "✓"),
+        ("teste-u6", "Teste recapitulative, unitatea 6", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
     ("Mecanisme de autoreglare", "Unitatea 7", [
         ("homeostazia", "Homeostazia", "Cum își păstrează corpul 37 °C și iarna, și vara?", "≡"),
         ("termoreglarea", "Termoreglarea", "De ce transpiri când alergi și tremuri când ți-e frig?", "°"),
@@ -235,6 +243,8 @@ ICONS = {
     "ochi": '<path d="M4 32c8-12 17-18 28-18s20 6 28 18c-8 12-17 18-28 18S12 44 4 32z"/><circle cx="32" cy="32" r="9"/><circle cx="32" cy="32" r="3" fill="currentColor"/>',
     # glandă cu picătură de hormon
     "glanda": '<path d="M20 12c-10 4-12 22-4 30s24 8 30-2 2-28-10-30-10 0-16 2z"/><path d="M48 44c-3 5-4 8-4 10a4 4 0 0 0 8 0c0-2-1-5-4-10z"/>',
+    # celulă cu nucleu
+    "celula": '<circle cx="32" cy="32" r="22"/><circle cx="36" cy="28" r="7"/>',
     # termometru
     "termo": '<rect x="26" y="8" width="12" height="36" rx="6"/><circle cx="32" cy="50" r="8"/><path d="M32 22v24"/>',
     # corp: siluetă
@@ -245,7 +255,7 @@ ICONS = {
     "os": '<path d="M18 46L46 18"/><circle cx="14" cy="44" r="6"/><circle cx="20" cy="50" r="6"/><circle cx="44" cy="14" r="6"/><circle cx="50" cy="20" r="6"/>',
     "fluid": '<path d="M12 10l4 46h32l4-46"/><path d="M14 30c6-3 12 3 18 0s12-3 18 0"/><rect x="24" y="22" width="16" height="14" rx="2"/><path d="M32 44v8M28 48l4 4 4-4"/>',
 }
-COLORS = ["var(--e)", "var(--acc)", "var(--p)", "var(--ok)", "var(--e)", "var(--acc)"]
+COLORS = ["var(--e)", "var(--acc)", "var(--p)", "var(--ok)", "var(--e)", "var(--acc)", "var(--p)"]
 
 ELEMENTS_BONUS = """<section class="bonus">
     <h2>Primele 20 de elemente</h2>
@@ -271,10 +281,10 @@ SUBJECTS = {
         desc="Lecții interactive gratuite de fizică pentru clasa a VII-a: echilibrul de translație și de rotație, pârghia, scripetele, centrul de greutate, presiunea, legea lui Pascal și legea lui Arhimede, cu laboratoare și teste."),
     "biologie-7": dict(
         name="Biologie", short="Biologie 7", grade="clasa a VII-a", src=ROOT / "content" / "biologie-7", js="biologie/", units=BIO_UNITS,
-        icons=["corp", "neuron", "ochi", "glanda", "os", "termo"],
-        lead="Corpul și celula, sistemul nervos, organele de simț, glandele endocrine și locomoția, cu modele 3D reale.",
+        icons=["corp", "neuron", "ochi", "glanda", "os", "celula", "termo"], icon="os",
+        lead="Toată materia: corpul și celula, sistemul nervos, simțurile, glandele, locomoția, reproducerea și autoreglarea, cu modele 3D reale.",
         search="Caută: ochi, ureche, hormon, os…", bonus="",
-        tagline="Simțurile, hormonii, oasele și mușchii, cu modele 3D reale pe care le întorci și le tai.",
+        tagline="De la celulă la sistemul nervos, hormoni și oase, cu modele 3D reale pe care le întorci și le tai.",
         desc="Lecții interactive gratuite de biologie pentru clasa a VII-a: neuronul, măduva, encefalul, ochiul, urechea, nasul, gustul, pielea, simțurile vertebratelor, glandele endocrine, oasele și mușchii, cu modele 3D, laboratoare și teste."),
 }
 for S in SUBJECTS.values():
@@ -346,7 +356,7 @@ def lessons(S):
 
 def home_page():
     cards = "".join(
-        f'<li><a href="{d}/index.html" data-subj="{d}"><span class="sy">{icon(S["icons"][-1])}</span>'
+        f'<li><a href="{d}/index.html" data-subj="{d}"><span class="sy">{icon(S.get("icon", S["icons"][-1]))}</span>'
         f'<b>{S["name"]}, {S["grade"]}</b><small>{S["tagline"]}</small>'
         f'<span class="st">{lessons(S)}</span></a></li>\n'
         for d, S in SUBJECTS.items())

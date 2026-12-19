@@ -1,0 +1,83 @@
+<!--{"gsap":true,"short":"Sistemul reproducător","desc":"Lecție interactivă de biologie, clasa a VII-a: rolul reproducerii, gonadele ca glande mixte (testiculele și ovarele), gameții, hormonii sexuali, organele reproducătoare interne, fecundația și celula-ou.","nav":[["rol","Rolul"],["gonadele","Gonadele"],["organele","Organele"],["laborator","Fecundația"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce sunt ovarele și testiculele și glande?</h1>
+      <p class="lead">Pentru că fac două lucruri. Produc <b>celulele reproducătoare</b>, ovulele și spermatozoizii, și varsă în sânge <b>hormoni sexuali</b>, care schimbă corpul la pubertate. De aceea sunt <b>glande mixte</b>, ca pancreasul.</p>
+    </div>
+    <div class="panel figure"><svg id="heroRp" viewBox="0 0 400 300" role="img" aria-label="Doi gameți se unesc și formează celula-ou"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Câți cromozomi are un gamet uman, față de o celulă obișnuită a corpului (46)?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Tot 46</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>23, jumătate</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>92, dublu</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> La fecundație, 23 de la mamă și 23 de la tată refac numărul de 46. De aceea semeni cu amândoi părinții.</p></div></div>
+  </div>
+</div></section>
+
+<section id="rol"><div class="wrap">
+  <h2 class="in-view">Rolul reproducerii</h2>
+  <p>Reproducerea nu e necesară pentru viața unui om, dar e necesară pentru continuarea speciei. La om ea este <b>sexuată</b>: un nou organism se formează din unirea a două celule reproducătoare, numite <b>gameți</b>, una de la fiecare părinte.</p>
+</div></section>
+
+<section id="gonadele"><div class="wrap">
+  <h2 class="in-view">Gonadele: glande mixte</h2>
+  <div class="cases" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Testiculele</b><span>produc <b>spermatozoizi</b> și hormonul <b>testosteron</b>.</span></div>
+    <div class="case"><b>Ovarele</b><span>produc <b>ovule</b> și hormonii <b>estrogeni</b> și <b>progesteron</b>.</span></div>
+  </div>
+  <p style="margin-top:18px">Gonadele sunt pornite de hormonii hipofizei, la începutul pubertății. Partea endocrină trimite hormoni în sânge; partea exocrină eliberează gameții.</p>
+</div></section>
+
+<section id="organele"><div class="wrap">
+  <h2 class="in-view">Organele interne</h2>
+  <div class="cases" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>La femeie</b><span><b>ovarele</b>; <b>trompele uterine</b>, care prind ovulul și unde are loc de obicei fecundația; <b>uterul</b>, un organ muscular în care se dezvoltă copilul; <b>vaginul</b>, care comunică cu exteriorul.</span></div>
+    <div class="case"><b>La bărbat</b><span><b>testiculele</b>, în afara cavității abdominale, unde temperatura e puțin mai mică; <b>căile spermatice</b>, care duc spermatozoizii; <b>glandele anexe</b>, ca prostata, care adaugă lichidul în care înoată aceștia.</span></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Fecundația pas cu pas</h2>
+  <p class="lead in-view">Alege un pas și urmărește ce se întâmplă.</p>
+  <div class="lab">
+    <div class="figure"><svg id="fLab" viewBox="0 0 400 220" role="img" aria-label="Ovarul, trompa uterină și uterul, cu drumul ovulului"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="fPas" role="group" aria-label="Pasul"><button data-v="0" aria-pressed="true">Ovulația</button><button data-v="1">Fecundația</button><button data-v="2">Drumul</button><button data-v="3">Fixarea</button></div>
+      <div class="def" id="fTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+  <p class="note">Desen schematic.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Fecundația are loc în uter.”</div><div class="b"><small>Corect</small>De obicei în trompa uterină; în uter se fixează embrionul.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Gonadele sunt glande endocrine.”</div><div class="b"><small>Corect</small>Sunt mixte: fac și hormoni, și gameți.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Gameții au 46 de cromozomi.”</div><div class="b"><small>Corect</small>Au 23; celula-ou ajunge la 46.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Gonadele (<b>testiculele</b>, <b>ovarele</b>) sunt glande mixte: gameți și hormoni sexuali.</div>
+    <div>Gameții au <b>23</b> de cromozomi; prin <b>fecundație</b> se formează celula-ou, cu 46.</div>
+    <div>Fecundația are loc de obicei în <b>trompa uterină</b>; copilul se dezvoltă în <b>uter</b>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>

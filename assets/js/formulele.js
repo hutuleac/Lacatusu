@@ -2,27 +2,44 @@ import { initPage, mountQuest, pickQuestions, $, $$, shuffle, parseNum } from '.
 import { BANK } from '../data/bank.js';
 import { crossFormula, sub, parseFormula, gcd } from './elements.js';
 import { COL } from './draw.js';
+import { mountSteps } from './steps.js';
 initPage();
 const ROM = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII'];
-const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-/* ---------- Hero: valențele trec în cruce ---------- */
-function crossAnim(svg, a, va, b, vb) {
-  const f = crossFormula(a, va, b, vb);
-  svg.innerHTML = `<text x="150" y="150" text-anchor="middle" font-size="96" font-weight="800" fill="#eef1f8">${a}</text>
-    <text x="400" y="150" text-anchor="middle" font-size="96" font-weight="800" fill="#eef1f8">${b}</text>
-    <text id="va" x="150" y="50" text-anchor="middle" font-size="40" font-weight="800" fill="${COL.e}">${ROM[va]}</text>
-    <text id="vb" x="400" y="50" text-anchor="middle" font-size="40" font-weight="800" fill="${COL.acc}">${ROM[vb]}</text>
-    <path d="M175 62 L370 200 M375 62 L180 200" stroke="#7d88a6" stroke-width="2" stroke-dasharray="6 6" fill="none"/>
-    <text id="res" x="280" y="280" text-anchor="middle" font-size="44" font-weight="800" fill="#4ade9b" opacity="0">${f.text}${gcd(va, vb) > 1 ? ' (simplificat)' : ''}</text>`;
-  if (reduce) { svg.querySelector('#res').setAttribute('opacity', 1); return; }
-  const ease = { duration: 1300, easing: 'cubic-bezier(.45,0,.2,1)', fill: 'forwards', delay: 400 };
-  svg.querySelector('#va').animate([{ transform: 'translate(0,0)' }, { transform: 'translate(305px,115px) scale(.8)' }], ease);
-  svg.querySelector('#vb').animate([{ transform: 'translate(0,0)' }, { transform: 'translate(-195px,115px) scale(.8)' }], ease);
-  svg.querySelector('#res').animate([{ opacity: 0 }, { opacity: 1 }], { duration: 600, delay: 1700, fill: 'forwards' });
+/* ---------- Hero: valențele trec în cruce, în pași ---------- */
+{
+  const [a, va, b, vb] = ['Al', 3, 'O', 2], f = crossFormula(a, va, b, vb), tot = va * f.na;
+  const T = (id, x, y, size, fill, t, o = 1) => `<text id="${id}" x="${x}" y="${y}" text-anchor="middle" font-size="${size}" font-weight="800" fill="${fill}" opacity="${o}">${t}</text>`;
+  // indicii stau jos, în dreapta simbolurilor (Al la x 150, O la x 400)
+  const IA = [222, 175], IB = [452, 175];
+  $('#crossHero').innerHTML = T('cA', 150, 150, 96, '#eef1f8', a) + T('cB', 400, 150, 96, '#eef1f8', b) +
+    T('va', 150, 50, 40, COL.e, ROM[va], 0) + T('vb', 400, 50, 40, COL.acc, ROM[vb], 0) +
+    `<path id="xp" d="M175 62 L440 165 M375 62 L215 165" stroke="#7d88a6" stroke-width="2" stroke-dasharray="6 6" fill="none" opacity="0"/>` +
+    T('mvb', 400, 50, 40, COL.acc, ROM[vb], 0) + T('mva', 150, 50, 40, COL.e, ROM[va], 0) +
+    T('ia', ...IA, 52, COL.acc, f.na, 0) + T('ib', ...IB, 52, COL.e, f.nb, 0) +
+    T('chk', 280, 270, 26, '#4ade9b', `${a}: ${ROM[va]} · ${f.na} = ${tot} · ${b}: ${ROM[vb]} · ${f.nb} = ${vb * f.nb}`, 0);
+  mountSteps($('#crossHero').parentElement, {
+    steps: [
+      ['Simbolurile', `Vrem formula oxidului de aluminiu. Scriem simbolurile: întâi metalul, ${a}, apoi ${b}.`],
+      ['Valențele', `Deasupra scriem valențele: ${a} are valența ${ROM[va]}, ${b} are valența ${ROM[vb]}.`],
+      ['În cruce', `Fiecare valență coboară în cruce și devine indicele celuilalt element: ${ROM[vb]} ajunge la ${a}, ${ROM[va]} ajunge la ${b}. Așa obținem ${f.text}.`],
+      ['Verifică', `Valența ori indicele trebuie să dea același număr de ambele părți: ${ROM[va]} · ${f.na} = ${ROM[vb]} · ${f.nb} = ${tot}. Formula e corectă.`],
+    ],
+    build(tl) {
+      tl.addLabel('s0').to({}, { duration: .8 })
+        .addLabel('s1').to('#va, #vb, #mva, #mvb', { opacity: 1, stagger: .15 }, 's1')
+        .addLabel('s2', '+=.4').to('#xp', { opacity: 1, duration: .4 }, 's2')
+        .to('#mvb', { x: IA[0] - 400, y: IA[1] - 50, duration: 1.3, ease: 'power2.inOut' }, 's2+=.3')
+        .to('#mva', { x: IB[0] - 150, y: IB[1] - 50, duration: 1.3, ease: 'power2.inOut' }, '<')
+        .to('#mva, #mvb', { opacity: 0, duration: .3 }).to('#ia, #ib', { opacity: 1, duration: .3 }, '<')
+        .addLabel('s3', '+=.4').to('#chk', { opacity: 1 }, 's3')
+        .to('#ia, #ib', { scale: 1.3, transformOrigin: '50% 50%', yoyo: true, repeat: 1, duration: .3 }, 's3')
+        .addLabel('s4', '+=.6');
+    },
+    final() { ['va', 'vb', 'xp', 'ia', 'ib', 'chk'].forEach(id => $('#' + id).setAttribute('opacity', 1)); },
+    replay: $('#crossReplay'),
+  });
 }
-crossAnim($('#crossHero'), 'Al', 3, 'O', 2);
-$('#crossReplay').onclick = () => crossAnim($('#crossHero'), ...shuffle([['Al', 3, 'O', 2], ['Ca', 2, 'Cl', 1], ['C', 4, 'O', 2], ['Fe', 3, 'Cl', 1], ['Na', 1, 'S', 2]])[0]);
 
 /* ---------- Anatomia formulei ---------- */
 const ANAT = { s1: '<b>C</b>: simbolul carbonului. Fără indice, deci 1 atom.', s2: '<b>H</b>: simbolul hidrogenului.', i: '<b>4</b>: indicele. Arată că sunt 4 atomi de H.' };

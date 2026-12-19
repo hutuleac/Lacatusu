@@ -57,11 +57,11 @@ const quest = lesson('patrulaterul-convex');
   P.forEach((_, i) => b.create('text', [() => pos(i, 0) - 0.35, () => pos(i, 1), () => isSimple(q()) ? shown()[i] + '°' : ''], { fontSize: 15, strokeColor: '#ffd23f', fixed: true }));
   const update = () => {
     const Q = q();
-    if (!isSimple(Q)) { $('#qSum').textContent = 'Laturile se taie'; $('#qTxt').textContent = 'Asta e o „fundiță”, nu un patrulater: laturile opuse se intersectează. Mută un vârf înapoi.'; return; }
+    if (!isSimple(Q)) { $('#qSum').textContent = 'Nu e patrulater'; $('#qTxt').textContent = 'Laturile opuse se taie (o „fundiță”) sau trei vârfuri sunt pe aceeași dreaptă. Mută un vârf.'; return; }
     const a = shown();
     $('#qSum').textContent = `${a.join('° + ')}° = ${a.reduce((s, x) => s + x)}°`;
     $('#qTxt').textContent = isConvex(Q) ? 'Patrulater convex: suma unghiurilor e 360°, oricum ai trage de vârfuri.'
-      : `Patrulater concav: unghiul din ${'ABCD'[a.findIndex(x => x > 180)]} are peste 180°. Suma e tot 360°, dar o diagonală iese din figură.`;
+      : `Patrulater concav: unghiul din ${'ABCD'[polyAngles(Q).findIndex(x => x > 180)]} are peste 180°. Suma e tot 360°, dar o diagonală iese din figură.`;
   };
   b.on('update', update); update();
   $('#qDiag').onclick = e => { const on = e.currentTarget.getAttribute('aria-pressed') !== 'true';

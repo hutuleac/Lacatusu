@@ -51,8 +51,8 @@ const rightMark = (O, P, Q, k = 12) => { const u = X => { const d = Math.hypot(X
   const C = b.create('point', [() => B.X() + D.X() - A.X(), () => B.Y() + D.Y() - A.Y()], { name: 'C', ...grey });
   b.create('polygon', [A, B, C, D], { vertices: { visible: false } });
   b.create('segment', [A, C], { strokeColor: '#ff6b5e' }); b.create('segment', [B, D], { strokeColor: '#ff6b5e' });
+  D.on('drag', () => { if (D.Y() < 0.5) { const r = D.X() > 0.5 ? 0.13 : Math.PI - 0.13; D.moveTo([0.5 + 4 * Math.cos(r), 4 * Math.sin(r)]); } });
   const update = () => {
-    if (D.Y() < 0.5) { const r = D.X() > 0.5 ? 0.13 : Math.PI - 0.13; D.moveTo([0.5 + 4 * Math.cos(r), 4 * Math.sin(r)]); }
     const [a, bb, c, d] = [A, B, C, D].map(xy), O = mid(a, c), ang = angleAt(d, a, bb);
     $('#rRead1').textContent = `AB = BC = CD = DA = 4 · ∢A = ${Math.round(ang)}°`;
     $('#rRead2').textContent = `∢AOB = ${Math.round(angleAt(a, O, bb))}° · ∢BAC = ∢CAD = ${fmt(Math.round(ang) / 2, 1)}°`;

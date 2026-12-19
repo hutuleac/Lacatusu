@@ -49,7 +49,9 @@ export function roundSum(xs) {
 // segmentele PQ și RS se taie (strict, fără capete)
 const cuts = (P, Q, R, S) => cross(P, Q, R) * cross(P, Q, S) < 0 && cross(R, S, P) * cross(R, S, Q) < 0;
 // ABCD e patrulater: laturile opuse nu se taie (fundița nu e)
-export const isSimple = ([A, B, C, D]) => !cuts(A, B, C, D) && !cuts(B, C, D, A);
+// și nu e degenerat: oricare trei vârfuri consecutive necoliniare (acoperă și vârfurile suprapuse sau un vârf pe o latură)
+export const isSimple = (q) => { const [A, B, C, D] = q;
+  return q.every((Q, i) => Math.abs(cross(q[(i + 3) % 4], Q, q[(i + 1) % 4])) > 1e-9) && !cuts(A, B, C, D) && !cuts(B, C, D, A); };
 // figura f (din classify) e și de felul t? pătratul e romb și dreptunghi; toate sunt paralelograme, în afară de trapez
 const UP = { 'pătrat': ['romb', 'dreptunghi', 'paralelogram'], 'romb': ['paralelogram'], 'dreptunghi': ['paralelogram'] };
 export const isKind = (f, t) => f === t || (UP[f] || []).includes(t);

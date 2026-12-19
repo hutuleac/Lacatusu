@@ -57,3 +57,8 @@ test('pătratul e și romb, și dreptunghi; paralelogramul nu e trapez', () => {
   assert.equal(isKind('paralelogram', 'trapez'), false);
   assert.equal(isKind('trapez', 'trapez'), true);
 });
+test('trei vârfuri coliniare sau un vârf pe latura opusă: nu e patrulater', () => {
+  assert.equal(isSimple([[0, 0], [2, 0], [4, 0], [1, 3]]), false); // A, B, C coliniare
+  assert.equal(isSimple([[0, 0], [4, 0], [2, 0], [2, 3]]), false); // C pe latura AB
+  assert.equal(isSimple([[0, 0], [4, 0], [4, 0], [0, 3]]), false); // două vârfuri suprapuse
+});

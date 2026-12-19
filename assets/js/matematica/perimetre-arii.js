@@ -38,7 +38,7 @@ const quest = lesson('perimetre-arii');
 /* ---------- Laborator: paralelogram cu baza fixă ---------- */
 (async () => {
   const b = await board($('#aLab'), { boundingbox: [-1.5, 7.5, 9.5, -1.5] });
-  if (!b) return;
+  if (!b) { $('#aRead1').textContent = 'Exemplu: aria = 5 · 4 = 20 cm², oricât de înclinat ar fi.'; return; }
   const grey = { fixed: true, fillColor: '#a9b4c9', strokeColor: '#a9b4c9' };
   const A = b.create('point', [0, 0], { name: 'A', ...grey }), B = b.create('point', [5, 0], { name: 'B', ...grey });
   const D = b.create('point', [1.5, 4], { name: 'D', snapToGrid: true, snapSizeX: 0.5, snapSizeY: 0.5 });
@@ -46,17 +46,15 @@ const quest = lesson('perimetre-arii');
   b.create('polygon', [A, B, C, D], { vertices: { visible: false } });
   const H = b.create('point', [() => D.X(), 0], { visible: false });
   b.create('segment', [D, H], { strokeColor: '#ff6b5e', dash: 2 });
+  // D rămâne deasupra bazei și în figură
+  D.on('drag', () => { const x = Math.min(4, Math.max(-1, D.X())), y = Math.min(7, Math.max(0.5, D.Y())); if (x !== D.X() || y !== D.Y()) D.moveTo([x, y]); });
   const update = () => {
-    if (D.Y() < 0.5) D.moveTo([D.X(), 0.5]);
-    if (D.Y() > 7) D.moveTo([D.X(), 7]);
-    if (D.X() < -1) D.moveTo([-1, D.Y()]);
-    if (D.X() > 4) D.moveTo([4, D.Y()]);
     const Q = [A, B, C, D].map(xy), S = area(Q), P = perimeter(Q), h = D.Y();
     $('#aRead1').textContent = `Aria = 5 · ${fmt(h, 1)} = ${fmt(S, 2)} cm²`;
     $('#aRead2').textContent = `Perimetrul = ${fmt(P, 2)} cm`;
     // comparația cu dreptunghiul de aceeași bază și înălțime: aceeași arie, perimetru mai mic sau egal
     $('#aTxt').textContent = `Dreptunghiul cu aceeași bază și înălțime: aria ${fmt(5 * h, 2)} cm², perimetrul ${fmt(2 * (5 + h), 2)} cm. ` +
-      (D.X() === 0 ? 'Acum chiar e dreptunghi.' : 'Aceeași arie, dar paralelogramul are perimetrul mai mare.');
+      (Math.abs(D.X()) < 1e-9 ? 'Acum chiar e dreptunghi.' : 'Aceeași arie, dar paralelogramul are perimetrul mai mare.');
   };
   b.on('update', update); update();
 })();

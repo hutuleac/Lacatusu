@@ -36,31 +36,28 @@ const quest = lesson('trapezul');
 /* ---------- Laborator: trapezul cu baze paralele ---------- */
 (async () => {
   const b = await board($('#tLab'), { boundingbox: [-0.5, 6.5, 9.5, -1.5] });
-  if (!b) return;
+  if (!b) { $('#tRead').textContent = 'Exemplu: B = 8, b = 4, EF = (8 + 4) : 2 = 6'; return; }
   const opt = n => ({ name: n, snapToGrid: true, snapSizeX: 0.5, snapSizeY: 0.5 });
   const A = b.create('point', [0.5, 0], opt('A')), B = b.create('point', [8.5, 0], opt('B'));
   const D = b.create('point', [2.5, 4], opt('D')), C = b.create('point', [6, 4], opt('C'));
   b.create('polygon', [A, B, C, D], { vertices: { visible: false } });
   const mp = (P, R, n) => b.create('point', [() => (P.X() + R.X()) / 2, () => (P.Y() + R.Y()) / 2], { name: n, fixed: true, size: 4, fillColor: '#ffd23f', strokeColor: '#ffd23f' });
   b.create('segment', [mp(A, D, 'E'), mp(B, C, 'F')], { strokeColor: '#ffd23f', strokeWidth: 4 });
-  let busy = false;
+  // bazele rămân orizontale: B la înălțimea lui A, C la înălțimea lui D (corectat chiar la tragere, nu în update)
+  A.on('drag', () => B.moveTo([B.X(), A.Y()])); B.on('drag', () => B.moveTo([B.X(), A.Y()]));
+  D.on('drag', () => C.moveTo([C.X(), D.Y()])); C.on('drag', () => C.moveTo([C.X(), D.Y()]));
   const update = () => {
-    if (busy) return; busy = true;
-    // bazele rămân orizontale: A și B pe aceeași dreaptă, C la înălțimea lui D
-    if (B.Y() !== A.Y()) B.moveTo([B.X(), A.Y()]);
-    if (C.Y() !== D.Y()) C.moveTo([C.X(), D.Y()]);
-    busy = false;
     const [a, bb, c, d] = [A, B, C, D].map(xy), Bb = Math.abs(bb[0] - a[0]), sb = Math.abs(c[0] - d[0]), h = Math.abs(d[1] - a[1]);
     const ok = h > 0 && Bb > 0 && sb > 0 && (bb[0] - a[0]) * (c[0] - d[0]) > 0;
     if (!ok) { $('#tRead').textContent = 'Nu e trapez'; $('#tTxt').textContent = 'Bazele trebuie să fie de aceeași parte și în același sens: A–B jos, D–C sus.'; return; }
     $('#tRead').textContent = `B = ${fmt(Bb, 1)} · b = ${fmt(sb, 1)} · EF = (${fmt(Bb, 1)} + ${fmt(sb, 1)}) : 2 = ${fmt((Bb + sb) / 2, 2)}`;
     const iso = Math.abs(dist(a, d) - dist(bb, c)) < 1e-9, rt = Math.abs(angleAt(d, a, bb) - 90) < 1e-9 || Math.abs(angleAt(c, bb, a) - 90) < 1e-9;
-    $('#tTxt').textContent = Bb === sb ? 'Bazele sunt egale: e paralelogram, nu trapez (după definiția din manual).'
+    $('#tTxt').textContent = Math.abs(Bb - sb) < 1e-9 ? 'Bazele sunt egale: e paralelogram, nu trapez (după definiția din manual).'
       : iso ? 'Trapez isoscel: laturile neparalele sunt egale, iar diagonalele la fel.'
       : rt ? 'Trapez dreptunghic: o latură neparalelă e perpendiculară pe baze.' : 'Trapez oarecare.';
   };
   b.on('update', update); update();
-  const set = (pts) => { busy = true; [A, B, C, D].forEach((p, i) => p.moveTo(pts[i])); busy = false; b.update(); };
+  const set = (pts) => { [A, B, C, D].forEach((p, i) => p.moveTo(pts[i])); b.update(); };
   $('#tIso').onclick = () => set([[0.5, 0], [8.5, 0], [6, 4], [3, 4]]);
   $('#tRight').onclick = () => set([[0.5, 0], [8.5, 0], [5, 4], [0.5, 4]]);
 })();

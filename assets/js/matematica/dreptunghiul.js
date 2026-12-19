@@ -51,9 +51,9 @@ const quest = lesson('dreptunghiul');
   b.create('polygon', [A, B, C, D], { vertices: { visible: false }, fillColor: '#c08a52', borders: { strokeColor: '#c08a52', strokeWidth: 6 } });
   b.create('segment', [A, C], { strokeColor: '#5ad1ff', strokeWidth: 2.5 }); b.create('segment', [B, D], { strokeColor: '#ffd23f', strokeWidth: 2.5 });
   const setAngle = deg => { const r = deg * Math.PI / 180; D.moveTo([1 + 4 * Math.cos(r), 4 * Math.sin(r)]); b.update(); };
+  // rama nu se poate culca pe latura de jos
+  D.on('drag', () => { if (D.Y() < 0.6) { const r = D.X() > 1 ? 0.16 : Math.PI - 0.16; D.moveTo([1 + 4 * Math.cos(r), 4 * Math.sin(r)]); } });
   const update = () => {
-    // rama nu se poate culca pe latura de jos
-    if (D.Y() < 0.6) { const r = D.X() > 1 ? 0.16 : Math.PI - 0.16; D.moveTo([1 + 4 * Math.cos(r), 4 * Math.sin(r)]); }
     const [a, bb, c, d] = [A, B, C, D].map(xy), ang = Math.round(angleAt(d, a, bb)), ac = dist(a, c), bd = dist(bb, d);
     $('#dRead').textContent = `AC = ${fmt(ac, 1)} · BD = ${fmt(bd, 1)} · ∢A = ${ang}°`;
     $('#dTxt').textContent = ang === 90 ? 'Diagonale egale: rama e dreptunghi, toate colțurile au 90°.'

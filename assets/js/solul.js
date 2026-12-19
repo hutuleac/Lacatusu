@@ -1,6 +1,7 @@
 import { initPage, mountQuest, pickQuestions, $, $$ } from './common.js';
 import { BANK } from '../data/bank.js';
 import { mountSort } from './sort.js';
+import { mountSteps } from './steps.js';
 initPage();
 
 /* ---------- Profilul ---------- */
@@ -81,3 +82,40 @@ mountSort($('#sortSoil'), {
 });
 
 mountQuest($('#quest'), 'solul', () => pickQuestions(BANK.solul, 7));
+
+/* ---------- Pas cu pas: cum se formează solul ---------- */
+{
+  const col = k => LAY.find(l => l[0] === k)[3];
+  const frag = Array.from({ length: 16 }, (_, i) => `<rect class="fr" x="${44 + (i % 8) * 30}" y="${150 + Math.floor(i / 8) * 26}" width="24" height="20" rx="5" fill="${col('C')}" opacity="0"/>`).join('');
+  const T = (id, y, t, fill = '#eef1f8') => `<text id="${id}" x="300" y="${y}" text-anchor="end" font-size="16" font-weight="800" fill="${fill}" opacity="0">${t}</text>`;
+  $('#formSvg').innerHTML = `<rect x="40" y="150" width="240" height="140" fill="${col('R')}"/>
+    <g id="cracks" opacity="0" stroke="#0b1020" stroke-width="3" fill="none"><path d="M80 150 l12 40 l-8 30 M160 150 l-6 36 l14 30 M230 150 l10 28 l-12 40"/></g>
+    ${frag}<rect id="hB" x="40" y="150" width="240" height="0" fill="${col('B')}"/><rect id="hA" x="40" y="150" width="240" height="0" fill="${col('A')}"/>
+    <rect id="hO" x="40" y="150" width="240" height="0" fill="${col('O')}"/>
+    <g id="plant" opacity="0" stroke="#6b8f3a" stroke-width="4" fill="none"><path d="M160 150 v-60 M160 110 q-26 -10 -34 -32 M160 100 q24 -8 32 -30"/><path d="M160 150 v40 M160 165 l-18 22 M160 170 l16 20" stroke="#c9a27a" stroke-width="2"/></g>` +
+    T('lO', 146, 'O', col('O')) + T('lA', 172, 'A · humus', '#eef1f8') + T('lB', 214, 'B', '#eef1f8') + T('lC', 250, 'C', '#eef1f8');
+  mountSteps($('#formSvg').parentElement, {
+    steps: [
+      ['Roca', 'La început e doar rocă tare. Din ea se va forma solul.'],
+      ['Se sparge', 'Înghețul, apa și rădăcinile o crapă. Roca se sparge în bucăți tot mai mici: stratul C.'],
+      ['Plantele', 'Pe roca mărunțită cresc plante. Rădăcinile lor intră printre bucăți și le sparg mai departe.'],
+      ['Humusul', 'Frunzele și plantele moarte putrezesc. Din resturile lor se face humusul, negru și fertil: stratul A.'],
+      ['Solul', 'Ploaia spală săruri și argilă în stratul B. Acum ai un sol întreg. Durează mult: un singur centimetru se formează în sute de ani.'],
+    ],
+    build(tl) {
+      tl.addLabel('s0').to({}, { duration: .8 })
+        .addLabel('s1').to('#cracks', { opacity: 1, duration: .4 }, 's1').to('#formSvg .fr', { opacity: 1, stagger: .04, duration: .3 }, 's1+=.4')
+        .addLabel('s2', '+=.4').to('#plant', { opacity: 1, duration: .6 }, 's2')
+        .addLabel('s3', '+=.4').to('#hB', { attr: { y: 120, height: 30 }, duration: .8 }, 's3')
+        .to('#hA', { attr: { y: 92, height: 34 }, duration: .8 }, 's3+=.3').to('#plant', { y: -50, duration: .8 }, 's3+=.3')
+        .to('#hO', { attr: { y: 84, height: 9 }, duration: .5 }, 's3+=.9').to('#lA', { opacity: 1 }, 's3+=.9')
+        .addLabel('s4', '+=.4').to('#lO, #lB, #lC', { opacity: 1, stagger: .15 }, 's4')
+        .addLabel('s5', '+=.6');
+    },
+    final() {
+      $('#cracks').setAttribute('opacity', 1); $$('#formSvg .fr').forEach(r => r.setAttribute('opacity', 1)); $('#plant').setAttribute('opacity', 1); $('#plant').setAttribute('transform', 'translate(0 -50)');
+      [['hB', 120, 30], ['hA', 92, 34], ['hO', 84, 9]].forEach(([id, y, h]) => { $('#' + id).setAttribute('y', y); $('#' + id).setAttribute('height', h); });
+      ['lO', 'lA', 'lB', 'lC'].forEach(id => $('#' + id).setAttribute('opacity', 1));
+    },
+  });
+}

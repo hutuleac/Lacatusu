@@ -1,6 +1,7 @@
 import { initPage, mountQuest, pickQuestions, $, $$, shuffle } from './common.js';
 import { BANK } from '../data/bank.js';
 import { mountSort } from './sort.js';
+import { mountSteps } from './steps.js';
 
 /* ---------- Ustensile: desen + rol ---------- */
 const G = '#cfe8ff', L = '#5ad1ff';
@@ -34,12 +35,39 @@ const TOOLS = {
 const icon = (k, w = 80) => `<svg viewBox="0 0 80 100" width="${w}" aria-hidden="true">${TOOLS[k][3]}</svg>`;
 
 // Hero: becul încălzește paharul, bulele urcă
-$('#heroLab').innerHTML = `<style>.bub{animation:up 1.8s ease-in infinite}@keyframes up{to{transform:translateY(-70px);opacity:0}}</style>
-  <rect x="20" y="300" width="480" height="14" rx="4" fill="#2a3658"/>
-  <g transform="translate(220,160) scale(1.4)">${TOOLS.berzelius[3]}${[0, 1, 2, 3, 4].map(i => `<circle class="bub" style="animation-delay:${i * .35}s" cx="${24 + i * 8}" cy="88" r="${2 + i % 3}" fill="#eef1f8" opacity=".8"/>`).join('')}</g>
-  <g transform="translate(232,200) scale(1.1)">${TOOLS.bec[3]}</g>
-  <g transform="translate(60,190) scale(1.1)">${TOOLS.eprubeta[3]}</g><g transform="translate(130,190) scale(1.1)">${TOOLS.erlenmeyer[3]}</g>
-  <g transform="translate(380,190) scale(1.1)">${TOOLS.cilindru[3]}</g><g transform="translate(420,200) scale(.9)">${TOOLS.mojar[3]}</g>`;
+/* ---------- Hero: încălzirea în siguranță, în pași ---------- */
+{
+  const T = (id, x, y, t, fill, size = 16, anchor = 'middle') => `<text id="${id}" x="${x}" y="${y}" text-anchor="${anchor}" font-size="${size}" font-weight="800" fill="${fill}" opacity="0">${t}</text>`;
+  $('#heroLab').innerHTML = `<style>.fl2{transform-box:fill-box;transform-origin:bottom;animation:fl2 .3s ease-in-out infinite alternate}@keyframes fl2{to{transform:scale(1.1,.9)}}@media (prefers-reduced-motion:reduce){.fl2{animation:none}}</style>
+    <rect x="232" y="290" width="56" height="34" rx="6" fill="#2a3658"/><rect x="252" y="250" width="16" height="42" fill="#7d88a6"/>
+    <g id="flame" opacity="0"><g class="fl2"><path d="M260 200 c22 22 22 46 0 50 c-22 -4 -22 -28 0 -50z" fill="#5ad1ff"/><path d="M260 222 c10 10 10 24 0 28 c-10 -4 -10 -18 0 -28z" fill="#c6ff3d"/></g></g>
+    <g id="tube" opacity="0"><g id="tubeR"><rect x="250" y="90" width="20" height="110" rx="10" fill="rgb(207 232 255 / .1)" stroke="#cfe8ff" stroke-width="3"/>
+      <rect x="252" y="160" width="16" height="36" rx="8" fill="#ff6b5e" opacity=".7"/><rect x="244" y="104" width="32" height="10" rx="3" fill="#c9a27a"/><rect x="274" y="106" width="70" height="6" rx="3" fill="#c9a27a"/></g></g>
+    <g id="gog" opacity="0" stroke="#5ad1ff" stroke-width="4" fill="none"><circle cx="70" cy="60" r="18"/><circle cx="116" cy="60" r="18"/><path d="M88 60 h10 M52 60 l-12 -6 M134 60 l12 -6"/></g>` +
+    T('g1', 93, 106, 'halat, ochelari, păr strâns', '#5ad1ff', 14) +
+    T('pp', 470, 60, 'perete →', '#a7b1c9', 16) + T('cc', 50, 200, '← colegi', '#a7b1c9', 16, 'start') +
+    T('g2', 260, 30, 'gura eprubetei spre perete', '#ffd23f', 18) + T('g3', 260, 30, 'nu miroși direct: aduci mirosul cu mâna', '#4ade9b', 16);
+  $('#heroLab').setAttribute('aria-label', 'Eprubeta se încălzește cu gura îndreptată spre perete, departe de colegi, cu halat și ochelari');
+  mountSteps($('#heroLab').parentElement, {
+    steps: [
+      ['Echipamentul', 'Înainte de orice: halat, ochelari de protecție și părul strâns.'],
+      ['Eprubeta', 'Ții eprubeta cu un clește, nu cu mâna: sticla se încinge.'],
+      ['Înclinată', 'O înclini, cu gura spre perete, departe de oameni. Dacă lichidul sare, nu lovește pe nimeni.'],
+      ['Încălzește', 'Aprinzi becul de gaz și ții eprubeta în flacără, tot înclinată.'],
+      ['Mirosul', 'Nu duci eprubeta la nas. Aduci mirosul spre tine cu mâna, de la distanță.'],
+    ],
+    build(tl) {
+      tl.addLabel('s0').to('#gog, #g1', { opacity: 1, duration: .5 }, 's0')
+        .addLabel('s1', '+=.4').to('#tube', { opacity: 1, duration: .5 }, 's1')
+        .addLabel('s2', '+=.4').to('#pp, #cc', { opacity: 1, duration: .4 }, 's2')
+        .to('#tubeR', { rotation: 40, svgOrigin: '260 195', duration: 1.2, ease: 'power2.inOut' }, 's2+=.2').to('#g2', { opacity: 1 }, 's2+=.6')
+        .addLabel('s3', '+=.4').to('#flame', { opacity: 1, duration: .4 }, 's3')
+        .addLabel('s4', '+=.8').to('#g2', { opacity: 0, duration: .3 }, 's4').to('#g3', { opacity: 1, duration: .3 }, 's4+=.2')
+        .addLabel('s5', '+=.6');
+    },
+    final() { ['gog', 'g1', 'tube', 'pp', 'cc', 'flame', 'g3'].forEach(id => $('#' + id).setAttribute('opacity', 1)); $('#tubeR').setAttribute('transform', 'rotate(40 260 195)'); },
+  });
+}
 
 function toolGrid(host, onPick) {
   host.innerHTML = Object.keys(TOOLS).map(k => `<button class="tool" data-k="${k}">${icon(k, 56)}<span>${TOOLS[k][0]}</span></button>`).join('');

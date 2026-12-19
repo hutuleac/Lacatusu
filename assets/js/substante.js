@@ -2,15 +2,42 @@ import { initPage, mountQuest, pickQuestions, $, $$ } from './common.js';
 import { BANK } from '../data/bank.js';
 import { mountSort } from './sort.js';
 import { fmt } from './fmt.js';
+import { mountSteps } from './steps.js';
 initPage();
 
 /* ---------- Hero: trei corpuri, un singur fier ---------- */
 const FE = '#a9b4c9';
-$('#heroObj').innerHTML = `<style>.obj{transform-box:fill-box;transform-origin:center;animation:float 3s ease-in-out infinite}@keyframes float{50%{transform:translateY(-8px)}}</style>
-  <g class="obj" data-tip="Corp: cuiul. Substanța: fier."><path d="M60 60 h50 v12 h-20 v120 l-5 18 l-5 -18 v-120 h-20z" fill="${FE}"/><text x="85" y="250" text-anchor="middle" fill="#eef1f8" font-weight="700">cui</text></g>
-  <g class="obj" style="animation-delay:.4s" data-tip="Corp: sârma. Substanța: fier."><path d="M190 80 c40 -40 80 40 40 70 c-40 30 -70 -20 -20 -40 c40 -18 60 40 20 70" fill="none" stroke="${FE}" stroke-width="6"/><text x="225" y="250" text-anchor="middle" fill="#eef1f8" font-weight="700">sârmă</text></g>
-  <g class="obj" style="animation-delay:.8s" data-tip="Corp: cheia. Substanța: fier (oțelul e fier cu puțin carbon)."><circle cx="370" cy="100" r="34" fill="none" stroke="${FE}" stroke-width="12"/><path d="M370 134 v80 h22 M370 180 h16" fill="none" stroke="${FE}" stroke-width="12"/><text x="375" y="250" text-anchor="middle" fill="#eef1f8" font-weight="700">cheie</text></g>
-  <text x="260" y="290" text-anchor="middle" fill="#ffd23f" font-weight="800" font-size="20">3 corpuri · 1 substanță: Fe</text>`;
+/* ---------- Hero: aceeași substanță, în pași ---------- */
+{
+  const X = [90, 260, 430], hex = [[0, 0], [-22, 0], [22, 0], [-11, -19], [11, -19], [-11, 19], [11, 19]];
+  const objs = [
+    `<path d="M70 50 h40 v10 h-14 v70 l-6 14 l-6 -14 v-70 h-14z" fill="#a9b4c9"/>`, // cui
+    `<path d="M220 60 q20 -20 40 0 t40 0 M220 90 q20 -20 40 0 t40 0 M220 120 q20 -20 40 0 t40 0" stroke="#a9b4c9" stroke-width="6" fill="none"/>`, // sârmă
+    `<ellipse cx="430" cy="62" rx="18" ry="24" fill="#a9b4c9"/><rect x="426" y="84" width="8" height="58" rx="4" fill="#a9b4c9"/>`, // lingură
+  ];
+  const names = ['cui', 'sârmă', 'lingură'];
+  const lens = x => `<g class="lens" opacity="0"><line x1="${x}" y1="150" x2="${x}" y2="170" stroke="#5ad1ff" stroke-dasharray="3 4"/><circle cx="${x}" cy="220" r="50" fill="#121a2e" stroke="#5ad1ff" stroke-width="3"/>` +
+    hex.map(([dx, dy]) => `<circle class="fe" cx="${x + dx}" cy="${220 + dy}" r="10" fill="#d9823b" opacity="0"/>`).join('') + '</g>';
+  $('#heroObj').innerHTML = objs.join('') + names.map((n, i) => `<text x="${X[i]}" y="${i === 1 ? 145 : 165}" text-anchor="middle" fill="#a7b1c9" font-size="15">${n}</text>`).join('') +
+    X.map(lens).join('') + `<text id="feT" x="260" y="295" text-anchor="middle" fill="#4ade9b" font-size="18" font-weight="800" opacity="0">trei corpuri, o singură substanță: fierul (Fe)</text>`;
+  $('#heroObj').setAttribute('aria-label', 'Un cui, o sârmă și o lingură, văzute de aproape: toate au aceiași atomi de fier');
+  mountSteps($('#heroObj').parentElement, {
+    steps: [
+      ['Trei obiecte', 'Un cui, o sârmă și o lingură. Au forme și roluri diferite: sunt trei corpuri.'],
+      ['Mai de aproape', 'Ne uităm cu o lupă imaginară, mult mai puternică decât orice microscop, până la atomi.'],
+      ['Aceiași atomi', 'În toate trei găsim aceiași atomi: atomi de fier. Forma diferă, substanța e aceeași.'],
+      ['Corp și substanță', 'Corpul e obiectul, cu forma lui. Substanța e materialul din care e făcut. Aici: fierul.'],
+    ],
+    build(tl) {
+      tl.addLabel('s0').to({}, { duration: .8 })
+        .addLabel('s1').to('#heroObj .lens', { opacity: 1, stagger: .2, duration: .5 }, 's1')
+        .addLabel('s2', '+=.4').to('#heroObj .fe', { opacity: 1, scale: 1, startAt: { scale: 0 }, transformOrigin: '50% 50%', stagger: .04, duration: .3 }, 's2')
+        .addLabel('s3', '+=.4').to('#feT', { opacity: 1 }, 's3')
+        .addLabel('s4', '+=.6');
+    },
+    final() { $$('#heroObj .lens, #heroObj .fe').forEach(e => e.setAttribute('opacity', 1)); $('#feT').setAttribute('opacity', 1); },
+  });
+}
 
 mountSort($('#sortCorp'), {
   bins: [['corp', 'Corp'], ['sub', 'Substanță']],

@@ -2,6 +2,8 @@ import { initPage, mountQuest, pickQuestions, $, shuffle } from './common.js';
 import { BANK } from '../data/bank.js';
 import { ELEMENTS, position, shells } from './elements.js';
 import { buildTable, FAMILY } from './ptable.js';
+import { nucleus, shellsSVG, COL } from './draw.js';
+import { mountSteps } from './steps.js';
 initPage();
 const L = ['K', 'L', 'M', 'N'];
 
@@ -52,3 +54,37 @@ $('#gNew').onclick = game;
 game();
 
 mountQuest($('#quest'), 'tabelul', () => pickQuestions(BANK.tabelul, 7));
+
+/* ---------- Pas cu pas: locul sodiului ---------- */
+{
+  const z = 11, sh = shells(z), pos = position(z), last = sh[sh.length - 1], el = ELEMENTS[z];
+  const G = [1, 2, 13, 14, 15, 16, 17, 18], ci = G.indexOf(pos.group), X0 = 300, Y0 = 52, C = 28, S = 31;
+  const grid = [1, 2, 3, 4].map((per, r) => `<text x="${X0 - 10}" y="${Y0 + r * S + 19}" text-anchor="end" fill="#a7b1c9" font-size="13">${per}</text>` +
+    G.map((g, k) => (per === 1 && k > 0 && k < 7) ? '' : `<rect x="${X0 + k * S}" y="${Y0 + r * S}" width="${C}" height="${C}" rx="4" fill="#1a2440"/>`).join('')).join('') +
+    G.map((g, k) => `<text x="${X0 + k * S + C / 2}" y="${Y0 - 8}" text-anchor="middle" fill="#a7b1c9" font-size="12">${g}</text>`).join('');
+  const T = (id, x, y, t, fill, size = 17) => `<text id="${id}" x="${x}" y="${y}" font-size="${size}" font-weight="800" fill="${fill}" opacity="0">${t}</text>`;
+  $('#locSvg').innerHTML = `<g transform="translate(140 130) scale(.6)">${nucleus(z, 12, 7)}${shellsSVG(sh, { spin: false })}
+      <circle id="lastSh" r="${[62, 104, 146][sh.length - 1]}" fill="none" stroke="${COL.e}" stroke-width="5" opacity="0"/></g>
+    <text x="140" y="250" text-anchor="middle" font-size="20" font-weight="800" fill="#eef1f8">${el[0]} · Z = ${z}</text>
+    ${grid}<rect id="rowH" x="${X0 - 3}" y="${Y0 + (pos.period - 1) * S - 3}" width="${G.length * S + 3}" height="${C + 6}" rx="6" fill="none" stroke="${COL.acc}" stroke-width="3" opacity="0"/>
+    <rect id="colH" x="${X0 + ci * S - 3}" y="${Y0 - 3}" width="${C + 6}" height="${4 * S + 3}" rx="6" fill="none" stroke="${COL.e}" stroke-width="3" opacity="0"/>
+    <g id="cell" opacity="0"><rect x="${X0 + ci * S}" y="${Y0 + (pos.period - 1) * S}" width="${C}" height="${C}" rx="4" fill="#4ade9b"/>
+      <text x="${X0 + ci * S + C / 2}" y="${Y0 + (pos.period - 1) * S + 19}" text-anchor="middle" font-size="13" font-weight="800" fill="#0b1020">${el[0]}</text></g>` +
+    T('tp', X0 - 20, 205, `${sh.length} straturi → perioada ${pos.period}`, COL.acc, 16) + T('tg', X0 - 20, 233, `${last} e⁻ pe ultimul → grupa ${pos.group}`, COL.e, 16);
+  mountSteps($('#locSvg').parentElement, {
+    steps: [
+      ['Atomul', `Sodiul are Z = ${z}, deci ${z} electroni. Se așază pe straturi: ${sh.join(', ')}.`],
+      ['Perioada', `Electronii ocupă ${sh.length} straturi. Numărul de straturi e perioada: sodiul e în perioada ${pos.period}.`],
+      ['Grupa', `Pe ultimul strat are ${last} electron. Acesta dă grupa: sodiul e în grupa ${pos.group}.`],
+      ['Adresa', `Perioada ${pos.period} și grupa ${pos.group} se întâlnesc într-o singură căsuță: acolo stă sodiul.`],
+    ],
+    build(tl) {
+      tl.addLabel('s0').to({}, { duration: .8 })
+        .addLabel('s1').to('#rowH, #tp', { opacity: 1, duration: .5 }, 's1')
+        .addLabel('s2', '+=.5').to('#lastSh', { opacity: .9, duration: .4 }, 's2').to('#colH, #tg', { opacity: 1, duration: .5 }, 's2+=.3')
+        .addLabel('s3', '+=.5').to('#cell', { opacity: 1, scale: 1, startAt: { scale: 0 }, transformOrigin: '50% 50%', ease: 'back.out(2)' }, 's3')
+        .addLabel('s4', '+=.6');
+    },
+    final() { ['rowH', 'tp', 'lastSh', 'colH', 'tg', 'cell'].forEach(id => $('#' + id).setAttribute('opacity', 1)); },
+  });
+}

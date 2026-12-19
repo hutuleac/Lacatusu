@@ -2,6 +2,7 @@ import { initPage, mountQuest, pickQuestions, $, $$ } from './common.js';
 import { BANK } from '../data/bank.js';
 import { mountSort } from './sort.js';
 import { fmt } from './fmt.js';
+import { mountSteps } from './steps.js';
 initPage();
 
 const GAS = [
@@ -11,12 +12,34 @@ const GAS = [
   ['CO₂', 'dioxid de carbon', .04, '#ffd23f', 'Dioxidul de carbon e puțin, dar important: plantele îl folosesc, iar în exces încălzește planeta. Era cam 0,028% înainte de 1800; azi e peste 0,04%.'],
 ];
 
-/* ---------- 100 de particule ---------- */
-const counts = [78, 21, 1];
-let k = 0, html = '';
-counts.forEach((n, g) => { for (let i = 0; i < n; i++, k++) { const x = 30 + (k % 10) * 38, y = 30 + Math.floor(k / 10) * 38;
-  html += `<g data-tip="${GAS[g][1][0].toUpperCase() + GAS[g][1].slice(1)} (${GAS[g][0]}): ${counts[g]} din 100"><circle cx="${x}" cy="${y}" r="14" fill="${GAS[g][3]}" style="animation:popin .5s ${k * 12}ms both"/></g>`; } });
-$('#air100').innerHTML = html;
+/* ---------- 100 de particule, sortate în pași ---------- */
+{
+  const counts = [78, 21, 1], slot = k => [30 + (k % 10) * 38, 30 + Math.floor(k / 10) * 38];
+  const gas = counts.flatMap((n, g) => Array(n).fill(g)); // particula k e din gazul gas[k]; locul ei final e k
+  // la început, amestecate: particula k stă pe locul (k · 37) mod 100 (37 și 100 sunt prime între ele)
+  const mixed = k => slot(k * 37 % 100);
+  // după pasul 1: N₂ la locul lui, restul (întâi argonul) în coadă, în altă ordine
+  const rest = [...gas.keys()].filter(k => gas[k] > 0).sort((x, y) => gas[y] - gas[x]), tail = k => gas[k] === 0 ? slot(k) : slot(78 + rest.indexOf(k));
+  $('#air100').innerHTML = gas.map((g, k) => { const [x, y] = mixed(k);
+    return `<g data-tip="${GAS[g][1][0].toUpperCase() + GAS[g][1].slice(1)} (${GAS[g][0]}): ${counts[g]} din 100"><circle class="a${g}" cx="${x}" cy="${y}" r="14" fill="${GAS[g][3]}"/></g>`; }).join('');
+  const cs = $$('#air100 circle'), to = f => ({ cx: i => f(i)[0], cy: i => f(i)[1] });
+  mountSteps($('#air100').parentElement, {
+    steps: [
+      ['Amestecate', 'Așa sunt gazele în aer: amestecate peste tot la fel. Aerul e un amestec omogen. Iată 100 de particule.'],
+      ['Azotul', `Le sortăm. Azotul (albastru): ${counts[0]} din 100. Aproape patru cincimi din aer.`],
+      ['Oxigenul', `Oxigenul (roz): ${counts[1]} din 100. El întreține arderea și respirația.`],
+      ['Restul', `A mai rămas ${counts[2]}: argonul (${fmt(GAS[2][2])}%). Dioxidul de carbon e doar ${fmt(GAS[3][2])}%, prea puțin ca să primească o particulă întreagă din 100.`],
+    ],
+    build(tl) {
+      tl.addLabel('s0').to({}, { duration: 1 })
+        .addLabel('s1').to(cs, { attr: to(k => tail(k)), duration: 1.4, stagger: .006, ease: 'power2.inOut' }, 's1')
+        .addLabel('s2', '+=.4').to(cs, { attr: to(slot), duration: 1, ease: 'power2.inOut' }, 's2')
+        .addLabel('s3', '+=.4').to('#air100 .a2', { attr: { r: 18 }, yoyo: true, repeat: 3, duration: .3 }, 's3')
+        .addLabel('s4', '+=.4');
+    },
+    final() { cs.forEach((c, k) => { const [x, y] = slot(k); c.setAttribute('cx', x); c.setAttribute('cy', y); }); },
+  });
+}
 
 /* ---------- Grafic circular ---------- */
 function arc(a0, a1, r1, r2) {

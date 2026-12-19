@@ -1,6 +1,7 @@
 import { initPage, mountQuest, pickQuestions, $, $$ } from './common.js';
 import { BANK } from '../data/bank.js';
 import { mountSort } from './sort.js';
+import { mountSteps } from './steps.js';
 initPage();
 
 const glassPath = (x, y, w, h) => `<path d="M${x} ${y} h${w} l-${w * .06} ${h} h-${w * .88} z" fill="rgb(90 209 255 / .05)" stroke="#cfe8ff" stroke-width="3"/>`;
@@ -8,11 +9,35 @@ const rnd = (s => () => (s = (s * 9301 + 49297) % 233280) / 233280)(7);
 
 /* ---------- Hero: trei pahare ---------- */
 function dots(x0, y0, w, h, n, col, r = 5) { return Array.from({ length: n }, () => `<circle cx="${(x0 + rnd() * w).toFixed(1)}" cy="${(y0 + rnd() * h).toFixed(1)}" r="${r}" fill="${col}"/>`).join(''); }
-$('#heroMix').innerHTML = [
-  ['substanță pură', '#5ad1ff', g => dots(g + 16, 130, 118, 120, 34, '#5ad1ff')],
-  ['amestec omogen', '#ffd23f', g => dots(g + 16, 130, 118, 120, 26, '#5ad1ff') + dots(g + 16, 130, 118, 120, 12, '#ffe08a', 4)],
-  ['amestec eterogen', '#ff3d9a', g => dots(g + 16, 130, 118, 70, 26, '#5ad1ff') + `<path d="M${g + 12} 214 h126 l-3 40 h-120z" fill="#d9a066"/>`],
-].map(([n, c, f], i) => { const g = 20 + i * 175; return `<g data-tip="${n}">${glassPath(g, 90, 150, 170)}${f(g)}<text x="${g + 75}" y="290" text-anchor="middle" fill="${c}" font-weight="800">${n}</text></g>`; }).join('');
+{
+  // nisipul pornește împrăștiat în apă și cade la fund (pozițiile țintă sunt fixe)
+  const sand = Array.from({ length: 14 }, (_, i) => [372 + (i * 37) % 120, 132 + (i * 23) % 80]);
+  $('#heroMix').innerHTML = [
+    ['substanță pură', '#5ad1ff', g => dots(g + 16, 130, 118, 120, 34, '#5ad1ff')],
+    ['amestec omogen', '#ffd23f', g => dots(g + 16, 130, 118, 120, 26, '#5ad1ff') + dots(g + 16, 130, 118, 120, 12, '#ffe08a', 4)],
+    ['amestec eterogen', '#ff3d9a', g => dots(g + 16, 130, 118, 70, 26, '#5ad1ff') + `<path id="sandL" d="M${g + 12} 214 h126 l-3 40 h-120z" fill="#d9a066" opacity="0"/>` +
+      sand.map(([x, y]) => `<circle class="sd" cx="${x}" cy="${y}" r="5" fill="#d9a066"/>`).join('')],
+  ].map(([n, c, f], i) => { const g = 20 + i * 175; return `<g id="mx${i}" opacity="${i ? 0 : 1}" data-tip="${n}">${glassPath(g, 90, 150, 170)}${f(g)}<text x="${g + 75}" y="278" text-anchor="middle" fill="${c}" font-weight="800">${n.split(' ').map((w, j) => `<tspan x="${g + 75}" dy="${j ? 18 : 0}">${w}</tspan>`).join('')}</text></g>`; }).join('');
+  mountSteps($('#heroMix').parentElement, {
+    steps: [
+      ['Pură', 'Apa distilată e o substanță pură: are un singur fel de particule.'],
+      ['Omogen', 'Apa cu sare e un amestec omogen: particulele de sare (galbene) sunt peste tot la fel. Nu le vezi, nici cu lupa.'],
+      ['Eterogen', 'Apa cu nisip e un amestec eterogen: granulele de nisip se văd cu ochiul liber.'],
+      ['Se depune', 'Lași paharul în pace și nisipul cade la fund. Vezi clar două părți diferite.'],
+      ['La robinet', 'Apa de la robinet seamănă cu paharul din mijloc: are săruri minerale dizolvate. E un amestec omogen, nu o substanță pură.'],
+    ],
+    build(tl) {
+      tl.addLabel('s0').to({}, { duration: .8 })
+        .addLabel('s1').to('#mx1', { opacity: 1, duration: .6 }, 's1')
+        .addLabel('s2', '+=.4').to('#mx2', { opacity: 1, duration: .6 }, 's2')
+        .addLabel('s3', '+=.4').to('#heroMix .sd', { attr: { cy: i => 222 + (i * 7) % 26 }, duration: 1.4, stagger: .05, ease: 'power2.in' }, 's3')
+        .to('#sandL', { opacity: 1, duration: .5 }, '>-.3').to('#heroMix .sd', { opacity: 0, duration: .4 }, '<')
+        .addLabel('s4', '+=.3').to('#mx1', { scale: 1.06, transformOrigin: '50% 100%', yoyo: true, repeat: 1, duration: .4 }, 's4')
+        .addLabel('s5', '+=.6');
+    },
+    final() { ['mx1', 'mx2', 'sandL'].forEach(id => $('#' + id).setAttribute('opacity', 1)); $$('#heroMix .sd').forEach(c => c.setAttribute('opacity', 0)); },
+  });
+}
 
 /* ---------- Zoom pe particule ---------- */
 const Z = {

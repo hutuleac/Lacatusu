@@ -1,14 +1,41 @@
 import { initPage, mountQuest, pickQuestions, $, $$ } from './common.js';
 import { BANK } from '../data/bank.js';
+import { fmt } from './fmt.js';
+import { mountSteps } from './steps.js';
 initPage();
 
 /* ---------- Hero: picătura ---------- */
-$('#heroDrop').innerHTML = `<style>.dr{animation:fall 2.4s cubic-bezier(.5,0,1,1) infinite}@keyframes fall{0%{transform:translateY(-120px);opacity:0}10%{opacity:1}55%{transform:translateY(0)}56%,100%{transform:translateY(0);opacity:0}}
-  .rp{transform-box:fill-box;transform-origin:center;animation:rp 2.4s ease-out infinite}@keyframes rp{0%,55%{transform:scale(.1);opacity:0}60%{opacity:1}100%{transform:scale(1);opacity:0}}</style>
-  <rect x="0" y="230" width="400" height="90" fill="#5ad1ff" opacity=".25"/>
-  <path class="dr" d="M200 120 c18 28 26 44 26 58 a26 26 0 0 1 -52 0 c0 -14 8 -30 26 -58z" fill="#5ad1ff"/>
-  ${[0, .2, .4].map(d => `<ellipse class="rp" style="animation-delay:${d}s" cx="200" cy="232" rx="150" ry="22" fill="none" stroke="#cfe8ff" stroke-width="3"/>`).join('')}
-  <text x="200" y="300" text-anchor="middle" fill="#eef1f8" font-weight="800" font-size="20">H₂O</text>`;
+/* ---------- Hero: câtă apă poți bea, în pași ---------- */
+{
+  const fresh = 2.5, ice = 69, under = 30, surf = 100 - ice - under, usable = fresh * surf / 100; // procente, ca în secțiunea Găleata
+  const X = 20, W = 360, wf = W * fresh / 100, xi = X + W * ice / 100, xu = xi + W * under / 100;
+  const T = (id, y, t, fill, size = 16, o = 0) => `<text id="${id}" x="200" y="${y}" text-anchor="middle" font-size="${size}" font-weight="800" fill="${fill}" opacity="${o}">${t}</text>`;
+  $('#heroDrop').innerHTML = `<rect x="${X}" y="40" width="${W}" height="50" rx="8" fill="#1d4f7a"/>
+    <rect id="wf" x="${X + W - wf}" y="40" width="${wf}" height="50" fill="#5ad1ff" opacity="0"/>
+    <path id="wz" d="M${X + W - wf} 90 L${X} 150 M${X + W} 90 L${X + W} 150" stroke="#5ad1ff" stroke-dasharray="4 5" opacity="0"/>
+    <g id="w2" opacity="0"><rect x="${X}" y="150" width="${xi - X}" height="50" fill="#cfe8ff"/><rect x="${xi}" y="150" width="${xu - xi}" height="50" fill="#8a5a3b"/>
+      <rect id="wsf" x="${xu}" y="150" width="${Math.max(X + W - xu, 6)}" height="50" fill="#5ad1ff"/></g>` +
+    T('a0', 72, 'toată apa Pământului', '#eef1f8', 18, 1) + T('a1', 72, `${fmt(100 - fresh)}% sărată`, '#eef1f8', 18) + T('a1b', 30, `${fmt(fresh)}% dulce →`, '#5ad1ff', 15) +
+    T('a2', 232, `gheață ${ice}% · subteran ${under}% · râuri, lacuri, aer ${surf}%`, '#eef1f8', 15) +
+    T('a3', 280, `la îndemână: ${surf}% din ${fmt(fresh)}% = ${fmt(usable, 3)}% din toată apa`, '#4ade9b', 16);
+  $('#heroDrop').setAttribute('aria-label', `${fmt(100 - fresh)}% din apă e sărată. Din apa dulce, ${ice}% e gheață și ${under}% e în subteran: la îndemână e doar ${fmt(usable, 3)}% din toată apa`);
+  mountSteps($('#heroDrop').parentElement, {
+    steps: [
+      ['Toată apa', 'Bara e toată apa de pe Pământ: oceane, gheață, râuri, apă din subteran și din aer.'],
+      ['Sărată', `${fmt(100 - fresh)}% e apă sărată, în mări și oceane. Doar ${fmt(fresh)}% e apă dulce: fâșia din dreapta.`],
+      ['Dulce', `Mărim fâșia de apă dulce. Cam ${ice}% din ea e gheață, la poli și în ghețari, iar ${under}% e în subteran.`],
+      ['La îndemână', `Râurile, lacurile și aerul au doar cam ${surf}% din apa dulce. Adică ${fmt(usable, 3)}% din toată apa Pământului, cam 2–3 pahare din 10 000.`],
+    ],
+    build(tl) {
+      tl.addLabel('s0').to({}, { duration: .8 })
+        .addLabel('s1').to('#wf, #a1b', { opacity: 1, duration: .5 }, 's1').to('#a0', { opacity: 0, duration: .3 }, 's1').to('#a1', { opacity: 1, duration: .3 }, 's1+=.2')
+        .addLabel('s2', '+=.5').to('#wz', { opacity: 1, duration: .4 }, 's2').to('#w2', { opacity: 1, duration: .6 }, 's2+=.3').to('#a2', { opacity: 1 }, 's2+=.6')
+        .addLabel('s3', '+=.5').to('#wsf', { attr: { y: 144, height: 62 }, yoyo: true, repeat: 3, duration: .3 }, 's3').to('#a3', { opacity: 1 }, 's3')
+        .addLabel('s4', '+=.6');
+    },
+    final() { ['wf', 'a1b', 'a1', 'wz', 'w2', 'a2', 'a3'].forEach(id => $('#' + id).setAttribute('opacity', 1)); $('#a0').setAttribute('opacity', 0); },
+  });
+}
 
 /* ---------- Găleata ---------- */
 const BK = [

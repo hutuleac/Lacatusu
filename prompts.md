@@ -100,12 +100,15 @@ Drumul de la paginile vechi de pe lacatusu.com/invata-altfel/chimie-7 la lecții
 
 > continue with solutii, concentratia, fenomene, izotopi and atomul
 
+> fix the othe 8 left: The 8 left are amestecuri, aerul, apa, solul, tabelul, substante, laboratorul, and ioni-molecule, which is a review page and doesn't need one.
+
 **Decizii:**
 - Învelișul: o secțiune nouă în care calciul își umple straturile K, L, M, N (2, 8, 8, 2), calculate cu `shells()`. Calciul arată și că M se oprește la 8.
 - Valența: „mâinile” lui H, O, N, C, apoi H₂O legătură cu legătură. Apa e desenată îndoită (≈104,5°), nu în linie, ca să nu învețe copiii o formă greșită.
 - Contrast: butoanele cu gradient au acum fundal plin dedesubt, iar albul pe roz (3,3:1) a devenit text închis. Verificarea de design a rămas fără semnalări.
 - Calcule: antetul arată Fe₂O₃ (atomi față de masă, 70% fier, 700 kg dintr-o tonă de Fe₂O₃ pur). Masa molară: secțiune nouă, 36 g de apă împărțite în pachete de câte 18 g. Moleculele: HCl, de la electronii separați la liniuță. Separarea: antetul arată cristalizarea în pași.
 - Soluții: zahărul se dizolvă, particulă cu particulă. Concentrația: serul fiziologic 0,9%. Fenomene: gheața se topește (fizic), hârtia arde (chimic). Izotopi: masa atomică a clorului, 35,48 ≈ 35,5, din 100 de atomi. Atomul: fierul, protoni, electroni și neutroni numărați. La izotopi și atom, animația înlocuiește lista de pași cu text.
+- Ultimele 8: pahare pure, omogene și eterogene (amestecuri); 100 de particule de aer sortate (aerul); câtă apă e la îndemână, 0,025% (apa); formarea solului (solul); locul sodiului în tabel (tabelul); cuiul, sârma și lingura din fier (substanțe); încălzirea în siguranță (laboratorul); clorul pe două căi (ioni-molecule). Pe mobil, `explain.js` mărește textul din desene, așa că etichetele lungi se rup pe două rânduri, nu se micșorează.
 - Formulele: regula în cruce în 5 pași, cu alegere între Al₂O₃, CO₂ (C₂O₄ → CO₂) și CaO (Ca₂O₂ → CaO). Indicii vin din `crossFormula` și `gcd`.
 
 ## Reguli care au rămas din toate acestea
@@ -117,11 +120,11 @@ Drumul de la paginile vechi de pe lacatusu.com/invata-altfel/chimie-7 la lecții
 
 ## Ce a rămas de făcut
 
-Stare la 19 decembrie 2026: 23 de lecții și 4 pagini de teste. 15 lecții au animații în pași (`mountSteps`): compușii ionici, metalele, nemetalele, învelișul, valența, formulele, calculele, masa molară, moleculele, separarea, soluțiile, concentrația, fenomenele, izotopii și atomul. Celelalte 8 au antete statice sau animate doar cu CSS, deși au laboratoare, jocuri și misiune.
+Stare la 19 decembrie 2026: 23 de lecții și 4 pagini de teste. Toate cele 23 de lecții au acum cel puțin o animație în pași (`mountSteps`), inclusiv recapitularea `ioni-molecule`. Mai jos e ordinea în care au fost făcute.
 
-### 1. Animații în pași pe lecțiile rămase
+### 1. Animații în pași (gata)
 
-Ordinea propusă pune primele lecțiile unde un proces se înțelege mai bine pas cu pas.
+Toate sunt făcute. Rămâne doar verificarea periodică pe telefoane reale.
 
 | Prioritate | Lecția | Ce ar arăta animația în pași |
 |---|---|---|
@@ -134,14 +137,14 @@ Ordinea propusă pune primele lecțiile unde un proces se înțelege mai bine pa
 | ✓ | `fenomene` | Gheața se topește, dar moleculele rămân H₂O (fenomen fizic). Hârtia arde și apar substanțe noi (fenomen chimic). |
 | ✓ | `izotopi` | Protiu, deuteriu, tritiu: se adaugă câte un neutron, iar Z rămâne 1. Apoi masa atomică medie, ca la Cl 35,5. |
 | ✓ | `atomul` | Construcția atomului: protonii dau Z, neutronii dau A, electronii completează. Antetul 3D rămâne. |
-| 3 | `amestecuri` | Pahar cu substanță pură, apoi amestec omogen (nu vezi componentele), apoi eterogen (le vezi). |
-| 3 | `aerul` | Cele 100 de particule se sortează pe rând: 78 N₂, 21 O₂, 1 Ar și restul. |
-| 3 | `apa` | Circuitul apei în natură, în 4 pași. Apoi cât din toată apa e dulce și potabilă. |
-| 3 | `solul` | Straturile solului se așază de jos în sus. Apoi ce conține o mână de pământ. |
-| 3 | `tabelul` | Cum citești o căsuță (Z, simbol, masă), apoi perioada (numărul de straturi) și grupa (electronii de pe ultimul strat). |
-| 3 | `substante` | Fierul din cui, din sârmă și din cheie are aceiași atomi. Diferă doar forma obiectului. |
-| 3 | `laboratorul` | Reguli de siguranță în pași: becul de gaz, eprubeta încălzită spre perete, ochelarii. |
-| — | `ioni-molecule` | E o recapitulare: animațiile sunt deja în lecțiile pe care le recapitulează. |
+| ✓ | `amestecuri` | Pahar cu substanță pură, apoi amestec omogen (nu vezi componentele), apoi eterogen (le vezi). |
+| ✓ | `aerul` | Cele 100 de particule se sortează pe rând: 78 N₂, 21 O₂, 1 Ar și restul. |
+| ✓ | `apa` | Circuitul apei în natură, în 4 pași. Apoi cât din toată apa e dulce și potabilă. |
+| ✓ | `solul` | Straturile solului se așază de jos în sus. Apoi ce conține o mână de pământ. |
+| ✓ | `tabelul` | Cum citești o căsuță (Z, simbol, masă), apoi perioada (numărul de straturi) și grupa (electronii de pe ultimul strat). |
+| ✓ | `substante` | Fierul din cui, din sârmă și din cheie are aceiași atomi. Diferă doar forma obiectului. |
+| ✓ | `laboratorul` | Reguli de siguranță în pași: becul de gaz, eprubeta încălzită spre perete, ochelarii. |
+| ✓ | `ioni-molecule` | Clorul pe două căi: cu sodiul primește un electron (NaCl, ionic), cu hidrogenul pune în comun o pereche (HCl, moleculă). |
 
 Pentru fiecare: `"gsap": true` în meta, apoi `mountSteps` cu pașii, `build(tl)` și `final()`. Valorile se calculează în cod, iar animația se verifică pe mobil emulat, cu mișcare redusă și cu GSAP blocat.
 

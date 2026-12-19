@@ -1,5 +1,7 @@
 import { initPage, mountQuest, pickQuestions, $, $$, shuffle } from './common.js';
 import { BANK } from '../data/bank.js';
+import { COL } from './draw.js';
+import { mountSteps } from './steps.js';
 
 /* ---------- Harta unității (cărți care se întorc) ---------- */
 const MAP = [
@@ -35,3 +37,42 @@ $$('[data-bin]').forEach(bin => bin.onclick = () => {
 /* ---------- Misiunea mixtă ---------- */
 const U4 = ['metalele', 'nemetalele', 'compusii-ionici', 'moleculele', 'valenta', 'formulele', 'masa-molara', 'calcule', 'ioni-molecule'];
 mountQuest($('#quest'), 'ioni-molecule', () => pickQuestions(U4.flatMap(k => BANK[k]), 10));
+
+/* ---------- Pas cu pas: clorul cu un metal și cu un nemetal ---------- */
+{
+  const at = (id, x, sym, r = 32) => `<circle id="${id}" cx="${x}" cy="120" r="${r}" fill="#1a2440" stroke="${COL.acc}" stroke-opacity=".4"/><text x="${x}" y="131" text-anchor="middle" font-size="28" font-weight="800" fill="#eef1f8">${sym}</text>`;
+  const e = (id, x, y, f = COL.e) => `<circle id="${id}" cx="${x}" cy="${y}" r="7" fill="${f}"/>`;
+  const T = (id, x, y, t, fill, size = 17) => `<text id="${id}" x="${x}" y="${y}" text-anchor="middle" font-size="${size}" font-weight="800" fill="${fill}" opacity="0">${t}</text>`;
+  $('#twoSvg').innerHTML = `<line x1="300" y1="20" x2="300" y2="240" stroke="#2a3658" stroke-width="2"/>` +
+    T('hm', 150, 34, 'metal + nemetal', '#a7b1c9', 15) + T('hn', 450, 34, 'nemetal + nemetal', '#a7b1c9', 15) +
+    at('na', 90, 'Na') + at('cl1', 210, 'Cl') + e('eNa', 128, 108, '#ff6b5e') + e('eCl1', 172, 132) +
+    at('h', 390, 'H') + at('cl2', 510, 'Cl') + e('eH', 428, 120, '#ff6b5e') + e('eCl2', 472, 120) +
+    `<line id="bond" x1="422" y1="120" x2="478" y2="120" stroke="#eef1f8" stroke-width="6" stroke-linecap="round" opacity="0"/>` +
+    T('qNa', 120, 80, '+', COL.p, 30) + T('qCl', 246, 80, '−', COL.acc, 34) +
+    T('rL', 150, 200, 'Na⁺ Cl⁻ → NaCl', '#eef1f8', 19) + T('rL2', 150, 228, 'compus ionic', '#4ade9b', 16) +
+    T('rR', 450, 200, 'H–Cl', '#eef1f8', 19) + T('rR2', 450, 228, 'moleculă', '#4ade9b', 16);
+  mountSteps($('#twoSvg').parentElement, {
+    steps: [
+      ['Clorul', 'În ambele părți e un atom de clor, cu 7 electroni pe ultimul strat. Îi mai trebuie unul pentru octet. Arătăm doar electronii care contează.'],
+      ['Cu sodiul', 'Sodiul e metal și cedează ușor electronul lui. Clorul îl primește: Na devine Na⁺, Cl devine Cl⁻.'],
+      ['Compus ionic', 'Ionii cu sarcini opuse se atrag. Așa se formează NaCl, un compus ionic.'],
+      ['Cu hidrogenul', 'Hidrogenul e nemetal și nu cedează electronul. El și clorul pun în comun câte un electron: o pereche comună.'],
+      ['Moleculă', 'Perechea comună se scrie ca o liniuță: H–Cl. Rezultatul e o moleculă, nu ioni.'],
+    ],
+    build(tl) {
+      tl.addLabel('s0').to('#hm, #hn', { opacity: 1, duration: .5 }, 's0').to('#eCl1, #eCl2', { attr: { r: 10 }, yoyo: true, repeat: 1, duration: .3 }, 's0')
+        .addLabel('s1', '+=.4').to('#eNa', { attr: { cx: 172, cy: 108 }, duration: 1.1, ease: 'power2.inOut' }, 's1')
+        .to('#na', { attr: { r: 24 }, duration: .5 }, 's1+=.8').to('#cl1', { attr: { r: 38 }, duration: .5 }, '<')
+        .to('#qNa, #qCl', { opacity: 1, duration: .4 }, 's1+=1')
+        .addLabel('s2', '+=.4').to('#rL, #rL2', { opacity: 1, duration: .5 }, 's2')
+        .addLabel('s3', '+=.6').to('#eH', { attr: { cx: 450, cy: 110 }, duration: 1, ease: 'power2.inOut' }, 's3').to('#eCl2', { attr: { cx: 450, cy: 130 }, duration: 1, ease: 'power2.inOut' }, 's3')
+        .addLabel('s4', '+=.4').to('#eH, #eCl2', { opacity: 0, duration: .4 }, 's4').to('#bond', { opacity: 1, duration: .4 }, 's4+=.2').to('#rR, #rR2', { opacity: 1, duration: .5 }, 's4+=.3')
+        .addLabel('s5', '+=.6');
+    },
+    final() {
+      $('#eNa').setAttribute('cx', 172); $('#na').setAttribute('r', 24); $('#cl1').setAttribute('r', 38);
+      ['eH', 'eCl2'].forEach(id => $('#' + id).setAttribute('opacity', 0));
+      ['hm', 'hn', 'qNa', 'qCl', 'rL', 'rL2', 'bond', 'rR', 'rR2'].forEach(id => $('#' + id).setAttribute('opacity', 1));
+    },
+  });
+}

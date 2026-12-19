@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paralelogramul. Proprietăți · Matematică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de matematică, clasa a VII-a: paralelogramul, laturi opuse congruente, unghiuri opuse egale și alăturate suplementare, diagonale care se înjumătățesc. Cu animație în pași, paralelogram articulat și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm", "jsxgraph": "https://cdn.jsdelivr.net/npm/jsxgraph@1.14.4/distrib/jsxgraphcore.mjs"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Matematică 7 <span class="crumb">/ Paralelogramul</span></a>
+  <nav aria-label="Secțiuni"><a href="#ce-e">Ce e</a><a href="#laturi">Laturile</a><a href="#unghiuri">Unghiurile</a><a href="#diagonale">Diagonalele</a><a href="#laborator">Laboratorul</a><a href="#cum-arati">Cum arăți</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ce figură apare când două linii de tramvai se încrucișează?</h1>
+      <p class="lead">Două perechi de șine paralele se taie și închid între ele un patrulater cu laturile opuse paralele: un <b>paralelogram</b>. Din această singură regulă decurg toate proprietățile lui. Animația îți arată de unde.</p>
+    </div>
+    <div class="panel figure"><svg id="heroP" viewBox="0 0 400 320" role="img" aria-label="Paralelogramul ABCD tăiat de diagonala AC în două triunghiuri congruente, apoi diagonalele care se înjumătățesc în O"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Într-un paralelogram, un unghi are 50°. Ce măsuri au celelalte trei, pe rând?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>50°, 50°, 50°</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>130°, 50°, 130°</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>40°, 50°, 40°</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Unghiurile alăturate sunt suplementare (180° − 50° = 130°), iar cele opuse sunt egale: 50°, 130°, 50°, 130°. Suma: 360°, ca la orice patrulater convex.</p></div></div>
+  </div>
+</div></section>
+
+<section id="ce-e"><div class="wrap">
+  <h2 class="in-view">Ce este paralelogramul</h2>
+  <div class="def in-view"><b>Definiția.</b> Paralelogramul este patrulaterul convex cu laturile opuse paralele: AB ∥ CD și AD ∥ BC.</div>
+  <p class="lead in-view">Toate proprietățile de mai jos se demonstrează cu diagonala, care taie paralelogramul în două triunghiuri congruente.</p>
+</div></section>
+
+<section id="laturi"><div class="wrap">
+  <h2 class="in-view">Laturile opuse sunt congruente</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Teorema</b><span>Într-un paralelogram, laturile opuse sunt congruente: AB = CD și AD = BC.</span></div>
+    <div class="case"><b>De ce</b><span>Diagonala AC face unghiuri alterne interne egale cu ambele perechi de paralele. △ABC ≡ △CDA (cazul ULU), deci laturile corespunzătoare sunt egale.</span></div>
+    <div class="case"><b>Reciproca</b><span>Patrulaterul convex cu laturile opuse congruente două câte două e paralelogram.</span></div>
+    <div class="case"><b>Și mai des la probleme</b><span>Dacă două laturi opuse sunt și paralele, și congruente (AB ∥ CD, AB = CD), patrulaterul e paralelogram.</span></div>
+  </div>
+</div></section>
+
+<section id="unghiuri"><div class="wrap">
+  <h2 class="in-view">Unghiurile: opuse egale, alăturate suplementare</h2>
+  <div class="formula in-view">∢A = ∢C, ∢B = ∢D, ∢A + ∢B = 180°</div>
+  <p class="lead in-view">Două unghiuri alăturate sunt unghiuri interne de aceeași parte a secantei, între două paralele: fac împreună 180°.</p>
+  <div class="ask try">
+    <h3>Rândul tău: în paralelogramul ABCD, ∢A = 2x + 10° și ∢B = 3x + 20°. Cât e ∢A?</h3>
+    <div class="row" data-check="70" data-yes="Corect: 5x + 30° = 180°, x = 30°, ∢A = 70° și ∢B = 110°." data-no="Nu chiar. Unghiurile alăturate fac 180°: 2x + 10 + 3x + 20 = 180. Află x, apoi ∢A."><input class="num" type="text" inputmode="decimal" aria-label="Unghiul A, în grade"><span class="mute">°</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="diagonale"><div class="wrap">
+  <h2 class="in-view">Diagonalele se înjumătățesc</h2>
+  <div class="def in-view"><b>Teorema.</b> Într-un paralelogram, diagonalele au același mijloc: dacă AC ∩ BD = {O}, atunci AO = OC și BO = OD. Și reciproc: patrulaterul ale cărui diagonale se înjumătățesc e paralelogram.</div>
+  <p class="in-view">De aceea O este <b>centru de simetrie</b>: rotit cu 180° în jurul lui O, paralelogramul se suprapune peste el însuși.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: paralelogramul articulat</h2>
+  <p class="lead in-view">Trage de A, B sau D. Vârful C se mută singur, ca laturile opuse să rămână paralele. Urmărește ce rămâne egal.</p>
+  <div class="lab">
+    <div class="figure"><div class="jxgbox" id="pLab" data-fallback="Figura interactivă nu s-a putut încărca. În orice paralelogram: AB = CD, AD = BC, ∢A = ∢C, ∢B = ∢D, AO = OC, BO = OD."></div></div>
+    <div class="ctrl">
+      <div class="formula" style="font-size:1.1rem;margin:4px 0" id="pRead1" aria-live="polite"></div>
+      <div class="formula" style="font-size:1.1rem;margin:4px 0" id="pRead2"></div>
+      <div class="formula" style="font-size:1.1rem;margin:4px 0" id="pRead3"></div>
+      <div class="row"><button class="btn ghost" id="pReset">Pornește din nou</button></div>
+    </div>
+  </div>
+  <p class="note">Lungimile sunt în centimetri, cu o zecimală, iar unghiurile sunt rotunjite la grad.</p>
+</div></section>
+
+<section id="cum-arati"><div class="wrap">
+  <h2 class="in-view">Cum arăți că un patrulater este paralelogram</h2>
+  <p class="lead in-view">Ajunge una dintre aceste cinci condiții, pentru un patrulater convex. Întoarce cartonașele.</p>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>1</small>laturile opuse paralele</div><div class="b"><small>Definiția</small>AB ∥ CD și AD ∥ BC</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>2</small>laturile opuse congruente</div><div class="b"><small>Două câte două</small>AB = CD și AD = BC</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>3</small>două laturi opuse paralele și congruente</div><div class="b"><small>Cea mai folosită</small>AB ∥ CD și AB = CD</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>4</small>unghiurile opuse congruente</div><div class="b"><small>Două câte două</small>∢A = ∢C și ∢B = ∢D</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>5</small>diagonalele se înjumătățesc</div><div class="b"><small>Același mijloc</small>AO = OC și BO = OD</div></div></button>
+  </div>
+  <div class="ask in-view" style="margin-top:28px">
+    <h3>Exemplu: perimetrul</h3>
+    <p>Paralelogramul ABCD are perimetrul 36 cm și AB = 2 · AD. Află laturile.</p>
+    <div data-steps><ol class="steps">
+      <li>Laturile opuse sunt egale, deci P = 2 · (AB + AD) = 36 cm, adică AB + AD = 18 cm.</li>
+      <li>2 · AD + AD = 18, deci AD = 6 cm și <b>AB = 12 cm</b>. Laturile: 12, 6, 12, 6 cm.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Paralelogramul</b>: patrulater convex cu laturile opuse paralele.</div>
+    <div><b>Laturile opuse</b> sunt congruente. <b>Unghiurile opuse</b> sunt egale, iar cele <b>alăturate</b> fac 180°.</div>
+    <div><b>Diagonalele</b> se înjumătățesc; punctul lor comun e centru de simetrie.</div>
+    <div><b>Ca să arăți</b> că e paralelogram: AB ∥ CD și AB = CD este calea cea mai scurtă.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="linia-mijlocie.html">Mai departe: Linia mijlocie în triunghi. Centrul de greutate →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul></ul></div></footer>
+<script type="module" src="../assets/js/matematica/paralelogramul.js"></script>
+</body>
+</html>

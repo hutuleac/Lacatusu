@@ -1,0 +1,97 @@
+<!--{"gsap":true,"jsxgraph":true,"short":"Linia mijlocie","desc":"Lecție interactivă de matematică, clasa a VII-a: linia mijlocie în triunghi, paralelă cu a treia latură și jumătate din ea, medianele și centrul de greutate. Cu animație în pași, triunghi pe care îl tragi și exerciții.","nav":[["ce-e","Linia mijlocie"],["teorema","Teorema"],["greutate","Centrul de greutate"],["laborator","Laboratorul"],["probleme","Probleme"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>În ce punct ții un triunghi de carton în echilibru pe un creion?</h1>
+      <p class="lead">Există un singur punct: acolo unde se întâlnesc cele trei mediane. Ca să-l găsești și să înțelegi de ce stă la o treime din fiecare mediană, îți trebuie mai întâi <b>linia mijlocie</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="heroL" viewBox="0 0 400 320" role="img" aria-label="Triunghiul ABC cu linia mijlocie MN, care încape de două ori în latura BC, apoi medianele care se întâlnesc în centrul de greutate G"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">În triunghiul ABC, BC = 12 cm. Unești mijlocul lui AB cu mijlocul lui AC. Cât de lung e segmentul?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>4 cm</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>6 cm</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Depinde de forma triunghiului</button>
+    </div>
+    <div class="reveal"><div><p><b>B. 6 cm</b>, oricare ar fi forma triunghiului. Linia mijlocie e jumătate din a treia latură și paralelă cu ea. În laborator poți trage de vârfuri ca să te convingi.</p></div></div>
+  </div>
+</div></section>
+
+<section id="ce-e"><div class="wrap">
+  <h2 class="in-view">Ce este linia mijlocie</h2>
+  <div class="def in-view"><b>Definiția.</b> Linia mijlocie a unui triunghi este segmentul care unește mijloacele a două laturi. Orice triunghi are trei linii mijlocii.</div>
+</div></section>
+
+<section id="teorema"><div class="wrap">
+  <h2 class="in-view">Teorema liniei mijlocii</h2>
+  <div class="formula in-view">MN ∥ BC și MN = BC : 2</div>
+  <p class="lead in-view">Dacă M e mijlocul lui AB și N e mijlocul lui AC, atunci MN e paralelă cu BC și are jumătate din lungimea ei.</p>
+  <div data-steps><ol class="steps">
+    <li>Prelungim MN cu NP = MN. În patrulaterul AMCP, diagonalele AC și MP se înjumătățesc în N, deci AMCP e paralelogram.</li>
+    <li>De aici CP ∥ AM și CP = AM = MB. Deci CP ∥ MB și CP = MB.</li>
+    <li>Atunci MBCP e paralelogram (două laturi opuse paralele și egale), deci MP ∥ BC și MP = BC.</li>
+    <li>Cum MN = MP : 2, rezultă <b>MN ∥ BC și MN = BC : 2</b>.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <div class="def in-view" style="margin-top:20px"><b>Reciproca, folosită des.</b> Dreapta dusă prin mijlocul unei laturi, paralelă cu a doua latură, trece prin mijlocul celei de-a treia.</div>
+</div></section>
+
+<section id="greutate"><div class="wrap">
+  <h2 class="in-view">Medianele și centrul de greutate</h2>
+  <p class="lead in-view">Mediana unește un vârf cu mijlocul laturii opuse. Cele trei mediane ale unui triunghi trec prin același punct, <b>G</b>, numit centrul de greutate.</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Poziția lui G</b><span>la două treimi de vârf și la o treime de bază, pe fiecare mediană: AG = 2 · GA′.</span></div>
+    <div class="case"><b>Echilibrul</b><span>un triunghi de carton omogen stă în echilibru pe vârful creionului exact în G.</span></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: trage de vârfurile triunghiului</h2>
+  <p class="lead in-view">M și N sunt mijloacele lui AB și AC. Oricum ai deforma triunghiul, MN rămâne jumătate din BC, iar G rămâne la o treime pe fiecare mediană.</p>
+  <div class="lab">
+    <div class="figure"><div class="jxgbox" id="lLab" data-fallback="Figura interactivă nu s-a putut încărca. În orice triunghi: MN = BC : 2, iar AG = 2 · GA′."></div></div>
+    <div class="ctrl">
+      <div class="formula" style="font-size:1.15rem;margin:4px 0" id="lRead1" aria-live="polite"></div>
+      <div class="formula" style="font-size:1.15rem;margin:4px 0" id="lRead2"></div>
+      <div class="row"><button class="btn ghost" id="lMed" aria-pressed="false">Arată medianele</button><button class="btn ghost" id="lReset">Pornește din nou</button></div>
+    </div>
+  </div>
+  <p class="note">Lungimile sunt în centimetri, cu o zecimală.</p>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: triunghiul mijloacelor</h3>
+    <p>Triunghiul ABC are laturile de 10, 12 și 14 cm. Ce perimetru are triunghiul format de cele trei linii mijlocii?</p>
+    <div data-steps><ol class="steps">
+      <li>Fiecare linie mijlocie e jumătate din latura paralelă cu ea: 5, 6 și 7 cm.</li>
+      <li>Perimetrul: 5 + 6 + 7 = <b>18 cm</b>, adică jumătate din perimetrul lui ABC (36 cm).</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: mediana AA′ are 15 cm. Cât e AG, în centimetri?</h3>
+    <div class="row" data-check="10" data-yes="Corect: AG = 2/3 · 15 = 10 cm, iar GA′ = 5 cm." data-no="Nu chiar. G e la două treimi de vârf: AG = 2/3 din mediană."><input class="num" type="text" inputmode="decimal" aria-label="AG în centimetri"><span class="mute">cm</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Linia mijlocie</b> unește mijloacele a două laturi ale triunghiului.</div>
+    <div><b>Teorema</b>: e paralelă cu a treia latură și jumătate din ea.</div>
+    <div><b>Medianele</b> sunt concurente în centrul de greutate G.</div>
+    <div><b>G</b> e la două treimi de vârf: AG = 2 · GA′.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>

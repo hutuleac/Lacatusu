@@ -1,0 +1,91 @@
+<!--{"gsap":true,"jsxgraph":true,"short":"Dreptunghiul","desc":"Lecție interactivă de matematică, clasa a VII-a: dreptunghiul, toate unghiurile drepte, diagonale congruente, mediana din unghiul drept egală cu jumătate din ipotenuză. Cu animație în pași, ramă de tâmplar și exerciții.","nav":[["ce-e","Ce e"],["diagonale","Diagonalele"],["laborator","Laboratorul"],["mediana","Mediana"],["probleme","Probleme"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum verifică un tâmplar că o ramă are colțurile drepte, fără echer?</h1>
+      <p class="lead">Măsoară cele două diagonale cu ruleta. Dacă rama are laturile opuse egale și diagonalele egale, colțurile sunt drepte. Asta e o teoremă despre <b>dreptunghi</b>, pe care o vezi în animație.</p>
+    </div>
+    <div class="panel figure"><svg id="heroD" viewBox="0 0 400 320" role="img" aria-label="O ramă strâmbă cu diagonale diferite se îndreaptă până devine dreptunghi, cu diagonale egale și un cerc prin toate vârfurile"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">O ramă are laturile opuse egale. Ce mai măsoară tâmplarul ca să fie sigur că are colțuri drepte?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Cele patru laturi, încă o dată</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Cele două diagonale</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Greutatea ramei</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Laturile opuse egale garantează doar un paralelogram, care se poate „strâmba”. Dacă, în plus, diagonalele sunt egale, paralelogramul e dreptunghi.</p></div></div>
+  </div>
+</div></section>
+
+<section id="ce-e"><div class="wrap">
+  <h2 class="in-view">Ce este dreptunghiul</h2>
+  <div class="def in-view"><b>Definiția.</b> Dreptunghiul este paralelogramul care are un unghi drept.</div>
+  <p class="lead in-view">Un singur unghi drept ajunge: unghiurile alăturate sunt suplementare, iar cele opuse sunt egale, deci <b>toate patru</b> au 90°. Fiind paralelogram, dreptunghiul are tot ce are paralelogramul: laturi opuse paralele și egale, diagonale care se înjumătățesc.</p>
+</div></section>
+
+<section id="diagonale"><div class="wrap">
+  <h2 class="in-view">Diagonalele sunt congruente</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Teorema</b><span>Într-un dreptunghi, diagonalele sunt congruente: AC = BD. Triunghiurile ABC și BAD sunt congruente (cazul catetă-catetă).</span></div>
+    <div class="case"><b>Reciproca</b><span>Un <i>paralelogram</i> cu diagonalele congruente este dreptunghi. Atenție: trebuie să știi întâi că e paralelogram.</span></div>
+  </div>
+  <p class="in-view">Diagonalele egale se înjumătățesc, deci OA = OB = OC = OD: cele patru vârfuri stau pe un cerc cu centrul în O.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: rama tâmplarului</h2>
+  <p class="lead in-view">Trage de vârful D ca să strâmbi sau să îndrepți rama. Urmărește diagonalele: când devin egale?</p>
+  <div class="lab">
+    <div class="figure"><div class="jxgbox" id="dLab" data-fallback="Figura interactivă nu s-a putut încărca. Un paralelogram are diagonalele egale doar când unghiul lui e de 90°."></div></div>
+    <div class="ctrl">
+      <div class="formula" style="font-size:1.2rem;margin:4px 0" id="dRead" aria-live="polite"></div>
+      <div class="def" id="dTxt" style="margin:0" aria-live="polite"></div>
+      <div class="row"><button class="btn ghost" id="dSquare">Îndreaptă rama</button><button class="btn ghost" id="dReset">Strâmb-o din nou</button></div>
+    </div>
+  </div>
+  <p class="note">Lungimile sunt în decimetri, cu o zecimală, iar unghiul e rotunjit la grad.</p>
+</div></section>
+
+<section id="mediana"><div class="wrap">
+  <h2 class="in-view">Mediana din unghiul drept</h2>
+  <div class="formula in-view">AM = BC : 2</div>
+  <p class="lead in-view">Într-un triunghi dreptunghic ABC (∢A = 90°), mediana AM e jumătate din ipotenuza BC. De ce? Completezi triunghiul până la dreptunghiul ABDC: AM e jumătate din diagonala AD, iar AD = BC.</p>
+  <div class="ask try">
+    <h3>Rândul tău: un triunghi dreptunghic are ipotenuza de 13 cm. Cât e mediana dusă din unghiul drept, în centimetri?</h3>
+    <div class="row" data-check="6.5" data-yes="Corect: 13 : 2 = 6,5 cm, oricât ar fi catetele." data-no="Nu chiar. Mediana din unghiul drept e jumătate din ipotenuză."><input class="num" type="text" inputmode="decimal" aria-label="Mediana în centimetri"><span class="mute">cm</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: unghiul dintre diagonale</h3>
+    <p>În dreptunghiul ABCD, AC ∩ BD = {O} și ∢AOB = 60°. Dacă AC = 10 cm, cât e AB?</p>
+    <div data-steps><ol class="steps">
+      <li>OA = OB = AC : 2 = 5 cm, deci △AOB e isoscel.</li>
+      <li>Cu unghiul din vârf de 60°, triunghiul isoscel e echilateral, deci <b>AB = 5 cm</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Dreptunghiul</b>: paralelogram cu un unghi drept; atunci toate sunt drepte.</div>
+    <div><b>Diagonalele</b> sunt congruente și se înjumătățesc; vârfurile stau pe un cerc cu centrul O.</div>
+    <div><b>Reciproca</b>: paralelogramul cu diagonale egale e dreptunghi.</div>
+    <div><b>Mediana din unghiul drept</b> = ipotenuza : 2.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>

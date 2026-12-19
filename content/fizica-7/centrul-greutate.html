@@ -1,0 +1,128 @@
+<!--{"gsap":true,"short":"Centrul de greutate","desc":"Lecție interactivă de fizică, clasa a VII-a: centrul de greutate, pozițiile lui la corpurile simetrice, corpul suspendat și firul cu plumb, corpul sprijinit și răsturnarea, centrul de greutate al unui sistem. Cu animație în pași și o pantă pe care răstorni corpuri.","nav":[["ce-e","Ce e"],["unde","Unde e"],["suspendat","Suspendat"],["sprijinit","Sprijinit"],["panta","Laborator"],["sistem","Sistem"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum găsești centrul de greutate al unei forme ciudate?</h1>
+      <p class="lead">Ai un carton tăiat strâmb. Îl atârni de un ac, apoi de altul, și tragi linia firului cu plumb. Unde se întâlnesc liniile e <b>centrul de greutate</b>: acolo îl poți ține în echilibru pe vârful unui creion.</p>
+    </div>
+    <div class="panel figure"><svg id="heroCg" viewBox="0 0 400 320" role="img" aria-label="Un carton neregulat atârnat succesiv din două găuri; liniile firului cu plumb se intersectează în centrul de greutate"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Unde e centrul de greutate al unui inel subțire de metal, ca o verighetă?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Undeva în metalul inelului</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>În centrul inelului, unde nu e metal</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Inelul nu are centru de greutate</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Inelul e omogen și simetric, deci centrul lui de greutate e centrul de simetrie: mijlocul golului. Centrul de greutate poate fi și în afara corpului.</p></div></div>
+  </div>
+</div></section>
+
+<section id="ce-e"><div class="wrap">
+  <h2 class="in-view">Ce este centrul de greutate</h2>
+  <p class="lead in-view">Un corp e format din multe părți mici, fiecare cu greutatea ei. Toate pot fi înlocuite cu o singură forță, greutatea corpului, aplicată într-un punct.</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Definiție</b><span>centrul de greutate C este punctul de aplicație al greutății corpului.</span></div>
+    <div class="case"><b>Poziție fixă</b><span>la un corp solid, C stă pe loc față de restul corpului, oricum l-ai întoarce.</span></div>
+    <div class="case"><b>Sprijinit în C</b><span>un corp susținut în C (sau pe verticala lui) rămâne în echilibru.</span></div>
+  </div>
+  <p class="mute" style="margin-top:14px">Încearcă: pune o riglă pe un deget și mută degetul până rigla stă orizontal. Degetul a ajuns sub C, la mijlocul riglei. Fizicienii folosesc și „centrul de masă”: pe Pământ, pentru corpuri obișnuite, e același punct.</p>
+</div></section>
+
+<section id="unde"><div class="wrap">
+  <h2 class="in-view">Unde este centrul de greutate</h2>
+  <p class="lead in-view">La un corp omogen (același material peste tot) și simetric, C este centrul de simetrie.</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))" id="shapes"></div>
+</div></section>
+
+<section id="suspendat"><div class="wrap">
+  <h2 class="in-view">Corpul suspendat</h2>
+  <p class="lead in-view">Un corp atârnat e în echilibru când verticala prin punctul de suspensie trece prin C. Sunt trei situații:</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Stabil</b><span>C sub punctul de susținere: corpul revine singur.</span></div>
+    <div class="case"><b>Instabil</b><span>C deasupra punctului: cea mai mică mișcare îl răstoarnă.</span></div>
+    <div class="case"><b>Indiferent</b><span>axa trece chiar prin C: rămâne cum îl lași.</span></div>
+  </div>
+  <h3 style="margin-top:28px">Experiment: găsește C pe un carton</h3>
+  <p class="mute">Ai nevoie de carton gros, foarfecă, ață, o piuliță, un ac și un creion.</p>
+  <ol class="steps in-view" style="list-style:decimal;padding-left:22px">
+    <li class="on">Decupează o formă neregulată și fă câteva găuri mici lângă margini.</li>
+    <li class="on">Agață cartonul de ac printr-o gaură, să se rotească liber. Agață de același ac și ața cu piulița (firul cu plumb).</li>
+    <li class="on">Când totul s-a oprit, trage pe carton linia firului: trece prin C.</li>
+    <li class="on">Repetă din altă gaură. Liniile se întâlnesc într-un punct: acela e C. Verifică pe vârful unui creion.</li>
+  </ol>
+</div></section>
+
+<section id="sprijinit"><div class="wrap">
+  <h2 class="in-view">Corpul sprijinit. Când se răstoarnă</h2>
+  <div class="ask in-view"><p style="margin:0;font-size:1.15rem">Un corp așezat pe o suprafață e în echilibru cât timp verticala prin C cade <b>în interiorul suprafeței de sprijin</b>.</p></div>
+  <p style="margin-top:14px">Un camion pe un drum înclinat rămâne pe roți cât timp verticala prin C cade între roți. Dacă încărcătura e prea sus sau drumul prea înclinat, verticala iese din bază și camionul se răstoarnă. De aici regulile: corpurile scunde, cu bază largă, sunt mai stabile; încărcătura grea se pune jos; în autobuz stai cu picioarele depărtate.</p>
+</div></section>
+
+<section id="panta"><div class="wrap">
+  <h2 class="in-view">Laborator: se răstoarnă sau nu?</h2>
+  <p class="lead in-view">Alege corpul și înclină scândura. Urmărește verticala prin C (linia galbenă) și baza de sprijin (verde).</p>
+  <div class="lab">
+    <div class="figure"><svg id="tilt" viewBox="0 0 340 280" role="img" aria-label="Corp pe o scândură înclinată, cu verticala prin centrul de greutate"></svg></div>
+    <div class="ctrl">
+      <b>Corpul</b>
+      <div class="seg" id="tBody" role="group" aria-label="Corpul"><button data-v="0" aria-pressed="true">cutie lată</button><button data-v="1">cub</button><button data-v="2">dulap înalt</button></div>
+      <label for="tAng"><b>Înclinarea: <span id="tAngV"></span></b></label><input type="range" id="tAng" min="0" max="60" step="1" value="10">
+      <div class="formula" style="font-size:1.25rem;margin:4px 0" id="tRead" aria-live="polite"></div>
+      <div class="def" id="tTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">Model simplificat: corpurile sunt omogene și nu alunecă, doar se pot răsturna.</p>
+  <div class="ask" style="margin-top:32px">
+    <h3>Nadia Comăneci pe bârnă</h3>
+    <p style="margin:0">La Olimpiada de la Montreal, în 1976, Nadia Comăneci a primit primul 10 din istoria gimnasticii olimpice. Pe 22 iulie a câștigat și finala de la bârnă, cu 10. Bârna are, după normele de azi, 10 cm lățime, 5 m lungime și 1,25 m înălțime. Ca să nu cadă, gimnasta își ține centrul de greutate tot timpul deasupra unei suprafețe de sprijin late de doar 10 cm.</p>
+  </div>
+</div></section>
+
+<section id="sistem"><div class="wrap">
+  <h2 class="in-view">Centrul de greutate al unui sistem</h2>
+  <p class="lead in-view">Pentru mai multe corpuri prinse împreună, momentul greutății totale față de un punct O e egal cu suma momentelor greutăților.</p>
+  <div class="formula in-view" style="font-size:clamp(1.3rem,4.5vw,2rem);margin:10px 0 18px">x<sub>C</sub> = (m₁ · x₁ + m₂ · x₂) / (m₁ + m₂)</div>
+  <h3>Exemplu rezolvat: bara cu un cub la capăt</h3>
+  <p>O bară de 12 cm are la capătul din dreapta un cub cu latura de 6 cm. Cubul are masa dublă față de bară. Unde e C, față de capătul liber O al barei?</p>
+  <div data-steps><ol class="steps">
+    <li>Centrul barei: la 6 cm de O. Centrul cubului: la 12 + 3 = 15 cm de O.</li>
+    <li>(m₁ + 2m₁) · x = m₁ · 6 + 2m₁ · 15.</li>
+    <li>3x = 6 + 30 = 36, deci x = <b id="sysX"></b>. Exact unde se lipește cubul de bară, mai aproape de corpul mai greu.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <div class="ask try">
+    <h3>Rândul tău: o halteră are o bilă de 3 kg la 0 cm și una de 1 kg la 40 cm (bara fără masă). La câți cm de prima bilă e C?</h3>
+    <div class="row" data-check="10" data-yes="Corect: x = (3 · 0 + 1 · 40) / 4 = 10 cm." data-no="Nu chiar. x = (m₁ · x₁ + m₂ · x₂) / (m₁ + m₂)."><input class="num" type="text" inputmode="decimal" aria-label="Poziția în centimetri"><span class="mute">cm</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„C e mereu în interiorul corpului.”</div><div class="b"><small>Corect</small>Poate fi și în afara lui: la inel, la potcoavă.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Corpul se răstoarnă când C trece de jumătatea înălțimii.”</div><div class="b"><small>Corect</small>Se răstoarnă când verticala prin C iese din suprafața de sprijin.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Camionul e mai stabil cu încărcătura grea sus.”</div><div class="b"><small>Corect</small>E mai stabil cu ea jos: C coboară.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„La triunghi, C e la intersecția bisectoarelor.”</div><div class="b"><small>Corect</small>E la intersecția medianelor.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>C</b> = punctul de aplicație al greutății; la corpuri simetrice, centrul de simetrie; la triunghi, intersecția medianelor.</div>
+    <div><b>Suspendat</b>: echilibru când verticala prin punctul de suspensie trece prin C. Sub = stabil, deasupra = instabil, chiar în C = indiferent.</div>
+    <div><b>Sprijinit</b>: echilibru cât verticala prin C cade în baza de sprijin. C jos și bază largă = stabil.</div>
+    <div><b>Sistem</b>: x<sub>C</sub> = (m₁x₁ + m₂x₂) / (m₁ + m₂), mai aproape de corpul greu.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>

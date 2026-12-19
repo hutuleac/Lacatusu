@@ -1,0 +1,22 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { resultant, springStretch, friction, torque, leverForce, pulleyForce, centerOfMass, potential } from '../assets/js/fizica/mech.js';
+import { pressure, hydro, press } from '../assets/js/fizica/fluids.js';
+const near = (a, b, e = 1e-9) => assert.ok(Math.abs(a - b) < e, `${a} ≠ ${b}`);
+
+test('trei forțe egale la 120° au rezultanta zero', () => near(resultant([[5, 90], [5, 210], [5, 330]]).R, 0));
+test('două forțe perpendiculare, 3 N și 4 N, dau 5 N', () => near(resultant([[3, 0], [4, 90]]).R, 5));
+test('resortul de 200 N/m cu 2 kg se alungește 10 cm', () => near(springStretch(2, 200), 0.1));
+test('scândura de 20 kg, μ = 0,3: tracțiunea uniformă e 60 N', () => near(friction(0.3, 20), 60));
+test('momentul: 20 N la 0,5 m = 10 N·m', () => near(torque(20, 0.5), 10));
+test('pârghia: 600 N la 0,2 m echilibrate de o forță la 1,2 m = 100 N', () => near(leverForce(600, 0.2, 1.2), 100));
+test('scripetele mobil înjumătățește forța; palanul cu 2 mobili o împarte la 4', () => { near(pulleyForce(400, 1), 200); near(pulleyForce(400, 2), 100); });
+test('centrul de greutate: 2 kg la 0 și 1 kg la 3 m → 1 m', () => near(centerOfMass([[2, 0], [1, 3]]), 1));
+test('Ep: 2 kg la 5 m = 100 J', () => near(potential(2, 5), 100));
+test('presiunea: 600 N pe 0,03 m² = 20 000 Pa', () => near(pressure(600, 0.03), 20000));
+test('apa la 10 m adâncime: 100 000 Pa', () => near(hydro(1000, 10), 100000));
+test('presa: 100 N pe 10 cm² ridică 10 000 N pe 1 000 cm²', () => near(press(100, 10, 1000), 10000));
+import { centroid, tipAngle } from '../assets/js/fizica/mech.js';
+test('centrul unui dreptunghi e la intersecția diagonalelor', () => { const [x, y] = centroid([[0, 0], [4, 0], [4, 2], [0, 2]]); near(x, 2); near(y, 1); });
+test('centrul triunghiului e media vârfurilor (intersecția medianelor)', () => { const [x, y] = centroid([[0, 0], [6, 0], [0, 3]]); near(x, 2); near(y, 1); });
+test('cubul se răstoarnă la 45°, cutia de două ori mai lată la ~63,4°', () => { near(tipAngle(1, 1), 45); near(tipAngle(2, 1), 63.4349, 1e-3); });

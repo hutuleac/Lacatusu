@@ -9,3 +9,8 @@ export const apparent = (rhoC, rhoF, V, sub = 1, g = G) => rhoC * V * g - buoyan
 export const floatFraction = (rhoC, rhoF) => Math.min(1, rhoC / rhoF);
 // volumul unei coroane de masă m, cu fracțiunea p de argint (restul aur)
 export const crownVolume = (m, p) => m * (1 - p) / RHO.aur + m * p / RHO.argint;
+// presiunea: p = F / S; hidrostatică: p = ρ · g · h
+export const pressure = (F, S) => F / S;
+export const hydro = (rho, h, g = G) => rho * g * h;
+// presa hidraulică: F₂ = F₁ · S₂ / S₁
+export const press = (F1, S1, S2) => F1 * S2 / S1;

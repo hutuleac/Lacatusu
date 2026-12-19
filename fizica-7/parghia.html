@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pârghia. Pârghii în corpul omului · Fizică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de fizică, clasa a VII-a: pârghia, genurile I, II și III, legea pârghiilor, randamentul și pârghiile din corpul omului. Cu animație în pași, balansoar de echilibrat și joc de sortare a pârghiilor.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Fizică 7 <span class="crumb">/ Pârghia</span></a>
+  <nav aria-label="Secțiuni"><a href="#ce-e">Ce e pârghia</a><a href="#genuri">Genurile</a><a href="#legea">Legea</a><a href="#balansoar">Balansoarul</a><a href="#randament">Randamentul</a><a href="#corp">În corpul tău</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum ridici o piatră de 240 kg cu o bară?</h1>
+      <p class="lead">Cu o rangă destul de lungă, sprijinită aproape de piatră, apeși de patru ori mai ușor decât cântărește piatra. Foarfeca, roaba, penseta și chiar brațul tău sunt <b>pârghii</b>. Toate respectă aceeași regulă simplă.</p>
+    </div>
+    <div class="panel figure"><svg id="heroPa" viewBox="0 0 400 320" role="img" aria-label="Un balansoar: Ana stă la capăt, Vlad, mai greu, se apropie de mijloc până când balansoarul ajunge orizontal"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Ana (25 kg) stă la capătul unui balansoar, la 2 m de mijloc. Unde trebuie să stea Vlad (40 kg) ca balansoarul să fie orizontal?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Tot la 2 m, la celălalt capăt</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>La 1,25 m de mijloc</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Chiar pe punctul de sprijin</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Cel mai greu stă mai aproape de sprijin. Momentele sunt egale: 250 N · 2 m = 400 N · x, deci x = 1,25 m. Animația de sus îți arată pas cu pas.</p></div></div>
+  </div>
+</div></section>
+
+<section id="ce-e"><div class="wrap">
+  <h2 class="in-view">Mecanisme simple. Ce este pârghia</h2>
+  <p class="lead in-view">Foarfeca, penseta, spărgătorul de nuci, roaba, balansoarul, capsatorul, clanța, mătura: pentru un fizician, toate sunt pârghii.</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Mecanism simplu</b><span>dispozitiv pus în mișcare de o forță activă (F<sub>a</sub>), care mută punctul de aplicație al forței rezistente (R).</span></div>
+    <div class="case"><b>Pârghia</b><span>bară rigidă care se poate roti în jurul unui punct de sprijin O.</span></div>
+    <div class="case"><b>Brațele</b><span>b<sub>F</sub> = de la O la dreapta forței active; b<sub>R</sub> = de la O la dreapta rezistenței.</span></div>
+  </div>
+  <div class="duo">
+    <div class="ask" style="margin:0"><h3>Ce cere testul</h3><p style="margin:0">Manualul spune că mecanismele simple se folosesc „pentru a crește forța exercitată de mușchi”.</p></div>
+    <div class="ask" style="margin:0"><h3>Ce știe știința azi</h3><p style="margin:0">Doar unele pârghii fac asta. Cele de gradul III (penseta, brațul) cer forță mai mare, dar mută capătul mai repede și mai departe. Regula generală: ce câștigi la forță pierzi la distanță.</p></div>
+  </div>
+</div></section>
+
+<section id="genuri"><div class="wrap">
+  <h2 class="in-view">Cele trei genuri de pârghii</h2>
+  <p class="lead in-view">Contează ce se află la mijloc. Truc de memorat: I = Sprijin, II = Rezistență, III = Forță („S, R, F”).</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><svg viewBox="0 0 200 80" aria-hidden="true" id="g1"></svg><b>Genul I</b><span>la mijloc: <b>sprijinul O</b>. Balansoarul, foarfeca, cleștele, cumpăna fântânii.</span></div>
+    <div class="case"><svg viewBox="0 0 200 80" aria-hidden="true" id="g2"></svg><b>Genul II</b><span>la mijloc: <b>rezistența R</b>. Roaba, spărgătorul de nuci, desfăcătorul de capace.</span></div>
+    <div class="case"><svg viewBox="0 0 200 80" aria-hidden="true" id="g3"></svg><b>Genul III</b><span>la mijloc: <b>forța activă F<sub>a</sub></b>. Penseta, undița, antebrațul ridicat de biceps.</span></div>
+  </div>
+  <h3 style="margin-top:28px">Joc: ce gen e?</h3>
+  <p class="mute">Atinge un obiect, apoi cutia genului lui.</p>
+  <div id="sortGen"></div>
+</div></section>
+
+<section id="legea"><div class="wrap">
+  <h2 class="in-view">Legea pârghiilor</h2>
+  <div class="formula in-view" style="font-size:clamp(1.5rem,5vw,2.5rem);margin:10px 0 18px">F<sub>a</sub> · b<sub>F</sub> = R · b<sub>R</sub></div>
+  <p class="lead in-view">Pârghia e în echilibru dacă e în echilibru de rotație față de O. Forțele sunt invers proporționale cu brațele: forța cu brațul mai mare poate fi mai mică. Legea e valabilă la orice gen.</p>
+  <p class="mute">La genul I, cu bara fără masă, sprijinul mai ține și echilibrul de translație: N = F<sub>a</sub> + R.</p>
+  <h3 style="margin-top:28px">Exemplu rezolvat: ranga</h3>
+  <p>Un bloc de 240 kg (G = 2 400 N) e ridicat cu o rangă de 2,8 m, sprijinită la 2,2 m de capătul unde apasă omul.</p>
+  <div data-steps><ol class="steps">
+    <li>Brațele: b<sub>F</sub> = 2,2 m, b<sub>R</sub> = 2,8 − 2,2 = 0,6 m.</li>
+    <li>F<sub>a</sub> = R · b<sub>R</sub> / b<sub>F</sub> = 2 400 · 0,6 / 2,2 ≈ <b id="rangaF"></b>.</li>
+    <li>Omul apasă de aproape patru ori mai ușor decât cântărește piatra.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <div class="ask try">
+    <h3>Rândul tău: un clește taie un cui la 3 cm de articulație. Mâna strânge cu 600 N la 15 cm. Cu ce forță e tăiat cuiul?</h3>
+    <div class="row" data-check="3000" data-yes="Corect: R = 600 · 15 / 3 = 3 000 N. Brațul de 5 ori mai lung înmulțește forța de 5 ori." data-no="Nu chiar. R = F · b_F / b_R. Centimetrii se simplifică."><input class="num" type="text" inputmode="decimal" aria-label="Forța în newtoni"><span class="mute">N</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="balansoar"><div class="wrap">
+  <h2 class="in-view">Laborator: echilibrează balansoarul</h2>
+  <p class="lead in-view">Schimbă masele și locurile copiilor. Balansoarul se înclină spre momentul mai mare.</p>
+  <div class="lab">
+    <div class="figure"><svg id="saw" viewBox="0 0 340 220" role="img" aria-label="Balansoar cu un copil în stânga și unul în dreapta"></svg></div>
+    <div class="ctrl">
+      <b>Stânga</b>
+      <div class="row"><button class="btn ghost" data-sw="L,m,-5">− 5 kg</button><button class="btn ghost" data-sw="L,m,5">+ 5 kg</button><button class="btn ghost" data-sw="L,x,-0.25">← spre O</button><button class="btn ghost" data-sw="L,x,0.25">departe →</button></div>
+      <b>Dreapta</b>
+      <div class="row"><button class="btn ghost" data-sw="R,m,-5">− 5 kg</button><button class="btn ghost" data-sw="R,m,5">+ 5 kg</button><button class="btn ghost" data-sw="R,x,-0.25">← spre O</button><button class="btn ghost" data-sw="R,x,0.25">departe →</button></div>
+      <div class="formula" style="font-size:1.25rem;margin:4px 0" id="swRead" aria-live="polite"></div>
+      <div class="def" id="swTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">Model simplificat: scândura nu are masă, g = 10 N/kg, locurile sunt din 0,25 în 0,25 m, până la 2 m de mijloc.</p>
+  <div class="ask" style="margin-top:32px">
+    <h3>Arhimede și Pământul</h3>
+    <p style="margin:0">Lui Arhimede i se atribuie fraza „Dați-mi un punct de sprijin și voi mișca Pământul”. N-a scris-o el: o povestesc autori de mai târziu, ca Plutarh (secolul I) și Ioannes Tzetzes (secolul al XII-lea). Ideea e corectă după legea pârghiilor, dar bara ar fi fost de neimaginat de lungă, iar capătul ei ar fi mers distanțe uriașe pentru o mișcare abia măsurabilă a Pământului.</p>
+  </div>
+</div></section>
+
+<section id="randament"><div class="wrap">
+  <h2 class="in-view">Randamentul pârghiei</h2>
+  <p class="lead in-view">O pârghie reală are frecări și bara are masă. Lucrul mecanic consumat L<sub>c</sub> (al forței tale) e puțin mai mare decât cel util L<sub>u</sub> (care ridică rezistența).</p>
+  <div class="formula in-view" style="font-size:clamp(1.4rem,4.5vw,2.2rem);margin:10px 0 18px">η = L<sub>u</sub> / L<sub>c</sub></div>
+  <p>De brațul scurt atârnă 1 000 N. Apeși cu 250 N. Corpul urcă 0,08 m, mâna coboară 0,4 m.</p>
+  <div data-steps><ol class="steps">
+    <li>L<sub>u</sub> = G · h₁ = 1 000 · 0,08 = 80 J.</li>
+    <li>L<sub>c</sub> = F · h₂ = 250 · 0,4 = 100 J.</li>
+    <li>η = 80 / 100 = 0,8 = <b>80%</b>. Forța a fost de 4 ori mai mică, dar mâna a mers de 5 ori mai mult.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <div class="duo" style="margin-top:32px">
+    <div>
+      <h3>Roata de la Falkirk</h3>
+      <p>În Scoția funcționează din 2002 Falkirk Wheel, singurul lift rotativ pentru vapoare din lume: o pârghie uriașă cu două brațe și câte o cuvă cu apă la capete. O barcă intrată în cuvă dezlocuiește exact atâta apă cât cântărește, așa că brațele rămân mereu în echilibru. O jumătate de rotație consumă doar circa 1,5 kWh.</p>
+      <p class="mute">Manualul spune că roata urcă 35 m. Diferența totală de nivel e într-adevăr de 35 m, dar roata ridică bărcile 24 m; restul de 11 m îl urcă prin două ecluze.</p>
+    </div>
+    <figure class="photo" style="margin:0"><img src="../assets/img/fizica/falkirk-wheel.webp" alt="Roata de la Falkirk, un lift rotativ pentru bărci" loading="lazy" width="700" height="497"><figcaption>Falkirk Wheel, Scoția. Foto: Sean Mack, CC BY 2.5, prin Wikimedia Commons.</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="corp"><div class="wrap">
+  <h2 class="in-view">Pârghii în corpul tău</h2>
+  <p class="lead in-view">Articulațiile sunt punctele de sprijin, mușchii dau forța activă, iar greutatea unei părți a corpului (plus ce ții în mână) e rezistența.</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Capul pe coloană: genul I</b><span>O = vertebra atlas; R = greutatea capului; F<sub>a</sub> = mușchii cefei.</span></div>
+    <div class="case"><b>Stai pe vârfuri: genul II</b><span>O = degetele de la picior; R = greutatea corpului; F<sub>a</sub> = mușchii gambei, prin tendonul lui Ahile.</span></div>
+    <div class="case"><b>Îndoi cotul: genul III</b><span>O = cotul; F<sub>a</sub> = bicepsul; R = antebrațul, mâna și obiectul.</span></div>
+  </div>
+  <div class="duo" style="margin-top:32px">
+    <div>
+      <h3>Fântâna cu cumpănă</h3>
+      <p>În Câmpia Română și în Bărăgan încă se mai văd fântâni cu cumpănă. Cumpăna e o pârghie de gradul I: o prăjină sprijinită pe un stâlp, cu găleata la un capăt și o piatră grea pe brațul scurt. Când tragi găleata plină în sus, contragreutatea face aproape tot efortul. Dispozitive asemănătoare se foloseau în Mesopotamia acum peste 4 000 de ani.</p>
+    </div>
+    <figure class="photo" style="margin:0"><img src="../assets/img/fizica/fantana-cumpana.webp" alt="Fântână cu cumpănă, cu prăjina sprijinită pe un stâlp" loading="lazy" width="700" height="394"><figcaption>Fântână cu cumpănă. Foto: Superbe777, CC BY-SA 4.0, prin Wikimedia Commons.</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Genul pârghiei depinde de lungimea ei.”</div><div class="b"><small>Corect</small>Depinde de ce e la mijloc: sprijinul (I), rezistența (II) sau forța activă (III).</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Legea pârghiilor e doar pentru balansoar.”</div><div class="b"><small>Corect</small>Se aplică la toate pârghiile, de orice gen.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Forța mai mare are brațul mai mare.”</div><div class="b"><small>Corect</small>Invers: forța mai mică are brațul mai mare.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Orice pârghie micșorează forța.”</div><div class="b"><small>Corect</small>Cele de gradul III cer o forță mai mare, dar câștigă la viteză și distanță.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Pârghia</b>: bară rigidă care se rotește în jurul sprijinului O; forța activă F<sub>a</sub> învinge rezistența R.</div>
+    <div><b>Genul I</b>: sprijinul la mijloc. <b>II</b>: rezistența la mijloc. <b>III</b>: forța activă la mijloc.</div>
+    <div><b>Legea</b>: F<sub>a</sub> · b<sub>F</sub> = R · b<sub>R</sub>. Ce câștigi la forță pierzi la distanță.</div>
+    <div><b>Randamentul</b>: η = L<sub>u</sub> / L<sub>c</sub>. În corp: capul = I, vârfurile = II, cotul = III.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="scripetele.html">Mai departe: Scripetele →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Manualul de fizică pentru clasa a VII-a, capitolul IV, lecția „Pârghia (tratare interdisciplinară – pârghii în sistemul locomotor)” (definițiile, genurile, legea, problemele).</li><li><a href="https://en.wikipedia.org/wiki/Lever">Lever</a> și <a href="https://en.wikipedia.org/wiki/Mechanical_advantage">Mechanical advantage</a> (Wikipedia): genurile pârghiilor, câștigul la forță și pierderea la distanță.</li><li><a href="https://en.wikipedia.org/wiki/Falkirk_Wheel">Falkirk Wheel</a> (Wikipedia): deschisă în 2002, ridică bărcile 24 m, încă 11 m prin două ecluze, 1,5 kWh pe jumătate de rotație.</li><li><a href="https://math.nyu.edu/Archimedes/Lever/LeverQuotes.html">Archimedes: quotations about the lever</a> (New York University): fraza atribuită lui Arhimede, la Plutarh și Tzetzes.</li><li><a href="https://en.wikipedia.org/wiki/Shadoof">Shadoof</a> (Wikipedia): cumpăna cu contragreutate, folosită în Mesopotamia.</li><li><a href="https://www.sciencelearn.org.nz/images/2375-tip-toe">Tip toe</a> (Science Learning Hub): statul pe vârfuri ca pârghie de gradul II.</li><li>Fotografii: Wikimedia Commons (Sean Mack, CC BY 2.5; Superbe777, CC BY-SA 4.0). Desenele și laboratorul sunt schematice.</li></ul></div></footer>
+<script type="module" src="../assets/js/fizica/parghia.js"></script>
+</body>
+</html>

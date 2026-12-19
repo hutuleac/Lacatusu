@@ -1,0 +1,143 @@
+<!--{"gsap":true,"short":"Scripetele","desc":"Lecție interactivă de fizică, clasa a VII-a: scripetele fix, scripetele mobil, scripetele compus și palanul, randamentul scripetelui. Cu animație în pași și un laborator în care tragi de fir.","nav":[["ce-e","Ce e scripetele"],["fix","Fix"],["mobil","Mobil"],["trage","Laborator"],["compus","Compus"],["randament","Randamentul"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum urci o găleată grea trăgând mai ușor?</h1>
+      <p class="lead">O roată cu șanț și o frânghie: un <b>scripete</b>. Unul fix doar îți schimbă direcția în care tragi. Unul mobil îți înjumătățește forța, dar tragi de două ori mai mult fir. Nimic nu e gratis.</p>
+    </div>
+    <div class="panel figure"><svg id="heroSc" viewBox="0 0 400 320" role="img" aria-label="Scripete fix, scripete mobil și scripete compus: forța cu care tragi și cât fir tragi, la fiecare"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Patru muncitori ridică uniform un corp de 100 kg cu o frânghie trecută peste un scripete fix. Trag toți la fel, în jos. Cu ce forță trage fiecare? (g = 10 N/kg)</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>1 000 N</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>500 N</button>
+      <button class="opt" data-ok="1"><span class="k">C</span>250 N</button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> La scripetele fix ideal, forța totală e egală cu greutatea: 4F = 1 000 N, deci F = 250 N. Scripetele fix nu micșorează efortul total, doar schimbă direcția: e mai comod să tragi în jos.</p></div></div>
+  </div>
+</div></section>
+
+<section id="ce-e"><div class="wrap">
+  <h2 class="in-view">Ce este scripetele</h2>
+  <p class="lead in-view">O roată cu un șanț pe margine, care se rotește în jurul unui ax prin centrul ei. Axul e prins de un suport. Prin șanț trece un cablu, o frânghie sau un lanț.</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Scripete fix</b><span>axul rămâne pe loc: fântâna cu roată, catargul steagului.</span></div>
+    <div class="case"><b>Scripete mobil</b><span>axul urcă și coboară odată cu corpul ridicat.</span></div>
+    <div class="case"><b>Ideal</b><span>în probleme: scripete fără masă și frecări, fir fără masă care nu se lungește.</span></div>
+  </div>
+  <div class="ask" style="margin-top:24px">
+    <h3>Podul Gustave-Flaubert</h3>
+    <p style="margin:0">La Rouen, în Franța, podul deschis în 2008 își ridică partea centrală ca să treacă vapoarele pe Sena. Fiecare tablier are 120 m și 1 300 de tone. Ridicarea durează circa 12 minute și lasă 55 m liberi sub pod. Manualul spune că se face cu scripeți cu diametrul de 3 m și cabluri groase de 8 cm.</p>
+  </div>
+</div></section>
+
+<section id="fix"><div class="wrap">
+  <h2 class="in-view">Scripetele fix</h2>
+  <p class="lead in-view">Firul trece peste roată: la un capăt e corpul (R), la celălalt tragi tu (F<sub>a</sub>). Tensiunile au același braț, raza roții, deci sunt egale.</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>F<sub>a</sub> = R</b><span>forța ta e egală cu greutatea corpului.</span></div>
+    <div class="case"><b>d<sub>a</sub> = d<sub>r</sub></b><span>mâna coboară cât urcă și corpul.</span></div>
+  </div>
+  <p style="margin-top:14px">La ce folosește? Schimbă direcția forței: tragi în jos, corpul urcă. Te poți ajuta și de greutatea ta.</p>
+</div></section>
+
+<section id="mobil"><div class="wrap">
+  <h2 class="in-view">Scripetele mobil</h2>
+  <p class="lead in-view">Corpul atârnă de axul roții. Firul e prins de tavan, trece pe sub roată, iar de celălalt capăt tragi tu. Roata e ținută de două fire: 2T = R.</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>F<sub>a</sub> = R / 2</b><span>tragi cu jumătate din greutate.</span></div>
+    <div class="case"><b>d<sub>a</sub> = 2 · d<sub>r</sub></b><span>tragi de două ori mai mult fir decât urcă corpul.</span></div>
+  </div>
+  <p style="margin-top:14px">Câștigi la forță, pierzi la distanță. Lucrul mecanic rămâne același: F<sub>a</sub> · d<sub>a</sub> = (R / 2) · (2 · d<sub>r</sub>) = R · d<sub>r</sub>.</p>
+</div></section>
+
+<section id="trage"><div class="wrap">
+  <h2 class="in-view">Laborator: trage de fir</h2>
+  <p class="lead in-view">Alege scripetele și masa, apoi trage 1 m de fir. Compară forța și cât urcă corpul.</p>
+  <div class="lab">
+    <div class="figure"><svg id="pul" viewBox="0 0 400 320" role="img" aria-label="Scripete cu un corp și o mână care trage de fir"></svg></div>
+    <div class="ctrl">
+      <b>Scripetele</b>
+      <div class="seg" id="pMode" role="group" aria-label="Scripetele"><button data-v="0" aria-pressed="true">fix</button><button data-v="1">mobil</button><button data-v="2">fix + mobil</button></div>
+      <b>Masa corpului</b>
+      <div class="row"><button class="btn ghost" id="pMinus">− 10 kg</button><span class="zread" id="pM" style="font-size:1.6rem;min-width:4ch;text-align:center"></span><button class="btn ghost" id="pPlus">+ 10 kg</button></div>
+      <div class="row"><button class="btn" id="pPull">Trage 1 m de fir</button><button class="btn ghost" id="pDown">Coboară corpul</button></div>
+      <div class="formula" style="font-size:1.3rem;margin:4px 0" id="pRead" aria-live="polite"></div>
+      <div class="def" id="pTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">Scripeți și fire ideale (fără masă, fără frecări), g = 10 N/kg.</p>
+</div></section>
+
+<section id="compus"><div class="wrap">
+  <h2 class="in-view">Scripetele compus și palanul</h2>
+  <p class="lead in-view">Un scripete mobil înjumătățește forța, iar unul fix îți schimbă direcția, ca să tragi în jos. Împreună: F<sub>a</sub> = R / 2, dar mult mai comod.</p>
+  <h3 style="margin-top:20px">Exemplu rezolvat: macaraua</h3>
+  <p>O macara cu motor de 5 CP are un scripete compus. Ce masă poate ridica uniform la 30 m într-un minut? (1 CP ≈ 736 W, g = 10 N/kg)</p>
+  <div data-steps><ol class="steps">
+    <li>Puterea: P = 5 · 736 = 3 680 W.</li>
+    <li>Corpul urcă 30 m în 60 s; firul merge dublu, cu forța G / 2. P = (G / 2) · (2h / t) = m · g · h / t.</li>
+    <li>m = P · t / (g · h) = 3 680 · 60 / (10 · 30) = <b id="crane"></b>.</li>
+    <li>Același rezultat ca fără scripete: scripeții ideali nu economisesc energie, doar o împart altfel între forță și distanță.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <p class="mute">Un cal-putere metric are exact 735,5 W; manualul rotunjește la 736 W.</p>
+  <div class="ask" style="margin-top:24px">
+    <h3>Pentru curioși: palanul</h3>
+    <p style="margin:0">Macaralele și velierele folosesc palane: mai mulți scripeți ficși și mobili legați împreună. Dacă greutatea e ținută de n fire, forța ideală e R / n, iar firul trebuie tras de n ori mai mult.</p>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: un palan ține un motor de 1 200 N pe 4 fire. Cu ce forță tragi, ideal?</h3>
+    <div class="row" data-check="300" data-yes="Corect: F = 1 200 / 4 = 300 N. Dar tragi de 4 ori mai mult fir." data-no="Nu chiar. Greutatea se împarte la numărul de fire care țin corpul."><input class="num" type="text" inputmode="decimal" aria-label="Forța în newtoni"><span class="mute">N</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="randament"><div class="wrap">
+  <h2 class="in-view">Randamentul scripetelui</h2>
+  <p class="lead in-view">Un scripete real are frecări în ax și roata are masă, așa că tragi puțin mai tare decât ideal.</p>
+  <div class="formula in-view" style="font-size:clamp(1.4rem,4.5vw,2.2rem);margin:10px 0 18px">η = L<sub>u</sub> / L<sub>c</sub> = (R · d<sub>r</sub>) / (F<sub>a</sub> · d<sub>a</sub>)</div>
+  <div class="cases in-view" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Fix: η = R / F<sub>a</sub></b><span>1 000 N ridicați cu 1 250 N: η = 1 000 / 1 250 = 0,8 = 80%.</span></div>
+    <div class="case"><b>Mobil: η = R / (2 · F<sub>a</sub>)</b><span>1 400 N ridicați cu 1 000 N: η = 1 400 / 2 000 = 0,7 = 70%.</span></div>
+  </div>
+  <p style="margin-top:14px">Randamentul oricărui scripete ideal, fix sau mobil, e 1, adică 100%.</p>
+  <div class="ask try">
+    <h3>Rândul tău: ridici 900 N cu un scripete mobil, trăgând cu 500 N. Cât e randamentul, în procente?</h3>
+    <div class="row" data-check="90" data-tol="0.5" data-yes="Corect: η = 900 / (2 · 500) = 0,9 = 90%." data-no="Nu chiar. La scripetele mobil, η = R / (2 · F)."><input class="num" type="text" inputmode="decimal" aria-label="Randamentul în procente"><span class="mute">%</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask" style="margin-top:32px">
+    <h3>Crivacul de la Salina Turda</h3>
+    <p style="margin:0">În Salina Turda se păstrează un crivac: un troliu uriaș construit în 1881 și învârtit de cai care mergeau în cerc. Trăgea sarea din mina Rudolf, în saci din piele de bou, pe un puț de extracție adânc de 87 m. E singurul troliu cu cai din Europa păstrat chiar acolo unde a funcționat.</p>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Scripetele fix înjumătățește forța.”</div><div class="b"><small>Corect</small>La scripetele fix ideal F<sub>a</sub> = R. Doar cel mobil înjumătățește forța.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„La scripetele mobil, mâna și corpul merg la fel.”</div><div class="b"><small>Corect</small>d<sub>a</sub> = 2 · d<sub>r</sub>: tragi de două ori mai mult fir.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Randamentul scripetelui mobil ideal e 0,5.”</div><div class="b"><small>Corect</small>Randamentul oricărui scripete ideal e 1. Un 1/2 e raportul forțelor.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Scripetele mobil economisește lucru mecanic.”</div><div class="b"><small>Corect</small>Lucrul mecanic rămâne același (ideal) sau crește puțin din cauza frecărilor.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Fix</b>: F<sub>a</sub> = R, d<sub>a</sub> = d<sub>r</sub>. Schimbă doar direcția.</div>
+    <div><b>Mobil</b>: F<sub>a</sub> = R / 2, d<sub>a</sub> = 2 · d<sub>r</sub>. Câștigi la forță, pierzi la distanță.</div>
+    <div><b>Compus</b>: R / 2, dar tragi în jos. <b>Palan</b> cu n fire: R / n.</div>
+    <div><b>Randament</b>: fix η = R / F<sub>a</sub>; mobil η = R / (2F<sub>a</sub>); ideal η = 1.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>

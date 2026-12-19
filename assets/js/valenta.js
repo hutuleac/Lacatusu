@@ -3,15 +3,53 @@ import { BANK } from '../data/bank.js';
 import { ELEMENTS, position } from './elements.js';
 import { buildTable } from './ptable.js';
 import { COL } from './draw.js';
+import { mountSteps } from './steps.js';
 initPage();
 const ROM = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII'];
 
-/* ---------- Hero: „mâinile” atomilor ---------- */
-$('#hands').innerHTML = [['H', 1], ['O', 2], ['N', 3], ['C', 4]].map(([s, n], i) => {
-  const cx = 80 + i * 160, arms = Array.from({ length: n }, (_, k) => { const a = (-90 + (n === 1 ? 0 : k * 360 / n)) * Math.PI / 180;
-    return `<line x1="${cx + Math.cos(a) * 38}" y1="${120 + Math.sin(a) * 38}" x2="${cx + Math.cos(a) * 68}" y2="${120 + Math.sin(a) * 68}" stroke="${COL.acc}" stroke-width="7" stroke-linecap="round"><animate attributeName="stroke-width" values="7;10;7" dur="2s" begin="${k * .25}s" repeatCount="indefinite"/></line>`; }).join('');
-  return `${arms}<circle cx="${cx}" cy="120" r="36" fill="#1a2440" stroke="${COL.acc}" stroke-opacity=".4"/><text x="${cx}" y="134" text-anchor="middle" font-size="38" font-weight="800" fill="#eef1f8">${s}</text><text x="${cx}" y="236" text-anchor="middle" font-size="20" font-weight="800" fill="${COL.e}">${ROM[n]}</text>`;
-}).join('');
+/* ---------- Hero: „mâinile” atomilor, apoi apa în pași ---------- */
+const arm = (cx, cy, deg) => { const a = deg * Math.PI / 180;
+  return `<line x1="${cx + Math.cos(a) * 38}" y1="${cy + Math.sin(a) * 38}" x2="${cx + Math.cos(a) * 68}" y2="${cy + Math.sin(a) * 68}" stroke="${COL.acc}" stroke-width="7" stroke-linecap="round"/>`; };
+const atom = (cx, cy, sym, degs) => degs.map(d => arm(cx, cy, d)).join('') +
+  `<circle cx="${cx}" cy="${cy}" r="36" fill="#1a2440" stroke="${COL.acc}" stroke-opacity=".4"/><text x="${cx}" y="${cy + 14}" text-anchor="middle" font-size="38" font-weight="800" fill="#eef1f8">${sym}</text>`;
+const lbl = (id, t, o) => `<text id="${id}" x="320" y="236" text-anchor="middle" fill="#eef1f8" font-size="22" font-weight="800" opacity="${o}">${t}</text>`;
+// rândul H, O, N, C: mâinile împărțite egal în jurul atomului
+const row = [['H', 1], ['O', 2], ['N', 3], ['C', 4]].map(([sym, n], i) =>
+  atom(80 + i * 160, 110, sym, Array.from({ length: n }, (_, k) => -90 + (n === 1 ? 0 : k * 360 / n)))).join('');
+// apa e îndoită (≈104,5°): mâinile lui O la 38° și 142°; legat, centrul lui H stă la 68 + 68 = 136 de O, pe direcția mâinii
+const D = 124, hx = d => (320 + 136 * Math.cos(d * Math.PI / 180)).toFixed(1), hy = d => (70 + 136 * Math.sin(d * Math.PI / 180)).toFixed(1);
+$('#hands').innerHTML = `<g id="hRow">${row}</g><g id="hMol" opacity="0">${atom(320, 70, 'O', [142, 38])}` +
+  `<g id="hL" transform="translate(${-D} 0)">${atom(+hx(142), +hy(142), 'H', [-38])}</g><g id="hR" transform="translate(${D} 0)">${atom(+hx(38), +hy(38), 'H', [-142])}</g></g>` +
+  lbl('v0', 'H I · O II · N III · C IV', 1) + lbl('v1', 'O are 2 mâini libere', 0) + lbl('v2', 'O are 1 mână liberă', 0) + lbl('v3', 'H₂O · toate mâinile ocupate', 0);
+mountSteps($('#hands').parentElement, {
+  steps: [
+    ['Mâinile', 'H are o mână, O două, N trei, C patru. Numărul de mâini e valența: I, II, III, IV.'],
+    ['O și H', 'Construim apa. Oxigenul are valența II, deci două mâini. Fiecare hidrogen are una.'],
+    ['Prima legătură', 'Un hidrogen apucă o mână a oxigenului. Oxigenului îi mai rămâne una liberă.'],
+    ['A doua legătură', 'Al doilea hidrogen apucă ultima mână liberă. Nicio mână nu mai rămâne liberă.'],
+    ['H₂O', 'Un O cu valența II leagă doi H cu valența I. De aici vine formula: H₂O.'],
+  ],
+  build(tl) {
+    tl.addLabel('s0').to({}, { duration: 1 })
+      .addLabel('s1')
+      .to('#hRow', { opacity: 0, duration: .4 }, 's1').to('#v0', { opacity: 0, duration: .3 }, 's1')
+      .to('#hMol', { opacity: 1, duration: .5 }, 's1+=.3').to('#v1', { opacity: 1, duration: .3 }, '<')
+      .addLabel('s2', '+=.4')
+      .to('#hL', { x: 0, duration: .9 }, 's2')
+      .to('#v1', { opacity: 0, duration: .3 }, 's2+=.6').to('#v2', { opacity: 1, duration: .3 }, '<')
+      .addLabel('s3', '+=.4')
+      .to('#hR', { x: 0, duration: .9 }, 's3')
+      .to('#v2', { opacity: 0, duration: .3 }, 's3+=.6').to('#v3', { opacity: 1, duration: .3 }, '<')
+      .addLabel('s4', '+=.3')
+      .to('#hMol line', { attr: { stroke: COL.e }, duration: .5 }, 's4')
+      .addLabel('s5', '+=.6');
+  },
+  final() {
+    $('#hRow').setAttribute('opacity', 0); $('#hMol').setAttribute('opacity', 1);
+    ['#hL', '#hR'].forEach(id => $(id).removeAttribute('transform'));
+    ['v0', 'v1', 'v2'].forEach(id => $('#' + id).setAttribute('opacity', 0)); $('#v3').setAttribute('opacity', 1);
+  },
+});
 
 /* ---------- Valențe pentru Z ≤ 20 ---------- */
 const VO = { 6: 'IV, II', 7: 'V, IV, III, II, I', 8: 'II', 9: 'I', 14: 'IV', 15: 'V, III', 16: 'VI, IV, II', 17: 'VII, V, III, I' };

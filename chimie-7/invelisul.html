@@ -10,12 +10,12 @@
 <script>document.documentElement.classList.add("js")</script>
 <link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/app.css">
-<script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/", "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a href="index.html">Chimie 7 <span class="crumb">/ Învelișul de electroni</span></a>
-  <nav aria-label="Secțiuni"><a href="#pista">Pista</a><a href="#config">Configurația</a><a href="#lab">Laborator</a><a href="#octet">Dublet și octet</a><a href="#misiune">Misiunea</a></nav>
+  <nav aria-label="Secțiuni"><a href="#pista">Pista</a><a href="#umplere">Pas cu pas</a><a href="#config">Configurația</a><a href="#lab">Laborator</a><a href="#octet">Dublet și octet</a><a href="#misiune">Misiunea</a></nav>
   <div class="bar" id="bar"></div>
 </div></header>
 <main>
@@ -71,6 +71,12 @@
     <div><h3>Un român a calculat „magnetul” electronului</h3>
       <p>În 1913, Niels Bohr a propus modelul cu electroni pe straturi. În același an, fizicianul <b>Ștefan Procopiu</b> (1890–1972), născut la Bârlad, a calculat cât de puternic se comportă electronul ca un mic magnet. Bohr a ajuns la același rezultat independent, puțin mai târziu. De aceea, în cărțile românești, mărimea se numește <b>magnetonul Bohr–Procopiu</b>.</p></div>
   </div>
+</div></section>
+
+<section id="umplere"><div class="wrap">
+  <h2 class="in-view">Pas cu pas: cum se umple calciul</h2>
+  <p class="lead in-view">Calciul are 20 de electroni. Urmărește-i cum ocupă straturile, de la cel din interior spre exterior.</p>
+  <div class="panel" style="max-width:560px;margin:auto"><svg id="fillSvg" viewBox="-200 -215 400 430" role="img" aria-label="Electronii calciului ocupă pe rând straturile K, L, M și N: 2, 8, 8, 2"></svg></div>
 </div></section>
 
 <section id="config"><div class="wrap">

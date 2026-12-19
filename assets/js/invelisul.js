@@ -2,6 +2,7 @@ import { initPage, mountQuest, pickQuestions, $, $$, shuffle } from './common.js
 import { BANK } from '../data/bank.js';
 import { ELEMENTS, element, shells } from './elements.js';
 import { nucleus, shellsSVG, SPIN_CSS, COL } from './draw.js';
+import { mountSteps } from './steps.js';
 initPage();
 
 const L = ['K', 'L', 'M', 'N'];
@@ -26,6 +27,39 @@ function n2(n) {
   $('#nSvg').innerHTML = `<circle r="80" fill="none" stroke="${COL.acc}" stroke-opacity=".3" stroke-dasharray="4 6"/><circle r="10" fill="${COL.p}"/>${dots}`;
 }
 n2(1);
+
+/* ---------- Pas cu pas: calciul își umple straturile ---------- */
+{
+  const R = [62, 104, 146, 184], cfgCa = shells(20), fill = $('#fillSvg');
+  const ring = (r, s) => `<circle id="r${s}" r="${r}" fill="none" stroke="${COL.acc}" stroke-opacity=".3" stroke-dasharray="4 6"/>` +
+    `<text id="l${s}" x="${r * .71 + 6}" y="${-r * .71 - 6}" fill="#7d88a6" font-size="15" font-weight="800">${L[s]}</text>`;
+  const dots = cfgCa.map((k, s) => Array.from({ length: k }, (_, i) => { const a = i / k * Math.PI * 2 - Math.PI / 2;
+    return `<circle class="e${s}" cx="${(R[s] * Math.cos(a)).toFixed(1)}" cy="${(R[s] * Math.sin(a)).toFixed(1)}" r="7" fill="${COL.e}" opacity="0"/>`; }).join('')).join('');
+  fill.innerHTML = nucleus(20, element(20).n, 5) + R.map(ring).join('') + dots +
+    [-1, 0, 1, 2, 3].map(s => `<text class="ft" x="0" y="208" text-anchor="middle" fill="#eef1f8" font-size="22" font-weight="800" opacity="${s < 0 ? 1 : 0}">Ca · ${s < 0 ? '0 electroni așezați' : cfgCa.slice(0, s + 1).join(', ')}</text>`).join('');
+  const ft = $$('#fillSvg .ft'), sum = s => cfgCa.slice(0, s + 1).reduce((a, b) => a + b, 0);
+  mountSteps(fill.parentElement, {
+    steps: [
+      ['Nucleul', 'Nucleul calciului are 20 de protoni. Deci are nevoie de 20 de electroni.'],
+      ['Stratul K', `Primii ${cfgCa[0]} electroni intră pe K, cel mai aproape de nucleu. K e plin: 2 · 1² = 2.`],
+      ['Stratul L', `Următorii ${cfgCa[1]} merg pe L. L e plin: 2 · 2² = 8. Am așezat ${sum(1)}.`],
+      ['Stratul M', `Pe M intră ${cfgCa[2]}. La clasa a VII-a, M se oprește la 8. Am așezat ${sum(2)}.`],
+      ['Stratul N', `Ultimii ${cfgCa[3]} trec pe N. Total: ${sum(3)}. Configurația calciului: K 2, L 8, M 8, N 2.`],
+    ],
+    build(tl) {
+      tl.addLabel('s0').to({}, { duration: .6 });
+      cfgCa.forEach((k, s) => {
+        tl.addLabel('s' + (s + 1), '+=.2')
+          .to('#r' + s, { attr: { stroke: COL.e, 'stroke-opacity': .9 }, duration: .3 }, 's' + (s + 1))
+          .to('#fillSvg .e' + s, { opacity: 1, scale: 1, startAt: { scale: 0 }, transformOrigin: '50% 50%', stagger: Math.min(.12, 1 / k), duration: .3, ease: 'back.out(2)' }, '<')
+          .to(ft[s], { opacity: 0, duration: .2 }).to(ft[s + 1], { opacity: 1, duration: .2 }, '<')
+          .to('#r' + s, { attr: { stroke: COL.acc, 'stroke-opacity': .3 }, duration: .3 });
+      });
+      tl.addLabel('s' + (cfgCa.length + 1), '+=.4');
+    },
+    final() { $$('#fillSvg circle[class^=e]').forEach(c => c.setAttribute('opacity', 1)); ft.forEach((t, i) => t.setAttribute('opacity', +(i === ft.length - 1))); },
+  });
+}
 
 /* ---------- Configurații: electronul distinctiv ---------- */
 const strip = $('#cfgStrip');

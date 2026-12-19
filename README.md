@@ -26,12 +26,22 @@ U4 și U5 sunt refăcute după lacatusu.com/invata-altfel/fizica-7/. U1–U3 și
 | 5 · Statica fluidelor | Presiunea, Presiunea atmosferică, Legea lui Pascal, Legea lui Arhimede, Recapitulare, Teste U5 |
 | 6 · Unde mecanice. Sunetul | Oscilațiile, Undele, Sunetul, Caracteristicile sunetului, Recapitulare, Teste U6 |
 
+## Biologie 7
+
+Unitățile 3–5, cu modele 3D din BodyParts3D (CC BY 4.0). Testele cu notă se generează cu `tools/teste/teste_bio_uN.py`.
+
+| Unitatea | Lecții |
+|---|---|
+| 3 · Organele de simț | Ochiul, Urechea, Nasul, Gustul, Pielea, Simțurile la vertebrate, Recapitulare, Teste U3 |
+| 4 · Glandele endocrine | Hipofiza, Tiroida, Suprarenalele, Pancreasul, Recapitulare, Teste U4 |
+| 5 · Locomoția | Oasele, Mușchii, Articulațiile, Igiena, Locomoția la vertebrate, Integrarea, Recapitulare, Teste U5 |
+
 ## Cum lucrezi
 
 ```sh
-python3 tools/build.py          # generează index.html, chimie-7/ și fizica-7/ din content/
+python3 tools/build.py          # generează index.html, chimie-7/, fizica-7/ și biologie-7/ din content/
 python3 -m http.server 8765     # apoi http://localhost:8765/
-node --test tests/              # testele formulelor de chimie și fizică
+node --test tests/              # testele formulelor de chimie, fizică și biologie
 ```
 
 Site static: HTML, JavaScript fără framework, Three.js și GSAP de pe CDN (Matter.js doar la Arhimede). Generatorul rulează doar pe calculatorul tău; GitHub Pages servește fișierele direct din `main`.

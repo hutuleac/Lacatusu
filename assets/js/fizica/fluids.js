@@ -14,3 +14,8 @@ export const pressure = (F, S) => F / S;
 export const hydro = (rho, h, g = G) => rho * g * h;
 // presa hidraulică: F₂ = F₁ · S₂ / S₁
 export const press = (F1, S1, S2) => F1 * S2 / S1;
+// atmosfera standard (15 °C la nivelul mării): presiunea la altitudinea h, în Pa
+export const P0 = 101325;
+export const atmosphere = h => P0 * (1 - 2.25577e-5 * h) ** 5.25588;
+// înălțimea coloanei de lichid care echilibrează presiunea p
+export const column = (p, rho, g = 9.8) => p / (rho * g);

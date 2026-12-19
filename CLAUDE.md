@@ -21,7 +21,8 @@ Lecții interactive statice pentru clasa a VII-a. Publicul: copii de 12–13 ani
 
 - `SUBJECTS` din `tools/build.py` ține materiile. Chimia stă în `content/`, iar celelalte în `content/<materie>/` (de exemplu `content/fizica-7/`, cu `surse.json` propriu). JS-ul lor e în `assets/js/<prefix>/` (fizica: `assets/js/fizica/`), iar datele în `assets/data/fizica/`. Indexul comun de la rădăcină (`index.html`) e generat și el.
 - Lecțiile din `UNITS` care nu au încă fișier apar în index ca „În lucru”, fără link. Progresul se salvează separat pe fiecare materie (`ia-chimie7`, `ia-fizica7`, după folder). Testele de unitate primesc `data-dir="fizica/"` pe `#tests`.
-- Fizica 7 se reface după lacatusu.com/invata-altfel/fizica-7/ (U4 și U5). Pilotul e `legea-arhimede`: bazinul folosește Matter.js (`"matter": true`), iar plutirea se calculează pe partea scufundată, nu cu fluid simulat. Formulele stau în `assets/js/fizica/fluids.js`, cu teste.
+- Fizica 7 are U4 și U5 refăcute după lacatusu.com/invata-altfel/fizica-7/ (U1–U3 și U6 sunt „În lucru” și pe site-ul vechi). Fiecare lecție are o animație în pași GSAP în antet și un laborator SVG. Matter.js e folosit doar la bazinul din `legea-arhimede`, unde plutirea se calculează pe partea scufundată; în rest, GSAP și SVG, ca numerele să rămână exacte.
+- Lecțiile de fizică importă din `assets/js/fizica/kit.js` (`lesson`, `seg`, `val`, `arrow`, `cap`, `swap`, `fmt` cu 1 000, `mountSteps`). Formulele stau în `mech.js` (U4) și `fluids.js` (U5), cu teste în `tests/`. Recapitulările dau la `lesson()` lista lecțiilor din care vin întrebările misiunii.
 
 ## Biblioteci: ce folosim și ce urmează
 

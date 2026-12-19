@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recapitulare: statica fluidelor · Fizică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Recapitulare de fizică, clasa a VII-a, unitatea Statica fluidelor: presiunea, presiunea hidrostatică, presiunea atmosferică, legea lui Pascal, presa hidraulică, legea lui Arhimede și plutirea. Cu hartă animată, joc de sortare, cerințe de test rezolvate și misiune.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Fizică 7 <span class="crumb">/ Recapitulare U5</span></a>
+  <nav aria-label="Secțiuni"><a href="#tabel">Tot, într-un tabel</a><a href="#sorteaza">Sortează</a><a href="#test">Ca la test</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ești gata de test?</h1>
+      <p class="lead">Unitatea „Statica fluidelor” pornește de la o singură formulă, p = F / S. Din ea ies presiunea din lichide, presiunea aerului, presa hidraulică și plutirea.</p>
+    </div>
+    <div class="panel figure"><svg id="heroRec" viewBox="0 0 400 320" role="img" aria-label="Harta unității: din presiune ies presiunea hidrostatică, presiunea atmosferică, legea lui Pascal și legea lui Arhimede"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Care afirmație este <b>falsă</b>?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Presiunea hidrostatică nu depinde de forma vasului</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Presiunea atmosferică crește cu altitudinea</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Forța arhimedică depinde de volumul de fluid dezlocuit</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Presiunea atmosferică <b>scade</b> cu altitudinea: deasupra ta rămâne tot mai puțin aer. Dacă ai ezitat, recitește tabelul de mai jos.</p></div></div>
+  </div>
+</div></section>
+
+<section id="tabel"><div class="wrap">
+  <h2 class="in-view">Tot ce trebuie să știi, într-un tabel</h2>
+  <div class="scroll-x"><table class="tbl">
+    <thead><tr><th>Noțiunea</th><th>Ce trebuie să știi</th><th>Lecția</th></tr></thead>
+    <tbody>
+      <tr><td>Presiunea</td><td>p = F<sub>n</sub> / S, scalară; 1 Pa = 1 N/m²; manometrul. Arie mică → presiune mare.</td><td><a href="presiunea.html">Presiunea</a></td></tr>
+      <tr><td>Fluid</td><td>curge și ia forma vasului: lichide și gaze.</td><td><a href="presiunea.html">Presiunea</a></td></tr>
+      <tr><td>Presiunea hidrostatică</td><td>p = ρ · g · h; Δp = ρ · g · Δh; aceeași în tot planul orizontal, indiferent de orientare sau forma vasului.</td><td><a href="presiunea.html">Presiunea</a></td></tr>
+      <tr><td>Presiunea atmosferică</td><td>Torricelli: p₀ = ρ<sub>Hg</sub> · g · h; normală 760 mmHg = 1 atm ≈ 101 325 Pa; scade cu altitudinea; barometrul.</td><td><a href="presiunea-atmosferica.html">Presiunea atmosferică</a></td></tr>
+      <tr><td>Legea lui Pascal</td><td>presiunea din exterior se transmite la fel peste tot; p = p₀ + ρ · g · h.</td><td><a href="legea-pascal.html">Pascal</a></td></tr>
+      <tr><td>Presa hidraulică</td><td>F₁ / S₁ = F₂ / S₂; S₁ · l₁ = S₂ · l₂; cric, elevator, frâne.</td><td><a href="legea-pascal.html">Pascal</a></td></tr>
+      <tr><td>Legea lui Arhimede</td><td>F<sub>A</sub> = ρ<sub>f</sub> · V<sub>f</sub> · g, în sus; G<sub>a</sub> = G − F<sub>A</sub>.</td><td><a href="legea-arhimede.html">Arhimede</a></td></tr>
+      <tr><td>Plutirea</td><td>ρ<sub>c</sub> &lt; ρ<sub>f</sub>: plutește (f = ρ<sub>c</sub> / ρ<sub>f</sub>); egale: între două ape; ρ<sub>c</sub> &gt; ρ<sub>f</sub>: se scufundă.</td><td><a href="legea-arhimede.html">Arhimede</a></td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section id="sorteaza"><div class="wrap">
+  <h2 class="in-view">Joc: unde se potrivește?</h2>
+  <p class="lead in-view">Atinge o relație sau o idee, apoi cutia în care se potrivește.</p>
+  <div id="sortRec"></div>
+</div></section>
+
+<section id="test"><div class="wrap">
+  <h2 class="in-view">Cum arată testul din manual</h2>
+  <p class="lead in-view">Manualul are două teste de evaluare, cu câte 9 cerințe de 1 punct, plus 1 punct din oficiu: unul despre presiunea atmosferică, cu un grafic în funcție de altitudine, și unul despre fluide. Iată cerințe de același tip, rezolvate:</p>
+  <div data-steps><ol class="steps">
+    <li>Alege afirmația greșită: a) presiunea se măsoară în Pa b) presiunea hidrostatică crește liniar cu adâncimea c) presiunea se măsoară cu dinamometrul d) F<sub>A</sub> e egală cu greutatea fluidului dezlocuit. → <b>c)</b> Presiunea se măsoară cu manometrul; dinamometrul măsoară forțe.</li>
+    <li>20 N pe 1 cm²: a) 20 Pa b) 2 000 Pa c) 20 kPa d) 200 kPa. → <b>d)</b> 1 cm² = 0,0001 m², deci p = 20 / 0,0001 = <b id="t2"></b>.</li>
+    <li>De ce nu curge apa dintr-un pahar plin, acoperit cu o foaie și întors? → De jos apasă aerul (≈ 100 000 Pa), mult mai mult decât apa din pahar (la 10 cm: 1 000 Pa).</li>
+    <li>Cilindru de 40 cm plin cu apă, p₀ = 100 kPa. → p = 1 000 · 10 · 0,4 = 4 000 Pa; totală 104 000 Pa, de <b id="t4"></b> ori mai mare.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <h3 style="margin-top:28px">Problemă combinată: pluta legată</h3>
+  <p>Un corp de plută (ρ = 250 kg/m³), de 0,002 m³, e legat de fundul vasului cu un resort și ținut sub apă. Cu ce forță e întins resortul?</p>
+  <div data-steps><ol class="steps">
+    <li>G = 250 · 0,002 · 10 = <b id="c1"></b>; F<sub>A</sub> = 1 000 · 0,002 · 10 = <b id="c2"></b>.</li>
+    <li>Pluta e trasă în sus de F<sub>A</sub> și în jos de G și de resort: F = F<sub>A</sub> − G = <b id="c3"></b>.</li>
+    <li>În alcool (790 kg/m³): F<sub>A</sub> = <b id="c4"></b>, F = <b id="c5"></b>. Alungirile sunt în raportul <b id="c6"></b>.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <div class="ask" style="margin-top:28px">
+    <h3>Testele cu notă</h3>
+    <p style="margin:0">Ai 10 teste recapitulative, a câte 10 întrebări, notate ca la școală. <a href="teste-u5.html">Mergi la teste →</a></p>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Presiunea se măsoară cu dinamometrul.”</div><div class="b"><small>Corect</small>Cu manometrul (cea atmosferică, cu barometrul).</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„1 cm² = 0,01 m².”</div><div class="b"><small>Corect</small>1 cm² = 0,0001 m² (1 m² = 10 000 cm²).</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Presiunea hidrostatică depinde de cantitatea de lichid.”</div><div class="b"><small>Corect</small>Doar de adâncime, densitate și g.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Corpurile grele se scufundă.”</div><div class="b"><small>Corect</small>Compari densitatea (medie) a corpului cu a fluidului.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Opt lacăte, din toată unitatea. La fiecare rundă primești alte întrebări.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>p = F<sub>n</sub> / S</b>, în Pa. În lichide <b>p = ρgh</b>, indiferent de forma vasului.</div>
+    <div><b>p₀</b> = ρ<sub>Hg</sub> · g · h ≈ 101 325 Pa; scade cu altitudinea; barometrul.</div>
+    <div><b>Pascal</b>: presiunea se transmite integral; presa F₂ = F₁ · S₂ / S₁.</div>
+    <div><b>Arhimede</b>: F<sub>A</sub> = ρ<sub>f</sub>V<sub>f</sub>g; plutirea după densități.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Recapitulare scrisă independent după programa școlară și manualul de clasa a VII-a. Nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="teste-u5.html">Mai departe: Teste recapitulative, unitatea 5 →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Manualul de fizică pentru clasa a VII-a, capitolul V „Statica fluidelor” (rezumat, activități de evaluare, teste de evaluare).</li><li>Faptele suplimentare și sursele lor sunt în fiecare lecție a unității.</li></ul></div></footer>
+<script type="module" src="../assets/js/fizica/statica-fluidelor.js"></script>
+</body>
+</html>

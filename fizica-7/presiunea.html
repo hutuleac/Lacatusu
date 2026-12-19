@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Presiunea. Presiunea hidrostatică · Fizică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de fizică, clasa a VII-a: presiunea p = F / S, pascalul, fluidele, presiunea hidrostatică p = ρ · g · h și paradoxul hidrostatic. Cu animație în pași, zăpadă în care te afunzi și o capsulă manometrică pe care o cobori în lichid.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Fizică 7 <span class="crumb">/ Presiunea</span></a>
+  <nav aria-label="Secțiuni"><a href="#ce-e">Presiunea</a><a href="#zapada">Zăpada</a><a href="#fluide">Fluidele</a><a href="#hidro">p = ρgh</a><a href="#capsula">Capsula</a><a href="#paradox">Paradoxul</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce nu te afunzi în zăpadă cu schiurile?</h1>
+      <p class="lead">Greutatea ta e aceeași, cu bocanci sau cu schiuri. Se schimbă aria pe care se împarte. Efectul unei apăsări, <b>presiunea</b>, e forța împărțită la arie. Și în lichide presiunea vine din greutate: a coloanei de apă de deasupra.</p>
+    </div>
+    <div class="panel figure"><svg id="heroPr" viewBox="0 0 400 320" role="img" aria-label="Coloana de apă de deasupra fundului unui vas: greutatea ei împărțită la arie dă presiunea, care nu depinde de lățimea vasului"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Un vas înalt și îngust și unul lat sunt umplute cu apă până la 20 cm. Pe fundul cărui vas presiunea apei e mai mare?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>În cel lat, are mai multă apă</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>În cel îngust</button>
+      <button class="opt" data-ok="1"><span class="k">C</span>La fel în amândouă</button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> Presiunea hidrostatică depinde doar de adâncime, de densitatea lichidului și de g: p = 1 000 · 10 · 0,2 = 2 000 Pa în ambele vase. Pare ciudat, de aceea i se spune <b>paradoxul hidrostatic</b>.</p></div></div>
+  </div>
+</div></section>
+
+<section id="ce-e"><div class="wrap">
+  <h2 class="in-view">Ce este presiunea</h2>
+  <p class="lead in-view">Pune o carte grea pe un burete, întâi culcată, apoi în picioare. Greutatea e aceeași, dar în picioare buretele se adâncește mult mai tare.</p>
+  <div class="formula in-view" style="font-size:clamp(1.6rem,5vw,2.6rem);margin:10px 0 18px">p = F<sub>n</sub> / S</div>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Presiunea p</b><span>mărime scalară: forța normală (perpendiculară pe suprafață), uniform distribuită, împărțită la arie.</span></div>
+    <div class="case"><b>Pascalul</b><span>1 Pa = 1 N / 1 m². Atât apasă o foaie de hârtie pe masă. Des folosim 1 kPa = 1 000 Pa.</span></div>
+    <div class="case"><b>Manometrul</b><span>instrumentul care măsoară presiunea.</span></div>
+  </div>
+  <p class="mute" style="margin-top:14px">Dacă forța e înclinată, apasă doar partea ei perpendiculară pe suprafață, F<sub>n</sub>. Cealaltă parte doar împinge corpul într-o parte.</p>
+  <h3 style="margin-top:28px">Exemplu rezolvat: ghiozdanul</h3>
+  <p>Un ghiozdan de 4 kg (G = 40 N) apasă pe umeri prin două curele de câte 40 cm².</p>
+  <div data-steps><ol class="steps">
+    <li>Aria: S = 2 · 40 cm² = 80 cm² = 0,008 m².</li>
+    <li>p = G / S = 40 / 0,008 = <b>5 000 Pa = 5 kPa</b>.</li>
+    <li>Cu curele subțiri, de câte 10 cm², S = 0,002 m² și p = 20 000 Pa: de 4 ori mai mult. De aceea curelele late sunt mai confortabile.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+</div></section>
+
+<section id="zapada"><div class="wrap">
+  <h2 class="in-view">Presiunea în viața de zi cu zi</h2>
+  <p class="lead in-view">Ca să mărești presiunea, micșorezi aria. Ca să o micșorezi, mărești aria.</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Presiune mare, arie mică</b><span>lama cuțitului, vârful acului și al piunezei, colții și ghearele animalelor, creionul care sparge balonul.</span></div>
+    <div class="case"><b>Presiune mică, arie mare</b><span>schiurile și rachetele de zăpadă, șenilele, tălpile late ale elefantului și cămilei, curelele late ale ghiozdanului.</span></div>
+  </div>
+  <div class="lab">
+    <div class="figure"><svg id="snow" viewBox="0 0 320 240" role="img" aria-label="Om care stă pe zăpadă, cu urma lăsată"></svg></div>
+    <div class="ctrl">
+      <b>Încălțămintea</b>
+      <div class="seg" id="sFoot" role="group" aria-label="Încălțămintea"><button data-v="0.03" aria-pressed="true">bocanci</button><button data-v="0.12">rachete de zăpadă</button><button data-v="0.3">schiuri</button></div>
+      <div class="row"><button class="btn ghost" id="sMinus">− 10 kg</button><span class="zread" id="sM" style="font-size:1.6rem;min-width:4ch;text-align:center"></span><button class="btn ghost" id="sPlus">+ 10 kg</button></div>
+      <div class="formula" style="font-size:1.25rem;margin:4px 0" id="sRead" aria-live="polite"></div>
+      <div class="def" id="sTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">Model simplificat: g = 10 N/kg, ariile sunt rotunjite, iar afundarea e desenată doar ca să compari presiunile.</p>
+  <p style="margin-top:14px">Patul fachirului pare un truc, dar e fizică: greutatea se împarte pe sute de cuie, deci fiecare apasă puțin. Un singur cui ar înțepa.</p>
+</div></section>
+
+<section id="fluide"><div class="wrap">
+  <h2 class="in-view">Fluidele</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Fluid</b><span>substanță care curge și ia forma vasului: lichidele și gazele.</span></div>
+    <div class="case"><b>Lichidele</b><span>practic nu se comprimă și au suprafață liberă.</span></div>
+    <div class="case"><b>Gazele</b><span>se comprimă ușor și ocupă tot vasul.</span></div>
+  </div>
+  <p style="margin-top:14px">Fluidele apasă și ele: straturile de sus pe cele de jos, iar lichidul pe pereți și pe fund. Fă trei găuri, una sub alta, într-o sticlă de plastic plină cu apă: jetul de jos țâșnește cel mai departe, pentru că acolo apa apasă cel mai tare.</p>
+</div></section>
+
+<section id="hidro"><div class="wrap">
+  <h2 class="in-view">Presiunea hidrostatică</h2>
+  <p class="lead in-view">Presiunea dintr-un lichid aflat în echilibru, datorată greutății lui. Animația de sus o deduce pas cu pas.</p>
+  <div class="formula in-view" style="font-size:clamp(1.6rem,5vw,2.6rem);margin:10px 0 18px">p = <span style="color:var(--acc)">ρ</span> · g · <span style="color:var(--e)">h</span></div>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>ρ</b><span>densitatea lichidului, în kg/m³ (1 g/cm³ = 1 000 kg/m³).</span></div>
+    <div class="case"><b>h</b><span>adâncimea față de suprafața liberă, în metri.</span></div>
+    <div class="case"><b>Δp = ρ · g · Δh</b><span>între două plane orizontale aflate la Δh unul sub altul.</span></div>
+  </div>
+  <h3 style="margin-top:28px">Exemplu rezolvat: acvariul</h3>
+  <div data-steps><ol class="steps">
+    <li>Apă până la 50 cm: h = 0,5 m, ρ = 1 000 kg/m³.</li>
+    <li>p = 1 000 · 10 · 0,5 = <b>5 000 Pa</b> pe fundul acvariului.</li>
+    <li>Între două puncte aflate la 10 cm unul sub altul: Δp = 1 000 · 10 · 0,1 = <b>1 000 Pa</b>.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <div class="ask try">
+    <h3>Rândul tău: un scafandru e la 10 m adâncime în apă. Cât e presiunea hidrostatică, în pascali?</h3>
+    <div class="row" data-check="100000" data-yes="Corect: 1 000 · 10 · 10 = 100 000 Pa, aproape încă o atmosferă la fiecare 10 m." data-no="Nu chiar. p = ρ · g · h, cu h în metri."><input class="num" type="text" inputmode="decimal" aria-label="Presiunea în pascali"><span class="mute">Pa</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="capsula"><div class="wrap">
+  <h2 class="in-view">Laborator: capsula manometrică</h2>
+  <p class="lead in-view">O cutiuță cu membrană elastică, legată de un tub în U cu apă colorată. Cu cât lichidul apasă mai tare pe membrană, cu atât crește denivelarea din tub.</p>
+  <div class="lab">
+    <div class="figure"><svg id="caps" viewBox="0 0 340 280" role="img" aria-label="Capsulă manometrică în lichid, legată de un tub în U"></svg></div>
+    <div class="ctrl">
+      <b>Lichidul</b>
+      <div class="seg" id="cLiq" role="group" aria-label="Lichidul"><button data-v="1000" aria-pressed="true">apă</button><button data-v="1200">apă sărată</button><button data-v="800">alcool</button></div>
+      <div class="row"><button class="btn ghost" id="cUp">↑ sus</button><button class="btn ghost" id="cDown">↓ jos</button><button class="btn ghost" id="cRot">⟳ rotește</button></div>
+      <div class="formula" style="font-size:1.25rem;margin:4px 0" id="cRead" aria-live="polite"></div>
+      <div class="def" id="cTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">Model simplificat: g = 10 N/kg, adâncimea se schimbă din 5 în 5 cm, în tubul în U e apă.</p>
+  <div class="cases" style="grid-template-columns:repeat(2,1fr);margin-top:18px">
+    <div class="case"><b>Cobori capsula</b><span>denivelarea crește: presiunea crește proporțional cu adâncimea.</span></div>
+    <div class="case"><b>Rotești capsula</b><span>denivelarea nu se schimbă: presiunea nu depinde de orientare.</span></div>
+    <div class="case"><b>Același plan orizontal</b><span>aceeași presiune peste tot.</span></div>
+    <div class="case"><b>Lichid mai dens</b><span>la aceeași adâncime, presiune mai mare.</span></div>
+  </div>
+</div></section>
+
+<section id="paradox"><div class="wrap">
+  <h2 class="in-view">Vasele comunicante și barajul</h2>
+  <p class="lead in-view">Legi între ele vase de forme diferite și torni apă: apa urcă în toate la același nivel. La bază, în același plan orizontal, presiunea trebuie să fie aceeași, deci și înălțimea apei. Așa funcționează ceainicul, stropitoarea și ecluzele.</p>
+  <p class="mute">Manualul numește asta „paradoxul hidrostatic”. În cărțile de fizică, paradoxul se referă de obicei la faptul înrudit din „Tu ce crezi?”: presiunea pe fund depinde doar de înălțimea lichidului, nu de forma vasului.</p>
+  <div class="duo" style="margin-top:28px">
+    <div>
+      <h3>Barajul Vidraru</h3>
+      <p>Barajul de pe Argeș, terminat în 1966, are 166 m înălțime. Peretele de beton e mult mai gros jos decât sus, pentru că presiunea crește cu adâncimea. La 100 m sub suprafață, p = 1 000 · 10 · 100 = <b id="vidP"></b>, de aproape 10 ori presiunea atmosferică. Fiecare metru pătrat de baraj de acolo e împins cu un milion de newtoni, cât greutatea a circa 100 de mașini.</p>
+      <p class="mute">Scafandrii simt la fel: la fiecare 10 m coborâți, presiunea crește cu aproape încă o atmosferă.</p>
+    </div>
+    <figure class="photo" style="margin:0"><img src="../assets/img/fizica/baraj-vidraru.webp" alt="Barajul Vidraru, perete înalt de beton între munți" loading="lazy" width="420" height="565" style="max-height:460px;object-fit:contain"><figcaption>Barajul Vidraru. Foto: Andrei Stroe, CC BY-SA 2.5, prin Wikimedia Commons.</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Presiunea și forța sunt același lucru.”</div><div class="b"><small>Corect</small>Presiunea e forța împărțită la arie: aceeași forță, arii diferite, presiuni diferite.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„În vasul lat presiunea pe fund e mai mare.”</div><div class="b"><small>Corect</small>Depinde doar de adâncime, de ρ și de g, nu de cantitatea de lichid.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„În p = ρgh pun h în centimetri.”</div><div class="b"><small>Corect</small>h în metri, ρ în kg/m³: rezultatul iese în Pa.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Apa apasă doar în jos.”</div><div class="b"><small>Corect</small>Presiunea acționează în toate direcțiile, deci și pe pereți.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>p = F<sub>n</sub> / S</b>, în Pa (1 Pa = 1 N/m²). Arie mică: presiune mare.</div>
+    <div><b>Fluid</b>: curge și ia forma vasului (lichide și gaze).</div>
+    <div><b>p = ρ · g · h</b>: crește cu adâncimea; Δp = ρ · g · Δh.</div>
+    <div>Aceeași în tot planul orizontal, în toate direcțiile, indiferent de forma vasului.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="presiunea-atmosferica.html">Mai departe: Presiunea atmosferică →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Manualul de fizică pentru clasa a VII-a, capitolul V, lecția „Presiunea. Presiunea hidrostatică” (definițiile, demonstrația, activitățile experimentale, problemele).</li><li><a href="https://en.wikipedia.org/wiki/Pressure">Pressure</a> și <a href="https://en.wikipedia.org/wiki/Hydrostatics">Hydrostatics</a> (Wikipedia): definiția presiunii, p = ρ · g · h, paradoxul hidrostatic.</li><li><a href="https://en.wikipedia.org/wiki/Vidraru_Dam">Vidraru Dam</a> (Wikipedia): înălțimea de 166 m, râul Argeș, terminat în 1966.</li><li>Fotografie: <a href="https://commons.wikimedia.org/wiki/File:Vidraru_Dam.jpg">Vidraru Dam</a>, Andrei Stroe, CC BY-SA 2.5. Desenele și laboratoarele sunt schematice.</li></ul></div></footer>
+<script type="module" src="../assets/js/fizica/presiunea.js"></script>
+</body>
+</html>

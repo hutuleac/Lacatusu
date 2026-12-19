@@ -15,3 +15,10 @@ test('coroana de 1 kg: aur pur 51,8 cm³, cu 30% argint 64,8 cm³', () => {
   near(crownVolume(1, 0) * 1e6, 51.81, 0.01);
   near(crownVolume(1, 0.3) * 1e6, 64.84, 0.01);
 });
+import { atmosphere, column, P0 } from '../assets/js/fizica/fluids.js';
+test('atmosfera standard: Vârful Omu (2 504 m) ≈ 75 kPa, mercurul ≈ 560 mm', () => {
+  const p = atmosphere(2504);
+  assert.ok(p > 74000 && p < 75500, String(p));
+  assert.ok(Math.abs(column(p, 13600) - 0.56) < 0.01);
+});
+test('coloana de apă care echilibrează aerul are peste 10 m', () => assert.ok(column(P0, 1000) > 10));

@@ -54,5 +54,33 @@
   "echilibrul-corpurilor": [
     "Manualul de fizică pentru clasa a VII-a, capitolul IV „Echilibrul corpurilor” (rezumat, activități de evaluare, test de evaluare).",
     "Faptele suplimentare și sursele lor sunt în fiecare lecție a unității."
+  ],
+  "presiunea": [
+    "Manualul de fizică pentru clasa a VII-a, capitolul V, lecția „Presiunea. Presiunea hidrostatică” (definițiile, demonstrația, activitățile experimentale, problemele).",
+    "<a href=\"https://en.wikipedia.org/wiki/Pressure\">Pressure</a> și <a href=\"https://en.wikipedia.org/wiki/Hydrostatics\">Hydrostatics</a> (Wikipedia): definiția presiunii, p = ρ · g · h, paradoxul hidrostatic.",
+    "<a href=\"https://en.wikipedia.org/wiki/Vidraru_Dam\">Vidraru Dam</a> (Wikipedia): înălțimea de 166 m, râul Argeș, terminat în 1966.",
+    "Fotografie: <a href=\"https://commons.wikimedia.org/wiki/File:Vidraru_Dam.jpg\">Vidraru Dam</a>, Andrei Stroe, CC BY-SA 2.5. Desenele și laboratoarele sunt schematice."
+  ],
+  "presiunea-atmosferica": [
+    "Manualul de fizică pentru clasa a VII-a, capitolul V, lecția „Presiunea atmosferică” și „Pentru curioși. Despre fluide” (experimentul lui Torricelli, presiunea normală, problemele).",
+    "<a href=\"https://van.physics.illinois.edu/ask/listing/912\">Egg in a Bottle</a> (Physics Van, University of Illinois): explicația experimentului cu oul este răcirea aerului, nu consumul de oxigen.",
+    "<a href=\"https://www.lindahall.org/about/news/scientist-of-the-day/florin-perier\">Florin Périer</a> (Linda Hall Library): experimentul de pe Puy de Dôme, 19 septembrie 1648, coloana mai scurtă cu 3 țoli.",
+    "<a href=\"https://en.wikipedia.org/wiki/Magdeburg_hemispheres\">Magdeburg hemispheres</a> (Wikipedia): Regensburg 1654 (30 de cai), Magdeburg 1656 (16 cai), diametrul de circa 50 cm, Deutsches Museum.",
+    "<a href=\"https://public.wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf\">Tabelul recordurilor meteorologice</a> (Organizația Meteorologică Mondială): 1 083,8 hPa la Agata (1968) și 870 hPa în taifunul Tip (1979).",
+    "<a href=\"https://en.wikipedia.org/wiki/Omu_Peak\">Omu Peak</a> (Wikipedia): stația de la 2 504 m. Presiunea e calculată cu <a href=\"https://en.wikipedia.org/wiki/Barometric_formula\">formula atmosferei standard</a>.",
+    "<a href=\"https://en.wikipedia.org/wiki/Reinhold_Messner\">Reinhold Messner</a> (Wikipedia): prima urcare pe Everest fără oxigen suplimentar, cu Peter Habeler, 8 mai 1978.",
+    "Gravuri: <a href=\"https://commons.wikimedia.org/wiki/File:Florin_P%C3%A9rier_measuring_the_mercury_level_in_a_Torricelli_barometer_near_the_top_of_the_Puy_de_D%C3%B4me.jpg\">Périer pe Puy de Dôme</a> și <a href=\"https://commons.wikimedia.org/wiki/File:Magdeburger-Halbkugeln.jpg\">emisferele de Magdeburg</a>, Wikimedia Commons, domeniu public. Desenele și laboratorul sunt schematice."
+  ],
+  "legea-pascal": [
+    "Manualul de fizică pentru clasa a VII-a, capitolul V, lecția „Legea lui Pascal. Aplicații” (enunțul legii, presa hidraulică, problemele).",
+    "<a href=\"https://en.wikipedia.org/wiki/Pascal%27s_law\">Pascal's law</a> și <a href=\"https://en.wikipedia.org/wiki/Pascal%27s_barrel\">Pascal's barrel</a> (Wikipedia): enunțul legii, presa hidraulică, experimentul atribuit lui Pascal.",
+    "<a href=\"https://www.lindahall.org/blaise-pascal/\">Blaise Pascal</a> (Linda Hall Library): viața lui Pascal și lucrările despre echilibrul lichidelor, publicate postum în 1663.",
+    "<a href=\"https://en.wikipedia.org/wiki/Artesian_aquifer\">Artesian aquifer</a> (Wikipedia): fântânile arteziene funcționează prin presiunea apei dintr-un strat subteran închis.",
+    "<a href=\"https://en.wikipedia.org/wiki/George_Constantinescu\">George Constantinescu</a> și <a href=\"https://en.wikipedia.org/wiki/Synchronization_gear\">Synchronization gear</a> (Wikipedia): Craiova 1881, sonicitatea, mecanismul din martie 1917, peste 6 000 de aparate echipate în 1917.",
+    "Ilustrație: <a href=\"https://commons.wikimedia.org/wiki/File:Pascal%27s_Barrel.png\">Pascal's Barrel</a>, Wikimedia Commons, domeniu public. Desenele și laboratorul sunt schematice."
+  ],
+  "statica-fluidelor": [
+    "Manualul de fizică pentru clasa a VII-a, capitolul V „Statica fluidelor” (rezumat, activități de evaluare, teste de evaluare).",
+    "Faptele suplimentare și sursele lor sunt în fiecare lecție a unității."
   ]
 }

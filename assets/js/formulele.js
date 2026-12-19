@@ -6,39 +6,59 @@ import { mountSteps } from './steps.js';
 initPage();
 const ROM = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII'];
 
-/* ---------- Hero: valențele trec în cruce, în pași ---------- */
+/* ---------- Hero: valențele trec în cruce, apoi simplificăm, în pași ---------- */
 {
-  const [a, va, b, vb] = ['Al', 3, 'O', 2], f = crossFormula(a, va, b, vb), tot = va * f.na;
+  const PAIRS = [['oxidul de aluminiu', 'Al', 3, 'O', 2], ['dioxidul de carbon', 'C', 4, 'O', 2], ['oxidul de calciu', 'Ca', 2, 'O', 2]];
+  const svg = $('#crossHero'), panel = svg.parentElement, pick = $('#crossPick');
   const T = (id, x, y, size, fill, t, o = 1) => `<text id="${id}" x="${x}" y="${y}" text-anchor="middle" font-size="${size}" font-weight="800" fill="${fill}" opacity="${o}">${t}</text>`;
-  // indicii stau jos, în dreapta simbolurilor (Al la x 150, O la x 400)
-  const IA = [222, 175], IB = [452, 175];
-  $('#crossHero').innerHTML = T('cA', 150, 150, 96, '#eef1f8', a) + T('cB', 400, 150, 96, '#eef1f8', b) +
-    T('va', 150, 50, 40, COL.e, ROM[va], 0) + T('vb', 400, 50, 40, COL.acc, ROM[vb], 0) +
-    `<path id="xp" d="M175 62 L440 165 M375 62 L215 165" stroke="#7d88a6" stroke-width="2" stroke-dasharray="6 6" fill="none" opacity="0"/>` +
-    T('mvb', 400, 50, 40, COL.acc, ROM[vb], 0) + T('mva', 150, 50, 40, COL.e, ROM[va], 0) +
-    T('ia', ...IA, 52, COL.acc, f.na, 0) + T('ib', ...IB, 52, COL.e, f.nb, 0) +
-    T('chk', 280, 270, 26, '#4ade9b', `${a}: ${ROM[va]} · ${f.na} = ${tot} · ${b}: ${ROM[vb]} · ${f.nb} = ${vb * f.nb}`, 0);
-  mountSteps($('#crossHero').parentElement, {
-    steps: [
-      ['Simbolurile', `Vrem formula oxidului de aluminiu. Scriem simbolurile: întâi metalul, ${a}, apoi ${b}.`],
-      ['Valențele', `Deasupra scriem valențele: ${a} are valența ${ROM[va]}, ${b} are valența ${ROM[vb]}.`],
-      ['În cruce', `Fiecare valență coboară în cruce și devine indicele celuilalt element: ${ROM[vb]} ajunge la ${a}, ${ROM[va]} ajunge la ${b}. Așa obținem ${f.text}.`],
-      ['Verifică', `Valența ori indicele trebuie să dea același număr de ambele părți: ${ROM[va]} · ${f.na} = ${ROM[vb]} · ${f.nb} = ${tot}. Formula e corectă.`],
-    ],
-    build(tl) {
-      tl.addLabel('s0').to({}, { duration: .8 })
-        .addLabel('s1').to('#va, #vb, #mva, #mvb', { opacity: 1, stagger: .15 }, 's1')
-        .addLabel('s2', '+=.4').to('#xp', { opacity: 1, duration: .4 }, 's2')
-        .to('#mvb', { x: IA[0] - 400, y: IA[1] - 50, duration: 1.3, ease: 'power2.inOut' }, 's2+=.3')
-        .to('#mva', { x: IB[0] - 150, y: IB[1] - 50, duration: 1.3, ease: 'power2.inOut' }, '<')
-        .to('#mva, #mvb', { opacity: 0, duration: .3 }).to('#ia, #ib', { opacity: 1, duration: .3 }, '<')
-        .addLabel('s3', '+=.4').to('#chk', { opacity: 1 }, 's3')
-        .to('#ia, #ib', { scale: 1.3, transformOrigin: '50% 50%', yoyo: true, repeat: 1, duration: .3 }, 's3')
-        .addLabel('s4', '+=.6');
-    },
-    final() { ['va', 'vb', 'xp', 'ia', 'ib', 'chk'].forEach(id => $('#' + id).setAttribute('opacity', 1)); },
-    replay: $('#crossReplay'),
-  });
+  let run = Promise.resolve();
+  function mount(k) {
+    $$('button', pick).forEach((x, i) => x.setAttribute('aria-pressed', i === k));
+    const [name, a, va, b, vb] = PAIRS[k], f = crossFormula(a, va, b, vb), g = gcd(va, vb), tot = va * f.na;
+    const idx = n => n === 1 ? '' : n; // indicele 1 nu se scrie
+    svg.innerHTML = T('cA', 150, 150, 96, '#eef1f8', a) + T('cB', 400, 150, 96, '#eef1f8', b);
+    // indicii stau jos, la dreapta simbolului: x = centru + jumătate din lățime
+    const IA = [150 + $('#cA').getBBox().width / 2 + 22, 175], IB = [400 + $('#cB').getBBox().width / 2 + 22, 175];
+    svg.insertAdjacentHTML('beforeend', T('va', 150, 50, 40, COL.e, ROM[va], 0) + T('vb', 400, 50, 40, COL.acc, ROM[vb], 0) +
+      `<path id="xp" d="M175 62 L${IB[0] - 10} 165 M375 62 L${IA[0] + 5} 165" stroke="#7d88a6" stroke-width="2" stroke-dasharray="6 6" fill="none" opacity="0"/>` +
+      T('mvb', 400, 50, 40, COL.acc, ROM[vb], 0) + T('mva', 150, 50, 40, COL.e, ROM[va], 0) +
+      T('ia', ...IA, 52, COL.acc, vb, 0) + T('ib', ...IB, 52, COL.e, va, 0) +
+      T('ja', ...IA, 52, COL.acc, idx(f.na), 0) + T('jb', ...IB, 52, COL.e, idx(f.nb), 0) +
+      T('div', 280, 228, 24, '#eef1f8', g > 1 ? `împărțim indicii la ${g}` : `${vb} și ${va} nu se pot simplifica`, 0) +
+      T('chk', 280, 272, 26, '#4ade9b', `${a}: ${ROM[va]} · ${f.na} = ${tot} · ${b}: ${ROM[vb]} · ${f.nb} = ${vb * f.nb}`, 0));
+    svg.setAttribute('aria-label', `${a} cu valența ${ROM[va]} și ${b} cu valența ${ROM[vb]}; în cruce dau ${a}${sub(vb)}${b}${sub(va)}` +
+      (g > 1 ? `, simplificat cu ${g}: ${f.text}` : `: ${f.text}`) + `. Verificare: ${ROM[va]} · ${f.na} = ${ROM[vb]} · ${f.nb} = ${tot}`);
+    const raw = a + sub(vb) + b + sub(va);
+    run = run.then(tl => { tl?.kill?.(); panel.querySelectorAll(':scope > :not(svg)').forEach(n => n.remove());
+      return mountSteps(panel, {
+        steps: [
+          ['Simbolurile', `Vrem formula pentru ${name}. Scriem simbolurile: întâi ${a}, apoi ${b}.`],
+          ['Valențele', `Deasupra scriem valențele: ${a} are valența ${ROM[va]}, ${b} are valența ${ROM[vb]}.`],
+          ['În cruce', `Fiecare valență coboară în cruce și devine indicele celuilalt element. Obținem ${raw}.`],
+          ['Simplifică', g > 1 ? `Indicii ${vb} și ${va} se împart amândoi la ${g}. ${raw} devine ${f.text}.${f.na === 1 || f.nb === 1 ? ' Indicele 1 nu se scrie.' : ''}`
+            : `Indicii ${vb} și ${va} nu se pot împărți la același număr. Formula rămâne ${f.text}.`],
+          ['Verifică', `Valența ori indicele dă același număr de ambele părți: ${ROM[va]} · ${f.na} = ${ROM[vb]} · ${f.nb} = ${tot}. Formula e corectă.`],
+        ],
+        build(tl) {
+          tl.addLabel('s0').to({}, { duration: .8 })
+            .addLabel('s1').to('#va, #vb, #mva, #mvb', { opacity: 1, stagger: .15 }, 's1')
+            .addLabel('s2', '+=.4').to('#xp', { opacity: 1, duration: .4 }, 's2')
+            .to('#mvb', { x: IA[0] - 400, y: IA[1] - 50, duration: 1.3, ease: 'power2.inOut' }, 's2+=.3')
+            .to('#mva', { x: IB[0] - 150, y: IB[1] - 50, duration: 1.3, ease: 'power2.inOut' }, '<')
+            .to('#mva, #mvb', { opacity: 0, duration: .3 }).to('#ia, #ib', { opacity: 1, duration: .3 }, '<')
+            .addLabel('s3', '+=.4').to('#div', { opacity: 1, duration: .4 }, 's3');
+          if (g > 1) tl.to('#ia, #ib', { opacity: 0, y: 12, duration: .5 }, 's3+=.6').to('#ja, #jb', { opacity: 1, duration: .5 }, '>-.1');
+          else tl.to('#ia, #ib', { scale: 1.3, transformOrigin: '50% 50%', yoyo: true, repeat: 1, duration: .3 }, 's3+=.4');
+          tl.addLabel('s4', '+=.5').to('#div', { opacity: 0, duration: .3 }, 's4').to('#chk', { opacity: 1 }, 's4+=.2')
+            .addLabel('s5', '+=.6');
+        },
+        final() { ['va', 'vb', 'xp', 'ja', 'jb', 'chk'].forEach(id => $('#' + id).setAttribute('opacity', 1)); },
+        replay: $('#crossReplay'),
+      });
+    });
+  }
+  PAIRS.forEach(([, a, va, b, vb], k) => { const x = document.createElement('button'); x.textContent = crossFormula(a, va, b, vb).text; x.onclick = () => mount(k); pick.append(x); });
+  mount(0);
 }
 
 /* ---------- Anatomia formulei ---------- */

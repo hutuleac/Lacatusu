@@ -147,6 +147,13 @@ BIO_UNITS = [
         ("locomotia", "Recapitulare: locomoția", "Ești gata de test?", "✓"),
         ("teste-u5", "Teste recapitulative, unitatea 5", "10 teste cu notă, ca la sfârșitul unității", "10"),
     ]),
+    ("Mecanisme de autoreglare", "Unitatea 7", [
+        ("homeostazia", "Homeostazia", "Cum își păstrează corpul 37 °C și iarna, și vara?", "≡"),
+        ("termoreglarea", "Termoreglarea", "De ce transpiri când alergi și tremuri când ți-e frig?", "°"),
+        ("reglarea", "Reglarea nervoasă și umorală", "Cine îți spune că ți-e sete?", "⇅"),
+        ("autoreglarea", "Recapitulare: autoreglarea", "Ești gata de test?", "✓"),
+        ("teste-u7", "Teste recapitulative, unitatea 7", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
 ]
 
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E"
@@ -228,6 +235,8 @@ ICONS = {
     "ochi": '<path d="M4 32c8-12 17-18 28-18s20 6 28 18c-8 12-17 18-28 18S12 44 4 32z"/><circle cx="32" cy="32" r="9"/><circle cx="32" cy="32" r="3" fill="currentColor"/>',
     # glandă cu picătură de hormon
     "glanda": '<path d="M20 12c-10 4-12 22-4 30s24 8 30-2 2-28-10-30-10 0-16 2z"/><path d="M48 44c-3 5-4 8-4 10a4 4 0 0 0 8 0c0-2-1-5-4-10z"/>',
+    # termometru
+    "termo": '<rect x="26" y="8" width="12" height="36" rx="6"/><circle cx="32" cy="50" r="8"/><path d="M32 22v24"/>',
     # corp: siluetă
     "corp": '<circle cx="32" cy="12" r="6"/><path d="M32 18v22M20 26l12 -4 12 4M26 58l6 -18 6 18"/>',
     # neuron: corp, dendrite, axon
@@ -262,7 +271,7 @@ SUBJECTS = {
         desc="Lecții interactive gratuite de fizică pentru clasa a VII-a: echilibrul de translație și de rotație, pârghia, scripetele, centrul de greutate, presiunea, legea lui Pascal și legea lui Arhimede, cu laboratoare și teste."),
     "biologie-7": dict(
         name="Biologie", short="Biologie 7", grade="clasa a VII-a", src=ROOT / "content" / "biologie-7", js="biologie/", units=BIO_UNITS,
-        icons=["corp", "neuron", "ochi", "glanda", "os"],
+        icons=["corp", "neuron", "ochi", "glanda", "os", "termo"],
         lead="Corpul și celula, sistemul nervos, organele de simț, glandele endocrine și locomoția, cu modele 3D reale.",
         search="Caută: ochi, ureche, hormon, os…", bonus="",
         tagline="Simțurile, hormonii, oasele și mușchii, cu modele 3D reale pe care le întorci și le tai.",

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recapitulare: autoreglarea · Biologie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Recapitulare de biologie, clasa a VII-a, unitatea Mecanisme de autoreglare: homeostazia și feedback-ul negativ, termoreglarea, reglarea nervoasă și umorală a apei și a glicemiei. Cu tabel, joc de sortare, exemplu rezolvat și misiune.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Biologie 7 <span class="crumb">/ Recapitulare U7</span></a>
+  <nav aria-label="Secțiuni"><a href="#tabel">Tot, într-un tabel</a><a href="#sorteaza">Sortează</a><a href="#exemplu">Exemplu</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ești gata de test?</h1>
+      <p class="lead">Toată unitatea e o singură idee: corpul simte când o valoare iese din limite și răspunde <b>invers</b>, până o aduce înapoi. Se schimbă doar valoarea: temperatura, apa, glicemia.</p>
+    </div>
+    <div class="panel figure"><svg id="heroAu" viewBox="0 0 400 300" role="img" aria-label="Trei bucle de reglare: temperatura, apa, glicemia"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Care afirmație este <b>falsă</b>?</p>
+    <div class="opts" data-predict><button class="opt" data-ok="0"><span class="k">A</span>Hipotalamusul este centrul termoreglării</button><button class="opt" data-ok="1"><span class="k">B</span>La frig, vasele din piele se lărgesc</button><button class="opt" data-ok="0"><span class="k">C</span>Vasopresina reduce cantitatea de urină</button></div>
+    <div class="reveal"><div><p><b>B.</b> La frig se strâmtează, ca să păstreze căldura.</p></div></div>
+  </div>
+</div></section>
+
+<section id="tabel"><div class="wrap">
+  <h2 class="in-view">Tot ce trebuie să știi, într-un tabel</h2>
+  <div class="scroll-x"><table class="tbl">
+    <thead><tr><th>Valoarea</th><th>Receptor / centru</th><th>Prea mult</th><th>Prea puțin</th><th>Lecția</th></tr></thead>
+    <tbody>
+      <tr><td>Temperatura</td><td>receptori din piele / hipotalamus</td><td>transpirație, vasodilatație</td><td>frisoane, vasoconstricție</td><td><a href="termoreglarea.html">Termoreglarea</a></td></tr>
+      <tr><td>Apa</td><td>hipotalamus</td><td>mai puțină vasopresină, urină multă</td><td>sete, vasopresină, urină puțină</td><td><a href="reglarea.html">Reglarea</a></td></tr>
+      <tr><td>Glicemia</td><td>insulele lui Langerhans</td><td>insulină</td><td>glucagon</td><td><a href="reglarea.html">Reglarea</a></td></tr>
+      <tr><td>Principiul</td><td colspan="3">feedback negativ: abatere, receptor, centru, efector, revenire</td><td><a href="homeostazia.html">Homeostazia</a></td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section id="sorteaza"><div class="wrap">
+  <h2 class="in-view">Joc: la cald sau la frig?</h2>
+  <p class="lead in-view">Atinge un răspuns al corpului, apoi situația în care apare.</p>
+  <div id="sortAu"></div>
+</div></section>
+
+<section id="exemplu"><div class="wrap">
+  <h2 class="in-view">Exemplu rezolvat: meciul de fotbal în august</h2>
+  <p>Joci o oră la soare. Ce mecanisme de autoreglare lucrează?</p>
+  <div data-steps><ol class="steps"><li>Mușchii produc căldură; receptorii semnalează hipotalamusului că temperatura urcă.</li><li>Hipotalamusul comandă transpirație și vasodilatație în piele: te înroșești și ești ud.</li><li>Pierzi apă; sângele se concentrează. Hipotalamusul pornește setea și eliberarea de vasopresină: urinezi mai puțin.</li><li>Mușchii consumă glucoză; când glicemia scade, glucagonul scoate glucoză din ficat. Toate sunt bucle de feedback negativ.</li></ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Zece lacăte, cu întrebări din toată unitatea.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Mai departe</h2>
+  <p>Încearcă <a href="teste-u7.html">testele cu notă</a>: zece teste ca la sfârșitul unității.</p>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="teste-u7.html">Mai departe: Teste recapitulative, unitatea 7 →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017).</li><li>Sursele lecțiilor despre homeostazie, termoreglare și reglarea nervoasă și umorală.</li></ul></div></footer>
+<script type="module" src="../assets/js/biologie/autoreglarea.js"></script>
+</body>
+</html>

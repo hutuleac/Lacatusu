@@ -28,7 +28,7 @@ U4 și U5 sunt refăcute după lacatusu.com/invata-altfel/fizica-7/. U1–U3 și
 
 ## Biologie 7
 
-Unitățile 1–5, cu modele 3D din BodyParts3D (CC BY 4.0). Testele cu notă se generează cu `tools/teste/teste_bio_uN.py`.
+Unitățile 1–5 și 7, cu modele 3D din BodyParts3D (CC BY 4.0). Testele cu notă se generează cu `tools/teste/teste_bio_uN.py`.
 
 | Unitatea | Lecții |
 |---|---|
@@ -37,6 +37,7 @@ Unitățile 1–5, cu modele 3D din BodyParts3D (CC BY 4.0). Testele cu notă se
 | 3 · Organele de simț | Ochiul, Urechea, Nasul, Gustul, Pielea, Simțurile la vertebrate, Recapitulare, Teste U3 |
 | 4 · Glandele endocrine | Hipofiza, Tiroida, Suprarenalele, Pancreasul, Recapitulare, Teste U4 |
 | 5 · Locomoția | Oasele, Mușchii, Articulațiile, Igiena, Locomoția la vertebrate, Integrarea, Recapitulare, Teste U5 |
+| 7 · Mecanisme de autoreglare | Homeostazia, Termoreglarea, Reglarea nervoasă și umorală, Recapitulare, Teste U7 |
 
 ## Cum lucrezi
 

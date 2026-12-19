@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Homeostazia · Biologie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de biologie, clasa a VII-a: homeostazia, mediul intern, valorile care trebuie ținute constante (temperatura, glicemia, apa, pH-ul), bucla de feedback negativ: receptor, centru de control, efector.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Biologie 7 <span class="crumb">/ Homeostazia</span></a>
+  <nav aria-label="Secțiuni"><a href="#mediul">Mediul intern</a><a href="#bucla">Bucla de reglare</a><a href="#laborator">Laborator</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum își păstrează corpul 37 °C și iarna, și vara?</h1>
+      <p class="lead">Așa cum un termostat ține casa la aceeași temperatură: un senzor măsoară, un centru compară cu valoarea dorită, iar un „efector” corectează. Corpul folosește astfel de bucle pentru temperatură, zahăr, apă și multe altele. Echilibrul pe care îl obține se numește <b>homeostazie</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="heroHo" viewBox="0 0 400 300" role="img" aria-label="Bucla de feedback negativ: abatere, receptor, centru, efector, revenire"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">După o masă dulce, glicemia crește. Ce face corpul?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>O lasă să crească tot mai mult</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Răspunde invers: trimite insulină, ca glicemia să scadă la loc</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Nu face nimic; scade singură</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Răspunsul e opus schimbării: de aceea se numește <b>feedback negativ</b>. Așa lucrează aproape toate mecanismele de autoreglare.</p></div></div>
+  </div>
+</div></section>
+
+<section id="mediul"><div class="wrap">
+  <h2 class="in-view">Mediul intern</h2>
+  <p>Celulele trăiesc scăldate în lichidele corpului: sângele, limfa și lichidul dintre celule. Acesta e <b>mediul intern</b>. Ca celulele să lucreze bine, câteva valori trebuie să stea în limite strânse:</p>
+  <div class="cases">
+    <div class="case"><b>Temperatura</b><span>în jur de 37 °C în interiorul corpului.</span></div>
+    <div class="case"><b>Glicemia</b><span>pe nemâncate, 70–99 mg/dl (0,7–1 g/l).</span></div>
+    <div class="case"><b>Apa și sărurile</b><span>reglate prin sete, rinichi și vasopresină.</span></div>
+    <div class="case"><b>pH-ul sângelui</b><span>foarte puțin bazic, între 7,35 și 7,45.</span></div>
+  </div>
+</div></section>
+
+<section id="bucla"><div class="wrap">
+  <h2 class="in-view">Bucla de reglare</h2>
+  <div class="cases">
+    <div class="case"><b>Abaterea</b><span>o valoare iese din limite: temperatura urcă.</span></div>
+    <div class="case"><b>Receptorul</b><span>o simte: receptorii de cald.</span></div>
+    <div class="case"><b>Centrul</b><span>compară cu valoarea normală și dă comanda: hipotalamusul.</span></div>
+    <div class="case"><b>Efectorul</b><span>corectează: glandele sudoripare. Valoarea revine.</span></div>
+  </div>
+  <p style="margin-top:18px">Comenzile vin pe două căi: <b>nervoasă</b>, rapidă, prin nervi, și <b>umorală</b>, mai lentă, prin hormoni purtați de sânge.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: corpul ca termostat</h2>
+  <p class="lead in-view">Schimbă mediul și apasă de câteva ori „Trece un minut”. Pornește sau oprește reglarea și compară.</p>
+  <div class="lab">
+    <div class="figure"><svg id="hLab" viewBox="0 0 400 240" role="img" aria-label="Graficul temperaturii corpului în timp, cu zona normală"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="hMed" role="group" aria-label="Mediul"><button data-v="-0.4">Ger</button><button data-v="0" aria-pressed="true">Cameră</button><button data-v="0.4">Caniculă</button></div>
+      <div class="seg" id="hReg" role="group" aria-label="Reglarea"><button data-v="1" aria-pressed="true">Reglare pornită</button><button data-v="0">Fără reglare</button></div>
+      <div class="row"><button class="btn" id="hStep">Trece un minut</button><button class="btn" id="hReset">De la capăt</button></div>
+      <div class="def" id="hTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+  <p class="note">Model simplificat: la fiecare pas mediul schimbă temperatura, iar corpul corectează 30% din abaterea față de 37 °C. Corpul real e mult mai stabil decât modelul.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Feedback negativ înseamnă că e ceva rău.”</div><div class="b"><small>Corect</small>Înseamnă că răspunsul e opus schimbării și o anulează.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Valorile din corp sunt perfect fixe.”</div><div class="b"><small>Corect</small>Oscilează puțin, în jurul unei valori normale.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Homeostazia ține doar de sistemul nervos.”</div><div class="b"><small>Corect</small>Ține și de cel endocrin, plus rinichi, plămâni, piele.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Homeostazia</b>: păstrarea constantă a mediului intern.</div>
+    <div><b>Feedback negativ</b>: abatere → receptor → centru → efector → revenire.</div>
+    <div>Reglarea e <b>nervoasă</b> (rapidă) și <b>umorală</b> (prin hormoni).</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="termoreglarea.html">Mai departe: Termoreglarea →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017).</li><li><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis">OpenStax, Anatomy and Physiology 2e, 1.5</a>: homeostazia și feedback-ul negativ. <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance">OpenStax, Anatomy and Physiology 2e, 26.4</a>: pH-ul sângelui.</li><li><a href="https://medlineplus.gov/lab-tests/blood-glucose-test/">MedlinePlus, Blood Glucose Test</a>: glicemia normală pe nemâncate.</li></ul></div></footer>
+<script type="module" src="../assets/js/biologie/homeostazia.js"></script>
+</body>
+</html>

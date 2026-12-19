@@ -138,5 +138,22 @@
   "glandele": [
     "Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Glandele endocrine”.",
     "Sursele lecțiilor despre hipofiză, tiroidă, suprarenale și pancreas."
+  ],
+  "homeostazia": [
+    "Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017).",
+    "<a href=\"https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis\">OpenStax, Anatomy and Physiology 2e, 1.5</a>: homeostazia și feedback-ul negativ. <a href=\"https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance\">OpenStax, Anatomy and Physiology 2e, 26.4</a>: pH-ul sângelui.",
+    "<a href=\"https://medlineplus.gov/lab-tests/blood-glucose-test/\">MedlinePlus, Blood Glucose Test</a>: glicemia normală pe nemâncate."
+  ],
+  "termoreglarea": [
+    "Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017).",
+    "<a href=\"https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance\">OpenStax, Anatomy and Physiology 2e, 24.6</a>: termoreglarea, febra. <a href=\"https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system\">OpenStax, Anatomy and Physiology 2e, 5.3</a>: rolul pielii."
+  ],
+  "reglarea": [
+    "Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017).",
+    "<a href=\"https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system\">OpenStax, Anatomy and Physiology 2e, 17.1</a>: comparația reglării nervoase și endocrine. <a href=\"https://openstax.org/books/anatomy-and-physiology-2e/pages/26-1-body-fluids-and-fluid-compartments\">OpenStax, Anatomy and Physiology 2e, 26.1</a> și <a href=\"https://openstax.org/books/anatomy-and-physiology-2e/pages/26-2-water-balance\">OpenStax, Anatomy and Physiology 2e, 26.2</a>: apa din corp, setea, vasopresina."
+  ],
+  "autoreglarea": [
+    "Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017).",
+    "Sursele lecțiilor despre homeostazie, termoreglare și reglarea nervoasă și umorală."
   ]
 }

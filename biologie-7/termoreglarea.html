@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Termoreglarea · Biologie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de biologie, clasa a VII-a: termoreglarea, hipotalamusul ca termostat, transpirația și vasodilatația la cald, frisoanele, vasoconstricția și pielea de găină la frig, febra, insolația și hipotermia.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Biologie 7 <span class="crumb">/ Termoreglarea</span></a>
+  <nav aria-label="Secțiuni"><a href="#cald">La cald</a><a href="#frig">La frig</a><a href="#laborator">Laborator</a><a href="#febra">Febra</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce transpiri când alergi și tremuri când ți-e frig?</h1>
+      <p class="lead">Mușchii care lucrează produc căldură. Ca să nu se încălzească prea tare, corpul <b>transpiră</b>: apa se evaporă de pe piele și ia căldura cu ea. Iarna, invers: mușchii se contractă repede și mărunt, <b>frisoanele</b>, ca să producă mai multă căldură. Le comandă pe amândouă <b>hipotalamusul</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="heroTe" viewBox="0 0 400 300" role="img" aria-label="Pielea la cald și la frig: vase, glande sudoripare, fire de păr"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">De ce îți e mai cald într-o zi umedă de vară decât într-una uscată, la aceeași temperatură?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Aerul umed e mai fierbinte</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Transpirația se evaporă greu, deci răcește mai puțin</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Transpiri mai puțin</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Transpirația răcește doar când se evaporă. Dacă aerul e deja plin de vapori, ea curge pe piele fără să ia multă căldură.</p></div></div>
+  </div>
+</div></section>
+
+<section id="cald"><div class="wrap">
+  <h2 class="in-view">Când e prea cald</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Transpirația</b><span>glandele sudoripare udă pielea; evaporarea răcește.</span></div>
+    <div class="case"><b>Vasodilatația</b><span>vasele din piele se lărgesc: mai mult sânge cedează căldură. De aceea te înroșești.</span></div>
+    <div class="case"><b>Comportamentul</b><span>cauți umbră, bei apă, te dezbraci.</span></div>
+  </div>
+</div></section>
+
+<section id="frig"><div class="wrap">
+  <h2 class="in-view">Când e prea frig</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Frisoanele</b><span>contracții rapide ale mușchilor, care produc căldură.</span></div>
+    <div class="case"><b>Vasoconstricția</b><span>vasele din piele se strâmtează: pierzi mai puțină căldură. Degetele se albesc.</span></div>
+    <div class="case"><b>Pielea de găină</b><span>mușchii mici ai firelor de păr le ridică: la animalele cu blană, stratul de aer izolează; la om e o urmă a acestui mecanism.</span></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: pielea la microscop</h2>
+  <p class="lead in-view">Alege situația și urmărește ce se schimbă în piele.</p>
+  <div class="lab">
+    <div class="figure"><svg id="tLab" viewBox="0 0 400 260" role="img" aria-label="Secțiune prin piele: fir de păr, glandă sudoripară, vas de sânge"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="tMod" role="group" aria-label="Situația"><button data-v="frig">Ger</button><button data-v="normal" aria-pressed="true">Cameră</button><button data-v="cald">Alergi vara</button></div>
+      <div class="def" id="tTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="febra"><div class="wrap">
+  <h2 class="in-view">Febra, insolația, hipotermia</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Febra</b><span>în infecții, hipotalamusul își mută singur „setarea” mai sus, ca să ajute apărarea corpului. De aceea ai frisoane la începutul febrei.</span></div>
+    <div class="case"><b>Insolația</b><span>prea multă căldură, mai ales la soare și fără apă: amețeală, greață, piele fierbinte. La umbră, apă, adult.</span></div>
+    <div class="case"><b>Hipotermia</b><span>corpul se răcește sub circa 35 °C: tremur puternic, apoi confuzie. La cald, haine uscate, adult.</span></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„La frig, vasele din piele se lărgesc.”</div><div class="b"><small>Corect</small>Se strâmtează, ca să păstreze căldura în interior.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Transpirația răcește chiar dacă nu se evaporă.”</div><div class="b"><small>Corect</small>Răcește evaporarea; picăturile care curg nu ajută mult.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Centrul termoreglării e în piele.”</div><div class="b"><small>Corect</small>În hipotalamus; pielea are receptorii și efectorii.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Centrul termoreglării: <b>hipotalamusul</b>.</div>
+    <div>La cald: <b>transpirație</b> și <b>vasodilatație</b>. La frig: <b>frisoane</b>, <b>vasoconstricție</b>, piele de găină.</div>
+    <div><b>Febra</b>: hipotalamusul urcă setarea; <b>insolația</b> și <b>hipotermia</b>: reglarea e depășită.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="reglarea.html">Mai departe: Reglarea nervoasă și umorală →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017).</li><li><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance">OpenStax, Anatomy and Physiology 2e, 24.6</a>: termoreglarea, febra. <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system">OpenStax, Anatomy and Physiology 2e, 5.3</a>: rolul pielii.</li></ul></div></footer>
+<script type="module" src="../assets/js/biologie/termoreglarea.js"></script>
+</body>
+</html>

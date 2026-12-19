@@ -3,7 +3,7 @@
 import { TIPS } from '../data/tips.js';
 // Tot aici: textul din desenele SVG nu coboară sub 12 px pe ecrane mici.
 
-const GLOSSAR = [
+const CHIM = [
   ['electroni de valență|electronii de valență', 'Electronii de pe ultimul strat. Ei decid cum se leagă atomul de alții.'],
   ['număr(?:ul)? atomic', 'Z = numărul de protoni din nucleu. El spune ce element e.'],
   ['număr(?:ul)? de masă', 'A = protoni + neutroni. Aproape toată masa atomului.'],
@@ -31,6 +31,18 @@ const GLOSSAR = [
   ['electroliți|electrolit', 'Substanță care, dizolvată sau topită, conduce curentul prin ioni.'],
   ['molul|moli|mol', 'Cantitatea care conține 6,022 · 10²³ particule.'],
 ];
+const FIZ = [
+  ['forț(?:a|ei) arhimedic[aăe]|forță arhimedică', 'Forța cu care un fluid împinge în sus un corp scufundat: FA = ρ · V · g.'],
+  ['greutate(?:a)? aparent[aă]', 'Ce arată dinamometrul când corpul e în lichid: Ga = G − FA.'],
+  ['densitate(?:a)? medie', 'Masa totală împărțită la volumul total, cu tot cu aerul dinăuntru.'],
+  ['densitatea|densitate|densități(?:le)?', 'Câtă masă încape într-un metru cub: ρ = m / V, în kg/m³.'],
+  ['fluid(?:ul|ele|e)?', 'Lichid sau gaz: curge și ia forma vasului.'],
+  ['dinamometrul|dinamometru', 'Instrument cu resort care măsoară forțe, în newtoni.'],
+  ['presiunea hidrostatică|presiune hidrostatică', 'Presiunea dată de greutatea lichidului: p = ρ · g · h. Crește cu adâncimea.'],
+  ['metacentrul|metacentru', 'Punct care trebuie să fie deasupra centrului de greutate, ca nava să revină după ce se înclină.'],
+  ['densimetrul|densimetru', 'Tub care plutește în lichid; cât se scufundă îți arată densitatea lichidului.'],
+];
+const GLOSSAR = location.pathname.includes('/fizica-') ? FIZ : CHIM;
 const RX = new RegExp(`(?<![\\p{L}\\p{N}])(${GLOSSAR.map(g => g[0]).join('|')})(?![\\p{L}\\p{N}])`, 'giu');
 const tipFor = w => GLOSSAR.find(([p]) => new RegExp(`^(?:${p})$`, 'iu').test(w))?.[1];
 const SKIP = 'button,a,h1,h2,h3,svg,label,input,select,code,.formula,.zread,.quest,#tests,.opts,[aria-live],.top,.next,footer,.term,.flip,.tbl th';

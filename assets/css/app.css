@@ -445,4 +445,15 @@ svg[data-tip],svg [data-tip],[data-tip]:not(.term){cursor:help}
 .none{padding:24px 0;color:var(--mute);font-size:18px}
 .bonus{padding:24px 0 72px;border-top:1px solid var(--line)}
 .bonus h2{font-size:1.5rem}
-@media (prefers-reduced-motion:reduce){.utile,.cards a,.cards .sy,.ubar i{transition:none}}
+@media (prefers-reduced-motion:reduce){.utile,.cards a,.cards .sy,.ubar i{transition:none}}/* lecții încă nescrise: card fără link */
+.cards .card-soon{height:100%;display:grid;grid-template-columns:auto 1fr;column-gap:14px;row-gap:8px;align-items:center;padding:18px;border-radius:16px;border:1px dashed var(--line);opacity:.55}
+/* indexul comun: o carte pe materie */
+.subjects{--c:var(--acc)}
+.subjects li:nth-child(2){--c:var(--e)}
+.subjects .sy svg{width:32px;height:32px}
+/* fotografie cu sursă */
+.photo{margin:24px 0 0}
+.photo img{width:100%;height:auto;max-height:420px;object-fit:cover;border-radius:16px;display:block}
+.photo figcaption{color:var(--dim);font-size:14px;margin-top:8px}
+/* laboratorul cu Matter.js: pânza ține locul lățimii */
+.mlab{width:100%;aspect-ratio:4/3;display:block;border-radius:14px;background:var(--s2);touch-action:none}

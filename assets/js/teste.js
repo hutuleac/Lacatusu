@@ -1,9 +1,9 @@
 // Teste recapitulative cu notă: 5 subiecte, punctaj parțial la completare și asociere, 1 punct din oficiu.
-import { initPage, loadProgress, $, $$, esc, shuffle, parseNum } from './common.js';
+import { initPage, loadProgress, KEY, $, $$, esc, shuffle, parseNum } from './common.js';
 initPage();
 const root = $('#tests'), U = root.dataset.u;
-const { TESTE } = await import(`../data/teste-${U}.js`);
-const KEY = 'ia-chimie7', slug = `teste-${U}`;
+const { TESTE } = await import(`../data/${root.dataset.dir || ''}teste-${U}.js`);
+const slug = `teste-${U}`;
 const LESSON = { laboratorul: 'Laboratorul', substante: 'Substanțe', fenomene: 'Fenomene', amestecuri: 'Amestecuri', separare: 'Separarea', aerul: 'Aerul', apa: 'Apa', solul: 'Solul', solutii: 'Soluții', concentratia: 'Concentrația', atomul: 'Atomul', izotopi: 'Izotopi', invelisul: 'Învelișul de electroni', tabelul: 'Tabelul periodic', metalele: 'Metale', nemetalele: 'Nemetale', 'compusii-ionici': 'Compuși ionici', moleculele: 'Molecule', valenta: 'Valența', formulele: 'Formule', 'masa-molara': 'Masa molară', calcule: 'Calcule', 'ioni-molecule': 'Recapitulare' };
 const grades = () => loadProgress()[slug]?.grades || {};
 function saveGrade(i, g) {
@@ -84,7 +84,7 @@ function finish() {
   const recs = [...weak].sort((a, b) => b[1] - a[1]).slice(0, 3);
   const box = document.createElement('div'); box.className = 'quest'; box.style.marginTop = '24px';
   box.innerHTML = `<div class="result"><div class="score">${grade}</div><p>Punctaj: ${raw.toFixed(2).replace('.', ',')} din 10 (cu 1 punct din oficiu).</p>
-    ${recs.length ? `<p class="mute">Recitește: ${recs.map(([l]) => `<a href="${l}.html">${LESSON[l] || l}</a>`).join(', ')}.</p>` : '<p>Fără greșeli. Felicitări!</p>'}
+    ${recs.length ? `<p class="mute">Recitește: ${recs.map(([l]) => `<a href="${l}.html">${LESSON[l] || TESTE.lessons?.[l]?.title || l}</a>`).join(', ')}.</p>` : '<p>Fără greșeli. Felicitări!</p>'}
     <div class="row" style="justify-content:center"><button class="btn" data-again>Reia testul</button>${cur.i + 1 < TESTE.tests.length ? '<button class="btn ghost" data-next>Testul următor</button>' : ''}<button class="btn ghost" data-menu>Toate testele</button></div></div>`;
   root.prepend(box); $('[data-finish]', root).remove();
   $('[data-again]', box).onclick = () => open(cur.i); $('[data-menu]', box).onclick = menu;

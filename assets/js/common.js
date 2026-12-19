@@ -1,7 +1,8 @@
 // Comun tuturor lecțiilor: bara de progres, secțiunea activă, intrări la scroll,
 // predicții, pași, carduri, misiunea finală și scorurile salvate local.
 import { initFx } from './fx.js';
-const KEY = 'ia-chimie7';
+// progres separat pe materie: chimie-7 → ia-chimie7, fizica-7 → ia-fizica7
+export const KEY = 'ia-' + (location.pathname.match(/\/([a-z]+)-(\d+)\/[^/]*$/)?.slice(1).join('') || 'chimie7');
 export const $ = (s, r = document) => r.querySelector(s);
 export const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 export const shuffle = a => a.map(v => [Math.random(), v]).sort((x, y) => x[0] - y[0]).map(v => v[1]);

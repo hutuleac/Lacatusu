@@ -1,6 +1,7 @@
-"""Generează paginile din chimie-7/ din fragmentele din content/.
+"""Generează paginile fiecărei materii (chimie-7/, fizica-7/ …) și indexul comun.
 
-Fiecare fragment content/<slug>.html începe cu un comentariu JSON:
+Chimie: fragmentele din content/. Celelalte materii: content/<materie>/ (vezi SUBJECTS).
+Fiecare fragment <slug>.html începe cu un comentariu JSON:
 <!--{"nav": [["id", "Etichetă"], ...], "three": true}-->
 Restul fișierului e conținutul din <main>, plus <footer> cu sursele.
 Rulare: python3 tools/build.py
@@ -10,7 +11,6 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "chimie-7"
 
 UNITS = [
     ("Chimia și viața. Substanțele în natură", "Unitatea 1", [
@@ -49,8 +49,27 @@ UNITS = [
         ("teste-u4", "Teste recapitulative, unitatea 4", "10 teste cu notă, ca la sfârșitul unității", "10"),
     ]),
 ]
-ORDER = [l for _, _, ls in UNITS for l in ls]
-TITLES = {s: t for s, t, _, _ in ORDER}
+
+FIZ_UNITS = [
+    ("Echilibrul corpurilor", "Unitatea 4", [
+        ("translatie", "Echilibrul de translație", "De ce stă inelul pe loc când trei oameni îl trag?", "R=0"),
+        ("momentul-fortei", "Momentul forței. Echilibrul de rotație", "De ce clanța e departe de balamale?", "M"),
+        ("parghia", "Pârghia. Pârghii în corpul omului", "Cum ridici o mașină cu o bară?", "⚖"),
+        ("scripetele", "Scripetele", "Cum urci o găleată grea fără să tragi de două ori mai tare?", "◎"),
+        ("centrul-greutate", "Centrul de greutate", "Unde stă greutatea unei furculițe?", "G"),
+        ("echilibru-energie", "Echilibrul corpurilor și energia potențială", "De ce revine hopa-mitică în picioare?", "Ep"),
+        ("echilibrul-corpurilor", "Recapitulare: echilibrul corpurilor", "Ești gata de test?", "✓"),
+        ("teste-u4", "Teste recapitulative, unitatea 4", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+    ("Statica fluidelor", "Unitatea 5", [
+        ("presiunea", "Presiunea. Presiunea hidrostatică", "De ce nu te scufunzi în zăpadă cu schiurile?", "p"),
+        ("presiunea-atmosferica", "Presiunea atmosferică", "De ce nu au putut 16 cai să despartă două emisfere?", "atm"),
+        ("legea-pascal", "Legea lui Pascal. Aplicații", "Cum ridică un deget o mașină?", "Pa"),
+        ("legea-arhimede", "Legea lui Arhimede. Aplicații", "Cum plutește un vapor de oțel?", "FA"),
+        ("statica-fluidelor", "Recapitulare: statica fluidelor", "Ești gata de test?", "✓"),
+        ("teste-u5", "Teste recapitulative, unitatea 5", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+]
 
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E"
            "%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E"
@@ -59,6 +78,7 @@ LIBS = {
     "three": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
               "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"},
     "gsap": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"},
+    "matter": {"matter-js": "https://cdn.jsdelivr.net/npm/matter-js@0.20.0/+esm"},
 }
 
 
@@ -85,16 +105,17 @@ def head(title, desc, meta=None):
 """
 
 
-def lesson_page(slug, short, meta, body):
-    i = [s for s, *_ in ORDER].index(slug)
-    nxt = ORDER[i + 1] if i + 1 < len(ORDER) else None
+def lesson_page(S, slug, short, meta, body):
+    order = S["order"]
+    i = [s for s, *_ in order].index(slug)
+    nxt = order[i + 1] if i + 1 < len(order) else None
     nav = "".join(f'<a href="#{a}">{b}</a>' for a, b in meta.get("nav", []))
-    title = TITLES[slug]
+    title = S["titles"][slug]
     main, footer = body.split("<footer>", 1) if "<footer>" in body else (body, "")
     next_btn = (f'<a class="btn" href="{nxt[0]}.html">Mai departe: {nxt[1]} →</a>' if nxt else "")
-    return (head(f"{title} · Chimie clasa a VII-a · Învață altfel", meta["desc"], meta) +
+    return (head(f"{title} · {S['name']} {S['grade']} · Învață altfel", meta["desc"], meta) +
             f"""<header class="top"><div class="wrap">
-  <a href="index.html">Chimie 7 <span class="crumb">/ {short}</span></a>
+  <a href="index.html">{S['short']} <span class="crumb">/ {short}</span></a>
   <nav aria-label="Secțiuni">{nav}</nav>
   <div class="bar" id="bar"></div>
 </div></header>
@@ -103,60 +124,91 @@ def lesson_page(slug, short, meta, body):
 <section class="next"><div class="wrap row">{next_btn}<a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
 </main>
 <footer>{footer.strip()}
-<script type="module" src="../assets/js/{meta.get('js', slug)}.js"></script>
+<script type="module" src="../assets/js/{meta.get('js', S['js'] + slug)}.js"></script>
 </body>
 </html>
 """)
 
 
-UNIT_ICONS = [
-    # eprubetă
-    '<path d="M24 6h16M28 6v30l-12 20a4 4 0 0 0 3 6h26a4 4 0 0 0 3-6L36 36V6"/><path d="M20 48h24" opacity=".5"/><circle cx="30" cy="54" r="2" fill="currentColor"/><circle cx="37" cy="50" r="1.6" fill="currentColor"/>',
-    # nor, picătură, munte
-    '<path d="M14 26a8 8 0 0 1 2-15 11 11 0 0 1 21 3 7 7 0 0 1 1 12z"/><path d="M22 34c-4 6-5 9-5 11a5 5 0 0 0 10 0c0-2-1-5-5-11z"/><path d="M30 58l12-20 8 12 4-5 8 13z"/>',
-    # atom
-    '<circle cx="32" cy="32" r="4" fill="currentColor"/><ellipse cx="32" cy="32" rx="26" ry="10"/><ellipse cx="32" cy="32" rx="26" ry="10" transform="rotate(60 32 32)"/><ellipse cx="32" cy="32" rx="26" ry="10" transform="rotate(-60 32 32)"/>',
-    # moleculă
-    '<circle cx="32" cy="34" r="10"/><circle cx="12" cy="20" r="6"/><circle cx="52" cy="20" r="6"/><circle cx="32" cy="56" r="5"/><path d="M17 23l7 5M47 23l-7 5M32 44v7"/>',
-]
-UNIT_COLORS = ["var(--e)", "var(--acc)", "var(--p)", "var(--ok)"]
+ICONS = {
+    "eprubeta": '<path d="M24 6h16M28 6v30l-12 20a4 4 0 0 0 3 6h26a4 4 0 0 0 3-6L36 36V6"/><path d="M20 48h24" opacity=".5"/><circle cx="30" cy="54" r="2" fill="currentColor"/><circle cx="37" cy="50" r="1.6" fill="currentColor"/>',
+    "natura": '<path d="M14 26a8 8 0 0 1 2-15 11 11 0 0 1 21 3 7 7 0 0 1 1 12z"/><path d="M22 34c-4 6-5 9-5 11a5 5 0 0 0 10 0c0-2-1-5-5-11z"/><path d="M30 58l12-20 8 12 4-5 8 13z"/>',
+    "atom": '<circle cx="32" cy="32" r="4" fill="currentColor"/><ellipse cx="32" cy="32" rx="26" ry="10"/><ellipse cx="32" cy="32" rx="26" ry="10" transform="rotate(60 32 32)"/><ellipse cx="32" cy="32" rx="26" ry="10" transform="rotate(-60 32 32)"/>',
+    "molecula": '<circle cx="32" cy="34" r="10"/><circle cx="12" cy="20" r="6"/><circle cx="52" cy="20" r="6"/><circle cx="32" cy="56" r="5"/><path d="M17 23l7 5M47 23l-7 5M32 44v7"/>',
+    # pârghie pe reazem, cu două greutăți
+    "parghie": '<path d="M6 30l52-10"/><path d="M32 25l-8 20h16z"/><rect x="8" y="20" width="10" height="10" rx="2"/><rect x="44" y="9" width="12" height="12" rx="2"/><path d="M14 52h36"/>',
+    # pahar cu lichid și corp care plutește
+    "fluid": '<path d="M12 10l4 46h32l4-46"/><path d="M14 30c6-3 12 3 18 0s12-3 18 0"/><rect x="24" y="22" width="16" height="14" rx="2"/><path d="M32 44v8M28 48l4 4 4-4"/>',
+}
+COLORS = ["var(--e)", "var(--acc)", "var(--p)", "var(--ok)"]
+
+ELEMENTS_BONUS = """<section class="bonus">
+    <h2>Primele 20 de elemente</h2>
+    <p class="lead">Treci cu mouse-ul peste ele sau apasă pe ele.</p>
+    <div class="picker" id="strip" aria-label="Primele 20 de elemente"></div>
+    <p class="fb" id="stripInfo" aria-live="polite" style="color:var(--mute);font-weight:400"></p>
+  </section>"""
+
+SUBJECTS = {
+    "chimie-7": dict(
+        name="Chimie", short="Chimie 7", grade="clasa a VII-a", src=ROOT / "content", js="", units=UNITS,
+        icons=["eprubeta", "natura", "atom", "molecula"],
+        lead="Patru unități, ca în manual. Alege una sau caută direct ce te interesează.",
+        search="Caută: apă, atom, mol, soluții…", bonus=ELEMENTS_BONUS,
+        tagline="Substanțe, atomi, molecule și calcule, cu modele 3D și laboratoare.",
+        desc="Lecții interactive gratuite de chimie pentru clasa a VII-a: laboratorul, substanțe și amestecuri, aerul, apa, solul, soluții, atomul, tabelul periodic, ioni, molecule și calcule, cu modele 3D, laboratoare și misiuni."),
+    "fizica-7": dict(
+        name="Fizică", short="Fizică 7", grade="clasa a VII-a", src=ROOT / "content" / "fizica-7", js="fizica/", units=FIZ_UNITS,
+        icons=["parghie", "fluid"],
+        lead="Echilibrul corpurilor și statica fluidelor, ca în manual. Celelalte unități urmează.",
+        search="Caută: pârghie, presiune, Arhimede…", bonus="",
+        tagline="Pârghii, scripeți, presiune și plutire, cu laboratoare în care tragi și scufunzi.",
+        desc="Lecții interactive gratuite de fizică pentru clasa a VII-a: echilibrul de translație și de rotație, pârghia, scripetele, centrul de greutate, presiunea, legea lui Pascal și legea lui Arhimede, cu laboratoare și teste."),
+}
+for S in SUBJECTS.values():
+    built = {p.stem for p in S["src"].glob("*.html")}
+    S["all"] = [l for _, _, ls in S["units"] for l in ls]
+    S["order"] = [l for l in S["all"] if l[0] in built]
+    S["titles"] = {s: t for s, t, _, _ in S["all"]}
 
 
-def icon(i):
-    return f'<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{UNIT_ICONS[i]}</svg>'
+def icon(name):
+    return f'<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICONS[name]}</svg>'
 
 
-def index_page():
+def index_page(S):
+    built = {s for s, *_ in S["order"]}
     tiles, sections = [], []
-    for i, (name, label, lessons) in enumerate(UNITS):
-        n = i + 1
+    for i, (name, label, lessons) in enumerate(S["units"]):
+        n, ic, col = i + 1, S["icons"][i], COLORS[i]
         les = [l for l in lessons if not l[0].startswith("teste")]
         topics = "".join(f"<li>{t.split('.')[0]}</li>" for _, t, _, _ in les)
         tiles.append(
-            f'<a class="utile" href="#u{n}" style="--c:{UNIT_COLORS[i]}" data-u="{n}">'
-            f'<span class="uic">{icon(i)}</span>'
+            f'<a class="utile" href="#u{n}" style="--c:{col}" data-u="{n}">'
+            f'<span class="uic">{icon(ic)}</span>'
             f'<span class="ubody"><b>{name}</b><span class="umeta">{label} · {len(les)} lecții + teste</span>'
             f'<ul class="utop">{topics}</ul>'
             f'<span class="ubar"><i></i></span><span class="uprog"></span></span></a>')
         cards = "".join(
-            f'<li class="{"test" if s.startswith("teste") else ""}"><a href="{s}.html" data-l="{s}">'
-            f'<span class="sy">{sy}</span><b>{t}</b><small>{sub}</small><span class="st"></span></a></li>\n'
+            (f'<li class="{"test" if s.startswith("teste") else ""}"><a href="{s}.html" data-l="{s}">'
+             f'<span class="sy">{sy}</span><b>{t}</b><small>{sub}</small><span class="st"></span></a></li>\n')
+            if s in built else
+            f'<li class="soon"><span class="card-soon"><span class="sy">{sy}</span><b>{t}</b><small>În lucru</small></span></li>\n'
             for s, t, sub, sy in lessons)
         sections.append(
-            f'<section class="usec" id="u{n}" data-u="{n}" style="--c:{UNIT_COLORS[i]}">'
-            f'<div class="uhead"><span class="uic">{icon(i)}</span><h2>{name}<span>{label}</span></h2>'
+            f'<section class="usec" id="u{n}" data-u="{n}" style="--c:{col}">'
+            f'<div class="uhead"><span class="uic">{icon(ic)}</span><h2>{name}<span>{label}</span></h2>'
             f'<a class="totop" href="#top">Sus ↑</a></div>'
             f'<ul class="cards">\n{cards}</ul></section>')
-    return (head("Chimie clasa a VII-a: lecții interactive · Învață altfel",
-                 "Lecții interactive gratuite de chimie pentru clasa a VII-a: laboratorul, substanțe și amestecuri, aerul, apa, solul, soluții, atomul, tabelul periodic, ioni, molecule și calcule, cu modele 3D, laboratoare și misiuni.") +
-            f"""<header class="top"><div class="wrap"><a href="https://lacatusu.com/invata-altfel/index.html">Învață altfel</a><nav aria-label="Site"><a href="https://lacatusu.com/invata-altfel/index.html">Alte materii</a></nav></div></header>
+    return (head(f"{S['name']} {S['grade']}: lecții interactive · Învață altfel", S["desc"]) +
+            f"""<header class="top"><div class="wrap"><a href="../index.html">Învață altfel</a><nav aria-label="Site"><a href="../index.html">Alte materii</a></nav></div></header>
 <main><div class="wrap">
   <div class="hero" id="top">
-    <h1>Chimie, clasa a VII-a</h1>
-    <p class="lead">Patru unități, ca în manual. Alege una sau caută direct ce te interesează.</p>
+    <h1>{S['name']}, {S['grade']}</h1>
+    <p class="lead">{S['lead']}</p>
     <div class="hero-row">
-      <label class="search"><span class="sr">Caută o lecție</span><input id="q" type="search" placeholder="Caută: apă, atom, mol, soluții…" autocomplete="off"></label>
-      <a class="btn" id="resume" href="{ORDER[0][0]}.html">Începe cu prima lecție →</a>
+      <label class="search"><span class="sr">Caută o lecție</span><input id="q" type="search" placeholder="{S['search']}" autocomplete="off"></label>
+      <a class="btn" id="resume" href="{S['order'][0][0]}.html">Începe cu prima lecție →</a>
     </div>
   </div>
   <nav class="utiles" aria-label="Unități">
@@ -166,38 +218,67 @@ def index_page():
   <div class="units">
     {''.join(sections)}
   </div>
-  <section class="bonus">
-    <h2>Primele 20 de elemente</h2>
-    <p class="lead">Treci cu mouse-ul peste ele sau apasă pe ele.</p>
-    <div class="picker" id="strip" aria-label="Primele 20 de elemente"></div>
-    <p class="fb" id="stripInfo" aria-live="polite" style="color:var(--mute);font-weight:400"></p>
-  </section>
+  {S['bonus']}
 </div></main>
-<footer><div class="wrap">Lecțiile pornesc de la manualul de clasa a VII-a. Progresul se păstrează doar pe acest dispozitiv.</div></footer>
+<footer><div class="wrap">Lecțiile pornesc de la manualul de {S['grade']}. Progresul se păstrează doar pe acest dispozitiv.</div></footer>
 <script type="module" src="../assets/js/index.js"></script>
 </body>
 </html>
 """)
 
 
-def sources_footer(slug):
-    items = json.loads((ROOT / "content" / "surse.json").read_text(encoding="utf-8")).get(slug, [])
+def lessons(S):
+    n = len([l for l in S["order"] if not l[0].startswith("teste")])
+    return "1 lecție" if n == 1 else f"{n} lecții"
+
+
+def home_page():
+    cards = "".join(
+        f'<li><a href="{d}/index.html" data-subj="{d}"><span class="sy">{icon(S["icons"][-1])}</span>'
+        f'<b>{S["name"]}, {S["grade"]}</b><small>{S["tagline"]}</small>'
+        f'<span class="st">{lessons(S)}</span></a></li>\n'
+        for d, S in SUBJECTS.items())
+    return (head("Învață altfel: lecții interactive pentru gimnaziu",
+                 "Lecții interactive gratuite pentru gimnaziu, după manual: chimie și fizică pentru clasa a VII-a, cu laboratoare, animații și teste.")
+            .replace('href="../assets', 'href="assets') +
+            f"""<header class="top"><div class="wrap"><a href="index.html">Învață altfel</a></div></header>
+<main><div class="wrap">
+  <div class="hero" id="top">
+    <h1>Învață altfel</h1>
+    <p class="lead">Lecții interactive după manual: citești puțin, încerci mult. Alege materia.</p>
+  </div>
+  <ul class="cards subjects">
+{cards}  </ul>
+</div></main>
+<footer><div class="wrap">Lecții alternative, scrise independent după programa școlară. Progresul se păstrează doar pe acest dispozitiv.</div></footer>
+</body>
+</html>
+""")
+
+
+def sources_footer(S, slug):
+    f = S["src"] / "surse.json"
+    items = json.loads(f.read_text(encoding="utf-8")).get(slug, []) if f.exists() else []
     lis = "".join(f"<li>{i}</li>" for i in items)
     return f'<footer><div class="wrap"><h3>Surse</h3><ul>{lis}</ul></div></footer>'
 
 
 def main():
-    for src in sorted((ROOT / "content").glob("*.html")):
-        text = src.read_text(encoding="utf-8")
-        m = re.match(r"\s*<!--(\{.*?\})-->\s*", text, re.S)
-        meta = json.loads(m.group(1))
-        slug = src.stem
-        body = text[m.end():]
-        if "<footer>" not in body:
-            body += sources_footer(slug)
-        (OUT / f"{slug}.html").write_text(lesson_page(slug, meta["short"], meta, body), encoding="utf-8")
-        print("ok", slug)
-    (OUT / "index.html").write_text(index_page(), encoding="utf-8")
+    for d, S in SUBJECTS.items():
+        out = ROOT / d
+        out.mkdir(exist_ok=True)
+        for src in sorted(S["src"].glob("*.html")):
+            text = src.read_text(encoding="utf-8")
+            m = re.match(r"\s*<!--(\{.*?\})-->\s*", text, re.S)
+            meta = json.loads(m.group(1))
+            slug = src.stem
+            body = text[m.end():]
+            if "<footer>" not in body:
+                body += sources_footer(S, slug)
+            (out / f"{slug}.html").write_text(lesson_page(S, slug, meta["short"], meta, body), encoding="utf-8")
+            print("ok", d, slug)
+        (out / "index.html").write_text(index_page(S), encoding="utf-8")
+    (ROOT / "index.html").write_text(home_page(), encoding="utf-8")
 
 
 if __name__ == "__main__":

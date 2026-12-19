@@ -10,6 +10,7 @@
 <script>document.documentElement.classList.add("js")</script>
 <link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -116,12 +117,7 @@
     <button class="btn ghost" id="balNat" style="margin-top:10px">Pune valorile din natură (75,77%)</button>
   </div>
   <h3 style="margin-top:40px">Pas cu pas: masa atomică a clorului</h3>
-  <div data-steps><ol class="steps">
-    <li>Date: <sup>35</sup>Cl are 75,77%, iar <sup>37</sup>Cl are 24,23%.</li>
-    <li>mₐ = 75,77/100 · 35 + 24,23/100 · 37</li>
-    <li>= 26,52 + 8,97 = <b>35,48 ≈ 35,5</b> u.a.m.</li>
-    <li>Verifică: rezultatul e între 35 și 37 și mai aproape de 35, izotopul mai răspândit ✓</li>
-  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <div class="panel"><svg id="clSvg" viewBox="0 0 600 280" role="img" aria-label="Din 100 de atomi de clor, cam 76 au A = 35 și 24 au A = 37. Media ponderată: 26,52 + 8,97 = 35,48, aproximativ 35,5"></svg></div>
   <p class="note" style="margin-top:20px">De aceea masele atomice nu sunt numere întregi (sulf 32,066, magneziu 24,305). În probleme le rotunjești la cel mai apropiat întreg, cu excepția clorului: <b>35,5</b>.</p>
 </div></section>
 

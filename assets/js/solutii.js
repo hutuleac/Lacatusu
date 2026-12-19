@@ -1,15 +1,54 @@
 import { initPage, mountQuest, pickQuestions, $, $$ } from './common.js';
 import { BANK } from '../data/bank.js';
 import { fmt } from './fmt.js';
+import { mountSteps } from './steps.js';
 initPage();
 const glass = '<path d="M60 60 h200 l-14 230 h-172z" fill="rgb(207 232 255 / .05)" stroke="#cfe8ff" stroke-width="4"/>';
 
-/* ---------- Hero: cubul se desface ---------- */
-$('#heroSol').innerHTML = `<style>.sp{animation:sp 4s ease-out infinite}@keyframes sp{0%{transform:translate(0,0);opacity:1}100%{transform:translate(var(--x),var(--y));opacity:.15}}
-  .cube{transform-box:fill-box;transform-origin:center bottom;animation:cube 4s ease-in infinite}@keyframes cube{to{transform:scale(.3)}}</style>
-  <path d="M100 60 h200 l-14 240 h-172z" fill="#5ad1ff" opacity=".18" stroke="#cfe8ff" stroke-width="4"/>
-  <rect class="cube" x="170" y="230" width="60" height="60" rx="6" fill="#f4f1e6"/>
-  ${Array.from({ length: 30 }, (_, i) => `<circle class="sp" style="--x:${Math.cos(i) * (40 + i * 3)}px;--y:${-Math.abs(Math.sin(i * 1.7)) * (40 + i * 5)}px;animation-delay:${i * .12}s" cx="200" cy="258" r="4" fill="#f4f1e6"/>`).join('')}`;
+/* ---------- Hero: cum se dizolvă zahărul, în pași ---------- */
+{
+  const NS = 24, NW = 14, CX = 200, CY = 260; // particule de zahăr, molecule de apă, centrul cubului
+  const sug = Array.from({ length: NS }, (_, i) => [176 + (i % 6) * 10 - 1, 236 + Math.floor(i / 6) * 12]); // în cub
+  const sugEnd = Array.from({ length: NS }, (_, i) => [125 + (i * 53) % 150, 110 + (i * 37) % 170]); // în toată apa
+  const wat = Array.from({ length: NW }, (_, i) => [125 + (i * 71) % 150, 110 + (i * 43) % 120]);
+  const watCube = Array.from({ length: NW }, (_, i) => { const a = Math.PI - Math.PI * i / (NW - 1); return [CX + 44 * Math.cos(a), CY - 44 * Math.sin(a)]; });
+  const watEnd = Array.from({ length: NW }, (_, i) => [130 + (i * 61) % 140, 120 + (i * 29) % 160]);
+  const T = (id, t, c, o = 0) => `<text id="${id}" x="200" y="34" text-anchor="middle" font-size="19" font-weight="800" fill="${c}" opacity="${o}">${t}</text>`;
+  $('#heroSol').innerHTML = `<path id="swat" d="M106 100 h188 l-11 196 h-166z" fill="#5ad1ff" opacity=".18"/>
+    <path d="M100 60 h200 l-14 240 h-172z" fill="none" stroke="#cfe8ff" stroke-width="4"/>
+    <rect id="cube" x="170" y="230" width="60" height="60" rx="6" fill="#f4f1e6" opacity=".35"/>` +
+    sug.map(([x, y]) => `<circle class="su" cx="${x}" cy="${y}" r="4.5" fill="#f4f1e6"/>`).join('') +
+    wat.map(([x, y]) => `<circle class="wa" cx="${x}" cy="${y}" r="5" fill="#5ad1ff"/>`).join('') +
+    T('o0', 'zahăr în apă', '#eef1f8', 1) + T('o1', 'apa înconjoară cubul', '#5ad1ff') + T('o2', 'particulele se desprind', '#ffd23f') + T('o3', 'soluție: apă + zahăr', '#4ade9b') + T('o4', 'la cald, mai repede', '#ff9f43');
+  const at = pts => ({ cx: i => pts[i][0], cy: i => pts[i][1] });
+  mountSteps($('#heroSol').parentElement, {
+    steps: [
+      ['Cubul', 'Un cub de zahăr e făcut din foarte multe particule de zahăr, lipite între ele. În jur sunt particulele de apă (albastre).'],
+      ['Apa îl înconjoară', 'Particulele de apă se mișcă tot timpul. Ajung la cub și se lipesc de marginea lui.'],
+      ['Se desprind', 'Apa trage particulele de zahăr una câte una din cub. Cubul se micșorează.'],
+      ['Soluția', 'Particulele de zahăr se împrăștie printre cele de apă, până peste tot. Nu le mai vezi: ai o soluție. Apa e solventul, zahărul e solutul.'],
+      ['La cald', 'În ceaiul fierbinte, particulele de apă se mișcă mai repede. Lovesc cubul mai des, așa că zahărul se dizolvă mai repede.'],
+    ],
+    build(tl) {
+      tl.addLabel('s0').to({}, { duration: .8 })
+        .addLabel('s1').to('#heroSol .wa', { attr: at(watCube), duration: 1.2, stagger: .04, ease: 'power2.inOut' }, 's1')
+        .to('#o0', { opacity: 0, duration: .3 }, 's1').to('#o1', { opacity: 1, duration: .3 }, 's1+=.2')
+        .addLabel('s2', '+=.3').to('#heroSol .su', { attr: at(sugEnd), duration: 1.4, stagger: .05, ease: 'power2.out' }, 's2')
+        .to('#cube', { scale: 0, transformOrigin: '50% 100%', duration: 1.6 }, 's2')
+        .to('#heroSol .wa', { attr: at(watEnd), duration: 1.4, stagger: .03 }, 's2+=.4')
+        .to('#o1', { opacity: 0, duration: .3 }, 's2').to('#o2', { opacity: 1, duration: .3 }, 's2+=.2')
+        .addLabel('s3', '+=.3').to('#o2', { opacity: 0, duration: .3 }, 's3').to('#o3', { opacity: 1, duration: .3 }, 's3+=.2')
+        .addLabel('s4', '+=.6').to('#swat', { attr: { fill: '#ff9f43' }, duration: .8 }, 's4')
+        .to('#o3', { opacity: 0, duration: .3 }, 's4').to('#o4', { opacity: 1, duration: .3 }, 's4+=.2')
+        .addLabel('s5', '+=.6');
+    },
+    final() {
+      $$('#heroSol .su').forEach((c, i) => { c.setAttribute('cx', sugEnd[i][0]); c.setAttribute('cy', sugEnd[i][1]); });
+      $$('#heroSol .wa').forEach((c, i) => { c.setAttribute('cx', watEnd[i][0]); c.setAttribute('cy', watEnd[i][1]); });
+      $('#cube').setAttribute('opacity', 0); $('#o0').setAttribute('opacity', 0); $('#o3').setAttribute('opacity', 1);
+    },
+  });
+}
 
 /* ---------- Factorii dizolvării ---------- */
 const val = id => +$(`#${id} [aria-pressed=true]`).dataset.v;

@@ -10,7 +10,7 @@
 <script>document.documentElement.classList.add("js")</script>
 <link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/app.css">
-<script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/", "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -117,13 +117,7 @@
     </div>
   </div>
   <h3 style="margin-top:48px">Pas cu pas: fierul, <sup>56</sup><sub>26</sub>Fe</h3>
-  <div data-steps><ol class="steps">
-    <li>Citește numerele: sus <b>A = 56</b>, jos <b>Z = 26</b>.</li>
-    <li>Protoni = Z = <b class="pc">26</b>. Electroni = Z = <b class="ec">26</b> (atom neutru).</li>
-    <li>Neutroni = A − Z = 56 − 26 = <b>30</b>.</li>
-    <li>Verifică: 26 + 30 = 56 = A ✓. Fă verificarea asta mereu la test.</li>
-  </ol>
-  <div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  <div class="panel"><svg id="feSvg" viewBox="0 0 560 300" role="img" aria-label="Fierul: A = 56, Z = 26. 26 de protoni, 26 de electroni și 56 − 26 = 30 de neutroni"></svg></div>
   <div style="margin-top:40px" class="ask">
     <h3>Rândul tău: <sup>27</sup><sub>13</sub>Al (aluminiu)</h3>
     <p class="mute">Câți neutroni are?</p>

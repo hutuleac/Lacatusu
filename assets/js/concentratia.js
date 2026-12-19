@@ -1,6 +1,7 @@
 import { initPage, mountQuest, pickQuestions, $, $$ } from './common.js';
 import { BANK } from '../data/bank.js';
 import { fmt } from './fmt.js';
+import { mountSteps } from './steps.js';
 initPage();
 
 // Paharul: culoarea se intensifică cu concentrația; bilele albe = substanța dizolvată
@@ -12,9 +13,34 @@ function beaker(ms, md, w = 320) {
     <text x="160" y="30" text-anchor="middle" fill="#eef1f8" font-weight="800" font-size="18">${fmt(ms)} g soluție</text>`;
 }
 
-// Hero: 3 pahare
-$('#heroC').innerHTML = [[1, '1%'], [10, '10%'], [25, '25%']].map(([p, l], i) => `<g transform="translate(${10 + i * 135},20) scale(.42)">${beaker(100, p)}</g><text x="${77 + i * 135}" y="170" text-anchor="middle" fill="#ffd23f" font-weight="800" font-size="20">${l}</text>`).join('') +
-  '<text x="210" y="230" text-anchor="middle" fill="#eef1f8">aceeași masă de soluție,</text><text x="210" y="256" text-anchor="middle" fill="#eef1f8">tot mai multă substanță dizolvată</text>';
+/* ---------- Hero: serul fiziologic, în pași ---------- */
+{
+  const ms = 100, c = .9, md = ms * c / 100, bag = 500, mdBag = bag * c / 100, X = 20, W = 380, ws = Math.max(W * md / ms, 6);
+  const T = (id, x, y, t, fill, size = 18, o = 0, anchor = 'middle') => `<text id="${id}" x="${x}" y="${y}" text-anchor="${anchor}" font-size="${size}" font-weight="800" fill="${fill}" opacity="${o}">${t}</text>`;
+  $('#heroC').innerHTML = `<rect x="${X}" y="60" width="${W}" height="56" rx="10" fill="#5ad1ff" fill-opacity=".3" stroke="#5ad1ff" stroke-opacity=".6"/>
+    <rect id="cs" x="${X + W - ws}" y="60" width="${ws}" height="56" fill="#ffd23f" opacity="0"/>` +
+    T('c0', 210, 95, `${ms} g de ser`, '#eef1f8', 20, 1) + T('c1', 200, 95, `${fmt(ms - md)} g apă`, '#eef1f8', 20) +
+    T('c2', X + W, 46, `${fmt(md)} g sare`, '#ffd23f', 17, 0, 'end') +
+    T('c3', 210, 172, 'c = md / ms · 100', '#eef1f8', 22) + T('c4', 210, 208, `= ${fmt(md)} / ${ms} · 100 = ${fmt(c)}%`, '#4ade9b', 22) +
+    T('c5', 210, 262, `punga de ${bag} g: ${bag} · ${fmt(c)} / 100 = ${fmt(mdBag)} g sare`, '#ffd23f', 17);
+  $('#heroC').setAttribute('aria-label', `În ${ms} g de ser fiziologic sunt ${fmt(md)} g de sare: concentrația e ${fmt(c)}%`);
+  mountSteps($('#heroC').parentElement, {
+    steps: [
+      ['Serul', `Luăm ${ms} g de ser fiziologic. E o soluție: sare dizolvată în apă. Masa ei e ms = ${ms} g.`],
+      ['Sarea', `Din cele ${ms} g, doar ${fmt(md)} g sunt sare (md, masa dizolvată). Restul, ${fmt(ms - md)} g, e apă.`],
+      ['Formula', `Concentrația: c = md / ms · 100 = ${fmt(md)} / ${ms} · 100 = ${fmt(c)}%. Asta înseamnă „0,9%” de pe etichetă.`],
+      ['Altă masă', `Aceeași concentrație, altă cantitate: o pungă de ${bag} g de ser are ${bag} · ${fmt(c)} / 100 = ${fmt(mdBag)} g de sare.`],
+    ],
+    build(tl) {
+      tl.addLabel('s0').to({}, { duration: .8 })
+        .addLabel('s1').to('#cs, #c2', { opacity: 1, duration: .5 }, 's1').to('#c0', { opacity: 0, duration: .3 }, 's1').to('#c1', { opacity: 1, duration: .3 }, 's1+=.2')
+        .addLabel('s2', '+=.5').to('#c3', { opacity: 1 }, 's2').to('#c4', { opacity: 1 }, 's2+=.5')
+        .addLabel('s3', '+=.5').to('#c5', { opacity: 1 }, 's3')
+        .addLabel('s4', '+=.6');
+    },
+    final() { ['cs', 'c1', 'c2', 'c3', 'c4', 'c5'].forEach(id => $('#' + id).setAttribute('opacity', 1)); $('#c0').setAttribute('opacity', 0); },
+  });
+}
 
 /* ---------- Mixer + misiuni ---------- */
 const GOALS = [

@@ -1,26 +1,48 @@
 import { initPage, mountQuest, pickQuestions, $ } from './common.js';
 import { BANK } from '../data/bank.js';
 import { mountSort } from './sort.js';
+import { mountSteps } from './steps.js';
 initPage();
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---------- Hero: gheața se topește, hârtia arde ---------- */
-$('#heroPh').innerHTML = `<style>
-  .ice{transform-box:fill-box;transform-origin:bottom;animation:melt 5s ease-in-out infinite}
-  .pud{transform-box:fill-box;transform-origin:center;animation:pud 5s ease-in-out infinite}
-  .paper{transform-box:fill-box;transform-origin:bottom;animation:burn 5s ease-in infinite}
-  .fl{transform-box:fill-box;transform-origin:bottom;animation:flick .3s ease-in-out infinite alternate}
-  @keyframes melt{0%,10%{transform:scale(1)}80%,100%{transform:scale(.25,.1)}}@keyframes pud{0%,10%{transform:scale(.2)}80%,100%{transform:scale(1)}}
-  @keyframes burn{0%,10%{transform:scaleY(1)}85%,100%{transform:scaleY(.08)}}@keyframes flick{to{transform:scale(1.1,.9)}}</style>
-  <text x="130" y="36" text-anchor="middle" fill="#5ad1ff" font-weight="800" font-size="20">fenomen fizic</text>
-  <ellipse class="pud" cx="130" cy="228" rx="90" ry="14" fill="#5ad1ff" opacity=".5"/>
-  <rect class="ice" x="85" y="110" width="90" height="110" rx="12" fill="#cfe8ff" opacity=".85" stroke="#fff"/>
-  <text x="130" y="275" text-anchor="middle" fill="#eef1f8">gheață → apă: tot H₂O</text>
-  <text x="390" y="36" text-anchor="middle" fill="#ff3d9a" font-weight="800" font-size="20">fenomen chimic</text>
-  <rect class="paper" x="345" y="90" width="90" height="130" fill="#f4f1e6"/>
-  <g class="fl"><path d="M390 130 c30 30 30 70 0 90 c-30 -20 -30 -60 0 -90z" fill="#ff9f43"/><path d="M390 165 c14 18 14 40 0 55 c-14 -15 -14 -37 0 -55z" fill="#ffd23f"/></g>
-  <ellipse cx="390" cy="228" rx="60" ry="8" fill="#3b4150"/>
-  <text x="390" y="275" text-anchor="middle" fill="#eef1f8">hârtie → cenușă, CO₂, apă</text>`;
+/* ---------- Hero: fenomen fizic și fenomen chimic, în pași ---------- */
+$('#heroPh').innerHTML = `<style>.fl{transform-box:fill-box;transform-origin:bottom;animation:flick .3s ease-in-out infinite alternate}@keyframes flick{to{transform:scale(1.1,.9)}}
+  @media (prefers-reduced-motion:reduce){.fl{animation:none}}</style>
+  <text id="fz" x="130" y="36" text-anchor="middle" fill="#5ad1ff" font-weight="800" font-size="20" opacity="0">fenomen fizic</text>
+  <ellipse id="pud" cx="130" cy="228" rx="0" ry="0" fill="#5ad1ff" opacity=".5"/>
+  <rect id="ice" x="85" y="110" width="90" height="110" rx="12" fill="#cfe8ff" opacity=".85" stroke="#fff"/>
+  <text id="fzT" x="130" y="275" text-anchor="middle" fill="#eef1f8" opacity="0">gheață → apă: tot H₂O</text>
+  <text id="ch" x="390" y="36" text-anchor="middle" fill="#ff3d9a" font-weight="800" font-size="20" opacity="0">fenomen chimic</text>
+  <rect id="paper" x="345" y="90" width="90" height="130" fill="#f4f1e6"/>
+  <g id="fire" opacity="0"><g class="fl"><path d="M390 130 c30 30 30 70 0 90 c-30 -20 -30 -60 0 -90z" fill="#ff9f43"/><path d="M390 165 c14 18 14 40 0 55 c-14 -15 -14 -37 0 -55z" fill="#ffd23f"/></g></g>
+  <ellipse id="ash" cx="390" cy="228" rx="60" ry="8" fill="#3b4150" opacity="0"/>
+  <text id="chT" x="390" y="275" text-anchor="middle" fill="#eef1f8" opacity="0">hârtie → cenușă, CO₂, apă</text>`;
+mountSteps($('#heroPh').parentElement, {
+  steps: [
+    ['Două schimbări', 'În stânga, un cub de gheață. În dreapta, o foaie de hârtie. Le schimbăm pe amândouă cu căldură.'],
+    ['Gheața se topește', 'Gheața se face apă lichidă. Arată altfel, dar particulele sunt aceleași: H₂O.'],
+    ['Fenomen fizic', 'Substanța a rămas aceeași, doar starea s-a schimbat. Apa poate îngheța din nou: e un fenomen fizic.'],
+    ['Hârtia arde', 'Hârtia ia foc. Flacăra o consumă și rămâne doar puțină cenușă.'],
+    ['Fenomen chimic', 'Din hârtie au apărut substanțe noi: cenușă, dioxid de carbon și apă. Cenușa nu mai devine hârtie: e un fenomen chimic.'],
+  ],
+  build(tl) {
+    tl.addLabel('s0').to({}, { duration: .8 })
+      .addLabel('s1').to('#ice', { scaleX: .25, scaleY: .1, transformOrigin: '50% 100%', duration: 1.8, ease: 'power1.inOut' }, 's1')
+      .to('#pud', { attr: { rx: 90, ry: 14 }, duration: 1.8, ease: 'power1.inOut' }, 's1')
+      .addLabel('s2', '+=.3').to('#fz, #fzT', { opacity: 1, duration: .5 }, 's2')
+      .addLabel('s3', '+=.6').to('#fire', { opacity: 1, duration: .3 }, 's3')
+      .to('#paper', { scaleY: .08, transformOrigin: '50% 100%', attr: { fill: '#3b4150' }, duration: 2, ease: 'power1.in' }, 's3+=.2')
+      .to('#ash', { opacity: 1, duration: .6 }, 's3+=1.4').to('#fire', { opacity: 0, duration: .4 }, 's3+=1.9')
+      .addLabel('s4', '+=.3').to('#ch, #chT', { opacity: 1, duration: .5 }, 's4')
+      .addLabel('s5', '+=.6');
+  },
+  final() {
+    $('#ice').setAttribute('transform', 'matrix(.25 0 0 .1 97.5 198)'); // scalat față de mijlocul bazei (130, 220)
+    $('#pud').setAttribute('rx', 90); $('#pud').setAttribute('ry', 14); $('#paper').setAttribute('transform', 'matrix(1 0 0 .08 0 202.4)'); $('#paper').setAttribute('fill', '#3b4150');
+    ['fz', 'fzT', 'ash', 'ch', 'chT'].forEach(id => $('#' + id).setAttribute('opacity', 1));
+  },
+});
 
 /* ---------- Simulator de particule ---------- */
 const cv = $('#sim'), cx = cv.getContext('2d'), N = 64, P = [];

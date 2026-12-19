@@ -1,5 +1,7 @@
 import { ELEMENTS, MAX_Z, element, shells, describe } from './elements.js';
-import { initPage, mountQuest, $ } from './common.js';
+import { initPage, mountQuest, $, $$ } from './common.js';
+import { COL } from './draw.js';
+import { mountSteps } from './steps.js';
 initPage();
 
 /* ---------- Atom 3D (încărcat doar dacă există WebGL) ---------- */
@@ -148,3 +150,35 @@ const Q = [
 import { BANK } from '../data/bank.js';
 import { pickQuestions } from './common.js';
 mountQuest($('#quest'), 'atomul', () => [...pickQuestions(Q, 3), ...pickQuestions(BANK.atomul, 4)]);
+
+/* ---------- Pas cu pas: buletinul fierului ---------- */
+{
+  const Z = 26, A = 56, N = A - Z, sym = 'Fe'; // elements.js merge doar până la Z = 20
+  const row = (cls, n, y, f) => Array.from({ length: n }, (_, i) => `<circle class="${cls}" cx="${222 + (i % 15) * 22}" cy="${y + Math.floor(i / 15) * 22}" r="8" fill="${f}" opacity="0"/>`).join('');
+  const T = (id, x, y, t, fill, size = 17, o = 0) => `<text id="${id}" x="${x}" y="${y}" font-size="${size}" font-weight="800" fill="${fill}" opacity="${o}">${t}</text>`;
+  $('#feSvg').innerHTML = `<text x="40" y="96" font-size="34" font-weight="800" fill="${COL.acc}" id="nA">${A}</text>
+    <text x="40" y="178" font-size="34" font-weight="800" fill="${COL.p}" id="nZ">${Z}</text>
+    <text x="96" y="150" font-size="84" font-weight="800" fill="#eef1f8">${sym}</text>` +
+    T('lp', 222, 26, `protoni = Z = ${Z}`, COL.p) + row('dp', Z, 46, COL.p) +
+    T('le', 222, 118, `electroni = Z = ${Z}`, COL.e) + row('de', Z, 138, COL.e) +
+    T('ln', 222, 210, `neutroni = ${A} − ${Z} = ${N}`, COL.n) + row('dn', N, 230, COL.n) +
+    T('ck', 40, 290, `verificare: ${Z} + ${N} = ${A} = A ✓`, '#4ade9b', 19);
+  mountSteps($('#feSvg').parentElement, {
+    steps: [
+      ['Citește', `În notație, sus e A = ${A} (numărul de masă), jos e Z = ${Z} (numărul atomic).`],
+      ['Protonii', `Protoni = Z = ${Z}. Ei dau identitatea atomului: orice atom cu ${Z} protoni e fier.`],
+      ['Electronii', `Atomul e neutru, deci are tot atâția electroni cât protoni: ${Z}.`],
+      ['Neutronii', `A numără protonii și neutronii. Neutroni = A − Z = ${A} − ${Z} = ${N}.`],
+      ['Verifică', `Protoni + neutroni = ${Z} + ${N} = ${A} = A. Fă verificarea asta mereu la test.`],
+    ],
+    build(tl) {
+      tl.addLabel('s0').to('#nA, #nZ', { scale: 1.3, transformOrigin: '50% 50%', yoyo: true, repeat: 1, duration: .35, stagger: .3 }, 's0')
+        .addLabel('s1', '+=.3').to('#lp', { opacity: 1, duration: .3 }, 's1').to('#feSvg .dp', { opacity: 1, duration: .2, stagger: .03 }, 's1')
+        .addLabel('s2', '+=.3').to('#le', { opacity: 1, duration: .3 }, 's2').to('#feSvg .de', { opacity: 1, duration: .2, stagger: .03 }, 's2')
+        .addLabel('s3', '+=.3').to('#ln', { opacity: 1, duration: .3 }, 's3').to('#feSvg .dn', { opacity: 1, duration: .2, stagger: .03 }, 's3')
+        .addLabel('s4', '+=.3').to('#ck', { opacity: 1 }, 's4')
+        .addLabel('s5', '+=.6');
+    },
+    final() { $$('#feSvg [opacity="0"]').forEach(e => e.setAttribute('opacity', 1)); },
+  });
+}

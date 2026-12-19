@@ -2,6 +2,7 @@ import { initPage, mountQuest, pickQuestions, $, $$ } from './common.js';
 import { BANK } from '../data/bank.js';
 import { nucleus, COL } from './draw.js';
 import { fmt, sci } from './fmt.js';
+import { mountSteps } from './steps.js';
 initPage();
 
 /* ---------- Hero: cei trei izotopi ai hidrogenului ---------- */
@@ -85,3 +86,38 @@ cuiR.oninput = cui; cui();
 
 /* ---------- Misiunea ---------- */
 mountQuest($('#quest'), 'izotopi', () => pickQuestions(BANK.izotopi, 7));
+
+/* ---------- Pas cu pas: masa atomică a clorului ---------- */
+{
+  const a1 = 75.77, a2 = 100 - a1, A1 = 35, A2 = 37, c1 = a1 / 100 * A1, c2 = a2 / 100 * A2, m = c1 + c2, n1 = Math.round(a1);
+  const L0 = 250, L1 = 580, xm = v => L0 + (v - A1) / (A2 - A1) * (L1 - L0);
+  const cell = (i, f) => `<circle class="${i < n1 ? 'g35' : 'g37'}" cx="${30 + (i % 10) * 19}" cy="${30 + Math.floor(i / 10) * 19}" r="7.5" fill="${f}"/>`;
+  const T = (id, x, y, t, fill, size = 19, o = 0, anchor = 'start') => `<text id="${id}" x="${x}" y="${y}" text-anchor="${anchor}" font-size="${size}" font-weight="800" fill="${fill}" opacity="${o}">${t}</text>`;
+  $('#clSvg').innerHTML = Array.from({ length: 100 }, (_, i) => cell(i, i < n1 ? COL.acc : COL.p)).join('') +
+    T('k1', 230, 40, `<tspan fill="${COL.acc}">³⁵Cl</tspan>: ${fmt(a1)}% (cam ${n1} din 100)`, '#eef1f8', 17, 1) +
+    T('k2', 230, 68, `<tspan fill="${COL.p}">³⁷Cl</tspan>: ${fmt(a2)}% (cam ${100 - n1} din 100)`, '#eef1f8', 17, 1) +
+    T('t1', 230, 112, `${fmt(a1)} / 100 · ${A1} = ${fmt(c1)}`, COL.acc) + T('t2', 230, 144, `${fmt(a2)} / 100 · ${A2} = ${fmt(c2)}`, COL.p) +
+    T('t3', 230, 182, `mₐ = ${fmt(m)} ≈ ${fmt(m, 1)}`, '#4ade9b', 21) +
+    `<g id="line" opacity="0"><line x1="${L0}" y1="236" x2="${L1}" y2="236" stroke="#7d88a6" stroke-width="3"/>` +
+    [A1, 36, A2].map(v => `<line x1="${xm(v)}" y1="228" x2="${xm(v)}" y2="244" stroke="#7d88a6" stroke-width="3"/><text x="${xm(v)}" y="266" text-anchor="middle" fill="#a7b1c9" font-size="16">${v}</text>`).join('') +
+    `<circle cx="${xm(m)}" cy="236" r="9" fill="#4ade9b"/><text x="${xm(m)}" y="218" text-anchor="middle" fill="#4ade9b" font-size="16" font-weight="800">${fmt(m, 1)}</text></g>` +
+    `<text x="20" y="232" fill="#a7b1c9" font-size="15">100 de atomi de clor</text>`;
+  mountSteps($('#clSvg').parentElement, {
+    steps: [
+      ['Datele', `Clorul din natură e un amestec: ${fmt(a1)}% atomi de ³⁵Cl și ${fmt(a2)}% atomi de ³⁷Cl. Din 100 de atomi, cam ${n1} sunt ³⁵Cl.`],
+      ['Clor-35', `Partea lui ³⁵Cl: ${fmt(a1)} / 100 · ${A1} = ${fmt(c1)}.`],
+      ['Clor-37', `Partea lui ³⁷Cl: ${fmt(a2)} / 100 · ${A2} = ${fmt(c2)}.`],
+      ['Media', `Aduni părțile: ${fmt(c1)} + ${fmt(c2)} = ${fmt(m)} ≈ ${fmt(m, 1)} u.a.m. De aceea clorul are masa atomică ${fmt(m, 1)}.`],
+      ['Verifică', `Media e între ${A1} și ${A2} și mai aproape de ${A1}, pentru că ³⁵Cl e mult mai răspândit. Corect.`],
+    ],
+    build(tl) {
+      tl.addLabel('s0').to('#clSvg .g35', { scale: 1.25, transformOrigin: '50% 50%', yoyo: true, repeat: 1, duration: .3, stagger: .004 }, 's0')
+        .addLabel('s1', '+=.3').to('#t1', { opacity: 1 }, 's1').to('#clSvg .g37', { opacity: .3, duration: .4 }, 's1')
+        .addLabel('s2', '+=.5').to('#t2', { opacity: 1 }, 's2').to('#clSvg .g37', { opacity: 1, duration: .4 }, 's2').to('#clSvg .g35', { opacity: .3, duration: .4 }, 's2')
+        .addLabel('s3', '+=.5').to('#clSvg .g35', { opacity: 1, duration: .4 }, 's3').to('#t3', { opacity: 1 }, 's3')
+        .addLabel('s4', '+=.5').to('#line', { opacity: 1 }, 's4')
+        .addLabel('s5', '+=.6');
+    },
+    final() { ['t1', 't2', 't3', 'line'].forEach(id => $('#' + id).setAttribute('opacity', 1)); },
+  });
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neuronul și impulsul nervos · Biologie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de biologie, clasa a VII-a: alcătuirea sistemului nervos, neuronul (corp celular, dendrite, axon, teaca de mielină), impulsul nervos, sinapsa și viteza impulsului în fibrele cu și fără mielină.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Biologie 7 <span class="crumb">/ Neuronul</span></a>
+  <nav aria-label="Secțiuni"><a href="#alcatuire">Sistemul nervos</a><a href="#neuronul">Neuronul</a><a href="#laborator">Laborator</a><a href="#sinapsa">Sinapsa</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cât de repede aleargă un semnal prin nervi?</h1>
+      <p class="lead">Pe fibrele învelite în <b>mielină</b>, până la circa 120 de metri pe secundă: mai repede decât o mașină de curse. Pe cele fără mielină, cam cât mergi tu pe jos. Semnalul se numește <b>impuls nervos</b>, iar celula care îl duce, <b>neuron</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="heroNe" viewBox="0 0 400 300" role="img" aria-label="Neuronul: dendritele primesc, corpul celular prelucrează, axonul duce impulsul, butonii terminali îl predau"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Câți neuroni are creierul unui om?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Cam un milion</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>Cam un miliard</button>
+      <button class="opt" data-ok="1"><span class="k">C</span>Cam 86 de miliarde</button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> Numărați într-un studiu din 2009: în jur de 86 de miliarde, adică de peste zece ori mai mulți decât oameni pe Pământ. Fiecare poate avea mii de legături cu alți neuroni.</p></div></div>
+  </div>
+</div></section>
+
+<section id="alcatuire"><div class="wrap">
+  <h2 class="in-view">Cum e alcătuit sistemul nervos</h2>
+  <div class="cases" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Sistemul nervos central</b><span><b>encefalul</b>, în cutia craniană, și <b>măduva spinării</b>, în canalul vertebral. Aici se primesc informațiile și se iau deciziile.</span></div>
+    <div class="case"><b>Sistemul nervos periferic</b><span><b>nervii</b> și <b>ganglionii</b>: leagă centrul de organele de simț, de mușchi și de glande.</span></div>
+  </div>
+  <p style="margin-top:18px">După ce comandă, se mai împarte în sistemul nervos <b>somatic</b>, care conduce mușchii scheletici, deci mișcările voluntare, și sistemul nervos <b>vegetativ</b>, care conduce organele interne fără să ne întrebe.</p>
+</div></section>
+
+<section id="neuronul"><div class="wrap">
+  <h2 class="in-view">Neuronul</h2>
+  <div class="cases">
+    <div class="case"><b>Dendritele</b><span>prelungiri scurte și ramificate: primesc impulsul.</span></div>
+    <div class="case"><b>Corpul celular</b><span>cu nucleul: prelucrează informația.</span></div>
+    <div class="case"><b>Axonul</b><span>o prelungire lungă, uneori de peste un metru: duce impulsul mai departe.</span></div>
+    <div class="case"><b>Teaca de mielină</b><span>învelișul axonului: grăbește impulsul, ca izolația unui cablu.</span></div>
+  </div>
+  <p style="margin-top:18px">Neuronii au două proprietăți: <b>excitabilitatea</b>, adică răspund la un stimul, și <b>conductibilitatea</b>, adică duc impulsul. Un <b>nerv</b> e un mănunchi de axoni, ca un cablu cu multe fire.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: cursa impulsurilor</h2>
+  <p class="lead in-view">Calea de la degetul mare al piciorului până la creier are cam 1,5 m la un adult. Alege fibra și pornește impulsul.</p>
+  <div class="lab">
+    <div class="figure"><svg id="nLab" viewBox="0 0 400 200" role="img" aria-label="Două fibre nervoase, cu și fără mielină, și impulsul care le parcurge"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="nFib" role="group" aria-label="Fibra"><button data-v="100" aria-pressed="true">Cu mielină, 100 m/s</button><button data-v="1">Fără mielină, 1 m/s</button></div>
+      <button class="btn" id="nGo">Pornește impulsul</button>
+      <div class="def" id="nTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+  <p class="note">Vitezele sunt valori rotunde din intervalele măsurate: fibrele groase cu mielină ajung la circa 120 m/s, cele subțiri fără mielină sub 2 m/s. Animația e încetinită, ca s-o poți urmări; cronometrul arată timpul real.</p>
+</div></section>
+
+<section id="sinapsa"><div class="wrap">
+  <h2 class="in-view">Sinapsa: cum trece impulsul la vecin</h2>
+  <p>Între doi neuroni rămâne un spațiu foarte mic. Când impulsul ajunge la capătul axonului, butonii terminali eliberează substanțe chimice, <b>neurotransmițători</b>, care traversează spațiul și pornesc impulsul în neuronul următor. Legătura se numește <b>sinapsă</b> și merge într-un singur sens.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Dendritele duc impulsul spre alt neuron.”</div><div class="b"><small>Corect</small>Dendritele îl primesc; axonul îl duce mai departe.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Nervul e o singură celulă lungă.”</div><div class="b"><small>Corect</small>E un mănunchi de axoni ai multor neuroni.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Mielina încetinește impulsul.”</div><div class="b"><small>Corect</small>Îl grăbește mult.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Sistemul nervos <b>central</b>: encefalul și măduva; <b>periferic</b>: nervii și ganglionii.</div>
+    <div><b>Neuronul</b>: dendrite (primesc), corp celular, axon cu mielină (duce), butoni terminali.</div>
+    <div>Impulsul trece de la un neuron la altul prin <b>sinapsă</b>, cu ajutorul neurotransmițătorilor.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="maduva.html">Mai departe: Măduva spinării →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Funcțiile de relație: sistemul nervos”.</li><li><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue">OpenStax, Anatomy and Physiology 2e, 12.2</a>: neuronul, mielina. <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential">OpenStax, Anatomy and Physiology 2e, 12.4</a>: viteza impulsului.</li><li>Azevedo F. A. C. și colab., <a href="https://doi.org/10.1002/cne.21974">Journal of Comparative Neurology, 2009</a>: numărul de neuroni din creierul uman (circa 86 de miliarde).</li></ul></div></footer>
+<script type="module" src="../assets/js/biologie/neuronul.js"></script>
+</body>
+</html>

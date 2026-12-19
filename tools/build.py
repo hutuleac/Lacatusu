@@ -103,6 +103,15 @@ FIZ_UNITS = [
 ]
 
 BIO_UNITS = [
+    ("Sistemul nervos", "Unitatea 2", [
+        ("neuronul", "Neuronul și impulsul nervos", "Cât de repede aleargă un semnal prin nervi?", "N"),
+        ("maduva", "Măduva spinării", "De ce sare piciorul când medicul îți lovește genunchiul?", "M"),
+        ("encefalul", "Encefalul", "Ce parte a creierului te ține pe bicicletă?", "E"),
+        ("vegetativ", "Sistemul nervos vegetativ", "De ce ți se usucă gura când ți-e frică?", "V"),
+        ("igiena-nervos", "Igiena sistemului nervos", "De ce înveți mai bine după o noapte de somn?", "z"),
+        ("nervos", "Recapitulare: sistemul nervos", "Ești gata de test?", "✓"),
+        ("teste-u2", "Teste recapitulative, unitatea 2", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
     ("Organele de simț și simțurile la om", "Unitatea 3", [
         ("ochiul", "Ochiul și simțul văzului", "De ce nu vezi gaura din imaginea ta?", "◉"),
         ("urechea", "Urechea. Auzul și echilibrul", "Cum ajunge o șoaptă la creier prin trei oscioare?", "♪"),
@@ -212,6 +221,8 @@ ICONS = {
     "ochi": '<path d="M4 32c8-12 17-18 28-18s20 6 28 18c-8 12-17 18-28 18S12 44 4 32z"/><circle cx="32" cy="32" r="9"/><circle cx="32" cy="32" r="3" fill="currentColor"/>',
     # glandă cu picătură de hormon
     "glanda": '<path d="M20 12c-10 4-12 22-4 30s24 8 30-2 2-28-10-30-10 0-16 2z"/><path d="M48 44c-3 5-4 8-4 10a4 4 0 0 0 8 0c0-2-1-5-4-10z"/>',
+    # neuron: corp, dendrite, axon
+    "neuron": '<circle cx="20" cy="22" r="7"/><path d="M14 17l-6-7M20 15v-8M26 17l6-6M14 27l-7 4"/><path d="M26 27l20 20"/><path d="M46 47l4 9M46 47l9 3M46 47l8-3"/>',
     # os lung
     "os": '<path d="M18 46L46 18"/><circle cx="14" cy="44" r="6"/><circle cx="20" cy="50" r="6"/><circle cx="44" cy="14" r="6"/><circle cx="50" cy="20" r="6"/>',
     "fluid": '<path d="M12 10l4 46h32l4-46"/><path d="M14 30c6-3 12 3 18 0s12-3 18 0"/><rect x="24" y="22" width="16" height="14" rx="2"/><path d="M32 44v8M28 48l4 4 4-4"/>',
@@ -242,11 +253,11 @@ SUBJECTS = {
         desc="Lecții interactive gratuite de fizică pentru clasa a VII-a: echilibrul de translație și de rotație, pârghia, scripetele, centrul de greutate, presiunea, legea lui Pascal și legea lui Arhimede, cu laboratoare și teste."),
     "biologie-7": dict(
         name="Biologie", short="Biologie 7", grade="clasa a VII-a", src=ROOT / "content" / "biologie-7", js="biologie/", units=BIO_UNITS,
-        icons=["ochi", "glanda", "os"],
-        lead="Organele de simț, glandele endocrine și locomoția, cu modele 3D reale.",
+        icons=["neuron", "ochi", "glanda", "os"],
+        lead="Sistemul nervos, organele de simț, glandele endocrine și locomoția, cu modele 3D reale.",
         search="Caută: ochi, ureche, hormon, os…", bonus="",
         tagline="Simțurile, hormonii, oasele și mușchii, cu modele 3D reale pe care le întorci și le tai.",
-        desc="Lecții interactive gratuite de biologie pentru clasa a VII-a: ochiul, urechea, nasul, gustul, pielea, simțurile vertebratelor, glandele endocrine, oasele și mușchii, cu modele 3D, laboratoare și teste."),
+        desc="Lecții interactive gratuite de biologie pentru clasa a VII-a: neuronul, măduva, encefalul, ochiul, urechea, nasul, gustul, pielea, simțurile vertebratelor, glandele endocrine, oasele și mușchii, cu modele 3D, laboratoare și teste."),
 }
 for S in SUBJECTS.values():
     built = {p.stem for p in S["src"].glob("*.html")}

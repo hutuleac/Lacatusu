@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Igiena sistemului nervos · Biologie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de biologie, clasa a VII-a: igiena sistemului nervos, somnul și memoria, câte ore de somn îți trebuie, ecranele seara, alcoolul, nicotina, drogurile și băuturile energizante, protecția capului și a coloanei.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Biologie 7 <span class="crumb">/ Igiena sistemului nervos</span></a>
+  <nav aria-label="Secțiuni"><a href="#somnul">Somnul</a><a href="#laborator">Calculator de somn</a><a href="#substante">Substanțe</a><a href="#protectie">Protecție</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce înveți mai bine după o noapte de somn?</h1>
+      <p class="lead">În somn, creierul nu se oprește: reia ce ai învățat ziua și fixează amintirile importante. Cine doarme prea puțin reține mai greu, are reacții mai lente și se enervează mai repede. Somnul e prima regulă de <b>igienă a sistemului nervos</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="heroIg" viewBox="0 0 400 300" role="img" aria-label="O zi: învățare, somn, memorie fixată"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Câte ore de somn îi trebuie unui copil de 12 ani?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>6–7 ore, ca unui adult ocupat</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>9–12 ore</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Cât vrea, nu contează</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Medicii de somn recomandă 9–12 ore între 6 și 12 ani și 8–10 ore între 13 și 18 ani.</p></div></div>
+  </div>
+</div></section>
+
+<section id="somnul"><div class="wrap">
+  <h2 class="in-view">Somnul</h2>
+  <p>Un program regulat (culcare și trezire cam la aceeași oră) ajută ceasul intern al corpului. Lumina puternică a ecranelor seara îl încurcă și amână somnul. De aceea e bine ca telefonul să rămână în altă cameră cu o oră înainte de culcare.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Calculator de somn</h2>
+  <p class="lead in-view">Alege-ți vârsta și ora la care te trezești.</p>
+  <div class="lab">
+    <div class="figure"><svg id="sLab" viewBox="0 0 400 200" role="img" aria-label="Bara nopții: ora de culcare și ora de trezire"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="sAge" role="group" aria-label="Vârsta"><button data-v="12" aria-pressed="true">12 ani</button><button data-v="13">13 ani</button><button data-v="14">14 ani</button></div>
+      <div class="seg" id="sWake" role="group" aria-label="Ora de trezire"><button data-v="06:30">6:30</button><button data-v="07:00" aria-pressed="true">7:00</button><button data-v="07:30">7:30</button></div>
+      <div class="def" id="sTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="substante"><div class="wrap">
+  <h2 class="in-view">Substanțe care strică legăturile</h2>
+  <div class="cases">
+    <div class="case"><b>Alcoolul</b><span>încetinește transmiterea impulsurilor: reacții lente, echilibru slab. La creierul în creștere face rău chiar și în cantități mici.</span></div>
+    <div class="case"><b>Nicotina</b><span>din țigări și țigări electronice: creează dependență foarte repede, mai ales la adolescenți.</span></div>
+    <div class="case"><b>Drogurile</b><span>schimbă felul în care neuronii comunică prin sinapse; dau dependență și pot fi mortale.</span></div>
+    <div class="case"><b>Băuturile energizante</b><span>multă cofeină și zahăr: somn mai prost, inimă agitată. Nu sunt recomandate copiilor.</span></div>
+  </div>
+</div></section>
+
+<section id="protectie"><div class="wrap">
+  <h2 class="in-view">Protecție</h2>
+  <p><b>Casca</b> la bicicletă, trotinetă sau role apără creierul la cădere. <b>Centura</b> în mașină apără coloana și măduva. Nu sări în apă necunoscută cu capul înainte: lovitura poate rupe măduva din gât. Mișcarea, aerul liber și pauzele de la învățat ajută și ele creierul.</p>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Înveți mai mult dacă stai toată noaptea.”</div><div class="b"><small>Corect</small>Fără somn, creierul fixează mai puțin din ce ai citit.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Țigara electronică nu dă dependență.”</div><div class="b"><small>Corect</small>Cele mai multe au nicotină, care dă dependență.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Casca e doar pentru curse.”</div><div class="b"><small>Corect</small>Și o cădere la viteză mică poate lovi capul de bordură.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Somnul</b> fixează memoria: 9–12 ore până la 12 ani, 8–10 ore între 13 și 18 ani.</div>
+    <div><b>Alcoolul, nicotina, drogurile</b> strică transmiterea impulsurilor și dau dependență.</div>
+    <div><b>Casca și centura</b> apără creierul și măduva.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="nervos.html">Mai departe: Recapitulare: sistemul nervos →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Funcțiile de relație: sistemul nervos”.</li><li>Paruthi S. și colab., <a href="https://doi.org/10.5664/jcsm.5866">Journal of Clinical Sleep Medicine, 2016</a>: orele de somn recomandate copiilor și adolescenților (American Academy of Sleep Medicine).</li><li><a href="https://www.who.int/news-room/fact-sheets/detail/tobacco">Organizația Mondială a Sănătății</a>: tutunul și nicotina.</li></ul></div></footer>
+<script type="module" src="../assets/js/biologie/igiena-nervos.js"></script>
+</body>
+</html>

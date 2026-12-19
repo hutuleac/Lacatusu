@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sistemul nervos vegetativ · Biologie clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de biologie, clasa a VII-a: sistemul nervos vegetativ, simpatic și parasimpatic, efectele lor asupra pupilei, inimii, bronhiilor, glandelor salivare și digestiei, comparația cu sistemul nervos somatic.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Biologie 7 <span class="crumb">/ Sistemul vegetativ</span></a>
+  <nav aria-label="Secțiuni"><a href="#somatic">Somatic și vegetativ</a><a href="#doua">Două ramuri</a><a href="#laborator">Laborator</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce ți se usucă gura când ți-e frică?</h1>
+      <p class="lead">Înainte de o lucrare grea, inima bate tare, palmele transpiră, iar gura se usucă. Nu tu ai hotărât asta: e <b>sistemul nervos vegetativ</b>, ramura <b>simpatică</b>, care pregătește corpul pentru pericol și oprește pentru moment digestia, inclusiv saliva.</p>
+    </div>
+    <div class="panel figure"><svg id="heroVe" viewBox="0 0 400 300" role="img" aria-label="Balanța simpatic și parasimpatic: acțiune și odihnă"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Poți să-ți oprești inima cu voința, așa cum îți oprești mâna?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Da, dacă te concentrezi</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Nu: inima e condusă de sistemul vegetativ, fără voia noastră</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Poți încetini puțin respirația și, prin ea, inima, dar nu le poți opri. Organele interne sunt conduse automat.</p></div></div>
+  </div>
+</div></section>
+
+<section id="somatic"><div class="wrap">
+  <h2 class="in-view">Somatic sau vegetativ?</h2>
+  <div class="cases" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Somatic</b><span>conduce mușchii scheletici: mișcări pe care le hotărăști tu, plus reflexe ca cel rotulian.</span></div>
+    <div class="case"><b>Vegetativ (autonom)</b><span>conduce organele interne: inima, vasele de sânge, stomacul, intestinul, glandele. Lucrează fără voia noastră.</span></div>
+  </div>
+</div></section>
+
+<section id="doua"><div class="wrap">
+  <h2 class="in-view">Două ramuri care trag în sens opus</h2>
+  <div class="cases" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Simpatic: „luptă sau fugi”</b><span>la efort, emoție, pericol. Grăbește inima, dilată pupilele și bronhiile, încetinește digestia. Lucrează împreună cu adrenalina.</span></div>
+    <div class="case"><b>Parasimpatic: „odihnă și digestie”</b><span>după masă, în repaus. Încetinește inima, micșorează pupilele, pornește saliva și digestia.</span></div>
+  </div>
+  <p style="margin-top:18px">Cele mai multe organe primesc nervi de la amândouă. Ca frâna și accelerația unei mașini, echilibrul dintre ele potrivește organul după nevoile momentului.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: comută ramura</h2>
+  <p class="lead in-view">Alege situația și urmărește organele.</p>
+  <div class="lab">
+    <div class="figure"><svg id="vLab" viewBox="0 0 400 260" role="img" aria-label="Pupila, inima, bronhiile, saliva și stomacul, sub efectul simpaticului sau parasimpaticului"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="vMod" role="group" aria-label="Situația"><button data-v="s" aria-pressed="true">Alergi la autobuz</button><button data-v="p">Te odihnești după masă</button></div>
+      <div class="def" id="vTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Simpaticul stimulează digestia.”</div><div class="b"><small>Corect</small>O încetinește; parasimpaticul o stimulează.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Parasimpaticul dilată pupila.”</div><div class="b"><small>Corect</small>O micșorează. Simpaticul o dilată.</div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small>„Sistemul vegetativ conduce mușchii brațului.”</div><div class="b"><small>Corect</small>Pe aceia îi conduce sistemul somatic.</div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Sistemul <b>somatic</b> conduce mușchii scheletici; cel <b>vegetativ</b> conduce organele interne, fără voia noastră.</div>
+    <div><b>Simpaticul</b>: inimă rapidă, pupile și bronhii dilatate, digestie încetinită.</div>
+    <div><b>Parasimpaticul</b>: inimă lentă, pupile mici, salivă și digestie pornite.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="igiena-nervos.html">Mai departe: Igiena sistemului nervos →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Programa școlară de biologie pentru clasa a VII-a (OMEN 3393/2017), unitatea „Funcțiile de relație: sistemul nervos”.</li><li><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system">OpenStax, Anatomy and Physiology 2e, 15.1</a>: simpaticul și parasimpaticul.</li></ul></div></footer>
+<script type="module" src="../assets/js/biologie/vegetativ.js"></script>
+</body>
+</html>

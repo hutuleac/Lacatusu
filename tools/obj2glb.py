@@ -25,7 +25,10 @@ MODELS = {
 }
 # scheletul: fișierele grupate pe regiuni (tools/schelet.json) și simplificate prin unirea vârfurilor apropiate
 SCHELET = json.loads((ROOT / "tools" / "schelet.json").read_text())
-CELL = {"schelet": .006}
+# creierul: lobii emisferelor din fișierele BodyParts3D (după numele „left/right ... lobe”), cerebelul, trunchiul cerebral,
+# diencefalul, măduva și hipofiza; fără substanța albă internă și ventricule (tools/creier.json)
+CREIER = json.loads((ROOT / "tools" / "creier.json").read_text())
+CELL = {"schelet": .006, "creier": .016}
 
 
 def read_obj(p):
@@ -97,5 +100,5 @@ def build(name, parts, src):
 
 
 if __name__ == "__main__":
-    for name, parts in {**MODELS, "schelet": SCHELET}.items():
+    for name, parts in {**MODELS, "schelet": SCHELET, "creier": CREIER}.items():
         build(name, parts, Path(sys.argv[1]))

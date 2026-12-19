@@ -1,4 +1,4 @@
-# Lacatusu · Chimie 7
+# Lacatusu · Învață altfel (Chimie 7, Fizică 7)
 
 Lecții interactive statice pentru clasa a VII-a. Publicul: copii de 12–13 ani. Tot textul de pe site e în română, cu diacritice (ș, ț).
 

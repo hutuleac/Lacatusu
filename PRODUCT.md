@@ -1,6 +1,6 @@
-# Învață altfel · Chimie clasa a VII-a
+# Învață altfel · clasa a VII-a
 
-**Ce este:** lecții interactive, gratuite, pentru Chimie clasa a VII-a (programa școlară din România). Pornesc de la manual, dar nu îl copiază.
+**Ce este:** lecții interactive, gratuite, pentru clasa a VII-a, la Chimie și Fizică, după programa școlară din România. Pornesc de la manual, dar nu îl copiază.
 
 **Pentru cine:** elevi de 12–13 ani, în special de pe telefon, de obicei seara, acasă. Pe locul doi: părinții și profesorii care trimit linkul.
 

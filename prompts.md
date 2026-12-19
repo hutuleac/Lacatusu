@@ -1,4 +1,4 @@
-# Prompts și decizii: cum a evoluat Chimie 7
+# Prompts și decizii: cum au evoluat Chimie 7 și Fizică 7
 
 Drumul de la paginile vechi de pe lacatusu.com/invata-altfel/chimie-7 la lecțiile interactive de acum. Prompturile sunt cele scrise de autor (din claude-mem, 18–19 decembrie 2026), păstrate cum au fost scrise. Deciziile și bibliotecile vin din conversații și din istoricul git.
 
@@ -111,6 +111,13 @@ Drumul de la paginile vechi de pe lacatusu.com/invata-altfel/chimie-7 la lecții
 - Ultimele 8: pahare pure, omogene și eterogene (amestecuri); 100 de particule de aer sortate (aerul); câtă apă e la îndemână, 0,025% (apa); formarea solului (solul); locul sodiului în tabel (tabelul); cuiul, sârma și lingura din fier (substanțe); încălzirea în siguranță (laboratorul); clorul pe două căi (ioni-molecule). Pe mobil, `explain.js` mărește textul din desene, așa că etichetele lungi se rup pe două rânduri, nu se micșorează.
 - Formulele: regula în cruce în 5 pași, cu alegere între Al₂O₃, CO₂ (C₂O₄ → CO₂) și CaO (Ca₂O₂ → CaO). Indicii vin din `crossFormula` și `gcd`.
 
+## 6. Fizică 7 (19 dec.)
+
+- **Cererea:** „refolosește abordările și bunele practici de aici și refă lecțiile de fizică; dacă nu mai sunt disponibile, intră pe lacatusu.com”. Pe site-ul vechi existau doar U4 (Echilibrul corpurilor) și U5 (Statica fluidelor).
+- **Decizii:** întâi doar cele 13 pagini existente; pilot Matter.js pe `legea-arhimede`; index comun pentru mai multe materii („ca să adăugăm și biologie, istorie”). După pilot: „merg cu GSAP și SVG, fă restul lecțiilor”, ca numerele să rămână exacte.
+- **Infrastructura:** `SUBJECTS` în `tools/build.py`, `index.html` comun, progres separat pe materie, `kit.js` pentru fizică, formule testate în `mech.js`, `fluids.js`, `waves.js`, surse în `content/fizica-7/surse.json`.
+- **Extinderea:** „da da, continuă”: U1–U3 și U6 scrise de la zero după programa din 2017 (17 pagini), apoi „fă și testele cu notă pentru U1, U2, U3, U6”: câte 10 teste din bănci de 40 de întrebări, generate și verificate automat (fiecare test dă 10 cu răspunsurile corecte).
+
 ## Reguli care au rămas din toate acestea
 
 - Afirmațiile științifice se pot verifica, iar ce se poate calcula se calculează în cod.
@@ -120,9 +127,28 @@ Drumul de la paginile vechi de pe lacatusu.com/invata-altfel/chimie-7 la lecții
 
 ## Ce a rămas de făcut
 
-Stare la 19 decembrie 2026: 23 de lecții și 4 pagini de teste. Toate cele 23 de lecții au acum cel puțin o animație în pași (`mountSteps`), inclusiv recapitularea `ioni-molecule`. Mai jos e ordinea în care au fost făcute.
+Stare la 19 decembrie 2026:
+- **Chimie 7:** 23 de lecții, toate cu animație în pași, și 4 pagini de teste.
+- **Fizică 7:** 6 unități, 28 de lecții (cu recapitulările) și 6 pagini de teste. Fiecare lecție are animație în pași GSAP și laborator SVG.
 
-### 1. Animații în pași (gata)
+### Fizică 7
+
+În ordinea priorității:
+
+1. **Verificare de profesor.** U1–U3 și U6 (lecții, misiuni, cele 160 de întrebări de test) sunt scrise după programă, fără manual. Trebuie citite de un profesor de fizică, mai ales problemele cu calcul.
+2. **Comparare cu manualul.** Titlurile, ordinea lecțiilor și notațiile la U1–U3 și U6. De exemplu, frecvența apare ca ν, iar unele manuale scriu f.
+3. **Glosarul.** Termenii noi nu sunt încă în `GLOSSAR` din `explain.js` (vector, rezultantă, constantă elastică, randament, amplitudine, lungime de undă, ecou…). Desenele redesenate din JS nu au nici explicații în `assets/data/tips.js`.
+4. **Fotografii.** U4 și U5 au fotografii cu sursă, iar U1–U3 și U6 au doar desene. Candidați: emisferele lui Newton (Principia), Bell X-1, ceasul lui Huygens, un dinamometru real.
+5. **Telefoane reale și mișcare redusă.** Totul e verificat pe mobil emulat la 390 px. Rămâne de verificat pe un telefon real, cu „reduce motion” pornit, mai ales laboratoarele animate cu `requestAnimationFrame` (frecarea, pendulul, undele, fulgerul) și sunetul Web Audio de la caracteristicile sunetului.
+6. **Recapitulările U1–U3 și U6** nu au link spre testele cu notă, cum are recapitularea U5.
+
+### Materii noi
+
+Biologie, istorie și altele intră prin `SUBJECTS` din `tools/build.py`: `content/<materie>/`, `assets/js/<prefix>/`, `surse.json` propriu. Bibliotecile de pornire sunt deja alese: 3Dmol.js sau modele `.glb` pentru biologie, Leaflet + GeoJSON pentru istorie, JSXGraph pentru matematică.
+
+### Chimie 7
+
+#### 1. Animații în pași (gata)
 
 Toate sunt făcute. Rămâne doar verificarea periodică pe telefoane reale.
 
@@ -148,13 +174,13 @@ Toate sunt făcute. Rămâne doar verificarea periodică pe telefoane reale.
 
 Pentru fiecare: `"gsap": true` în meta, apoi `mountSteps` cu pașii, `build(tl)` și `final()`. Valorile se calculează în cod, iar animația se verifică pe mobil emulat, cu mișcare redusă și cu GSAP blocat.
 
-### 2. Biblioteci, când apare nevoia
+#### 2. Biblioteci, când apare nevoia
 
 - **KaTeX + mhchem:** ecuațiile de la `calcule`, `masa-molara` și `concentratia`, dacă formulele scrise ca text nu mai ajung.
 - **Matter.js:** un pilot pe `separare` sau `amestecuri` (decantare, sedimentare, plutire). Se extinde doar dacă pilotul merge pe mobil.
 - **3Dmol.js:** doar dacă `moleculele` are nevoie de molecule reale, din fișiere PDB sau SDF.
 
-### 3. Conținut și verificări
+#### 3. Conținut și verificări
 
 - **Programa:** de comparat lista lecțiilor cu programa școlară de clasa a VII-a și cu manualul, ca să vedem dacă lipsește vreun capitol (de exemplu, ce urmează după unitatea 4 în semestrul al doilea).
 - **Mișcarea redusă:** de verificat din nou pe `invelisul`, `valenta` și `formulele` (`formulele` doar după ultima schimbare). La cele 9 lecții animate pe 19 decembrie, după `formulele`, e verificată.

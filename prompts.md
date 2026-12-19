@@ -108,3 +108,46 @@ Drumul de la paginile vechi de pe lacatusu.com/invata-altfel/chimie-7 la lecții
 - Mai întâi pilot pe o lecție, apoi extindere.
 - Orice schimbare se verifică pe mobil emulat înainte de push. După deploy, URL-urile live trebuie să răspundă cu 200.
 - Detaliile curente stau în `CLAUDE.md` și `README.md`. Fișierul ăsta e istoria lor.
+
+## Ce a rămas de făcut
+
+Stare la 19 decembrie 2026: 23 de lecții și 4 pagini de teste. 6 lecții au animații în pași (`mountSteps`): compușii ionici, metalele, nemetalele, învelișul, valența și formulele. Celelalte 17 au antete statice sau animate doar cu CSS, deși au laboratoare, jocuri și misiune.
+
+### 1. Animații în pași pe lecțiile rămase
+
+Ordinea propusă pune primele lecțiile unde un proces se înțelege mai bine pas cu pas.
+
+| Prioritate | Lecția | Ce ar arăta animația în pași |
+|---|---|---|
+| 1 | `calcule` | Masa moleculară a H₂O, apoi procentul de H, apoi fierul dintr-o tonă de Fe₂O₃. Numerele vin din `molarMass`. |
+| 1 | `masa-molara` | Un mol înseamnă 6,022·10²³ particule: 1 mol de C cântărește 12 g, iar 1 mol de H₂O 18 g. Apoi n = m / M pe exemplul cu 4 g de S. |
+| 1 | `moleculele` | Doi atomi de H își pun în comun electronii: dublet, apoi H₂. Același lucru pentru Cl₂ și HCl. Modelul 3D rămâne lângă animație. |
+| 1 | `separare` | Evaporarea apei sărate, picătură cu picătură, până rămân cristalele. Apoi filtrarea și decantarea. |
+| 2 | `solutii` | Zahărul se dizolvă: moleculele de apă desprind particulele de pe cub. La cald merge mai repede. |
+| 2 | `concentratia` | c = md / ms · 100, construită pe serul fiziologic (0,9 g în 100 g). Apoi diluarea. |
+| 2 | `fenomene` | Gheața se topește, dar moleculele rămân H₂O (fenomen fizic). Hârtia arde și apar substanțe noi (fenomen chimic). |
+| 2 | `izotopi` | Protiu, deuteriu, tritiu: se adaugă câte un neutron, iar Z rămâne 1. Apoi masa atomică medie, ca la Cl 35,5. |
+| 2 | `atomul` | Construcția atomului: protonii dau Z, neutronii dau A, electronii completează. Antetul 3D rămâne. |
+| 3 | `amestecuri` | Pahar cu substanță pură, apoi amestec omogen (nu vezi componentele), apoi eterogen (le vezi). |
+| 3 | `aerul` | Cele 100 de particule se sortează pe rând: 78 N₂, 21 O₂, 1 Ar și restul. |
+| 3 | `apa` | Circuitul apei în natură, în 4 pași. Apoi cât din toată apa e dulce și potabilă. |
+| 3 | `solul` | Straturile solului se așază de jos în sus. Apoi ce conține o mână de pământ. |
+| 3 | `tabelul` | Cum citești o căsuță (Z, simbol, masă), apoi perioada (numărul de straturi) și grupa (electronii de pe ultimul strat). |
+| 3 | `substante` | Fierul din cui, din sârmă și din cheie are aceiași atomi. Diferă doar forma obiectului. |
+| 3 | `laboratorul` | Reguli de siguranță în pași: becul de gaz, eprubeta încălzită spre perete, ochelarii. |
+| — | `ioni-molecule` | E o recapitulare: animațiile sunt deja în lecțiile pe care le recapitulează. |
+
+Pentru fiecare: `"gsap": true` în meta, apoi `mountSteps` cu pașii, `build(tl)` și `final()`. Valorile se calculează în cod, iar animația se verifică pe mobil emulat, cu mișcare redusă și cu GSAP blocat.
+
+### 2. Biblioteci, când apare nevoia
+
+- **KaTeX + mhchem:** ecuațiile de la `calcule`, `masa-molara` și `concentratia`, dacă formulele scrise ca text nu mai ajung.
+- **Matter.js:** un pilot pe `separare` sau `amestecuri` (decantare, sedimentare, plutire). Se extinde doar dacă pilotul merge pe mobil.
+- **3Dmol.js:** doar dacă `moleculele` are nevoie de molecule reale, din fișiere PDB sau SDF.
+
+### 3. Conținut și verificări
+
+- **Programa:** de comparat lista lecțiilor cu programa școlară de clasa a VII-a și cu manualul, ca să vedem dacă lipsește vreun capitol (de exemplu, ce urmează după unitatea 4 în semestrul al doilea).
+- **Mișcarea redusă:** de verificat din nou pe `invelisul`, `valenta` și `formulele` (`formulele` doar după ultima schimbare).
+- **Testele:** paginile de teste nu au animații și nici nu au nevoie. Rămâne de verificat că fiecare unitate are cele 10 teste cu notă și că întrebările acoperă lecțiile noi.
+- **Sursele:** afirmațiile istorice și numerele din lecțiile noi trebuie să aibă sursă în `content/surse.json`.

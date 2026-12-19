@@ -1,0 +1,58 @@
+<!--{"gsap":true,"short":"Recapitulare U4","desc":"Recapitulare de matematică, clasa a VII-a, unitatea Patrulaterul: patrulaterul convex, paralelogramul, dreptunghiul, rombul, pătratul, trapezul, linia mijlocie, perimetre și arii. Cu arborele familiei, joc de sortare, problemă rezolvată și misiune.","nav":[["tabel","Tot, într-un tabel"],["sorteaza","Sortează"],["exemplu","Exemplu"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ești gata de testul despre patrulatere?</h1>
+      <p class="lead">Toată unitatea e o familie. Pornești de la patrulaterul convex și, adăugând câte o condiție, ajungi la trapez, paralelogram, dreptunghi, romb și pătrat. Fiecare copil moștenește proprietățile părintelui.</p>
+    </div>
+    <div class="panel figure"><svg id="heroFam" viewBox="0 0 400 320" role="img" aria-label="Arborele patrulaterelor: patrulaterul convex, trapezul și paralelogramul, apoi dreptunghiul și rombul, apoi pătratul"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Care afirmație este <b>falsă</b>?</p>
+    <div class="opts" data-predict><button class="opt" data-ok="0"><span class="k">A</span>Orice pătrat este romb</button><button class="opt" data-ok="1"><span class="k">B</span>Orice romb are diagonalele congruente</button><button class="opt" data-ok="0"><span class="k">C</span>Orice dreptunghi este paralelogram</button></div>
+    <div class="reveal"><div><p><b>B.</b> Diagonalele rombului sunt perpendiculare, dar egale doar dacă rombul e pătrat.</p></div></div>
+  </div>
+</div></section>
+
+<section id="tabel"><div class="wrap">
+  <h2 class="in-view">Tot ce trebuie să știi, într-un tabel</h2>
+  <div class="scroll-x"><table class="tbl">
+    <thead><tr><th>Figura</th><th>Ce trebuie să știi</th><th>Arie</th></tr></thead>
+    <tbody>
+      <tr><td><a href="patrulaterul-convex.html">Patrulater convex</a></td><td>suma unghiurilor 360°</td><td>—</td></tr>
+      <tr><td><a href="paralelogramul.html">Paralelogram</a></td><td>laturi opuse paralele și egale; unghiuri opuse egale, alăturate 180°; diagonalele se înjumătățesc</td><td>b · h</td></tr>
+      <tr><td><a href="dreptunghiul.html">Dreptunghi</a></td><td>+ unghiuri drepte; diagonale egale</td><td>L · l</td></tr>
+      <tr><td><a href="rombul.html">Romb</a></td><td>+ laturi egale; diagonale perpendiculare și bisectoare</td><td>d₁ · d₂ : 2</td></tr>
+      <tr><td><a href="patratul.html">Pătrat</a></td><td>dreptunghi și romb: diagonale egale și perpendiculare</td><td>l²</td></tr>
+      <tr><td><a href="trapezul.html">Trapez</a></td><td>exact două laturi paralele; isoscelul are diagonale egale; linia mijlocie (B + b) : 2</td><td>(B + b) · h : 2</td></tr>
+      <tr><td><a href="linia-mijlocie.html">Triunghi</a></td><td>linia mijlocie = latura paralelă : 2; G la 2/3 din mediană, de la vârf</td><td>b · h : 2</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section id="sorteaza"><div class="wrap">
+  <h2 class="in-view">Joc: a cui e proprietatea?</h2>
+  <p class="lead in-view">Atinge o carte, apoi figura la care se potrivește cel mai bine, adică cea mai „mică” figură care o are mereu.</p>
+  <div id="sortRec"></div>
+</div></section>
+
+<section id="exemplu"><div class="wrap">
+  <h2 class="in-view">Problemă rezolvată: grădina</h2>
+  <p>O grădină are forma unui trapez dreptunghic ABCD, cu AB ∥ CD, ∢A = 90°, AB = 30 m, CD = 18 m și AD = 16 m. Câți metri de gard îți trebuie pe latura BC și ce arie are grădina?</p>
+  <div data-steps><ol class="steps">
+    <li>Aria: (30 + 18) · 16 : 2 = <b>384 m²</b>.</li>
+    <li>Din C coborâm înălțimea CE = 16 m. EB = 30 − 18 = 12 m.</li>
+    <li>Triunghiul CEB e dreptunghic cu catetele 12 și 16: e triunghiul 3-4-5 mărit de 4 ori, deci <b>BC = 20 m</b>. Pitagora te așteaptă în unitatea 7.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Zece lacăte, cu întrebări din toată unitatea. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+  <p class="in-view" style="margin-top:24px"><a class="btn" href="teste-u4.html">Mergi la testele cu notă →</a></p>
+</div></section>

@@ -1,8 +1,8 @@
 # Învață altfel · clasa a VII-a
 
-Lecții interactive de chimie, fizică, biologie și istorie pentru clasa a VII-a (12–13 ani), după programa școlară. Fiecare lecție are o animație în pași, laboratoare, jocuri, probleme pas cu pas și o misiune finală. Fiecare unitate are 10 teste recapitulative care dau notă ca la școală.
+Lecții interactive de chimie, fizică, biologie, istorie și matematică pentru clasa a VII-a (12–13 ani), după programa școlară. Fiecare lecție are o animație în pași, laboratoare, jocuri, probleme pas cu pas și o misiune finală. Fiecare unitate are 10 teste recapitulative care dau notă ca la școală.
 
-**Online:** https://hutuleac.github.io/Lacatusu/ (index comun), [Chimie 7](https://hutuleac.github.io/Lacatusu/chimie-7/), [Fizică 7](https://hutuleac.github.io/Lacatusu/fizica-7/), [Biologie 7](https://hutuleac.github.io/Lacatusu/biologie-7/), [Istorie 7](https://hutuleac.github.io/Lacatusu/istorie-7/)
+**Online:** https://hutuleac.github.io/Lacatusu/ (index comun), [Chimie 7](https://hutuleac.github.io/Lacatusu/chimie-7/), [Fizică 7](https://hutuleac.github.io/Lacatusu/fizica-7/), [Biologie 7](https://hutuleac.github.io/Lacatusu/biologie-7/), [Istorie 7](https://hutuleac.github.io/Lacatusu/istorie-7/), [Matematică 7](https://hutuleac.github.io/Lacatusu/matematica-7/)
 
 ## Chimie 7
 
@@ -51,6 +51,10 @@ Toate cele șapte unități, cu modele 3D din BodyParts3D (CC BY 4.0). Testele c
 
 Toate cele patru unități, după programa din 2017 (clasa a VII-a = secolul XX). Hărți Leaflet pe contururi Natural Earth (`assets/data/istorie/europa.json`, `lume.json`), cronologii și joc de ordonare în recapitulări (`recap.js`), calcule de date în `timp.js` și membrii UE în `ue.js`, cu teste. Testele cu notă se generează cu `tools/teste/teste_ist_uN.py`.
 
+## Matematică 7
+
+Șapte unități, după programa din 2017. **U4 (Patrulaterul) e gata**: 8 lecții, recapitulare și 10 teste. U1–U3 și U5–U7 apar „În lucru”. Figurile pe care le tragi folosesc JSXGraph (`"jsxgraph": true`, încărcat prin `assets/js/matematica/libs.js`, cu rezervă), iar formulele pot folosi KaTeX (`"katex": true`). Toată geometria se calculează în `assets/js/matematica/geom.js`, cu teste în `tests/geom.test.mjs`. Lecțiile U4 și U5, banca de întrebări și testele U4 sunt preluate de pe site-ul vechi (lacatusu.com/invata-altfel/matematica-7/).
+
 ## Cum lucrezi
 
 ```sh
@@ -72,6 +76,7 @@ Site static: HTML, JavaScript fără framework, Three.js și GSAP de pe CDN (Mat
 - `assets/data/fizica/`: `bank.js` + `bank-noi.js` (misiunile), `teste-u1.js` … `teste-u6.js`.
 - `assets/js/biologie/`, `assets/data/biologie/`: lecțiile, modelele 3D (`assets/models/*.glb`), misiunile și testele U1–U7.
 - `assets/js/istorie/`, `assets/data/istorie/`: lecțiile, `harta.js`, `recap.js`, misiunile, testele U1–U4 și contururile hărților.
+- `content/matematica-7/`, `assets/js/matematica/`, `assets/data/matematica/`: lecțiile de matematică, kitul, `geom.js`, banca și testele.
 - `tools/teste/`: generatoarele testelor cu notă de biologie și istorie.
 - `assets/js/<lecție>.js`: interacțiunile fiecărei lecții.
 - `assets/js/` module comune: `common.js` (pași, predicții, verificări, carduri, misiunea), `fx.js` (indicii proactive, confetti, animații de intrare, efect la apăsare), `explain.js` (explicații pentru termeni și particule, text SVG lizibil pe mobil), `steps.js` (`mountSteps`: animații în pași cu GSAP, cu butoane pe pași, glisor și stare de rezervă; în compușii ionici, metale, nemetale, învelișul de electroni, valență și formule), `elements.js` (date și calcule chimice), `draw.js` (SVG), `atom3d.js`, `crystal3d.js`, `molecule3d.js`, `ptable.js`, `ionlab.js`, `teste.js`.
@@ -86,7 +91,7 @@ Site static: HTML, JavaScript fără framework, Three.js și GSAP de pe CDN (Mat
 - Termenii subliniați punctat, particulele, desenele și graficele arată o explicație la atingere.
 - Textul din desene nu coboară sub 12 px.
 
-Progresul elevului (scoruri, note) se salvează doar în browser (`localStorage`), separat pe materie: `ia-chimie7`, `ia-fizica7`, `ia-biologie7`, `ia-istorie7`.
+Progresul elevului (scoruri, note) se salvează doar în browser (`localStorage`), separat pe materie: `ia-chimie7`, `ia-fizica7`, `ia-biologie7`, `ia-istorie7`, `ia-matematica7`.
 
 ## Backlog
 

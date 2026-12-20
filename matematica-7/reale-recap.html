@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recapitulare: numere reale · Matematică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Recapitulare de matematică, clasa a VII-a, unitatea Mulțimea numerelor reale: rădăcina pătrată, factori sub radical, numere iraționale, modulul, ordonarea, operații, raționalizarea și medii. Cu tabel, joc de sortare, problemă rezolvată și misiune.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Matematică 7 <span class="crumb">/ Recapitulare U1</span></a>
+  <nav aria-label="Secțiuni"><a href="#tabel">Tot, într-un tabel</a><a href="#sorteaza">Sortează</a><a href="#exemplu">Exemplu</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ești gata de testul despre numere reale?</h1>
+      <p class="lead">Un singur număr trece prin toată unitatea: √48. Animația îl simplifică, îl pune pe axă, îl compară și îl folosește într-o medie.</p>
+    </div>
+    <div class="panel figure"><svg id="heroU1" viewBox="0 0 400 320" role="img" aria-label="Numărul radical din 48 este simplificat, estimat, comparat cu 7 și folosit ca medie geometrică"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Care afirmație este <b>falsă</b>?</p>
+    <div class="opts" data-predict><button class="opt" data-ok="0"><span class="k">A</span>√(a²) = |a| pentru orice număr real a</button><button class="opt" data-ok="1"><span class="k">B</span>√9 + √16 = √25</button><button class="opt" data-ok="0"><span class="k">C</span>1/√2 = √2/2</button></div>
+    <div class="reveal"><div><p><b>B.</b> √9 + √16 = 3 + 4 = 7, iar √25 = 5. Radicalul se desparte la produs, nu la sumă.</p></div></div>
+  </div>
+</div></section>
+
+<section id="tabel"><div class="wrap">
+  <h2 class="in-view">Tot ce trebuie să știi, într-un tabel</h2>
+  <div class="scroll-x"><table class="tbl">
+    <thead><tr><th>Lecția</th><th>Ce trebuie să știi</th></tr></thead>
+    <tbody>
+      <tr><td><a href="radacina-patrata.html">Rădăcina pătrată</a></td><td>√a ≥ 0, doar pentru a ≥ 0; √(a²) = |a|; estimezi între pătrate perfecte vecine</td></tr>
+      <tr><td><a href="radicali.html">Factori sub radical</a></td><td>√(a²b) = a√b; a√b = √(a²b) pentru a ≥ 0</td></tr>
+      <tr><td><a href="numere-reale.html">Numere reale</a></td><td>ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ; iraționale: √2, π; √n rațional doar pentru n pătrat perfect</td></tr>
+      <tr><td><a href="modul-ordonare.html">Modul și ordonare</a></td><td>|x| = distanța la 0; compari radicali introducând factorii; la negative ordinea se inversează</td></tr>
+      <tr><td><a href="operatii-reale.html">Operații</a></td><td>se adună radicali asemenea; √a · √b = √(ab); x/(a√b) = x√b/(ab)</td></tr>
+      <tr><td><a href="medii.html">Medii</a></td><td>m<sub>a</sub> = suma : n; m<sub>p</sub> cu ponderi; m<sub>g</sub> = √(ab) ≤ m<sub>a</sub></td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section id="sorteaza"><div class="wrap">
+  <h2 class="in-view">Joc: cu cât e egal?</h2>
+  <p class="lead in-view">Atinge o expresie, apoi rezultatul ei.</p>
+  <div id="sortU1"></div>
+</div></section>
+
+<section id="exemplu"><div class="wrap">
+  <h2 class="in-view">Problemă rezolvată: medii cu radicali</h2>
+  <p>Fie a = √75 − √27 și b = 6/√3. Calculează media aritmetică și media geometrică a numerelor a și b.</p>
+  <div data-steps><ol class="steps">
+    <li>a = 5√3 − 3√3 = <b>2√3</b>. b = 6√3/3 = <b>2√3</b>.</li>
+    <li>m<sub>a</sub> = (2√3 + 2√3) : 2 = <b>2√3</b>.</li>
+    <li>m<sub>g</sub> = √(2√3 · 2√3) = √12 = <b>2√3</b>. Mediile sunt egale, pentru că a = b.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Zece lacăte, cu întrebări din toată unitatea. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+  <p class="in-view" style="margin-top:24px"><a class="btn" href="teste-u1.html">Mergi la testele cu notă →</a></p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="teste-u1.html">Mai departe: Teste recapitulative, unitatea 1 →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul></ul></div></footer>
+<script type="module" src="../assets/js/matematica/reale-recap.js"></script>
+</body>
+</html>

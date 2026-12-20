@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rădăcina pătrată. Estimarea ei · Matematică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de matematică, clasa a VII-a: rădăcina pătrată a unui pătrat perfect, √(a²) = |a| și estimarea rădăcinii pătrate între două numere. Cu pătratul de arie 2, laborator și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Matematică 7 <span class="crumb">/ Rădăcina pătrată</span></a>
+  <nav aria-label="Secțiuni"><a href="#definitie">Definiția</a><a href="#patrate">Pătrate perfecte</a><a href="#estimare">Estimarea</a><a href="#laborator">Laboratorul</a><a href="#probleme">Probleme</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ce latură are un pătrat cu aria de 2 m²?</h1>
+      <p class="lead">Un pătrat de 1 m² are latura 1 m, unul de 4 m² are latura 2 m. Pătratul de 2 m² e între ele. Animația îi caută latura, zecimală cu zecimală.</p>
+    </div>
+    <div class="panel figure"><svg id="heroR" viewBox="0 0 400 320" role="img" aria-label="Un pătrat de arie 2 stă între pătratele de arie 1 și 4; latura lui e între 1,4 și 1,5"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Cât este √(−5)²?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>−5</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>5</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Nu există</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> (−5)² = 25, iar √25 = 5. Rădăcina pătrată nu e niciodată negativă: √(a²) = |a|.</p></div></div>
+  </div>
+</div></section>
+
+<section id="definitie"><div class="wrap">
+  <h2 class="in-view">Definiția</h2>
+  <div class="def in-view"><b>Rădăcina pătrată</b> a unui număr a ≥ 0 este numărul <b>pozitiv sau zero</b> al cărui pătrat este a. Se scrie √a. De exemplu, √49 = 7, pentru că 7² = 49 și 7 ≥ 0.</div>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>√a există</b><span>doar pentru a ≥ 0. √(−4) nu este număr real: niciun pătrat nu e negativ.</span></div>
+    <div class="case"><b>(√a)² = a</b><span>pentru a ≥ 0. De exemplu (√7)² = 7.</span></div>
+    <div class="case"><b>√(a²) = |a|</b><span>pentru orice a. √(−3)² = √9 = 3.</span></div>
+  </div>
+</div></section>
+
+<section id="patrate"><div class="wrap">
+  <h2 class="in-view">Pătratele perfecte</h2>
+  <p class="lead in-view">Un număr natural e <b>pătrat perfect</b> dacă e pătratul unui număr natural. Pe acestea merită să le știi pe de rost: din ele estimezi toate celelalte rădăcini.</p>
+  <div class="scroll-x in-view"><table class="tbl" id="tabPP"></table></div>
+  <p class="note">Un pătrat perfect se termină doar în 0, 1, 4, 5, 6 sau 9. Deci 2 023 sau 578 nu au rădăcina naturală.</p>
+</div></section>
+
+<section id="estimare"><div class="wrap">
+  <h2 class="in-view">Estimarea: între ce numere e √40?</h2>
+  <div class="ask in-view">
+    <div data-steps><ol class="steps">
+      <li>Cauți pătratele perfecte vecine: 36 &lt; 40 &lt; 49.</li>
+      <li>Deci √36 &lt; √40 &lt; √49, adică <b>6 &lt; √40 &lt; 7</b>.</li>
+      <li>Zecimala: 6,3² = 39,69 și 6,4² = 40,96. Deci <b>6,3 &lt; √40 &lt; 6,4</b>.</li>
+      <li>Cu sutimi: 6,32² = 39,9424 și 6,33² = 40,0689, deci √40 ≈ 6,32.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: pătratul de arie dată</h2>
+  <p class="lead in-view">Alege aria. Programul desenează pătratul și încadrează latura lui între două numere.</p>
+  <div class="lab">
+    <div class="figure"><svg id="rpLab" viewBox="0 0 320 320" role="img" aria-label="Un pătrat cu aria aleasă, pe o rețea de pătrățele"></svg></div>
+    <div class="ctrl">
+      <label>Aria: <b id="rpAv"></b> cm²<input type="range" id="rpA" min="1" max="100" step="1" value="2" aria-label="Aria pătratului în centimetri pătrați"></label>
+      <div class="seg" id="rpD" role="group" aria-label="Precizia"><button data-v="0">întregi</button><button data-v="1" aria-pressed="true">zecimi</button><button data-v="2">sutimi</button></div>
+      <div class="formula" style="font-size:1.1rem;margin:12px 0 4px" id="rpOut" aria-live="polite"></div>
+      <p class="mute" id="rpWhy"></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: grădina pătrată</h3>
+    <p>O grădină pătrată are aria de 1 225 m². Câți metri de gard trebuie pentru ea?</p>
+    <div data-steps><ol class="steps">
+      <li>1 225 se termină în 25, deci latura se termină în 5. 30² = 900 și 40² = 1 600: latura e între 30 și 40.</li>
+      <li>35² = 1 225. Latura este <b>√1 225 = 35 m</b>.</li>
+      <li>Gardul e perimetrul: 4 · 35 = <b>140 m</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: cât este √324?</h3>
+    <div class="row" data-check="18" data-yes="Corect: 18² = 324." data-no="Nu chiar. 324 e între 289 = 17² și 361 = 19², iar ultima cifră e 4."><input class="num" type="text" inputmode="decimal" aria-label="Rădăcina pătrată a lui 324"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Între ce numere naturale consecutive e √90? Scrie-l pe cel mic.</h3>
+    <div class="row" data-check="9" data-yes="Corect: 81 &lt; 90 &lt; 100, deci 9 &lt; √90 &lt; 10." data-no="Caută pătratele perfecte vecine lui 90."><input class="num" type="text" inputmode="decimal" aria-label="Numărul natural mai mic"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>√a</b> e numărul ≥ 0 care ridicat la pătrat dă a. Există doar pentru a ≥ 0.</div>
+    <div><b>√(a²) = |a|</b>, iar <b>(√a)² = a</b>.</div>
+    <div><b>Estimarea</b>: încadrezi numărul între pătrate perfecte vecine.</div>
+    <div><b>Pătrat perfect</b>: se termină în 0, 1, 4, 5, 6 sau 9 (dar nu orice astfel de număr e pătrat perfect).</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="radicali.html">Mai departe: Scoaterea și introducerea factorilor sub radical →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul></ul></div></footer>
+<script type="module" src="../assets/js/matematica/radacina-patrata.js"></script>
+</body>
+</html>

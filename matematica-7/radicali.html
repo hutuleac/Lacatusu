@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scoaterea și introducerea factorilor sub radical · Matematică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de matematică, clasa a VII-a: scoaterea factorilor de sub radical și introducerea factorilor sub radical, √(a²b) = a√b. Cu pătratul tăiat în plăci, laborator și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Matematică 7 <span class="crumb">/ Factori sub radical</span></a>
+  <nav aria-label="Secțiuni"><a href="#regula">Regula</a><a href="#scoatere">Scoaterea</a><a href="#introducere">Introducerea</a><a href="#laborator">Laboratorul</a><a href="#probleme">Probleme</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce √12 e totuna cu 2√3?</h1>
+      <p class="lead">Un pătrat de arie 12 se taie în patru plăci pătrate de arie 3. Pe latura mare încap două laturi mici. Animația face tăietura.</p>
+    </div>
+    <div class="panel figure"><svg id="heroX" viewBox="0 0 400 320" role="img" aria-label="Un pătrat de arie 12 împărțit în patru pătrate de arie 3: latura lui e de două ori latura unui pătrat mic"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Cu cât este egal √50?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>25</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>5√2</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>2√5</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> 50 = 25 · 2, iar 25 e pătrat perfect: √50 = √25 · √2 = 5√2. Verificare: (5√2)² = 25 · 2 = 50.</p></div></div>
+  </div>
+</div></section>
+
+<section id="regula"><div class="wrap">
+  <h2 class="in-view">Regula</h2>
+  <div class="def in-view"><b>Pentru a, b ≥ 0:</b> √(a · b) = √a · √b. În particular, <b>√(a² · b) = a√b</b>.</div>
+  <p class="lead in-view">Atenție: regula e pentru <b>produs</b>, nu pentru sumă. √(9 + 16) = √25 = 5, dar √9 + √16 = 3 + 4 = 7.</p>
+</div></section>
+
+<section id="scoatere"><div class="wrap">
+  <h2 class="in-view">Scoaterea factorilor de sub radical</h2>
+  <p class="lead in-view">Descompui numărul într-un produs cu cel mai mare pătrat perfect posibil. Pătratul iese de sub radical ca rădăcina lui.</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(4,1fr)">
+    <div class="case"><b>√18</b><span>= √(9 · 2) = 3√2</span></div>
+    <div class="case"><b>√75</b><span>= √(25 · 3) = 5√3</span></div>
+    <div class="case"><b>√72</b><span>= √(36 · 2) = 6√2</span></div>
+    <div class="case"><b>√2³</b><span>= √(2² · 2) = 2√2</span></div>
+  </div>
+  <p class="note">La √72 merge și 4 · 18, dar atunci rămâne √18 = 3√2 de simplificat: 2 · 3√2 = 6√2. Cu cel mai mare pătrat termini dintr-un pas.</p>
+</div></section>
+
+<section id="introducere"><div class="wrap">
+  <h2 class="in-view">Introducerea factorilor sub radical</h2>
+  <div class="def in-view"><b>Pentru a ≥ 0:</b> a√b = √(a² · b). Factorul intră sub radical ridicat la pătrat. De exemplu, 3√5 = √(9 · 5) = √45.</div>
+  <p class="lead in-view">Așa compari ușor doi radicali: 3√5 = √45 și 4√3 = √48, deci 3√5 &lt; 4√3. Dacă factorul e negativ, minusul rămâne afară: −2√3 = −√12.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: tai pătratul în plăci</h2>
+  <p class="lead in-view">Alege un număr. Programul caută cel mai mare pătrat perfect care îl divide și taie pătratul în tot atâtea plăci.</p>
+  <div class="lab">
+    <div class="figure"><svg id="rxLab" viewBox="0 0 320 320" role="img" aria-label="Un pătrat cu aria aleasă, tăiat în plăci pătrate egale"></svg></div>
+    <div class="ctrl">
+      <label>Numărul de sub radical: <b id="rxNv"></b><input type="range" id="rxN" min="1" max="200" step="1" value="12" aria-label="Numărul de sub radical"></label>
+      <div class="row" style="gap:8px;flex-wrap:wrap"><button class="btn ghost" data-n="18">18</button><button class="btn ghost" data-n="48">48</button><button class="btn ghost" data-n="72">72</button><button class="btn ghost" data-n="98">98</button><button class="btn ghost" data-n="200">200</button></div>
+      <div class="formula" style="font-size:1.15rem;margin:12px 0 4px" id="rxOut" aria-live="polite"></div>
+      <p class="mute" id="rxWhy"></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: calculează √8 + √18 − √32</h3>
+    <div data-steps><ol class="steps">
+      <li>Scoți factorii: √8 = 2√2, √18 = 3√2, √32 = 4√2.</li>
+      <li>Toți au același radical, √2, deci se adună ca termenii asemenea: (2 + 3 − 4)√2.</li>
+      <li>Rezultatul: <b>√2</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: √98 = a√2. Cât este a?</h3>
+    <div class="row" data-check="7" data-yes="Corect: 98 = 49 · 2, deci √98 = 7√2." data-no="Nu chiar. Caută un pătrat perfect care îl divide pe 98."><input class="num" type="text" inputmode="decimal" aria-label="Valoarea lui a"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Introdu factorul sub radical: 4√3 = √n. Cât este n?</h3>
+    <div class="row" data-check="48" data-yes="Corect: 4² · 3 = 16 · 3 = 48." data-no="Factorul intră ridicat la pătrat: 4² · 3."><input class="num" type="text" inputmode="decimal" aria-label="Valoarea lui n"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>√(ab) = √a · √b</b> pentru a, b ≥ 0. Pentru sumă nu merge.</div>
+    <div><b>Scoaterea</b>: √(a²b) = a√b, cu cel mai mare pătrat perfect.</div>
+    <div><b>Introducerea</b>: a√b = √(a²b), pentru a ≥ 0.</div>
+    <div><b>Radicali asemenea</b> (același √b) se adună ca termenii asemenea.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="numere-reale.html">Mai departe: Numere iraționale. Mulțimea numerelor reale →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul></ul></div></footer>
+<script type="module" src="../assets/js/matematica/radicali.js"></script>
+</body>
+</html>

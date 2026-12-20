@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Modulul. Compararea și ordonarea numerelor reale · Matematică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de matematică, clasa a VII-a: modulul unui număr real, distanța pe axă, compararea radicalilor prin introducerea factorilor și ordonarea numerelor reale. Cu axa numerelor, laborator și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Matematică 7 <span class="crumb">/ Modul și ordonare</span></a>
+  <nav aria-label="Secțiuni"><a href="#modul">Modulul</a><a href="#comparare">Compararea</a><a href="#laborator">Laboratorul</a><a href="#probleme">Probleme</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Care e mai mare: 3√2 sau 2√3?</h1>
+      <p class="lead">Ambele au un 2 și un 3, dar nu sunt egale. Trucul: bagi factorii sub radical și compari ce rămâne înăuntru. Animația o face pe axă.</p>
+    </div>
+    <div class="panel figure"><svg id="heroM" viewBox="0 0 400 320" role="img" aria-label="3√2 devine √18 și 2√3 devine √12; pe axă, √18 e la dreapta lui √12"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Cât este |√3 − 2|?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>√3 − 2</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>2 − √3</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>√3 + 2</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> √3 ≈ 1,73 &lt; 2, deci √3 − 2 e negativ. Modulul îi schimbă semnul: −(√3 − 2) = 2 − √3.</p></div></div>
+  </div>
+</div></section>
+
+<section id="modul"><div class="wrap">
+  <h2 class="in-view">Modulul: distanța până la 0</h2>
+  <div class="def in-view"><b>Modulul</b> (valoarea absolută) lui x este distanța de la punctul x la 0 pe axă: |x| = x dacă x ≥ 0 și |x| = −x dacă x &lt; 0. Modulul nu e niciodată negativ.</div>
+  <div class="cases in-view" style="grid-template-columns:repeat(4,1fr)">
+    <div class="case"><b>|−√5|</b><span>= √5</span></div>
+    <div class="case"><b>|1 − √2|</b><span>= √2 − 1, pentru că √2 &gt; 1</span></div>
+    <div class="case"><b>|a − b|</b><span>distanța dintre punctele a și b</span></div>
+    <div class="case"><b>|x| = 3</b><span>x = 3 sau x = −3</span></div>
+  </div>
+</div></section>
+
+<section id="comparare"><div class="wrap">
+  <h2 class="in-view">Cum compari două numere reale</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Radicali pozitivi</b><span>Introduci factorii: 3√2 = √18 &gt; √12 = 2√3. Sub radical, mai mare înseamnă mai mare.</span></div>
+    <div class="case"><b>Numere negative</b><span>Ordinea se întoarce: √18 &gt; √12, deci −3√2 &lt; −2√3. Mai mare e cel mai aproape de 0.</span></div>
+    <div class="case"><b>Radical și întreg</b><span>Scrii întregul ca radical: 4 = √16 &gt; √15. Sau ridici la pătrat numerele pozitive.</span></div>
+  </div>
+  <p class="note">Pentru numere pozitive: a &lt; b exact când a² &lt; b². Pentru negative nu merge: −3 &lt; −2, dar 9 &gt; 4.</p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: două numere pe axă</h2>
+  <p class="lead in-view">Alege numărul a și numărul b. Vezi unde stau, cine e mai mare și ce distanță e între ele.</p>
+  <div class="lab">
+    <div class="figure"><svg id="moLab" viewBox="0 0 360 200" role="img" aria-label="Axa numerelor cu punctele a și b și distanța dintre ele"></svg></div>
+    <div class="ctrl">
+      <p style="margin:0 0 4px">a =</p>
+      <div class="seg" id="moA" role="group" aria-label="Numărul a"></div>
+      <p style="margin:12px 0 4px">b =</p>
+      <div class="seg" id="moB" role="group" aria-label="Numărul b"></div>
+      <div class="formula" style="font-size:1.1rem;margin:12px 0 4px" id="moOut" aria-live="polite"></div>
+      <p class="mute" id="moWhy"></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: ordonează crescător a = 2√5, b = 3√2, c = 4, d = −5</h3>
+    <div data-steps><ol class="steps">
+      <li>d e singurul negativ, deci e cel mai mic.</li>
+      <li>Pozitivele sub radical: a = √20, b = √18, c = √16.</li>
+      <li>16 &lt; 18 &lt; 20, deci <b>d &lt; c &lt; b &lt; a</b>, adică −5 &lt; 4 &lt; 3√2 &lt; 2√5.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask in-view">
+    <h3>Exemplu: calculează |√5 − 3| + |√5 − 2|</h3>
+    <div data-steps><ol class="steps">
+      <li>√5 ≈ 2,24. Deci √5 − 3 &lt; 0, iar √5 − 2 &gt; 0.</li>
+      <li>|√5 − 3| = 3 − √5 și |√5 − 2| = √5 − 2.</li>
+      <li>Suma: 3 − √5 + √5 − 2 = <b>1</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: câte numere întregi x au |x| ≤ 3?</h3>
+    <div class="row" data-check="7" data-yes="Corect: −3, −2, −1, 0, 1, 2, 3." data-no="Numără și numerele negative, și pe 0."><input class="num" type="text" inputmode="decimal" aria-label="Numărul de întregi"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>|x|</b> = distanța de la x la 0. Nu e niciodată negativ.</div>
+    <div><b>|a − b|</b> = distanța dintre a și b pe axă.</div>
+    <div><b>Compari radicali</b> introducând factorii sub radical.</div>
+    <div><b>La negative</b> ordinea se inversează: mai mare e cel mai aproape de 0.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="operatii-reale.html">Mai departe: Operații cu numere reale. Raționalizarea →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul></ul></div></footer>
+<script type="module" src="../assets/js/matematica/modul-ordonare.js"></script>
+</body>
+</html>

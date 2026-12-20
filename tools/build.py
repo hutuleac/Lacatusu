@@ -420,7 +420,7 @@ SUBJECTS = {
         lead="Șapte unități, ca în programă. Alege una sau caută direct ce te interesează.",
         search="Caută: romb, arie, trapez, unghi…", bonus="",
         tagline="Numere reale, ecuații, patrulatere, cercul și asemănarea, cu figuri pe care le tragi cu degetul.",
-        desc="Lecții interactive gratuite de matematică pentru clasa a VII-a: patrulaterul convex, paralelogramul, dreptunghiul, rombul, pătratul, trapezul, perimetre și arii, cu figuri interactive, exerciții și teste."),
+        desc="Lecții interactive gratuite de matematică pentru clasa a VII-a: rădăcina pătrată, numere reale, radicali, medii, patrulaterul convex, paralelogramul, dreptunghiul, rombul, pătratul, trapezul, perimetre și arii, cu figuri interactive, exerciții și teste."),
 }
 for S in SUBJECTS.values():
     built = {p.stem for p in S["src"].glob("*.html")}

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Media aritmetică ponderată și media geometrică · Matematică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de matematică, clasa a VII-a: media aritmetică, media aritmetică ponderată și media geometrică a două numere reale pozitive. Cu dreptunghiul care devine pătrat, două laboratoare și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Matematică 7 <span class="crumb">/ Medii</span></a>
+  <nav aria-label="Secțiuni"><a href="#aritmetica">Media aritmetică</a><a href="#ponderata">Ponderată</a><a href="#geometrica">Geometrică</a><a href="#laborator">Laboratoarele</a><a href="#probleme">Probleme</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ce pătrat are aceeași arie ca un dreptunghi de 2 pe 8?</h1>
+      <p class="lead">Latura lui e media geometrică a lui 2 și 8. Animația transformă dreptunghiul în pătrat, fără să piardă un centimetru pătrat.</p>
+    </div>
+    <div class="panel figure"><svg id="heroG" viewBox="0 0 400 320" role="img" aria-label="Un dreptunghi de 2 pe 8 se transformă într-un pătrat de 4 pe 4, cu aceeași arie 16"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Cumperi 3 kg de mere cu 4 lei kilogramul și 1 kg cu 8 lei. Cât te-a costat, în medie, un kilogram?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>6 lei</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>5 lei</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>4 lei</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Ai plătit 3 · 4 + 1 · 8 = 20 lei pe 4 kg: 20 : 4 = 5 lei. Merele ieftine sunt mai multe, deci „trag” media spre 4. Asta e media ponderată.</p></div></div>
+  </div>
+</div></section>
+
+<section id="aritmetica"><div class="wrap">
+  <h2 class="in-view">Media aritmetică</h2>
+  <div class="def in-view"><b>Media aritmetică</b> a n numere este suma lor împărțită la n: m<sub>a</sub> = (a₁ + a₂ + … + aₙ) : n. Pentru două numere, (a + b) : 2, mijlocul segmentului dintre ele pe axă.</div>
+</div></section>
+
+<section id="ponderata"><div class="wrap">
+  <h2 class="in-view">Media aritmetică ponderată</h2>
+  <div class="def in-view">Când numerele au <b>ponderi</b> (greutăți) p₁, p₂, …: m<sub>p</sub> = (a₁p₁ + a₂p₂ + … + aₙpₙ) : (p₁ + p₂ + … + pₙ).</div>
+  <p class="lead in-view">Ponderea spune de câte ori „contează” un număr. La note, ponderea e de câte ori ai luat nota: 9, 9, 9, 7 dau (9 · 3 + 7 · 1) : 4 = 8,5. Dacă toate ponderile sunt egale, ponderata e chiar media aritmetică.</p>
+</div></section>
+
+<section id="geometrica"><div class="wrap">
+  <h2 class="in-view">Media geometrică</h2>
+  <div class="def in-view"><b>Media geometrică</b> a două numere a, b ≥ 0 este m<sub>g</sub> = √(a · b). E latura pătratului cu aceeași arie ca dreptunghiul a × b.</div>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>4 și 9</b><span>m<sub>g</sub> = √36 = 6</span></div>
+    <div class="case"><b>2 și 6</b><span>m<sub>g</sub> = √12 = 2√3</span></div>
+    <div class="case"><b>m<sub>g</sub> ≤ m<sub>a</sub></b><span>mereu; egale doar dacă a = b. 6 ≤ 6,5.</span></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator 1: dreptunghiul și pătratul</h2>
+  <p class="lead in-view">Alege laturile dreptunghiului. Pătratul galben are aceeași arie.</p>
+  <div class="lab">
+    <div class="figure"><svg id="mgLab" viewBox="0 0 320 320" role="img" aria-label="Un dreptunghi a pe b și pătratul cu aceeași arie"></svg></div>
+    <div class="ctrl">
+      <label>a = <b id="mgAv"></b><input type="range" id="mgA" min="1" max="16" step="1" value="2" aria-label="Latura a"></label>
+      <label>b = <b id="mgBv"></b><input type="range" id="mgB" min="1" max="16" step="1" value="8" aria-label="Latura b"></label>
+      <div class="formula" style="font-size:1.05rem;margin:12px 0 4px;color:#ffd23f" id="mgG" aria-live="polite"></div>
+      <div class="formula" style="font-size:1.05rem;margin:4px 0;color:#5ad1ff" id="mgM"></div>
+    </div>
+  </div>
+  <h2 class="in-view" style="margin-top:40px">Laborator 2: coșul de fructe</h2>
+  <p class="lead in-view">Mere cu 4 lei/kg, pere cu 10 lei/kg. Schimbă cantitățile și urmărește prețul mediu.</p>
+  <div class="lab">
+    <div class="figure"><svg id="mpLab" viewBox="0 0 320 160" role="img" aria-label="O axă de la 4 la 10 lei, cu prețul mediu marcat"></svg></div>
+    <div class="ctrl">
+      <label>Mere: <b id="mpMv"></b> kg<input type="range" id="mpM" min="0" max="10" step="1" value="3" aria-label="Kilograme de mere"></label>
+      <label>Pere: <b id="mpPv"></b> kg<input type="range" id="mpP" min="0" max="10" step="1" value="1" aria-label="Kilograme de pere"></label>
+      <div class="formula" style="font-size:1.05rem;margin:12px 0 4px" id="mpOut" aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: media geometrică a numerelor a = 3 − √5 și b = 3 + √5</h3>
+    <div data-steps><ol class="steps">
+      <li>Ambele sunt pozitive, pentru că √5 &lt; 3.</li>
+      <li>a · b = 3² − (√5)² = 9 − 5 = 4. (Produsul unei sume cu diferența acelorași termeni.)</li>
+      <li>m<sub>g</sub> = √4 = <b>2</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: media geometrică a lui 8 și 18?</h3>
+    <div class="row" data-check="12" data-yes="Corect: √144 = 12." data-no="Înmulțește numerele, apoi scoate radicalul."><input class="num" type="text" inputmode="decimal" aria-label="Media geometrică"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Notele lui Andrei: 10, 10, 8, 8, 8, 6. Cât e media?</h3>
+    <div class="row" data-check="8,33" data-tol="0.01" data-yes="Corect: (10 · 2 + 8 · 3 + 6) : 6 = 50 : 6 ≈ 8,33." data-no="Ponderată: fiecare notă înmulțită cu de câte ori apare, apoi împărțit la 6."><input class="num" type="text" inputmode="decimal" aria-label="Media, cu două zecimale"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>m<sub>a</sub></b> = suma : câte numere sunt.</div>
+    <div><b>m<sub>p</sub></b> = (a₁p₁ + … + aₙpₙ) : (p₁ + … + pₙ).</div>
+    <div><b>m<sub>g</sub> = √(ab)</b>, pentru a, b ≥ 0: latura pătratului cu aria ab.</div>
+    <div><b>m<sub>g</sub> ≤ m<sub>a</sub></b>, cu egalitate doar când a = b.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="reale-recap.html">Mai departe: Recapitulare: numere reale →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul></ul></div></footer>
+<script type="module" src="../assets/js/matematica/medii.js"></script>
+</body>
+</html>

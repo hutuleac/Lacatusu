@@ -1,0 +1,91 @@
+<!--{"gsap":true,"short":"Numere reale","desc":"Lecție interactivă de matematică, clasa a VII-a: numere iraționale, demonstrația că √2 nu e rațional, mulțimea numerelor reale și incluziunile N ⊂ Z ⊂ Q ⊂ R. Cu √2 pe axă, joc de sortare și exerciții.","nav":[["multimi","Mulțimile"],["irational","√2 e irațional"],["axa","Pe axă"],["sorteaza","Sortează"],["probleme","Probleme"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Se poate scrie √2 ca fracție?</h1>
+      <p class="lead">Nu. Și totuși √2 are un loc precis pe axă: diagonala unui pătrat cu latura 1, rotită cu compasul. Animația o pune acolo.</p>
+    </div>
+    <div class="panel figure"><svg id="heroN" viewBox="0 0 400 320" role="img" aria-label="Diagonala pătratului cu latura 1 se rotește cu compasul și ajunge pe axa numerelor în punctul √2"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Care dintre numere este irațional?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>√49</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>0,(3)</button>
+      <button class="opt" data-ok="1"><span class="k">C</span>√7</button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> √49 = 7 e natural, iar 0,(3) = 1/3 e rațional. 7 nu e pătrat perfect, deci √7 e irațional.</p></div></div>
+  </div>
+</div></section>
+
+<section id="multimi"><div class="wrap">
+  <h2 class="in-view">Mulțimile de numere</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(4,1fr)">
+    <div class="case"><b>ℕ, naturale</b><span>0, 1, 2, 3, …</span></div>
+    <div class="case"><b>ℤ, întregi</b><span>…, −2, −1, 0, 1, 2, …</span></div>
+    <div class="case"><b>ℚ, raționale</b><span>se scriu a/b, cu a, b întregi, b ≠ 0. Zecimalele se termină sau se repetă: 0,25; 0,(6).</span></div>
+    <div class="case"><b>ℝ \ ℚ, iraționale</b><span>zecimale infinite care nu se repetă: √2, √3, π.</span></div>
+  </div>
+  <div class="def in-view"><b>Numerele reale</b> sunt toate numerele raționale și toate cele iraționale: ℝ = ℚ ∪ (ℝ \ ℚ). Și <b>ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ</b>.</div>
+  <p class="lead in-view">Regula rapidă: pentru n natural, √n e rațional doar dacă n e pătrat perfect. √16 = 4, dar √15 e irațional.</p>
+</div></section>
+
+<section id="irational"><div class="wrap">
+  <h2 class="in-view">De ce √2 nu e fracție</h2>
+  <div class="ask in-view">
+    <p>Presupunem invers: √2 = p/q, o fracție ireductibilă.</p>
+    <div data-steps><ol class="steps">
+      <li>Ridicăm la pătrat: 2 = p²/q², deci <b>p² = 2q²</b>. p² e par, deci și p e par: p = 2k.</li>
+      <li>Atunci 4k² = 2q², adică q² = 2k². Deci și q e par.</li>
+      <li>p și q sunt amândouă pare: fracția se simplifică cu 2. Dar am spus că e ireductibilă. <b>Contradicție</b>, deci √2 nu e rațional.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+</div></section>
+
+<section id="axa"><div class="wrap">
+  <h2 class="in-view">Fiecare număr real are un punct pe axă</h2>
+  <p class="lead in-view">Între oricare două numere raționale există un irațional, și invers. Axa e „plină”: fiecărui punct îi corespunde exact un număr real. Așa cum ai văzut sus, √2 se construiește cu rigla și compasul, iar √3 pornește de la un dreptunghi 1 × √2.</p>
+</div></section>
+
+<section id="sorteaza"><div class="wrap">
+  <h2 class="in-view">Joc: în ce mulțime intră?</h2>
+  <p class="lead in-view">Atinge un număr, apoi cea mai mică mulțime din care face parte.</p>
+  <div id="sortR"></div>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: A = {−3; 0,5; √9; √8; −√4; π; 7/3}. Scrie A ∩ ℤ și A \ ℚ.</h3>
+    <div data-steps><ol class="steps">
+      <li>Calculezi ce se poate: √9 = 3, −√4 = −2, √8 = 2√2.</li>
+      <li>Întregi: −3, √9, −√4. Deci <b>A ∩ ℤ = {−3; √9; −√4}</b>.</li>
+      <li>Iraționale: √8 și π. Deci <b>A \ ℚ = {√8; π}</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: câte numere iraționale sunt printre √1, √2, √3, √4, √5, √6, √7, √8, √9?</h3>
+    <div class="row" data-check="6" data-yes="Corect: doar 1, 4 și 9 sunt pătrate perfecte, deci rămân 6 iraționale." data-no="Numără pătratele perfecte dintre 1 și 9, apoi scade."><input class="num" type="text" inputmode="decimal" aria-label="Numărul de iraționale"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ</b>.</div>
+    <div><b>Iraționale</b>: zecimale infinite, fără perioadă. √2, √3, π.</div>
+    <div><b>√n</b>, cu n natural, e rațional doar dacă n e pătrat perfect.</div>
+    <div><b>Pe axă</b>, fiecărui număr real îi corespunde un punct, și invers.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>

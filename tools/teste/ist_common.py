@@ -1,10 +1,10 @@
-"""Partea comună a generatoarelor de teste de istorie: construiește 10 teste din băncile A–E și scrie assets/data/istorie/teste-uN.js."""
+"""Partea comună a generatoarelor de teste (istorie, matematică): construiește 10 teste din băncile A–E și scrie assets/data/<materie>/teste-uN.js."""
 import json
 from pathlib import Path
 
 
-def scrie(n, titlu, L, A, B, C, D, E_):
-    p = f"is{n}-"
+def scrie(n, titlu, L, A, B, C, D, E_, materie="istorie", pre="is"):
+    p = f"{pre}{n}-"
     q = {}
     for i, (l, t, o, a, e) in enumerate(A): q[f"{p}a{i+1:02}"] = {"t": "mcq", "q": t, "o": o, "a": a, "e": e, "lectie": l}
     for i, (l, t, a, e) in enumerate(B): q[f"{p}b{i+1:02}"] = {"t": "tf", "q": t, "a": a, "e": e, "lectie": l}
@@ -24,7 +24,7 @@ def scrie(n, titlu, L, A, B, C, D, E_):
             {"r": "III", "title": "Completează spațiile libere cu termenii potriviți.", "pts": 1.5, "qs": [f"{p}c{k % 5 + 1:02}"]},
             {"r": "IV", "title": "Asociază fiecare element din coloana A cu cel potrivit din coloana B.", "pts": 1.5, "qs": [f"{p}d{k % 5 + 1:02}"]},
             {"r": "V", "title": "Aplică ce ai învățat.", "pts": 1.5, "qs": [f"{p}e{k % 8 + 1:02}"]}])
-    T = {"key": f"istorie-7-u{n}", "unit": n, "unitTitle": titlu, "time": 30, "tests": tests, "q": q,
+    T = {"key": f"{materie}-7-u{n}", "unit": n, "unitTitle": titlu, "time": 30, "tests": tests, "q": q,
          "lessons": {s: {"title": t, "url": s + ".html"} for s, t in L.items()}}
-    open(Path(__file__).resolve().parents[2] / f"assets/data/istorie/teste-u{n}.js", "w").write("export const TESTE = " + json.dumps(T, ensure_ascii=False, separators=(",", ":")) + ";\n")
+    open(Path(__file__).resolve().parents[2] / f"assets/data/{materie}/teste-u{n}.js", "w").write("export const TESTE = " + json.dumps(T, ensure_ascii=False, separators=(",", ":")) + ";\n")
     print(len(q))

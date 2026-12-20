@@ -1,0 +1,107 @@
+<!--{"gsap":true,"short":"Operații. Raționalizarea","desc":"Lecție interactivă de matematică, clasa a VII-a: adunarea radicalilor asemenea, înmulțirea și împărțirea radicalilor, puterea și raționalizarea numitorului de forma a√b. Cu animație în pași, laborator și exerciții.","nav":[["adunare","Adunarea"],["inmultire","Înmulțirea"],["rationalizare","Raționalizarea"],["laborator","Laboratorul"],["probleme","Probleme"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum scapi de radical de la numitor?</h1>
+      <p class="lead">6/√3 e corect, dar greu de folosit. Amplifici cu √3 și numitorul devine un număr întreg. Animația face amplificarea pas cu pas.</p>
+    </div>
+    <div class="panel figure"><svg id="heroO" viewBox="0 0 400 320" role="img" aria-label="Fracția 6 pe radical din 3 se amplifică cu radical din 3 și devine 2 radical din 3"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Cât este √2 + √8?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>√10</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>3√2</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>4</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> √8 = 2√2, deci √2 + 2√2 = 3√2. √10 e capcana: radicalii nu se adună „sub radical”.</p></div></div>
+  </div>
+</div></section>
+
+<section id="adunare"><div class="wrap">
+  <h2 class="in-view">Adunarea și scăderea</h2>
+  <div class="def in-view">Se adună doar <b>radicalii asemenea</b>, cei cu același număr sub radical, ca termenii asemenea: 5√3 − 2√3 = 3√3, la fel ca 5x − 2x = 3x.</div>
+  <p class="lead in-view">Înainte să decizi că nu se pot aduna, scoate factorii: √12 + √27 = 2√3 + 3√3 = 5√3. Iar √2 + √3 rămâne așa: nu se mai poate scrie mai simplu.</p>
+</div></section>
+
+<section id="inmultire"><div class="wrap">
+  <h2 class="in-view">Înmulțirea, împărțirea și puterea</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(4,1fr)">
+    <div class="case"><b>√a · √b = √(ab)</b><span>√2 · √8 = √16 = 4</span></div>
+    <div class="case"><b>√a : √b = √(a : b)</b><span>√50 : √2 = √25 = 5 (b ≠ 0)</span></div>
+    <div class="case"><b>a√b · c√d = ac√(bd)</b><span>2√3 · 5√2 = 10√6</span></div>
+    <div class="case"><b>(a√b)² = a²b</b><span>(3√2)² = 9 · 2 = 18</span></div>
+  </div>
+</div></section>
+
+<section id="rationalizare"><div class="wrap">
+  <h2 class="in-view">Raționalizarea numitorului</h2>
+  <div class="def in-view"><b>A raționaliza</b> o fracție înseamnă a o scrie cu numitor rațional. La numitorul a√b amplifici cu √b: <b>x / (a√b) = x√b / (ab)</b>.</div>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>1/√2</b><span>= √2/2</span></div>
+    <div class="case"><b>10/√5</b><span>= 10√5/5 = 2√5</span></div>
+    <div class="case"><b>3/(2√6)</b><span>= 3√6/12 = √6/4</span></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: raționalizatorul</h2>
+  <p class="lead in-view">Alege fracția x / (a√b). Programul o amplifică și o simplifică.</p>
+  <div class="lab">
+    <div class="figure"><svg id="raLab" viewBox="0 0 320 220" role="img" aria-label="Fracția aleasă, înainte și după raționalizare"></svg></div>
+    <div class="ctrl">
+      <label>Numărătorul x: <b id="raXv"></b><input type="range" id="raX" min="1" max="20" step="1" value="6" aria-label="Numărătorul"></label>
+      <label>Factorul a: <b id="raAv"></b><input type="range" id="raA" min="1" max="5" step="1" value="1" aria-label="Factorul a"></label>
+      <label>Sub radical, b: <b id="raBv"></b><input type="range" id="raB" min="2" max="20" step="1" value="3" aria-label="Numărul de sub radical"></label>
+      <p class="mute" id="raWhy" aria-live="polite"></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: arată că a = 12/√6 − √24 + √2 · √8 este natural</h3>
+    <div data-steps><ol class="steps">
+      <li>Raționalizezi: 12/√6 = 12√6/6 = 2√6.</li>
+      <li>Scoți factorul: √24 = 2√6. Înmulțești: √2 · √8 = √16 = 4.</li>
+      <li>a = 2√6 − 2√6 + 4 = <b>4</b>, număr natural.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask in-view">
+    <h3>Exemplu: calculează (√18 − √8) · √2</h3>
+    <div data-steps><ol class="steps">
+      <li>√18 = 3√2 și √8 = 2√2, deci paranteza este √2.</li>
+      <li>√2 · √2 = <b>2</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: 14/√7 = k√7. Cât este k?</h3>
+    <div class="row" data-check="2" data-yes="Corect: 14√7/7 = 2√7." data-no="Amplifică cu √7: numitorul devine 7."><input class="num" type="text" inputmode="decimal" aria-label="Valoarea lui k"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Cât este (2√5)²?</h3>
+    <div class="row" data-check="20" data-yes="Corect: 4 · 5 = 20." data-no="Ridici la pătrat și factorul, și radicalul: 2² · 5."><input class="num" type="text" inputmode="decimal" aria-label="Rezultatul"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Adunarea</b>: doar radicali asemenea; scoate întâi factorii.</div>
+    <div><b>√a · √b = √(ab)</b> și <b>√a : √b = √(a : b)</b>.</div>
+    <div><b>(a√b)² = a²b</b>.</div>
+    <div><b>Raționalizarea</b>: x/(a√b) = x√b/(ab), apoi simplifici.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>

@@ -1,0 +1,56 @@
+<!--{"gsap":true,"short":"Recapitulare U5","desc":"Recapitulare de matematică, clasa a VII-a, unitatea Cercul: coarde și arce, unghiul înscris, tangente, poligoane regulate înscrise, lungimea cercului și aria discului. Cu tabel, joc de sortare, problemă rezolvată și misiune.","nav":[["tabel","Tot, într-un tabel"],["sorteaza","Sortează"],["exemplu","Exemplu"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ești gata de testul despre cerc?</h1>
+      <p class="lead">Toată unitatea încape într-un singur desen: un cerc, o coardă, un unghi înscris, o tangentă și un hexagon. Animația le pune pe rând și îți amintește regula fiecăruia.</p>
+    </div>
+    <div class="panel figure"><svg id="heroU" viewBox="0 0 400 320" role="img" aria-label="Pe același cerc apar pe rând o coardă cu arcul ei, un unghi înscris, o tangentă și un hexagon regulat"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Care afirmație este <b>falsă</b>?</p>
+    <div class="opts" data-predict><button class="opt" data-ok="0"><span class="k">A</span>Tangenta e perpendiculară pe raza din punctul de tangență</button><button class="opt" data-ok="1"><span class="k">B</span>Unghiul înscris are cât arcul cuprins</button><button class="opt" data-ok="0"><span class="k">C</span>Hexagonul regulat înscris are latura egală cu raza</button></div>
+    <div class="reveal"><div><p><b>B.</b> Unghiul înscris are <b>jumătate</b> din arcul cuprins. Cât arcul are unghiul la centru.</p></div></div>
+  </div>
+</div></section>
+
+<section id="tabel"><div class="wrap">
+  <h2 class="in-view">Tot ce trebuie să știi, într-un tabel</h2>
+  <div class="scroll-x"><table class="tbl">
+    <thead><tr><th>Lecția</th><th>Ce trebuie să știi</th></tr></thead>
+    <tbody>
+      <tr><td><a href="coarde-arce.html">Coarde și arce</a></td><td>D = 2R; arcul mic = unghiul la centru; arce egale ⇔ coarde egale; diametrul ⊥ coarda o înjumătățește</td></tr>
+      <tr><td><a href="unghi-inscris.html">Unghiul înscris</a></td><td>jumătate din arcul cuprins; în semicerc e drept; unghiurile opuse ale patrulaterului înscris fac 180°</td></tr>
+      <tr><td><a href="tangente.html">Tangente</a></td><td>d &gt; R exterioară, d = R tangentă, d &lt; R secantă; tangenta ⊥ raza; din punct exterior PA = PB</td></tr>
+      <tr><td><a href="poligoane-regulate.html">Poligoane regulate</a></td><td>unghiul la centru 360° : n; unghiul (n − 2) · 180° : n; ℓ₆ = R, ℓ₄ = R√2, ℓ₃ = R√3</td></tr>
+      <tr><td><a href="lungimea-aria.html">Lungime și arie</a></td><td>L = 2πR; A = πR²; arcul πRn : 180; sectorul πR²n : 360</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section id="sorteaza"><div class="wrap">
+  <h2 class="in-view">Joc: de unde e regula?</h2>
+  <p class="lead in-view">Atinge o carte, apoi lecția din care vine.</p>
+  <div id="sortCerc"></div>
+</div></section>
+
+<section id="exemplu"><div class="wrap">
+  <h2 class="in-view">Problemă rezolvată: tangente, arc și sector</h2>
+  <p>Din punctul P se duc tangentele PA și PB la cercul de centru O și rază 6 cm, iar ∢APB = 60°. Află ∢AOB, lungimea arcului mic AB și aria sectorului AOB.</p>
+  <div data-steps><ol class="steps">
+    <li>OA ⊥ PA și OB ⊥ PB. În patrulaterul OAPB: ∢AOB = 360° − 90° − 90° − 60° = <b>120°</b>.</li>
+    <li>120° e a treia parte din cerc. Arcul mic AB: 2π · 6 : 3 = <b>4π cm</b>.</li>
+    <li>Sectorul AOB: π · 6² : 3 = <b>12π cm²</b>.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Zece lacăte, cu întrebări din toată unitatea. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+  <p class="in-view" style="margin-top:24px"><a class="btn" href="teste-u5.html">Mergi la testele cu notă →</a></p>
+</div></section>

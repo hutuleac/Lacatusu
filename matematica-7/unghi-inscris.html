@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unghi înscris în cerc · Matematică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de matematică, clasa a VII-a: unghiul înscris în cerc are jumătate din măsura arcului cuprins între laturi. Unghiul înscris în semicerc e drept. Cu animație în pași, laborator și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm", "jsxgraph": "https://cdn.jsdelivr.net/npm/jsxgraph@1.14.4/distrib/jsxgraphcore.mjs"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Matematică 7 <span class="crumb">/ Unghi înscris</span></a>
+  <nav aria-label="Secțiuni"><a href="#teorema">Teorema</a><a href="#consecinte">Consecințe</a><a href="#laborator">Laboratorul</a><a href="#viata">În jurul tău</a><a href="#probleme">Probleme</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De unde vezi poarta sub același unghi, oriunde ai sta pe un arc?</h1>
+      <p class="lead">Stâlpii porții sunt două puncte pe un cerc. Oricare alt punct de pe același arc vede poarta sub același unghi: jumătate din unghiul la centru. Animația te plimbă pe arc.</p>
+    </div>
+    <div class="panel figure"><svg id="heroI" viewBox="0 0 400 320" role="img" aria-label="Un unghi înscris al cărui vârf se plimbă pe cerc: măsura rămâne jumătate din arc"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">AB este un diametru, iar P e un alt punct al cercului. Cât măsoară ∢APB?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Depinde unde e P</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Mereu 90°</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Mereu 180°</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Arcul cuprins e un semicerc, 180°, iar unghiul înscris are jumătate: 90°.</p></div></div>
+  </div>
+</div></section>
+
+<section id="teorema"><div class="wrap">
+  <h2 class="in-view">Unghiul înscris și măsura lui</h2>
+  <div class="def in-view"><b>Definiția.</b> Unghiul înscris în cerc are vârful pe cerc, iar laturile lui sunt coarde ale cercului.</div>
+  <div class="def in-view"><b>Teorema.</b> Măsura unghiului înscris este jumătate din măsura arcului cuprins între laturile lui: ∢APB = arc AB : 2.</div>
+  <p class="lead in-view">De ce? Când o latură trece prin centru, triunghiul OPB e isoscel (OP = OB), iar unghiul exterior AOB e suma celor două unghiuri egale de la bază. Deci ∢AOB = 2 · ∢APB. Celelalte cazuri se reduc la acesta.</p>
+</div></section>
+
+<section id="consecinte"><div class="wrap">
+  <h2 class="in-view">Consecințe</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Același arc, același unghi</b><span>Unghiurile înscrise care cuprind același arc sunt congruente.</span></div>
+    <div class="case"><b>Semicercul</b><span>Unghiul înscris în semicerc este drept. Triunghiul înscris cu o latură diametru e dreptunghic.</span></div>
+    <div class="case"><b>Patrulaterul înscris</b><span>Dacă vârfurile unui patrulater sunt pe cerc, unghiurile lui opuse au suma 180°.</span></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: plimbă vârful</h2>
+  <p class="lead in-view">Trage P pe cerc. Unghiul se schimbă doar când P trece pe celălalt arc. Apoi mută A sau B până când AB devine diametru.</p>
+  <div class="lab">
+    <div class="figure"><div class="jxgbox" id="uiLab" data-fallback="Figura interactivă nu s-a putut încărca. Unghiul înscris are jumătate din măsura arcului cuprins între laturi."></div></div>
+    <div class="ctrl">
+      <div class="formula" style="font-size:1.15rem;margin:4px 0;color:#ffd23f" id="uiArc" aria-live="polite"></div>
+      <div class="formula" style="font-size:1.15rem;margin:4px 0;color:#5ad1ff" id="uiAng"></div>
+      <div class="def" id="uiTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">Arcul AB din care lipsește P e măsurat de program și rotunjit la grad. Unghiul înscris e afișat ca jumătate din arcul rotunjit.</p>
+</div></section>
+
+<section id="viata"><div class="wrap">
+  <h2 class="in-view">Unghiul înscris în jurul tău</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Fotbal</b><span>Jucătorii aflați pe un arc care trece prin stâlpii porții văd poarta sub același unghi.</span></div>
+    <div class="case"><b>Centrul unei farfurii</b><span>Pui colțul drept al echerului pe margine: laturile taie marginea în capetele unui diametru. Două diametre se taie în centru.</span></div>
+    <div class="case"><b>Teatrul</b><span>Scaunele de pe un arc care trece prin capetele scenei o văd toate sub același unghi.</span></div>
+  </div>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: triunghiul înscris în semicerc</h3>
+    <p>Triunghiul ABC are vârfurile pe un cerc, iar AB este diametru. Dacă ∢BAC = 35°, cât măsoară ∢ABC și arcul BC?</p>
+    <div data-steps><ol class="steps">
+      <li>∢ACB e înscris în semicerc, deci ∢ACB = 90°.</li>
+      <li>În △ABC: ∢ABC = 180° − 90° − 35° = <b>55°</b>.</li>
+      <li>∢BAC cuprinde arcul BC, deci arc BC = 2 · 35° = <b>70°</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: arcul AB cuprins între laturile lui ∢APB are 130°. Câte grade are ∢APB?</h3>
+    <div class="row" data-check="65" data-yes="Corect: 130° : 2 = 65°." data-no="Nu chiar. Unghiul înscris are jumătate din arcul cuprins."><input class="num" type="text" inputmode="decimal" aria-label="Unghiul APB, în grade"><span class="mute">°</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Unghiul înscris</b>: vârful pe cerc, laturile coarde.</div>
+    <div><b>Măsura lui</b> e jumătate din arcul cuprins; unghiul la centru pe același arc e dublu.</div>
+    <div><b>În semicerc</b>, unghiul înscris e drept.</div>
+    <div><b>Patrulaterul</b> cu vârfurile pe cerc are unghiurile opuse suplementare.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="tangente.html">Mai departe: Tangente la cerc →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul></ul></div></footer>
+<script type="module" src="../assets/js/matematica/unghi-inscris.js"></script>
+</body>
+</html>

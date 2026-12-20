@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tangente la cerc · Matematică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de matematică, clasa a VII-a: pozițiile unei drepte față de un cerc, tangenta perpendiculară pe rază, tangentele duse dintr-un punct exterior sunt egale. Cu animație în pași, laborator și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm", "jsxgraph": "https://cdn.jsdelivr.net/npm/jsxgraph@1.14.4/distrib/jsxgraphcore.mjs"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Matematică 7 <span class="crumb">/ Tangente</span></a>
+  <nav aria-label="Secțiuni"><a href="#pozitii">Poziții</a><a href="#tangenta">Tangenta</a><a href="#exterior">Din punct exterior</a><a href="#laborator">Laboratorul</a><a href="#probleme">Probleme</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>În ce direcție zboară ciocanul când atletul îi dă drumul?</h1>
+      <p class="lead">Ciocanul se rotește pe un cerc. În clipa în care atletul îi dă drumul, pleacă pe tangentă: perpendicular pe raza care îl ținea. Animația apropie o dreaptă de cerc până o atinge.</p>
+    </div>
+    <div class="panel figure"><svg id="heroT" viewBox="0 0 400 320" role="img" aria-label="O dreaptă se apropie de un cerc: exterioară, tangentă, apoi secantă"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Din punctul P, aflat în afara unui cerc, duci cele două tangente la cerc, PA și PB. Ce poți spune despre ele?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span>PA = PB, mereu</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>Depinde unde e P</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Sunt perpendiculare</button>
+    </div>
+    <div class="reveal"><div><p><b>A.</b> Triunghiurile OAP și OBP sunt dreptunghice, cu aceeași ipotenuză OP și OA = OB. Sunt congruente, deci PA = PB.</p></div></div>
+  </div>
+</div></section>
+
+<section id="pozitii"><div class="wrap">
+  <h2 class="in-view">Pozițiile unei drepte față de un cerc</h2>
+  <p class="lead in-view">Fie d distanța de la centrul O la dreaptă și R raza.</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Exterioară: d &gt; R</b><span>Dreapta nu are niciun punct comun cu cercul.</span></div>
+    <div class="case"><b>Tangentă: d = R</b><span>Dreapta are exact un punct comun cu cercul: punctul de tangență.</span></div>
+    <div class="case"><b>Secantă: d &lt; R</b><span>Dreapta taie cercul în două puncte; între ele e o coardă.</span></div>
+  </div>
+</div></section>
+
+<section id="tangenta"><div class="wrap">
+  <h2 class="in-view">Tangenta e perpendiculară pe rază</h2>
+  <div class="def in-view"><b>Teorema.</b> Tangenta la cerc este perpendiculară pe raza dusă în punctul de tangență. Reciproc, dreapta perpendiculară pe o rază în capătul ei de pe cerc este tangentă.</div>
+  <p class="lead in-view">De ce? Raza OT e cel mai scurt drum de la O la tangentă: orice alt punct al tangentei e în afara cercului, deci mai departe de O. Cel mai scurt drum de la un punct la o dreaptă e perpendiculara.</p>
+</div></section>
+
+<section id="exterior"><div class="wrap">
+  <h2 class="in-view">Tangentele dintr-un punct exterior</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Sunt două</b><span>Din P exterior se pot duce exact două tangente, PA și PB.</span></div>
+    <div class="case"><b>Sunt egale</b><span>PA = PB, pentru că △OAP ≡ △OBP (ipotenuza OP comună și catetele OA = OB).</span></div>
+    <div class="case"><b>OP e bisectoare</b><span>OP împarte în două unghiul APB și unghiul AOB, iar ∢APB + ∢AOB = 180°.</span></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: tangentele din P</h2>
+  <p class="lead in-view">Trage punctul P. Cât timp e în afara cercului, programul desenează cele două tangente. Compară PA cu PB.</p>
+  <div class="lab">
+    <div class="figure"><div class="jxgbox" id="tgLab" data-fallback="Figura interactivă nu s-a putut încărca. Tangentele duse dintr-un punct exterior sunt egale și perpendiculare pe razele în punctele de tangență."></div></div>
+    <div class="ctrl">
+      <div class="formula" style="font-size:1.15rem;margin:4px 0" id="tgD" aria-live="polite"></div>
+      <div class="formula" style="font-size:1.15rem;margin:4px 0;color:#5ad1ff" id="tgL"></div>
+      <div class="def" id="tgTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">Raza este de 2 cm. Distanța OP e măsurată de program și rotunjită la zecimi; lungimea tangentelor e calculată din ea.</p>
+</div></section>
+
+<section id="viata"><div class="wrap">
+  <h2 class="in-view">Tangenta în jurul tău</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Aruncarea ciocanului</b><span>Ciocanul eliberat pleacă pe tangenta la cercul pe care se rotea.</span></div>
+    <div class="case"><b>Roata pe drum</b><span>Drumul e tangent la roată, iar spița care atinge drumul e verticală, perpendiculară pe el.</span></div>
+    <div class="case"><b>Scânteile polizorului</b><span>Scânteile zboară pe tangentă la discul care se rotește.</span></div>
+  </div>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: unghiul dintre tangente</h3>
+    <p>Din punctul P se duc tangentele PA și PB la cercul de centru O. Dacă ∢APB = 50°, cât măsoară ∢AOB și arcul mic AB?</p>
+    <div data-steps><ol class="steps">
+      <li>OA ⊥ PA și OB ⊥ PB, deci ∢OAP = ∢OBP = 90°.</li>
+      <li>În patrulaterul OAPB, suma unghiurilor e 360°: ∢AOB = 360° − 90° − 90° − 50° = <b>130°</b>.</li>
+      <li>Arcul mic AB are cât unghiul la centru: <b>130°</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: PA și PB sunt tangente la cerc, iar PA = 7 cm. Câți centimetri are PA + PB?</h3>
+    <div class="row" data-check="14" data-yes="Corect: PB = PA = 7 cm, deci 14 cm." data-no="Nu chiar. Tangentele duse din același punct exterior sunt egale."><input class="num" type="text" inputmode="decimal" aria-label="PA + PB în centimetri"><span class="mute">cm</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Dreapta față de cerc</b>: exterioară (d &gt; R), tangentă (d = R) sau secantă (d &lt; R).</div>
+    <div><b>Tangenta</b> e perpendiculară pe raza din punctul de tangență.</div>
+    <div><b>Din punct exterior</b> se duc două tangente egale, iar OP e bisectoare.</div>
+    <div><b>∢APB + ∢AOB = 180°</b> în patrulaterul format de tangente și raze.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="poligoane-regulate.html">Mai departe: Poligoane regulate înscrise în cerc →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul></ul></div></footer>
+<script type="module" src="../assets/js/matematica/tangente.js"></script>
+</body>
+</html>

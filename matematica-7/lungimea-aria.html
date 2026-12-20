@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lungimea cercului și aria discului · Matematică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de matematică, clasa a VII-a: numărul π, lungimea cercului L = 2πR, aria discului A = πR², lungimea arcului și aria sectorului de cerc. Cu roata care se desfășoară, laborator și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Matematică 7 <span class="crumb">/ Lungimea și aria</span></a>
+  <nav aria-label="Secțiuni"><a href="#pi">Numărul π</a><a href="#formule">Formulele</a><a href="#laborator">Laboratorul</a><a href="#pizza">Pizza</a><a href="#probleme">Probleme</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ce pizza e mai avantajoasă: una mică sau una mare?</h1>
+      <p class="lead">Ca să răspunzi, ai nevoie de aria discului, iar pentru ea, de numărul π. Animația rostogolește o roată o tură completă și măsoară drumul în diametre.</p>
+    </div>
+    <div class="panel figure"><svg id="heroP" viewBox="0 0 400 320" role="img" aria-label="O roată se rostogolește o tură: drumul parcurs e puțin peste trei diametre"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Dacă dublezi raza unui disc, de câte ori crește aria lui?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>De 2 ori</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>De 4 ori</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>De 3,14 ori</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> A = πR². Cu raza 2R, aria e π · (2R)² = 4πR². Lungimea cercului, în schimb, doar se dublează.</p></div></div>
+  </div>
+</div></section>
+
+<section id="pi"><div class="wrap">
+  <h2 class="in-view">Numărul π</h2>
+  <div class="def in-view"><b>Definiția.</b> Raportul dintre lungimea oricărui cerc și diametrul lui este același număr, notat π (pi): π = L : d ≈ 3,14.</div>
+  <p class="lead in-view">π nu este un număr rațional: zecimalele lui nu se termină și nu se repetă (3,14159…). Arhimede a arătat, în secolul al III-lea î.Hr., că π e între 3 10/71 și 3 1/7. În probleme lași rezultatul cu π (de exemplu 24π cm) sau folosești π ≈ 3,14.</p>
+</div></section>
+
+<section id="formule"><div class="wrap">
+  <h2 class="in-view">Formulele, pentru cercul de rază R</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(4,1fr)">
+    <div class="case"><b>Lungimea cercului</b><span>L = 2πR = πd</span></div>
+    <div class="case"><b>Aria discului</b><span>A = πR²</span></div>
+    <div class="case"><b>Arcul de n°</b><span>ℓ = πRn : 180, adică partea n : 360 din cerc.</span></div>
+    <div class="case"><b>Sectorul de n°</b><span>A = πR²n : 360, adică partea n : 360 din disc.</span></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: raza și unghiul</h2>
+  <p class="lead in-view">Mișcă glisoarele. Programul calculează exact, cu π, și apoi aproximativ.</p>
+  <div class="lab">
+    <div class="figure"><svg id="laLab" viewBox="0 0 320 320" role="img" aria-label="Un disc cu un sector colorat, după raza și unghiul alese"></svg></div>
+    <div class="ctrl">
+      <label>Raza: <b id="laRv"></b> cm<input type="range" id="laR" min="1" max="10" step="1" value="6" aria-label="Raza în centimetri"></label>
+      <label>Unghiul sectorului: <b id="laNv"></b>°<input type="range" id="laN" min="10" max="360" step="10" value="90" aria-label="Unghiul sectorului în grade"></label>
+      <div class="formula" style="font-size:1.05rem;margin:8px 0 4px" id="laL" aria-live="polite"></div>
+      <div class="formula" style="font-size:1.05rem;margin:4px 0" id="laA"></div>
+      <div class="formula" style="font-size:1.05rem;margin:4px 0;color:#ffd23f" id="laS"></div>
+    </div>
+  </div>
+  <p class="note">Valorile aproximative folosesc π cu toate zecimalele și sunt rotunjite la sutimi.</p>
+</div></section>
+
+<section id="pizza"><div class="wrap">
+  <h2 class="in-view">Pizza: una mare sau două mici?</h2>
+  <div class="ask in-view">
+    <p>O pizza mare are diametrul de 42 cm. Două pizza mici au diametrul de 30 cm fiecare. Unde e mai mult blat?</p>
+    <div data-steps><ol class="steps">
+      <li>Pizza mare: R = 21 cm, A = π · 21² = <b>441π cm²</b>.</li>
+      <li>O pizza mică: R = 15 cm, A = π · 15² = 225π cm². Două: <b>450π cm²</b>.</li>
+      <li>Diferența e de doar 9π ≈ 28 cm²: o singură pizza de 42 cm are aproape cât două de 30 cm. Diametrul crește de 1,4 ori, aria de 1,96 ori.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: arcul și sectorul</h3>
+    <p>Într-un cerc de rază 9 cm, un sector are unghiul la centru de 120°. Află lungimea arcului și aria sectorului.</p>
+    <div data-steps><ol class="steps">
+      <li>120° e a treia parte din 360°.</li>
+      <li>Arcul: 2π · 9 : 3 = <b>6π cm</b>.</li>
+      <li>Sectorul: π · 9² : 3 = 81π : 3 = <b>27π cm²</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: aria discului de rază 7 cm este kπ cm². Cât este k?</h3>
+    <div class="row" data-check="49" data-yes="Corect: π · 7² = 49π cm²." data-no="Nu chiar. A = πR²: ridică raza la pătrat."><input class="num" type="text" inputmode="decimal" aria-label="Valoarea lui k"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>π</b> = L : d ≈ 3,14, același pentru orice cerc.</div>
+    <div><b>L = 2πR</b>, iar <b>A = πR²</b>.</div>
+    <div><b>Arcul și sectorul de n°</b> sunt partea n : 360 din cerc, respectiv din disc.</div>
+    <div><b>Raza de k ori mai mare</b>: lungimea crește de k ori, aria de k² ori.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="cercul.html">Mai departe: Recapitulare: Cercul →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul></ul></div></footer>
+<script type="module" src="../assets/js/matematica/lungimea-aria.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cercul. Coarde și arce. Proprietăți · Matematică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de matematică, clasa a VII-a: cercul, raza, coarda, diametrul, arcul și unghiul la centru. Arce egale au coarde egale; diametrul perpendicular pe coardă o înjumătățește. Cu animație în pași, laborator și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm", "jsxgraph": "https://cdn.jsdelivr.net/npm/jsxgraph@1.14.4/distrib/jsxgraphcore.mjs"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Matematică 7 <span class="crumb">/ Coarde și arce</span></a>
+  <nav aria-label="Secțiuni"><a href="#elemente">Elementele</a><a href="#arce">Arce și unghiuri</a><a href="#proprietati">Proprietăți</a><a href="#laborator">Laboratorul</a><a href="#probleme">Probleme</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce o pizza tăiată „în stea” are felii egale?</h1>
+      <p class="lead">Fiecare tăietură trece prin centru, iar unghiurile din centru sunt egale. Unghiuri egale la centru dau arce egale de crustă și coarde egale. Animația îți arată pe rând elementele cercului.</p>
+    </div>
+    <div class="panel figure"><svg id="heroC" viewBox="0 0 400 320" role="img" aria-label="Un cerc cu centrul O, o rază, o coardă, un diametru și un arc, apoi împărțit în 8 felii egale"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Care este cea mai lungă coardă pe care o poți trasa într-un cerc de rază 5 cm?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>5 cm, cât raza</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>10 cm, diametrul</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Oricât de lungă</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Coarda care trece prin centru e diametrul, D = 2R = 10 cm. Orice altă coardă e mai scurtă.</p></div></div>
+  </div>
+</div></section>
+
+<section id="elemente"><div class="wrap">
+  <h2 class="in-view">Elementele cercului</h2>
+  <div class="def in-view"><b>Definiția.</b> Cercul de centru O și rază R este mulțimea punctelor din plan aflate la distanța R de O. Se notează 𝒞(O, R).</div>
+  <div class="cases in-view" style="grid-template-columns:repeat(4,1fr)">
+    <div class="case"><b>Raza</b><span>Segmentul de la centru la un punct al cercului. Toate razele sunt egale.</span></div>
+    <div class="case"><b>Coarda</b><span>Segmentul care unește două puncte ale cercului.</span></div>
+    <div class="case"><b>Diametrul</b><span>Coarda care trece prin centru: D = 2R. E cea mai lungă coardă.</span></div>
+    <div class="case"><b>Discul</b><span>Cercul împreună cu toate punctele din interiorul lui.</span></div>
+  </div>
+</div></section>
+
+<section id="arce"><div class="wrap">
+  <h2 class="in-view">Arce și unghiul la centru</h2>
+  <p class="lead in-view">Două puncte A și B împart cercul în două <b>arce</b>: unul mic și unul mare. Unghiul ∢AOB, cu vârful în centru, se numește <b>unghi la centru</b>.</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Măsura arcului mic</b><span>este egală cu măsura unghiului la centru: arc AB = ∢AOB.</span></div>
+    <div class="case"><b>Arcul mare</b><span>măsoară 360° − arcul mic.</span></div>
+    <div class="case"><b>Semicercul</b><span>Când AB e diametru, ambele arce au câte 180°.</span></div>
+  </div>
+</div></section>
+
+<section id="proprietati"><div class="wrap">
+  <h2 class="in-view">Proprietăți ale coardelor</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Arce egale ⇔ coarde egale</b><span>În același cerc, două arce sunt congruente dacă și numai dacă au coardele congruente. Triunghiurile AOB și COD sunt congruente (LUL).</span></div>
+    <div class="case"><b>Diametrul ⊥ coarda</b><span>Diametrul perpendicular pe o coardă trece prin mijlocul ei și prin mijlocul arcelor ei. Triunghiul AOB e isoscel, deci înălțimea e și mediană.</span></div>
+    <div class="case"><b>Distanța la centru</b><span>Coardele egale sunt la aceeași distanță de centru. Cu cât coarda e mai lungă, cu atât e mai aproape de centru.</span></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: două coarde</h2>
+  <p class="lead in-view">Trage punctele A, B, C și D pe cerc. Încearcă să faci arcele AB și CD egale. Ce se întâmplă cu coardele?</p>
+  <div class="lab">
+    <div class="figure"><div class="jxgbox" id="caLab" data-fallback="Figura interactivă nu s-a putut încărca. În același cerc, arcele egale au coarde egale, aflate la aceeași distanță de centru."></div></div>
+    <div class="ctrl">
+      <div class="formula" style="font-size:1.1rem;margin:4px 0;color:#ffd23f" id="caAB" aria-live="polite"></div>
+      <div class="formula" style="font-size:1.1rem;margin:4px 0;color:#5ad1ff" id="caCD"></div>
+      <div class="def" id="caTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="note">Raza este de 4 cm. Arcul mic e măsurat de program și rotunjit la grad; coarda și distanța OM sunt calculate din arcul rotunjit.</p>
+</div></section>
+
+<section id="viata"><div class="wrap">
+  <h2 class="in-view">Cercul în jurul tău</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Ceasul</b><span>Cele 12 ore împart cadranul în arce de 360° : 12 = 30°. La ora 3, limbile fac 90°.</span></div>
+    <div class="case"><b>Roata de bicicletă</b><span>Spițele sunt raze. Dacă sunt la fel de întinse, butucul stă exact în centru.</span></div>
+    <div class="case"><b>Pizza</b><span>4 tăieturi prin centru dau 8 felii cu unghi la centru de 45° și crustă egală.</span></div>
+  </div>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: coarda egală cu raza</h3>
+    <p>În cercul 𝒞(O, 6 cm), coarda AB are 6 cm. Câte grade are arcul mic AB? Dar arcul mare?</p>
+    <div data-steps><ol class="steps">
+      <li>OA = OB = 6 cm (raze), iar AB = 6 cm. Triunghiul AOB are toate laturile egale: e echilateral.</li>
+      <li>Deci ∢AOB = 60°, iar <b>arcul mic AB = 60°</b>.</li>
+      <li>Arcul mare AB = 360° − 60° = <b>300°</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: ∢AOB = 70°. Câte grade are arcul mare AB?</h3>
+    <div class="row" data-check="290" data-yes="Corect: 360° − 70° = 290°." data-no="Nu chiar. Arcul mic are cât unghiul la centru, iar cele două arce fac împreună 360°."><input class="num" type="text" inputmode="decimal" aria-label="Arcul mare, în grade"><span class="mute">°</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Cercul</b> 𝒞(O, R): punctele aflate la distanța R de centru. Diametrul D = 2R e cea mai lungă coardă.</div>
+    <div><b>Arcul mic</b> AB măsoară cât unghiul la centru ∢AOB; arcul mare, 360° minus atât.</div>
+    <div><b>Arce egale ⇔ coarde egale</b>, iar coardele egale sunt la aceeași distanță de centru.</div>
+    <div><b>Diametrul perpendicular</b> pe o coardă o împarte în două părți egale.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="unghi-inscris.html">Mai departe: Unghi înscris în cerc →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul></ul></div></footer>
+<script type="module" src="../assets/js/matematica/coarde-arce.js"></script>
+</body>
+</html>

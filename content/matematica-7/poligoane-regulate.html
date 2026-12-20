@@ -1,0 +1,108 @@
+<!--{"gsap":true,"short":"Poligoane regulate","desc":"Lecție interactivă de matematică, clasa a VII-a: poligoane regulate înscrise în cerc, unghiul la centru, unghiul poligonului, construcția hexagonului cu compasul, latura și apotema triunghiului echilateral, pătratului și hexagonului regulat.","nav":[["ce-e","Ce e"],["unghiuri","Unghiurile"],["laborator","Laboratorul"],["elemente","Latura și apotema"],["probleme","Probleme"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum desenezi un hexagon perfect doar cu un compas?</h1>
+      <p class="lead">Păstrezi deschiderea compasului egală cu raza și o „plimbi” pe cerc. După exact șase pași ajungi de unde ai plecat. Animația face construcția în locul tău.</p>
+    </div>
+    <div class="panel figure"><svg id="heroH" viewBox="0 0 400 320" role="img" aria-label="Construcția cu compasul a hexagonului regulat înscris în cerc, apoi a triunghiului echilateral"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Un hexagon regulat e înscris într-un cerc de rază 5 cm. Cât are latura lui?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>2,5 cm</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>5 cm</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>10 cm</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Unghiul la centru are 360° : 6 = 60°, deci fiecare triunghi format cu centrul e echilateral: latura e egală cu raza.</p></div></div>
+  </div>
+</div></section>
+
+<section id="ce-e"><div class="wrap">
+  <h2 class="in-view">Ce este un poligon regulat</h2>
+  <div class="def in-view"><b>Definiția.</b> Un poligon convex este regulat dacă are toate laturile congruente și toate unghiurile congruente.</div>
+  <p class="lead in-view">Rombul are laturile egale, dar unghiurile nu (dacă nu e pătrat). Dreptunghiul are unghiurile egale, dar laturile nu. Niciunul nu e regulat. Orice poligon regulat se poate înscrie într-un cerc: vârfurile lui împart cercul în arce egale.</p>
+</div></section>
+
+<section id="unghiuri"><div class="wrap">
+  <h2 class="in-view">Unghiurile poligonului regulat cu n laturi</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Unghiul la centru</b><span>360° : n. E și măsura arcului dintre două vârfuri consecutive.</span></div>
+    <div class="case"><b>Unghiul poligonului</b><span>(n − 2) · 180° : n. Suma tuturor unghiurilor e (n − 2) · 180°.</span></div>
+    <div class="case"><b>Unghiul exterior</b><span>180° − unghiul poligonului = 360° : n, cât unghiul la centru.</span></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: alege numărul de laturi</h2>
+  <p class="lead in-view">Apasă pe un număr. Programul înscrie poligonul în cerc și calculează unghiurile.</p>
+  <div class="lab">
+    <div class="figure"><svg id="prLab" viewBox="0 0 320 320" role="img" aria-label="Poligon regulat înscris în cerc, cu unghiul la centru colorat"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="prN" role="group" aria-label="Numărul de laturi"><button data-v="3">3</button><button data-v="4">4</button><button data-v="5">5</button><button data-v="6" aria-pressed="true">6</button><button data-v="8">8</button><button data-v="10">10</button><button data-v="12">12</button></div>
+      <div class="formula" style="font-size:1.1rem;margin:10px 0 4px;color:#ffd23f" id="prC" aria-live="polite"></div>
+      <div class="formula" style="font-size:1.1rem;margin:4px 0;color:#5ad1ff" id="prI"></div>
+      <div class="def" id="prTxt" style="margin:0" aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="elemente"><div class="wrap">
+  <h2 class="in-view">Latura și apotema, pentru cercul de rază R</h2>
+  <p class="lead in-view"><b>Apotema</b> este distanța de la centru la o latură. Relațiile cu radicali le vei demonstra cu teorema lui Pitagora, în unitatea 7.</p>
+  <div class="scroll-x"><table class="tbl">
+    <thead><tr><th>Poligonul</th><th>Unghiul la centru</th><th>Latura</th><th>Apotema</th></tr></thead>
+    <tbody>
+      <tr><td>Triunghi echilateral</td><td>120°</td><td>R√3</td><td>R : 2</td></tr>
+      <tr><td>Pătrat</td><td>90°</td><td>R√2</td><td>R√2 : 2</td></tr>
+      <tr><td>Hexagon regulat</td><td>60°</td><td>R</td><td>R√3 : 2</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section id="viata"><div class="wrap">
+  <h2 class="in-view">Poligoane regulate în jurul tău</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Fagurii</b><span>Celulele fagurilor de albine au secțiunea aproape hexagonală: hexagoanele regulate acoperă planul fără goluri.</span></div>
+    <div class="case"><b>Piulița</b><span>Are șase fețe, ca s-o prinzi cu cheia din mai multe poziții, la câte 60°.</span></div>
+    <div class="case"><b>Indicatorul STOP</b><span>E un octogon regulat: fiecare unghi are (8 − 2) · 180° : 8 = 135°.</span></div>
+  </div>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: hexagonul înscris</h3>
+    <p>Hexagonul regulat ABCDEF e înscris într-un cerc de rază 6 cm. Află perimetrul lui și măsura unui unghi.</p>
+    <div data-steps><ol class="steps">
+      <li>Unghiul la centru: 360° : 6 = 60°. △AOB e isoscel cu un unghi de 60°, deci echilateral: AB = R = 6 cm.</li>
+      <li>Perimetrul: 6 · 6 = <b>36 cm</b>.</li>
+      <li>Unghiul hexagonului: (6 − 2) · 180° : 6 = <b>120°</b>, adică două unghiuri de 60° ale triunghiurilor echilaterale alăturate.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: câte grade are un unghi al octogonului regulat?</h3>
+    <div class="row" data-check="135" data-yes="Corect: (8 − 2) · 180° : 8 = 135°." data-no="Nu chiar. Suma unghiurilor e (n − 2) · 180°, iar unghiurile sunt egale."><input class="num" type="text" inputmode="decimal" aria-label="Unghiul octogonului, în grade"><span class="mute">°</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Poligon regulat</b>: toate laturile și toate unghiurile egale; se înscrie mereu într-un cerc.</div>
+    <div><b>Unghiul la centru</b> = 360° : n; <b>unghiul poligonului</b> = (n − 2) · 180° : n.</div>
+    <div><b>Hexagonul</b> are latura egală cu raza; din două în două vârfuri obții triunghiul echilateral.</div>
+    <div><b>Apotema</b> e distanța de la centru la latură.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>

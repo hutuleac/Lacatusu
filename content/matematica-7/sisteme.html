@@ -1,0 +1,122 @@
+<!--{"gsap":true,"short":"Sisteme","desc":"Lecție interactivă de matematică, clasa a VII-a: sisteme de două ecuații liniare cu două necunoscute, metoda substituției și metoda reducerii. Cu găini și iepuri, laborator și exerciții.","nav":[["sistem","Sistemul"],["metode","Două metode"],["perechea","Găsește perechea"],["laborator","Reducerea"],["probleme","Probleme"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Câte găini și câți iepuri sunt în curte?</h1>
+      <p class="lead">Numeri 10 capete și 28 de picioare. Două necunoscute, două informații: un sistem. Animația îl rezolvă prin reducere.</p>
+    </div>
+    <div class="panel figure"><svg id="heroS" viewBox="0 0 400 320" role="img" aria-label="Zece capete și douăzeci și opt de picioare; din două ecuații rezultă patru iepuri și șase găini"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Care pereche (x, y) verifică și x + y = 5, și 2x − y = 1?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>(3, 2)</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>(1, 4)</button>
+      <button class="opt" data-ok="1"><span class="k">C</span>(2, 3)</button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> 2 + 3 = 5 și 2 · 2 − 3 = 1. Perechea trebuie să verifice ambele ecuații. (3, 2) o verifică doar pe prima.</p></div></div>
+  </div>
+</div></section>
+
+<section id="sistem"><div class="wrap">
+  <h2 class="in-view">Ce este un sistem</h2>
+  <div class="def in-view">Un <b>sistem de două ecuații liniare</b> cere o pereche (x, y) care verifică <b>ambele</b> ecuații în același timp. Ordinea contează: (2, 3) nu e același lucru cu (3, 2).</div>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>O soluție</b><span>x + y = 5 și 2x − y = 1: doar (2, 3).</span></div>
+    <div class="case"><b>Nicio soluție</b><span>x + y = 3 și x + y = 5: suma nu poate fi și 3, și 5.</span></div>
+    <div class="case"><b>O infinitate</b><span>x + y = 3 și 2x + 2y = 6 spun același lucru.</span></div>
+  </div>
+
+</div></section>
+
+<section id="metode"><div class="wrap">
+  <h2 class="in-view">Două metode, aceeași soluție</h2>
+  <div class="ask in-view">
+    <h3>Substituția: x − 2y = 1 și 3x + y = 17</h3>
+    <div data-steps><ol class="steps">
+      <li>Din prima ecuație îl scoți pe x: x = 1 + 2y.</li>
+      <li>Îl pui în a doua: 3(1 + 2y) + y = 17.</li>
+      <li>3 + 7y = 17, deci 7y = 14 și <b>y = 2</b>.</li>
+      <li>x = 1 + 2 · 2 = <b>5</b>. Soluția: (5, 2).</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask in-view">
+    <h3>Reducerea: 2x + 3y = 12 și 3x − 2y = 5</h3>
+    <div data-steps><ol class="steps">
+      <li>Vrei să dispară y: înmulțești prima ecuație cu 2 și a doua cu 3.</li>
+      <li>4x + 6y = 24 și 9x − 6y = 15.</li>
+      <li>Aduni membru cu membru: 13x = 39, deci <b>x = 3</b>.</li>
+      <li>2 · 3 + 3y = 12, deci <b>y = 2</b>. Soluția: (3, 2).</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <p class="note">Substituția e comodă când o necunoscută are coeficientul 1 sau −1. Altfel, reducerea te scapă de fracții.</p>
+
+</div></section>
+
+<section id="perechea"><div class="wrap">
+  <h2 class="in-view">Joc: găsește perechea</h2>
+  <p class="lead in-view">Mută x și y până când ambele ecuații sunt adevărate.</p>
+  <div class="lab">
+    <div class="figure"><svg id="siLab" viewBox="0 0 360 190" role="img" aria-label="Cele două ecuații, cu valorile calculate pentru x și y alese"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="siS" role="group" aria-label="Sistemul"><button data-v="0" aria-pressed="true">Sistemul 1</button><button data-v="1">Sistemul 2</button><button data-v="2">Sistemul 3</button></div>
+      <label>x = <b id="siXv"></b><input type="range" id="siX" min="0" max="8" step="1" value="1" aria-label="x ="></label>
+      <label>y = <b id="siYv"></b><input type="range" id="siY" min="0" max="8" step="1" value="1" aria-label="y ="></label>
+      <div class="formula" style="font-size:1.1rem;margin:12px 0 4px" id="siOut" aria-live="polite"></div>
+    </div>
+  </div>
+
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: fă să dispară o necunoscută</h2>
+  <p class="lead in-view">Alege cu cât înmulțești fiecare ecuație, apoi le adunăm. Scopul: coeficientul lui x sau al lui y să fie 0.</p>
+  <div class="lab">
+    <div class="figure"><svg id="reLab" viewBox="0 0 360 210" role="img" aria-label="Două ecuații înmulțite și suma lor"></svg></div>
+    <div class="ctrl">
+      <label>Prima ecuație × <b id="reKv"></b><input type="range" id="reK" min="-4" max="4" step="1" value="1" aria-label="Prima ecuație ×"></label>
+      <label>A doua ecuație × <b id="reMv"></b><input type="range" id="reM" min="-4" max="4" step="1" value="1" aria-label="A doua ecuație ×"></label>
+      <div class="formula" style="font-size:1.1rem;margin:12px 0 4px" id="reOut" aria-live="polite"></div>
+      <p class="mute" id="reWhy"></p>
+    </div>
+  </div>
+
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask try">
+    <h3>Rândul tău: x + y = 14 și x − y = 4. Cât este x?</h3>
+    <div class="row" data-check="9" data-yes="Corect: aduni ecuațiile, 2x = 18, x = 9, y = 5." data-no="Adună cele două ecuații: y dispare."><input class="num" type="text" inputmode="decimal" aria-label="x"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: y = 3x și 2x + y = 20. Cât este y?</h3>
+    <div class="row" data-check="12" data-yes="Corect: 5x = 20, x = 4, y = 12." data-no="Pune 3x în locul lui y, apoi nu uita că se cere y."><input class="num" type="text" inputmode="decimal" aria-label="y"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: 3x + 2y = 4 și x − 2y = 12. Cât este y?</h3>
+    <div class="row" data-check="-4" data-yes="Corect: 4x = 16, x = 4, iar 4 − 2y = 12 dă y = −4." data-no="Adună ecuațiile, află x, apoi înlocuiește. Atenție la semn."><input class="num" type="text" inputmode="text" aria-label="y"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Soluția</b> e o pereche (x, y) care verifică ambele ecuații.</div>
+    <div><b>Substituția:</b> scoți o necunoscută și o înlocuiești în cealaltă ecuație.</div>
+    <div><b>Reducerea:</b> înmulțești ecuațiile ca o necunoscută să dispară la adunare.</div>
+    <div><b>Proba:</b> verifici în ambele ecuații, nu doar într-una.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>

@@ -4,6 +4,7 @@ from pathlib import Path
 
 
 def scrie(n, titlu, L, A, B, C, D, E_, materie="istorie", pre="is"):
+    assert [len(x) for x in (A, B, C, D, E_)] == [12, 10, 5, 5, 8], "băncile au mărimi fixe"
     p = f"{pre}{n}-"
     q = {}
     for i, (l, t, o, a, e) in enumerate(A): q[f"{p}a{i+1:02}"] = {"t": "mcq", "q": t, "o": o, "a": a, "e": e, "lectie": l}

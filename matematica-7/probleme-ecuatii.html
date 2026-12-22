@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Probleme rezolvate cu ecuații și sisteme · Matematică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de matematică, clasa a VII-a: cum transformi o problemă în ecuație sau sistem. Probleme cu vârste, mișcare, prețuri și procente, cu laborator și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Matematică 7 <span class="crumb">/ Probleme</span></a>
+  <nav aria-label="Secțiuni"><a href="#pasii">Pașii</a><a href="#traducere">Traducerea</a><a href="#laborator">Laboratorul</a><a href="#probleme">Probleme</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum transformi o problemă în ecuație?</h1>
+      <p class="lead">Tatăl are 40 de ani, fiul are 10. Peste câți ani va avea tatăl de trei ori vârsta fiului? Notezi cu x ce nu știi și lași ecuația să lucreze.</p>
+    </div>
+    <div class="panel figure"><svg id="heroP" viewBox="0 0 400 320" role="img" aria-label="Două bare cu vârstele 40 și 10; după x ani, bara tatălui e cât trei bare ale fiului, deci x este 5"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">„Cu 4 mai mult decât dublul lui x” se scrie:</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>2(x + 4)</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>2x + 4</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>4x + 2</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Dublul lui x este 2x. Cu 4 mai mult: 2x + 4. În A ai dublul sumei x + 4.</p></div></div>
+  </div>
+</div></section>
+
+<section id="pasii"><div class="wrap">
+  <h2 class="in-view">Cinci pași, mereu aceiași</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(5,1fr)">
+    <div class="case"><b>1. Alegi</b><span>Notezi cu x mărimea necunoscută.</span></div>
+    <div class="case"><b>2. Traduci</b><span>Scrii celelalte mărimi cu ajutorul lui x.</span></div>
+    <div class="case"><b>3. Scrii</b><span>Pui egalitatea din enunț: ecuația.</span></div>
+    <div class="case"><b>4. Rezolvi</b><span>Afli x.</span></div>
+    <div class="case"><b>5. Verifici</b><span>Proba se face în <b>enunț</b>. O vârstă sau o lungime nu poate fi negativă.</span></div>
+  </div>
+  <p class="note">Dacă ai două mărimi necunoscute și două informații, poți folosi două litere și un sistem.</p>
+
+</div></section>
+
+<section id="traducere"><div class="wrap">
+  <h2 class="in-view">Dicționar: din română în algebră</h2>
+  <div class="scroll-x"><table class="tbl">
+    <thead><tr><th>În enunț</th><th>În ecuație</th></tr></thead>
+    <tbody>
+      <tr><td>cu 7 mai mare decât x</td><td>x + 7</td></tr>
+      <tr><td>de 7 ori mai mare decât x</td><td>7x</td></tr>
+      <tr><td>un sfert din x</td><td>x/4</td></tr>
+      <tr><td>x mărit cu 20%</td><td>x + 0,2x = 1,2x</td></tr>
+      <tr><td>x redus cu 25%</td><td>x − 0,25x = 0,75x</td></tr>
+      <tr><td>trei numere naturale consecutive</td><td>x, x + 1, x + 2</td></tr>
+      <tr><td>distanța parcursă în t ore, cu viteza v</td><td>v · t</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: doi bicicliști se întâlnesc</h2>
+  <p class="lead in-view">Pleacă în același moment, unul spre altul, din orașe aflate la 60 km. Alege vitezele și vezi ecuația.</p>
+  <div class="lab">
+    <div class="figure"><svg id="peLab" viewBox="0 0 360 180" role="img" aria-label="Doi bicicliști care merg unul spre altul și locul întâlnirii"></svg></div>
+    <div class="ctrl">
+      <label>Viteza Anei: <b id="peAv"></b> km/h<input type="range" id="peA" min="6" max="24" step="3" value="12" aria-label="Viteza Anei:"></label>
+      <label>Viteza lui Bogdan: <b id="peBv"></b> km/h<input type="range" id="peB" min="6" max="24" step="3" value="18" aria-label="Viteza lui Bogdan:"></label>
+      <label>Timpul: <b id="peTv"></b><input type="range" id="peT" min="0" max="300" step="5" value="60" aria-label="Timpul:"></label>
+      <div class="formula" style="font-size:1.1rem;margin:12px 0 4px" id="peOut" aria-live="polite"></div>
+      <p class="mute" id="peWhy"></p>
+    </div>
+  </div>
+
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: 2 pixuri și 3 caiete costă 19 lei, iar un pix și un caiet costă 8 lei</h3>
+    <div data-steps><ol class="steps">
+      <li>p = prețul pixului, c = prețul caietului: 2p + 3c = 19 și p + c = 8.</li>
+      <li>Din a doua: p = 8 − c. Înlocuiești: 2(8 − c) + 3c = 19.</li>
+      <li>16 + c = 19, deci <b>c = 3 lei</b> și <b>p = 5 lei</b>.</li>
+      <li>Proba în enunț: 2 · 5 + 3 · 3 = 19 lei.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask in-view">
+    <h3>Exemplu: după o reducere de 25%, un rucsac costă 90 de lei. Cât costa înainte?</h3>
+    <div data-steps><ol class="steps">
+      <li>x = prețul inițial. După reducere: x − 25% · x = 0,75x.</li>
+      <li>0,75x = 90, deci x = 90 : 0,75 = <b>120 de lei</b>.</li>
+      <li>Proba: 25% din 120 e 30, iar 120 − 30 = 90.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: suma a trei numere naturale consecutive este 72. Care e cel mai mare?</h3>
+    <div class="row" data-check="25" data-yes="Corect: 3x + 3 = 72, x = 23. Numerele sunt 23, 24 și 25." data-no="x + (x + 1) + (x + 2) = 72. Se cere cel mai mare, nu x."><input class="num" type="text" inputmode="decimal" aria-label="Cel mai mare număr"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: un dreptunghi are lungimea cu 4 cm mai mare decât lățimea și perimetrul de 40 cm. Cât e lățimea?</h3>
+    <div class="row" data-check="8" data-yes="Corect: 2(l + l + 4) = 40, deci l = 8 cm." data-no="Perimetrul e 2(L + l), cu L = l + 4."><input class="num" type="text" inputmode="decimal" aria-label="Lățimea"><span class="mute">cm</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Alege x</b> și scrie ce înseamnă, cu unitate de măsură.</div>
+    <div><b>„Cu” și „de”:</b> cu 3 mai mult = x + 3; de 3 ori mai mult = 3x.</div>
+    <div><b>Două necunoscute</b> cer două ecuații: un sistem.</div>
+    <div><b>Verifică în enunț</b>, nu în ecuație: ecuația ta poate fi scrisă greșit.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="ecuatii-recap.html">Mai departe: Recapitulare: ecuații și sisteme →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li><a href="https://www.isj.sv.edu.ro/images/Docs/Discipline/mate/2017/programe_scolare_V-VIII.pdf">Programa școlară de matematică, clasele a V-a – a VIII-a</a> (anexa 2 la OMEN 3393/2017), clasa a VII-a, tema „Ecuații și sisteme de ecuații liniare”.</li></ul></div></footer>
+<script type="module" src="../assets/js/matematica/probleme-ecuatii.js"></script>
+</body>
+</html>

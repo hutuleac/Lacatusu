@@ -7,8 +7,8 @@ export const $ = (s, r = document) => r.querySelector(s);
 export const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 export const shuffle = a => a.map(v => [Math.random(), v]).sort((x, y) => x[0] - y[0]).map(v => v[1]);
 export const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-// Acceptă virgulă sau punct zecimal: „24,32” = 24.32
-export const parseNum = s => parseFloat(String(s).trim().replace(/\s/g, '').replace(',', '.'));
+// Acceptă virgulă sau punct zecimal și minusul tipografic: „24,32” = 24.32, „−3” = -3
+export const parseNum = s => parseFloat(String(s).trim().replace(/\s/g, '').replace(',', '.').replace('−', '-'));
 
 export const loadProgress = () => { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { return {}; } };
 export function saveBest(lesson, score, total) {

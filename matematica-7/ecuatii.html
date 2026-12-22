@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ecuații de forma ax + b = 0 · Matematică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de matematică, clasa a VII-a: transformarea egalităților, identități, ecuația ax + b = 0 cu coeficienți reali, mulțimea soluțiilor și ecuații echivalente. Cu balanță, laborator și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Matematică 7 <span class="crumb">/ Ecuații</span></a>
+  <nav aria-label="Secțiuni"><a href="#egalitati">Egalități</a><a href="#ecuatia">ax + b = 0</a><a href="#laborator">Laboratorul</a><a href="#probleme">Probleme</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ce număr ascunde x când 3x + 5 = 20?</h1>
+      <p class="lead">O ecuație e ca o balanță în echilibru. Dacă faci același lucru pe ambele talere, rămâne în echilibru. Așa îl lași pe x singur.</p>
+    </div>
+    <div class="panel figure"><svg id="heroE" viewBox="0 0 400 320" role="img" aria-label="O balanță cu trei cutii x și 5 pe un taler și 20 pe celălalt; se scade 5, apoi se împarte la 3 și rămâne x egal 5"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Care ecuație are aceeași soluție ca 2x = 10?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>x + 5 = 5</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>x + 3 = 8</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>2x + 1 = 10</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> 2x = 10 dă x = 5, iar 5 + 3 = 8. Ecuațiile cu aceleași soluții se numesc echivalente.</p></div></div>
+  </div>
+</div></section>
+
+<section id="egalitati"><div class="wrap">
+  <h2 class="in-view">Ce ai voie să faci cu o egalitate</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Aduni sau scazi</b><span>a = b ⇔ a + c = b + c, pentru orice c real.</span></div>
+    <div class="case"><b>Înmulțești sau împarți</b><span>a = b ⇔ a · c = b · c, doar pentru c ≠ 0.</span></div>
+    <div class="case"><b>Treci în alt membru</b><span>Un termen trecut dincolo de „=” își schimbă semnul: x + 5 = 9 ⇔ x = 9 − 5.</span></div>
+  </div>
+  <div class="def in-view">O <b>identitate</b> este o egalitate adevărată pentru orice valoare a literelor: 2(x + 3) = 2x + 6. O <b>ecuație</b> e adevărată doar pentru unele valori: x + 3 = 5 numai pentru x = 2.</div>
+
+</div></section>
+
+<section id="ecuatia"><div class="wrap">
+  <h2 class="in-view">Ecuația ax + b = 0</h2>
+  <div class="def in-view"><b>Soluția</b> este numărul care, pus în locul lui x, face egalitatea adevărată. Mulțimea tuturor soluțiilor se notează S. Două ecuații cu aceeași mulțime de soluții sunt <b>echivalente</b>.</div>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>a ≠ 0</b><span>O singură soluție: x = −b/a. S = {−b/a}.</span></div>
+    <div class="case"><b>a = 0, b ≠ 0</b><span>0 · x + 4 = 0 e imposibil: S = ∅.</span></div>
+    <div class="case"><b>a = 0, b = 0</b><span>0 · x + 0 = 0 e mereu adevărat: S = ℝ.</span></div>
+  </div>
+  <p class="note">Coeficienții pot fi orice numere reale: √3 · x = √27 dă x = √27 : √3 = √9 = 3.</p>
+
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: schimbă a și b</h2>
+  <p class="lead in-view">Mută cursoarele. Vezi rezolvarea și mulțimea soluțiilor. Încearcă și a = 0.</p>
+  <div class="lab">
+    <div class="figure"><svg id="ecLab" viewBox="0 0 360 200" role="img" aria-label="Rezolvarea ecuației alese, rând cu rând"></svg></div>
+    <div class="ctrl">
+      <label>a = <b id="ecAv"></b><input type="range" id="ecA" min="-6" max="6" step="1" value="3" aria-label="a ="></label>
+      <label>b = <b id="ecBv"></b><input type="range" id="ecB" min="-12" max="12" step="1" value="-6" aria-label="b ="></label>
+      <div class="formula" style="font-size:1.1rem;margin:12px 0 4px" id="ecOut" aria-live="polite"></div>
+      <p class="mute" id="ecWhy"></p>
+    </div>
+  </div>
+
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: rezolvă 5(x − 2) = 3x + 4</h3>
+    <div data-steps><ol class="steps">
+      <li>Desfaci paranteza: 5x − 10 = 3x + 4.</li>
+      <li>Treci termenii cu x în stânga și numerele în dreapta: 5x − 3x = 4 + 10.</li>
+      <li>2x = 14, deci x = 7. <b>S = {7}</b>.</li>
+      <li>Proba: 5 · (7 − 2) = 25 și 3 · 7 + 4 = 25.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask in-view">
+    <h3>Exemplu: rezolvă (x + 1)/2 − x/3 = 1</h3>
+    <div data-steps><ol class="steps">
+      <li>Numitorul comun e 6. Înmulțești ambii membri cu 6: 3(x + 1) − 2x = 6.</li>
+      <li>3x + 3 − 2x = 6, deci x + 3 = 6.</li>
+      <li><b>x = 3</b>. Proba: 4/2 − 3/3 = 2 − 1 = 1.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: rezolvă 2x + 9 = 3 − x</h3>
+    <div class="row" data-check="-2" data-yes="Corect: 3x = −6, deci x = −2." data-no="Adu termenii cu x într-o parte: 2x + x = 3 − 9."><input class="num" type="text" inputmode="text" aria-label="Soluția"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: rezolvă √2 · x = √50</h3>
+    <div class="row" data-check="5" data-yes="Corect: √50 : √2 = √25 = 5." data-no="Împarte ambii membri la √2: x = √(50 : 2)."><input class="num" type="text" inputmode="decimal" aria-label="Soluția"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>ax + b = 0, a ≠ 0:</b> x = −b/a, o singură soluție.</div>
+    <div><b>a = 0:</b> S = ∅ dacă b ≠ 0, S = ℝ dacă b = 0.</div>
+    <div><b>Același lucru în ambii membri:</b> egalitatea rămâne adevărată. Nu împărți la 0.</div>
+    <div><b>Proba:</b> pui soluția în ecuația de la început.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="sisteme.html">Mai departe: Sisteme de două ecuații. Substituția și reducerea →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li><a href="https://www.isj.sv.edu.ro/images/Docs/Discipline/mate/2017/programe_scolare_V-VIII.pdf">Programa școlară de matematică, clasele a V-a – a VIII-a</a> (anexa 2 la OMEN 3393/2017), clasa a VII-a, tema „Ecuații și sisteme de ecuații liniare”.</li></ul></div></footer>
+<script type="module" src="../assets/js/matematica/ecuatii.js"></script>
+</body>
+</html>

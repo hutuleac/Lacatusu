@@ -5,6 +5,7 @@ Lecții interactive statice pentru clasa a VII-a. Publicul: copii de 12–13 ani
 ## Reguli
 
 - Editezi `content/*.html` și `assets/`, apoi rulezi `python3 tools/build.py`. Nu edita `chimie-7/*.html`: e generat. Fișierele generate se urcă și ele în commit, pentru că Pages servește `main` direct.
+- Răspunsurile numerice se compară cu `sameNum` din `assets/js/num.js` (acceptă `1 500`, `1.500`, `3/4`, unitatea scrisă), iar o intrare goală sau ilizibilă primește mesajul din `NOT_NUM`, nu tăcere. `tests/intrebari.test.mjs` verifică structura tuturor băncilor și testelor; la o completare, spațiile nu trebuie să poată fi inversate.
 - Lecție nouă: o adaugi în `UNITS` din `tools/build.py`, scrii `content/<slug>.html` (comentariu JSON de metadate pe primul rând) și `assets/js/<slug>.js`, iar întrebările misiunii le pui în `BANK[slug]` din `assets/data/bank.js` (unitățile 1–2: `bank-u12.js`). Jocurile de sortare pe categorii folosesc `mountSort` din `sort.js`.
 - Fără framework și fără npm. Bibliotecile vin prin importmap, doar pe paginile care le cer în meta (`"three": true`, `"gsap": true`), definite în `LIBS` din `tools/build.py`. Le încarci cu `import()` dinamic și ai stare de rezervă dacă nu se încarcă, ca restul paginii să meargă.
 - Refolosește ce există înainte să scrii cod nou: `data-predict`, `data-steps`, `data-check`, `.flip`, `mountQuest`, `pickQuestions`, `parseFormula`, `molarMass`, `crossFormula`, `fmt`, `sci` sau `mountSteps` (animație în pași, `steps.js`).

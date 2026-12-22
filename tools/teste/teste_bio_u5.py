@@ -52,7 +52,7 @@ E_ = [
  ("t", "articulatiile", "Un baschetbalist se rotește pe un picior, cu brațul ridicat și mișcat în toate direcțiile. Ce tip de articulație permite mișcarea brațului?", ["balama, la cot", "sferică, la umăr", "fixă, la craniu", "semimobilă, la vertebre"], 1, "Umărul: cap rotund în cupă."),
  ("t", "oasele", "Un os de pui stă 3 zile în oțet. Ce observi și de ce?", ["se sfărâmă: pierde oseina", "se îndoaie ușor: pierde sărurile minerale", "nu se schimbă", "devine mai tare"], 1, "Oțetul dizolvă sărurile minerale."),
  ("t", "locomotia-vertebrate", "De ce zboară păsările, deși au schelet?", ["au oase pline, grele", "au oase pneumatice, ușoare, și mușchi pectorali mari prinși de carenă", "n-au deloc oase", "au membrane între degete"], 1, "Ușor și puternic."),
- ("n", "integrarea", "Cât cade o riglă în 0,15 s? (în cm, cu o zecimală; g = 9,8 m/s²)", 9.8 * .15 ** 2 / 2 * 100, "cm", "d = 9,8 · 0,15² / 2 ≈ 0,110 m, adică circa 11 cm."),
+ ("n", "integrarea", "Cât cade o riglă în 0,15 s? (în cm, cu o zecimală; g = 9,8 m/s²)", round(9.8 * .15 ** 2 / 2 * 100, 1), "cm", "d = 9,8 · 0,15² / 2 ≈ 0,110 m, adică circa 11 cm."),
  ("t", "igiena-locomotor", "Un coleg cade și glezna i se umflă repede. Ce faci?", ["îl pui să meargă ca să treacă", "îi imobilizezi glezna, pui ceva rece și chemi un adult", "îi tragi de picior", "îi dai să mănânce"], 1, "Poate fi entorsă sau fractură."),
 ]
 q = {}
@@ -62,7 +62,7 @@ for i, (l, t, a, o, e) in enumerate(C): q[f"bi5-c{i+1:02}"] = {"t": "fill", "q":
 for i, (l, t, left, a, right, ha, hb, e) in enumerate(D): q[f"bi5-d{i+1:02}"] = {"t": "match", "q": t, "left": left, "a": a, "right": right, "ha": ha, "hb": hb, "e": e, "lectie": l}
 for i, x in enumerate(E_):
     if x[0] == "t": _, l, t, o, a, e = x; q[f"bi5-e{i+1:02}"] = {"t": "mcq", "q": t, "o": o, "a": a, "e": e, "lectie": l}
-    else: _, l, t, a, u, e = x; q[f"bi5-e{i+1:02}"] = {"t": "num", "q": t, "a": a, "u": u, "tol": 0.05, "e": e, "lectie": l}
+    else: _, l, t, a, u, e = x; q[f"bi5-e{i+1:02}"] = {"t": "num", "q": t, "a": a, "u": u, "tol": 0.05 if a >= 1 else 0.005, "e": e, "lectie": l}
 assert abs(30 * 35 / 4 - 262.5) < 1e-9
 tests = []
 for k in range(10):

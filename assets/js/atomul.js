@@ -1,5 +1,5 @@
 import { ELEMENTS, MAX_Z, element, shells, describe } from './elements.js';
-import { initPage, mountQuest, $, $$ } from './common.js';
+import { initPage, mountQuest, $, $$, parseNum, NOT_NUM } from './common.js';
 import { COL } from './draw.js';
 import { mountSteps } from './steps.js';
 initPage();
@@ -64,7 +64,8 @@ keys.forEach(k => {
 
 /* ---------- Exercițiu Al ---------- */
 $('#alGo').onclick = () => {
-  const v = +$('#alN').value, fb = $('#alFb');
+  const s = $('#alN').value, v = parseNum(s), fb = $('#alFb');
+  if (isNaN(v)) { fb.className = 'fb'; fb.textContent = NOT_NUM(s); return; }
   fb.className = 'fb ' + (v === 14 ? 'ok' : 'no');
   fb.textContent = v === 14 ? 'Corect! 27 − 13 = 14 neutroni. Și 13 protoni, 13 electroni.'
     : v === 27 ? 'Ai scris A. A înseamnă protoni + neutroni împreună. Scade Z.' : v === 13 ? 'Ăsta e Z, adică protonii. Neutronii = A − Z.' : 'Nu chiar. Folosește N = A − Z.';

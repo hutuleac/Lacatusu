@@ -7,7 +7,7 @@ const quest = lesson('patrulaterul-convex');
   const A = [60, 270], B = [320, 290], C = [345, 110], D = [125, 85], Q = [A, B, C, D];
   const ang = roundSum(polyAngles(Q)), c = [0, 1].map(k => Q.reduce((s, p) => s + p[k], 0) / 4);
   const t1 = '#5ad1ff', t2 = '#ffd23f', pts = q => q.map(p => p.join(',')).join(' ');
-  const deg = (V, k, i) => { const dx = c[0] - V[0], dy = c[1] - V[1], n = Math.hypot(dx, dy);
+  const deg = (V, i) => { const dx = c[0] - V[0], dy = c[1] - V[1], n = Math.hypot(dx, dy);
     return `<text class="hq-deg" x="${V[0] + 52 * dx / n}" y="${V[1] + 52 * dy / n + 6}" text-anchor="middle" font-size="16" font-weight="800" fill="#e8edf7">${ang[i]}°</text>`; };
   $('#heroQ').innerHTML =
     `<polygon id="hqT1" points="${pts([A, B, C])}" fill="${t1}" opacity="0"/><polygon id="hqT2" points="${pts([A, C, D])}" fill="${t2}" opacity="0"/>

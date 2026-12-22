@@ -35,7 +35,7 @@ C = [
  ("lumea-azi", "Web-ul a fost inventat la ___ de Tim ___.", ["CERN", "Berners-Lee"], ["Berners-Lee", "NASA", "CERN", "Armstrong"], "1989."),
 ]
 D = [
- ("reconstructia", "Asociază evenimentul cu anul.", ["Declarația Drepturilor Omului", "protestele de la Paris", "începutul Planului Marshall"], ["1948", "1968", "1948, cu ajutoarele până în 1952"], ["1948, cu ajutoarele până în 1952", "1948", "1968", "1989"], "Evenimentul", "Anul", "După război."),
+ ("reconstructia", "Asociază evenimentul cu anul.", ["Declarația Drepturilor Omului", "protestele de la Paris", "ultimele ajutoare prin Planul Marshall"], ["1948", "1968", "1952"], ["1952", "1948", "1968", "1989"], "Evenimentul", "Anul", "După război."),
  ("razboiul-rece", "Asociază persoana cu faptul.", ["Gagarin", "Gorbaciov", "Ceaușescu"], ["primul om în spațiu", "reformele din URSS", "conducătorul României comuniste din 1965"], ["conducătorul României comuniste din 1965", "primul om în spațiu", "reformele din URSS", "Planul Marshall"], "Persoana", "Faptul", "Războiul Rece."),
  ("razboiul-rece", "Asociază criza cu anul.", ["blocada Berlinului", "criza rachetelor din Cuba", "căderea Zidului Berlinului"], ["1948", "1962", "1989"], ["1989", "1948", "1962", "1975"], "Criza", "Anul", "Momente-cheie."),
  ("uniunea-europeana", "Asociază instituția cu rolul.", ["Parlamentul European", "Comisia Europeană", "Curtea de Justiție"], ["votează legile, ales de cetățeni", "propune legile", "veghează la aplicarea legilor"], ["veghează la aplicarea legilor", "votează legile, ales de cetățeni", "propune legile", "comandă armata"], "Instituția", "Rolul", "Cum funcționează UE."),

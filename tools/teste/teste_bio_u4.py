@@ -40,7 +40,7 @@ D = [
  ("tiroida", "Asociază boala cu cauza ei.", ["mixedem", "boala Basedow-Graves", "gigantism"], ["prea puțini hormoni tiroidieni la adult", "prea mulți hormoni tiroidieni", "prea mult hormon de creștere la copil"], ["prea mult hormon de creștere la copil", "prea mulți hormoni tiroidieni", "prea puțini hormoni tiroidieni la adult", "prea puțină insulină"], "Boala", "Cauza", "Hipo- și hipersecreții."),
  ("suprarenalele", "Asociază hormonul cu glanda.", ["adrenalina", "insulina", "vasopresina"], ["suprarenalele", "pancreasul", "hipofiza"], ["hipofiza", "pancreasul", "suprarenalele", "tiroida"], "Hormonul", "Glanda", "Vasopresina e păstrată și eliberată de hipofiză."),
  ("pancreasul", "Asociază situația cu efectul ei.", ["prea puțină insulină", "prea multă insulină", "prea puțin cortizol"], ["diabet zaharat", "hipoglicemie", "boala Addison"], ["boala Addison", "hipoglicemie", "diabet zaharat", "acromegalie"], "Situația", "Efectul", "Insulina și cortizolul."),
- ("hipofiza", "Asociază tipul de glandă cu un exemplu.", ["exocrină", "endocrină", "mixtă"], ["glanda salivară", "tiroida", "pancreasul"], ["pancreasul", "glanda salivară", "tiroida", "ficatul"], "Tipul", "Exemplu", "Canal, fără canal, ambele."),
+ ("hipofiza", "Asociază tipul de glandă cu un exemplu.", ["exocrină", "endocrină", "mixtă"], ["glanda salivară", "tiroida", "pancreasul"], ["pancreasul", "glanda salivară", "tiroida", "inima"], "Tipul", "Exemplu", "Canal, fără canal, ambele."),
 ]
 E_ = [
  ("n", "suprarenalele", "Ai numărat 18 bătăi ale inimii în 15 secunde. Care este pulsul pe minut?", 18 * 4, "bătăi/min", "18 · 4 = 72 de bătăi pe minut."),

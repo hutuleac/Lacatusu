@@ -41,7 +41,7 @@ initPage();
 const BK = [
   ['100 L', 'Toată apa de pe Pământ. Cam <b>97 L</b> ar fi apă sărată, din mări și oceane.', 100, '#3b82c4'],
   ['2,5 L', 'Apa dulce: doar <b>2,5 L</b> din 100. Și din ea, cam 1,7 L e gheață în ghețari și la poli, iar 0,75 L e în subteran.', 2.5, '#5ad1ff'],
-  ['30 mL', 'Apa dulce de la suprafață (lacuri, râuri, mlaștini, apa din sol și din aer): cam <b>30 mL</b>, adică două linguri. Râurile singure ar fi doar câteva picături.', .03, '#c6ff3d'],
+  ['30 mL', 'Restul apei dulci (gheața din sol, lacuri, mlaștini, râuri, apa din aer): cam <b>30 mL</b>, adică două linguri. Lacurile și râurile sunt doar cam o linguriță.', .03, '#c6ff3d'],
 ];
 function bucket(k) {
   $$('#bkSeg button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.k === k));

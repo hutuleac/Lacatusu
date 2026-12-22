@@ -40,7 +40,7 @@ const quest = lesson('viata-cotidiana');
     [51.51, -0.13, 'Marea Britanie', 1928, 'Din 1918 votau femeile de peste 30 de ani; din 1928, toate, ca bărbații.'],
     [40.42, -3.70, 'Spania', 1931, ''],
     [48.86, 2.35, 'Franța', 1944, ''],
-    [44.43, 26.10, 'România', 1946, 'Din 1929, unele femei votau la alegerile locale.'],
+    [44.43, 26.10, 'România', 1946, 'Din 1929, unele femei votau la alegerile locale, iar în 1939 unele au votat și pentru parlament.'],
     [46.95, 7.45, 'Elveția', 1971, 'Printre ultimele din Europa.'],
   ];
   const txt = $('#vTxt');

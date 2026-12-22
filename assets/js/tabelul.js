@@ -35,20 +35,22 @@ function game() {
 }
 function ask() {
   cells.forEach(c => c.classList.remove('good', 'on'));
+  $('#gScore').textContent = `Scor: ${score}`;
   if (round === order.length) { $('#gQ').textContent = `Gata! ${score} din 10.`; $('#gFb').textContent = score >= 8 ? 'Știi harta pe de rost.' : 'Mai joacă o dată: grupa e coloana, perioada e rândul.'; $('#gNew').hidden = false; return; }
   const p = position(order[round]);
   $('#gQ').textContent = `Runda ${round + 1}: perioada ${p.period}, grupa ${p.group}`;
-  $('#gScore').textContent = `Scor: ${score}`;
 }
+let busy = false;
 cells = buildTable($('#ptGame'), {});
 cells.forEach(c => c.onclick = () => {
-  if (round >= order.length) return;
+  if (busy || round >= order.length) return;
+  busy = true; // până apare runda următoare, atingerile nu se pun la socoteală
   const z = +c.dataset.z, t = order[round], fb = $('#gFb');
   if (z === t) { score++; c.classList.add('good'); fb.className = 'fb ok'; fb.textContent = `Da, ${ELEMENTS[z][1]}!`; }
   else { c.classList.add('bad'); setTimeout(() => c.classList.remove('bad'), 400); fb.className = 'fb no';
     const p = position(z); fb.textContent = `${ELEMENTS[z][0]} e la perioada ${p.period}, grupa ${p.group}. Răspunsul era ${ELEMENTS[t][0]}.`;
     cells.find(x => +x.dataset.z === t).classList.add('good'); }
-  round++; setTimeout(ask, 1300);
+  round++; setTimeout(() => { busy = false; ask(); }, 1300);
 });
 $('#gNew').onclick = game;
 game();

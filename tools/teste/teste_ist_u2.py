@@ -4,7 +4,7 @@ L = {"viata-cotidiana": "Viața cotidiană între războaie", "marea-criza": "Ma
 A = [
  ("viata-cotidiana", "Bucureștiul interbelic era numit:", ["„Micul Paris”", "„Orașul luminilor”", "„Noua Romă”", "„Veneția Estului”"], 0, "Clădiri moderne, viață de oraș mare."),
  ("viata-cotidiana", "Charlie Chaplin a fost un celebru:", ["actor de film", "aviator", "inventator al radioului", "prim-ministru"], 0, "Cel mai cunoscut actor al lumii."),
- ("viata-cotidiana", "Primul stat european în care femeile au votat la alegerile naționale a fost:", ["Finlanda", "Franța", "Elveția", "România"], 0, "În 1906."),
+ ("viata-cotidiana", "Primul stat european în care femeile au votat la alegerile naționale a fost:", ["Finlanda", "Franța", "Elveția", "România"], 0, "Au primit dreptul de vot în 1906 și au votat în 1907."),
  ("marea-criza", "Bursa din care a pornit Marea Criză se afla pe strada:", ["Wall Street", "Champs-Élysées", "Unter den Linden", "Calea Victoriei"], 0, "New York."),
  ("marea-criza", "Președintele american care a lansat New Deal-ul a fost:", ["Woodrow Wilson", "Franklin D. Roosevelt", "Abraham Lincoln", "Herbert Hoover"], 1, "Ales în 1932."),
  ("marea-criza", "Una dintre măsurile New Deal-ului a fost:", ["angajarea șomerilor la construcții publice", "interzicerea partidelor", "colectivizarea", "închiderea școlilor"], 0, "Drumuri, poduri, baraje."),

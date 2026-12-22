@@ -1,4 +1,4 @@
-import { initPage, mountQuest, pickQuestions, $, $$, shuffle, parseNum } from './common.js';
+import { initPage, mountQuest, pickQuestions, $, $$, shuffle, parseNum, NOT_NUM } from './common.js';
 import { BANK } from '../data/bank.js';
 import { crossFormula, sub, parseFormula, gcd } from './elements.js';
 import { COL } from './draw.js';
@@ -119,7 +119,7 @@ function cntDraw() {
   const f = CNT[ci % CNT.length], parts = parseFormula(f), total = parts.reduce((s, [, n]) => s + n, 0);
   $('#countGame').innerHTML = `<p class="formula">${f}</p><div class="row"><input class="num" type="text" inputmode="numeric" aria-label="Număr total de atomi"><button class="btn" data-go>Verifică</button><button class="btn ghost" data-next>Alta</button></div><div class="fb" aria-live="polite"></div>`;
   const inp = $('#countGame input'), fb = $('#countGame .fb');
-  const go = () => { const v = parseNum(inp.value); if (isNaN(v)) return; const ok = v === total;
+  const go = () => { const v = parseNum(inp.value); if (isNaN(v)) { fb.className = 'fb'; fb.textContent = NOT_NUM(inp.value); return; } const ok = v === total;
     fb.className = 'fb ' + (ok ? 'ok' : 'no'); fb.textContent = `${ok ? 'Corect!' : 'Nu chiar.'} ${parts.map(([s, n]) => `${n} ${s}`).join(' + ')} = ${total} atomi.`; };
   $('#countGame [data-go]').onclick = go; inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); go(); } };
   $('#countGame [data-next]').onclick = () => { ci++; cntDraw(); };

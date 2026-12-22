@@ -25,13 +25,13 @@ const WHY = { pos: 'are mai puțini electroni decât protoni', neg: 'are mai mul
 $('#bins').innerHTML = BINS.map(([k, t]) => `<button class="case" data-bin="${k}" style="cursor:pointer;color:inherit;font:inherit;text-align:left;min-height:120px"><b>${t}</b><div class="picker" data-got></div></button>`).join('');
 let sel = null, errors = 0;
 shuffle(ITEMS).forEach(([s, k]) => { const b = document.createElement('button'); b.className = 'chip'; b.textContent = s; b.dataset.k = k;
-  b.onclick = e => { e.stopPropagation(); if (b.closest('[data-got]')) return; $$('#pool .chip').forEach(x => x.setAttribute('aria-pressed', x === b)); sel = b; }; $('#pool').append(b); });
+  b.onclick = () => { $$('#pool .chip').forEach(x => x.setAttribute('aria-pressed', x === b)); sel = b; }; $('#pool').append(b); });
 $$('[data-bin]').forEach(bin => bin.onclick = () => {
   const fb = $('#sortFb'); if (!sel) { fb.className = 'fb'; fb.textContent = 'Întâi apasă pe o substanță de sus, apoi pe cutie.'; return; }
-  if (sel.dataset.k === bin.dataset.bin) { sel.setAttribute('aria-pressed', false); $('[data-got]', bin).append(sel); fb.className = 'fb ok';
+  if (sel.dataset.k === bin.dataset.bin) { const got = document.createElement('span'); got.className = 'chip'; got.textContent = sel.textContent; sel.remove(); $('[data-got]', bin).append(got); fb.className = 'fb ok';
     fb.textContent = $('#pool').children.length ? `Da: ${sel.textContent} ${WHY[sel.dataset.k]}.` : `Gata, toate 12! ${errors ? `Ai greșit de ${errors} ori pe drum.` : 'Fără nicio greșeală.'}`; }
   else { errors++; fb.className = 'fb no'; fb.textContent = `Nu: ${sel.textContent} ${WHY[sel.dataset.k]}.`; sel.classList.add('shake'); const s = sel; setTimeout(() => s.classList.remove('shake'), 400); }
-  sel = null;
+  sel.setAttribute('aria-pressed', false); sel = null;
 });
 
 /* ---------- Misiunea mixtă ---------- */

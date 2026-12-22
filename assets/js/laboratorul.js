@@ -1,4 +1,4 @@
-import { initPage, mountQuest, pickQuestions, $, $$, shuffle } from './common.js';
+import { initPage, mountQuest, pickQuestions, $, $$, shuffle, parseNum, dropUnit, NOT_NUM } from './common.js';
 import { BANK } from '../data/bank.js';
 import { mountSort } from './sort.js';
 import { mountSteps } from './steps.js';
@@ -114,7 +114,8 @@ function drawCyl() {
   $('#cylIn').value = ''; $('#cylFb').textContent = '';
 }
 const cylCheck = () => {
-  const v = parseInt($('#cylIn').value, 10); if (isNaN(v)) return; const fb = $('#cylFb');
+  const s = $('#cylIn').value, v = parseNum(dropUnit(s, 'mL')), fb = $('#cylFb');
+  if (isNaN(v)) { fb.className = 'fb'; fb.textContent = NOT_NUM(s); return; }
   fb.className = 'fb ' + (v === vol ? 'ok' : 'no');
   fb.textContent = v === vol ? `Corect: ${vol} mL, citit la baza meniscului.` : `Nu chiar. Numără gradațiile mici (2 mL fiecare) de la ultimul număr mare până la baza curbei.`;
 };

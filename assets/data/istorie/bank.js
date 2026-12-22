@@ -43,7 +43,7 @@ export const BANK = {
     mcq('vc1', 'Radioul public din România a început să emită în:', ['1918', '1928', '1946', '1989'], 1, '1 noiembrie 1928.'),
     mcq('vc2', 'Primul lung-metraj cu dialoguri sincronizate a apărut în:', ['1895', '1927', '1939', '1955'], 1, '„Cântărețul de jazz”.'),
     mcq('vc3', 'Reforma agrară din România a avut loc în:', ['1921', '1866', '1945', '1938'], 0, 'Țăranii au primit pământ.'),
-    mcq('vc4', 'Femeile din România au votat prima dată la alegerile parlamentare în:', ['1918', '1923', '1946', '1989'], 2, 'Din 1929, unele votau la alegerile locale.'),
+    mcq('vc4', 'Femeile din România au votat la alegerile parlamentare în aceleași condiții ca bărbații abia în:', ['1918', '1923', '1946', '1989'], 2, 'Din 1929, unele votau la alegerile locale, iar în 1939, sub dictatura regală, au votat doar unele, trecute de 30 de ani.'),
     mcq('vc5', 'Penicilina a fost descoperită de:', ['Alexander Fleming', 'Charlie Chaplin', 'Henry Ford', 'Marie Curie'], 0, 'În 1928.'),
     tf('vc6', 'În anii 1930, majoritatea românilor trăiau la sat.', true, 'Cam patru din cinci.'),
     tf('vc7', 'Regimurile totalitare au folosit filmul pentru propagandă.', true, 'Artă, industrie și propagandă.'),

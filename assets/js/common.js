@@ -1,14 +1,14 @@
 // Comun tuturor lecțiilor: bara de progres, secțiunea activă, intrări la scroll,
 // predicții, pași, carduri, misiunea finală și scorurile salvate local.
 import { initFx } from './fx.js';
+import { parseNum, sameNum, dropUnit, NOT_NUM } from './num.js';
+export { parseNum, sameNum, dropUnit, NOT_NUM };
 // progres separat pe materie: chimie-7 → ia-chimie7, fizica-7 → ia-fizica7
 export const KEY = 'ia-' + (location.pathname.match(/\/([a-z]+)-(\d+)\/[^/]*$/)?.slice(1).join('') || 'chimie7');
 export const $ = (s, r = document) => r.querySelector(s);
 export const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 export const shuffle = a => a.map(v => [Math.random(), v]).sort((x, y) => x[0] - y[0]).map(v => v[1]);
 export const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-// Acceptă virgulă sau punct zecimal și minusul tipografic: „24,32” = 24.32, „−3” = -3
-export const parseNum = s => parseFloat(String(s).trim().replace(/\s/g, '').replace(',', '.').replace('−', '-'));
 
 export const loadProgress = () => { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { return {}; } };
 export function saveBest(lesson, score, total) {
@@ -58,8 +58,10 @@ export function initPage() {
   $$('[data-try]').forEach(b => b.onclick = () => { b.nextElementSibling.classList.add('open'); b.remove(); });
   // Răspuns numeric rapid
   $$('[data-check]').forEach(box => {
-    const inp = $('input', box), fb = $('.fb', box), ok = parseNum(box.dataset.check), tol = +(box.dataset.tol || 0.001);
-    const go = () => { const v = parseNum(inp.value); if (isNaN(v)) return; const r = Math.abs(v - ok) <= tol;
+    const inp = $('input', box), fb = $('.fb', box), ok = parseNum(box.dataset.check), tol = +(box.dataset.tol || 0.001), unit = $('.mute', box)?.textContent.trim();
+    const go = () => {
+      if (isNaN(parseNum(dropUnit(inp.value, unit)))) { fb.className = 'fb'; fb.textContent = NOT_NUM(inp.value); return; }
+      const r = sameNum(inp.value, ok, tol, unit);
       fb.className = 'fb ' + (r ? 'ok' : 'no'); fb.textContent = r ? box.dataset.yes : box.dataset.no; };
     $('button', box).onclick = go; inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); go(); } };
   });
@@ -110,7 +112,10 @@ export function mountQuest(el, lesson, getQuestions) {
       });
     } else if (c.t === 'num') {
       const inp = $('input', el), go = $('[data-go]', el);
-      const check = () => { const v = parseNum(inp.value); if (isNaN(v)) return; inp.disabled = go.disabled = true; done(Math.abs(v - c.a) <= (c.tol ?? 0.001)); };
+      const check = () => {
+        if (isNaN(parseNum(dropUnit(inp.value, c.u)))) { fb.className = 'fb'; fb.textContent = NOT_NUM(inp.value); return; }
+        inp.disabled = go.disabled = true; done(sameNum(inp.value, c.a, c.tol, c.u));
+      };
       go.onclick = check; inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); check(); } };
     } else {
       let sel = null, left = c.pairs.length, errors = 0;

@@ -1,5 +1,5 @@
 // Teste recapitulative cu notă: 5 subiecte, punctaj parțial la completare și asociere, 1 punct din oficiu.
-import { initPage, loadProgress, KEY, $, $$, esc, shuffle, parseNum } from './common.js';
+import { initPage, loadProgress, KEY, $, $$, esc, shuffle, parseNum, sameNum, dropUnit, NOT_NUM } from './common.js';
 initPage();
 const root = $('#tests'), U = root.dataset.u;
 const { TESTE } = await import(`../data/${root.dataset.dir || ''}teste-${U}.js`);
@@ -43,6 +43,9 @@ function open(i) {
   // alegere și adevărat/fals
   $$('.tq', root).forEach(el => {
     $$('.opt', el).forEach(b => b.onclick = () => { $$('.opt', el).forEach(x => x.classList.toggle('picked', x === b)); });
+    // un răspuns care nu se poate citi ca număr e semnalat înainte de predare
+    const inp = $('input', el), u = TESTE.q[el.dataset.id].u;
+    if (inp) inp.onchange = () => { $('.fb', el).textContent = inp.value.trim() && isNaN(parseNum(dropUnit(inp.value, u))) ? NOT_NUM(inp.value) : ''; };
     let blank = null;
     $$('.blank', el).forEach(b => b.onclick = () => { $$('.blank', el).forEach(x => x.classList.toggle('sel', x === b)); blank = b; });
     $$('[data-w]', el).forEach(w => w.onclick = () => { const b = blank || $$('.blank', el).find(x => !x.dataset.v); if (!b) return; b.dataset.v = w.dataset.w; b.textContent = w.dataset.w; b.classList.remove('sel'); blank = null; });
@@ -62,8 +65,8 @@ function finish() {
       $$('.opt', el).forEach(x => { x.disabled = true; if (+x.dataset.j === right) x.classList.add('right'); else if (x === p) x.classList.add('wrong'); });
       note = q.t === 'tf' ? `Afirmația e ${q.a ? 'adevărată' : 'falsă'}.` : '';
     } else if (q.t === 'num') {
-      const inp = $('input', el), v = parseNum(inp.value); inp.disabled = true;
-      f = !isNaN(v) && Math.abs(v - q.a) <= (q.tol ?? 0.001) ? 1 : 0; note = `Răspuns: ${String(q.a).replace('.', ',')}${q.u ? ' ' + q.u : ''}.`;
+      const inp = $('input', el); inp.disabled = true;
+      f = sameNum(inp.value, q.a, q.tol, q.u) ? 1 : 0; note = `Răspuns: ${String(q.a).replace('.', ',')}${q.u ? ' ' + q.u : ''}.`;
     } else if (q.t === 'fill') {
       const bl = $$('.blank', el); let ok = 0;
       bl.forEach((b, k) => { const r = b.dataset.v === q.a[k]; ok += r; b.classList.add(r ? 'good' : 'bad'); b.disabled = true; });

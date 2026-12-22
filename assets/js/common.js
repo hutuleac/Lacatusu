@@ -94,7 +94,7 @@ export function mountQuest(el, lesson, getQuestions) {
       body = `<div class="row" style="margin-top:14px"><input class="num" type="text" inputmode="decimal" autocomplete="off" aria-label="Răspuns">${c.u ? `<span class="mute">${esc(c.u)}</span>` : ''}<button class="btn" data-go>Verifică</button></div>`;
     } else {
       const R = shuffle(c.pairs.map(p => p[1]));
-      body = `<p class="mute" style="margin:0">Apasă un element din stânga, apoi perechea lui din dreapta.</p><div class="match">${c.pairs.map((p, i) => `<button class="tile sym" data-l="${i}">${esc(p[0])}</button><button class="tile" data-r="${esc(R[i])}">${esc(R[i])}</button>`).join('')}</div>`;
+      body = `<p class="mute" style="margin:0">Apasă un element din stânga, apoi perechea lui din dreapta.</p><div class="match">${c.pairs.map((p, i) => `<button class="tile${p[0].length > 8 ? '' : ' sym'}" data-l="${i}">${esc(p[0])}</button><button class="tile" data-r="${esc(R[i])}">${esc(R[i])}</button>`).join('')}</div>`;
     }
     el.innerHTML = `${locks}<p class="mute" style="margin:0">Lacătul ${qi + 1} din ${Q.length}</p><div class="qtext">${esc(c.q)}</div>${body}<div class="fb" aria-live="polite"></div><button class="btn" data-next hidden style="margin-top:12px">${qi === Q.length - 1 ? 'Vezi rezultatul' : 'Lacătul următor →'}</button>`;
     const fb = $('.fb', el), nx = $('[data-next]', el);

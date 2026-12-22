@@ -62,7 +62,7 @@ export const BANK = {
     mcq('ve3', 'Liliecii se orientează noaptea prin:', ['linia laterală', 'ecolocație', 'gropițe termosensibile', 'organul lui Jacobson'], 1, 'Ultrasunete și ecou.'),
     mcq('ve4', 'Un liliac aude ecoul după 0,02 s. La ce distanță e insecta? (v = 340 m/s)', ['6,8 m', '3,4 m', '0,34 m', '34 m'], 1, 'd = 340 · 0,02 / 2 = 3,4 m.'),
     tf('ve5', 'Bufnița își mișcă ochii în orbite la fel de ușor ca omul.', false, 'Ochii ei sunt aproape ficși; își rotește capul.'),
-    tf('ve6', 'Unii șerpi simt căldura corpului prăzii prin gropițe aflate între ochi și nări.', true, 'Ex.: șarpele cu clopoței, pitonii.'),
+    tf('ve6', 'Unii șerpi simt căldura corpului prăzii prin gropițe aflate între ochi și nări.', true, 'Ex.: șarpele cu clopoței. Pitonii au gropițe asemănătoare, dar pe buze.'),
     tf('ve7', 'Câinele are mai multe celule olfactive decât omul.', true, 'De aceea urmărește urme.'),
   ],
   oasele: [

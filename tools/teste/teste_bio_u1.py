@@ -31,7 +31,7 @@ B = [
 C = [
  ("corpul", "Toracele e despărțit de abdomen prin ___, iar vezica urinară stă în cavitatea ___.", ["diafragmă", "pelviană"], ["pelviană", "coaste", "diafragmă", "toracică"], "Diafragma; pelviană."),
  ("celula", "Celula este învelită de o ___, are citoplasmă, iar ADN-ul se află în ___.", ["membrană", "nucleu"], ["nucleu", "vacuolă", "membrană", "ribozom"], "Membrană, citoplasmă, nucleu."),
- ("celula", "La microscop, privești prin ___, iar lângă preparat se află ___. Mărirea totală este produsul măririlor lor.", ["ocular", "obiectiv"], ["obiectiv", "lamelă", "ocular", "oglindă"], "Ocularul e la ochi, obiectivul e lângă preparat."),
+ ("celula", "La microscop, lentila la care pui ochiul se numește ___, iar lentila de lângă preparat se numește ___.", ["ocular", "obiectiv"], ["obiectiv", "lamelă", "ocular", "oglindă"], "Ocular la ochi, obiectiv lângă preparat; mărirea totală e produsul măririlor lor."),
  ("functiile", "Stimulul e primit de ___, iar răspunsul îl dă ___.", ["receptor", "efector"], ["efector", "nerv", "receptor", "os"], "Receptor; efector."),
  ("functiile", "Digestia și respirația țin de funcția de ___, iar organele de simț de funcția de ___.", ["nutriție", "relație"], ["relație", "reproducere", "nutriție", "mișcare"], "Nutriție; relație."),
 ]

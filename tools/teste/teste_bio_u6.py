@@ -21,7 +21,7 @@ B = [
  ("reproducerea", "Gonadele sunt glande mixte.", True, "Gameți și hormoni."),
  ("reproducerea", "Fecundația are loc de obicei în uter.", False, "În trompa uterină."),
  ("reproducerea", "Progesteronul este un hormon produs de ovare.", True, "Alături de estrogeni."),
- ("pubertatea", "Puseul de creștere apare la pubertate.", True, "Câțiva centimetri pe an."),
+ ("pubertatea", "Puseul de creștere apare la pubertate.", True, "În anul cel mai rapid, mulți copii cresc cu 8–10 cm."),
  ("pubertatea", "Pubertatea începe la toți copiii la aceeași vârstă.", False, "Fiecare are ritmul lui."),
  ("dezvoltarea", "Placenta permite trecerea oxigenului de la mamă la făt.", True, "Și a hranei."),
  ("dezvoltarea", "Fătul respiră aer în uter.", False, "Plămânii sunt plini cu lichid."),

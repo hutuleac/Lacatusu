@@ -32,7 +32,7 @@ C = [
  ("hipofiza", "Glandele endocrine varsă ___ direct în ___.", ["hormoni", "sânge"], ["sânge", "hormoni", "canal", "urină"], "Hormoni în sânge."),
  ("tiroida", "Lipsa iodului produce ___ endemică, prevenită cu sare ___.", ["gușa", "iodată"], ["iodată", "gușa", "dulce", "acromegalia"], "Gușa; sare iodată."),
  ("suprarenalele", "Medulara suprarenalei face ___, iar corticala face ___.", ["adrenalină", "cortizol"], ["cortizol", "insulină", "adrenalină", "vasopresină"], "Adrenalina în centru, cortizolul la exterior."),
- ("pancreasul", "___ scade glicemia, iar ___ o crește.", ["insulina", "glucagonul"], ["glucagonul", "adrenalina", "insulina", "tiroxina"], "Doi hormoni cu efecte opuse."),
+ ("pancreasul", "___ scade glicemia, iar ___ o crește.", ["insulina", "glucagonul"], ["glucagonul", "vasopresina", "insulina", "oxitocina"], "Doi hormoni cu efecte opuse."),
  ("hipofiza", "Hipofiza este comandată de ___; prea mult hormon de creștere la adult produce ___.", ["hipotalamus", "acromegalie"], ["acromegalie", "hipotalamus", "cerebel", "nanism"], "Hipotalamus; acromegalie."),
 ]
 D = [

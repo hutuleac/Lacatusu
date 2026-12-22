@@ -30,7 +30,7 @@ B = [
 ]
 C = [
  ("homeostazia", "Păstrarea constantă a mediului intern se numește ___, iar răspunsul opus schimbării se numește feedback ___.", ["homeostazie", "negativ"], ["negativ", "pozitiv", "homeostazie", "digestie"], "Homeostazie; negativ."),
- ("termoreglarea", "La cald apare ___, iar la frig apar ___.", ["transpirația", "frisoanele"], ["frisoanele", "setea", "transpirația", "foamea"], "Transpirație; frisoane."),
+ ("termoreglarea", "Ca să se răcească, corpul folosește ___, iar ca să se încălzească, folosește ___.", ["transpirația", "frisoanele"], ["frisoanele", "digestia", "transpirația", "somnul"], "Transpirație; frisoane."),
  ("termoreglarea", "La frig vasele din piele se ___, iar firele de păr se ___.", ["strâmtează", "ridică"], ["ridică", "lărgesc", "strâmtează", "rup"], "Vasoconstricție; piele de găină."),
  ("reglarea", "Setea e controlată de ___, iar apa e reținută de rinichi sub acțiunea ___.", ["hipotalamus", "vasopresinei"], ["vasopresinei", "cerebel", "hipotalamus", "insulinei"], "Hipotalamus; vasopresina."),
  ("reglarea", "Reglarea ___ e rapidă, iar cea ___ e lentă și de durată.", ["nervoasă", "umorală"], ["umorală", "osoasă", "nervoasă", "musculară"], "Nervoasă; umorală."),

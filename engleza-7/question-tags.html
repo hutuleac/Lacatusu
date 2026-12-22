@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grammar: Question tags · Engleză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de engleză, clasa a VII-a: question tags, isn't it, don't you, have you, regula plus și minus, verbul auxiliar, cu laborator, sortare și exerciții scrise.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Engleză 7 <span class="crumb">/ Întrebări de confirmare</span></a>
+  <nav aria-label="Secțiuni"><a href="#laborator">Laborator</a><a href="#regula">Regula</a><a href="#alege">Potrivește</a><a href="#propozitii">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum spui „nu-i așa?” în engleză?</h1>
+      <p class="lead">Româna are o singură formă: „nu-i așa?”. Engleza o construiește de fiecare dată din <b>verbul propoziției</b>: <span lang="en" class="en">It<b>'s</b> cold, <b>isn't</b> it? You <b>can</b> swim, <b>can't</b> you?</span></p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Balanța: propoziție afirmativă cu întrebare negativă și invers"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead"><span lang="en" class="en">You live near here, … ?</span></p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span><span lang="en" class="en">isn't it</span></span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span><span lang="en" class="en">don't you</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span><span lang="en" class="en">aren't you</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> <span lang="en" class="en">live</span> e la present simple, deci <span lang="en" class="en">do</span>. Propoziția e afirmativă, întrebarea e negativă: <span lang="en" class="en">don't you?</span></p></div></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Întoarce semnul</h2>
+  <p class="lead in-view">Alege propoziția și semnul ei.</p>
+  <div id="lab"></div>
+</div></section>
+
+<section id="regula"><div class="wrap">
+  <h2 class="in-view">Trei pași</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>1. Verbul</b><span>Iei auxiliarul: <span lang="en" class="en">is, can, will, have, was</span>. Dacă nu e niciunul: <span lang="en" class="en">do, does, did</span>.</span></div>
+    <div class="case"><b>2. Semnul</b><span>Afirmativ → negativ. Negativ → afirmativ.</span></div>
+    <div class="case"><b>3. Pronumele</b><span>Înlocuiești numele: <span lang="en" class="en">Ana can sing, can't <b>she</b>?</span></span></div>
+  </div>
+  <p style="margin-top:18px">Două excepții: <span lang="en" class="en">I'm late, <b>aren't I</b>?</span> și <span lang="en" class="en">Let's go, <b>shall we</b>?</span> Dacă vocea <b>coboară</b>, doar confirmi. Dacă <b>urcă</b>, întrebi cu adevărat.</p>
+</div></section>
+
+<section id="alege"><div class="wrap">
+  <h2 class="in-view">Ce coadă are?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="propozitii"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">You like tea, isn't it?</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">You like tea, don't you?</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">She's got a dog, isn't she?</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">She's got a dog, hasn't she?</span> Aici <span lang="en" class="en">'s</span> = <span lang="en" class="en">has</span>.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">He never smiles, doesn't he?</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">He never smiles, does he?</span> <span lang="en" class="en">Never</span> e negativ.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Afirmativ + întrebare negativă și invers.</div>
+    <div>Se repetă auxiliarul: <span lang="en" class="en">is, can, will, do, does, did</span>.</div>
+    <div><span lang="en" class="en">I'm…, aren't I?</span> <span lang="en" class="en">Let's…, shall we?</span></div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="so-neither.html">Mai departe: Grammar: So / Neither / Nor →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează planificarea manualului <a href="https://catalog.manualedigitaleart.ro/art-engleza-lm1-7-2024/v1/art-engleza-lm1-7-2024.docx">Limba modernă 1. Limba engleză, clasa a VII-a, Art Klett, 2024</a>. Textele și exercițiile sunt scrise de noi.</li><li>Cambridge Dictionary: <a href="https://dictionary.cambridge.org/grammar/british-grammar/tags">tags</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/engleza/question-tags.js"></script>
+</body>
+</html>

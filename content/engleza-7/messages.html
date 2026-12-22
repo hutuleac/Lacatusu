@@ -1,0 +1,93 @@
+<!--{"gsap":true,"short":"Mesajele","desc":"Lecție interactivă de engleză, clasa a VII-a: mesaj, bilet, anunț, postare și email: cum le recunoști, șase mesaje de pus în ordine, dovezi din text și vocabular.","nav":[["tipuri","Cinci tipuri"],["citeste","Mesajele"],["potriveste","Ce e fiecare"],["ordinea","Ordinea"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum recunoști un mesaj, un anunț, o postare și un email?</h1>
+      <p class="lead">Te uiți la două lucruri: <b>cine îl citește</b> și <b>cum arată</b>. Aici ai șase mesaje amestecate. Împreună spun povestea unui baterist, dar numai dacă le pui în ordine.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Cinci tipuri de mesaje și cine le citește"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Pe un perete din școală scrie: <span lang="en" class="en">Guitar for sale. Talk to Leo, 7B.</span> Ce este?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span><span lang="en" class="en">an email</span></span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span><span lang="en" class="en">a notice</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span><span lang="en" class="en">a note</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> <span lang="en" class="en">A notice</span> = un anunț, pe care îl citește oricine trece. <span lang="en" class="en">A note</span> = un bilet lăsat cuiva anume.</p></div></div>
+  </div>
+</div></section>
+
+<section id="tipuri"><div class="wrap">
+  <h2 class="in-view">Cinci tipuri de mesaje</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b><span lang="en" class="en">a text message</span></b><span>Scurt, de pe telefon, către o persoană.</span></div>
+    <div class="case"><b><span lang="en" class="en">a note</span></b><span>Un bilet de hârtie, lăsat cuiva anume.</span></div>
+    <div class="case"><b><span lang="en" class="en">a notice</span></b><span>Un anunț pe perete, pentru oricine trece.</span></div>
+    <div class="case"><b><span lang="en" class="en">an online post</span></b><span>Pe o rețea socială, pentru mai mulți.</span></div>
+    <div class="case"><b><span lang="en" class="en">an email</span></b><span>Are subiect, salut și încheiere.</span></div>
+    <div class="case"><b>Indicii</b><span><span lang="en" class="en">From, Subject</span> → email. <span lang="en" class="en">Talk to…</span> → anunț.</span></div>
+  </div>
+</div></section>
+
+<section id="citeste"><div class="wrap">
+  <h2 class="in-view">Six messages</h2>
+  <p>Sunt amestecate. Citește-le, apoi <b>atinge propoziția</b> care răspunde la întrebare.</p>
+  <div class="readlab">
+   <div class="read" id="text">
+    <div class="mute" style="margin-top:18px"><b>1.</b> <span lang="en" class="en">From: Zoe · Subject: The school party</span></div>
+    <p lang="en"><span class="s">Hi Max, everyone loved your drumming on Friday.</span> <span class="s">We are playing at the school party on 20 May.</span> <span class="s">Can you come to an extra practice on Wednesday?</span> <span class="s">Best wishes, Zoe</span></p>
+    <div class="mute" style="margin-top:18px"><b>2.</b> <span lang="en" class="en">On the wall, near the library</span></div>
+    <p lang="en"><span class="s">The school band needs a drummer!</span> <span class="s">We practise every Friday at four in the Music room.</span> <span class="s">Talk to Zoe from 8B.</span></p>
+    <div class="mute" style="margin-top:18px"><b>3.</b> <span lang="en" class="en">On Max's phone</span></div>
+    <p lang="en"><span class="s">Yes, we are!</span> <span class="s">Come to the Music room this Friday and bring your drumsticks.</span></p>
+    <div class="mute" style="margin-top:18px"><b>4.</b> <span lang="en" class="en">On paper, on the kitchen table</span></div>
+    <p lang="en"><span class="s">Mum, I've gone to the extra band practice.</span> <span class="s">I'll be back at six.</span> <span class="s">Love, Max</span></p>
+    <div class="mute" style="margin-top:18px"><b>5.</b> <span lang="en" class="en">On Zoe's phone</span></div>
+    <p lang="en"><span class="s">Hi Zoe, I saw your notice near the library.</span> <span class="s">Are you still looking for a drummer?</span></p>
+    <div class="mute" style="margin-top:18px"><b>6.</b> <span lang="en" class="en">On Max's profile, 23 likes</span></div>
+    <p lang="en"><span class="s">First practice with the band today!</span> <span class="s">My arms hurt, but I've never had so much fun.</span></p>
+   </div>
+   <div class="ask-box" id="dovezi"></div>
+  </div>
+</div></section>
+
+<section id="potriveste"><div class="wrap">
+  <h2 class="in-view">Ce fel de mesaj e fiecare?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="ordinea"><div class="wrap">
+  <h2 class="in-view">Pune povestea în ordine</h2>
+  <p>Caută legăturile: <span lang="en" class="en">your notice</span> vine după anunț, iar <span lang="en" class="en">Yes, we are!</span> răspunde la o întrebare.</p>
+  <div id="ordine" style="margin-top:18px"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><span lang="en" class="en">a notice</span> = o notiță</span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">a notice</span> = un anunț. O notiță sau un bilet: <span lang="en" class="en">a note</span>.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">I send you a mail yesterday.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">I sent you an email yesterday.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span>Alegi după un singur cuvânt.</span></div><div class="b"><small>Corect</small><span>Te uiți cine scrie, cui scrie și cum arată mesajul.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="en" class="en">text message, note, notice, online post, email</span>.</div>
+    <div>Întreabă-te: cine îl citește și cum arată?</div>
+    <div>La ordine, caută cuvintele care trimit la mesajul dinainte.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>

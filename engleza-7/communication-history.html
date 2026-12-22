@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Culture: Communication through history · Engleză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de engleză, clasa a VII-a: text de citit despre istoria comunicării, de la pictura rupestră la SMS, cu titluri de paragraf, axa timpului pe un ceas de 24 de ore și ordine cronologică.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Engleză 7 <span class="crumb">/ Istoria mesajelor</span></a>
+  <nav aria-label="Secțiuni"><a href="#cuvinte">Cuvinte</a><a href="#citeste">Textul</a><a href="#titluri">Titlurile</a><a href="#ceas">Ceasul</a><a href="#ordinea">Ordinea</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum s-a ajuns de la pictura din peșteră la mesajul de azi?</h1>
+      <p class="lead">Zeci de mii de ani, oamenii au comunicat fără să scrie. Scrisul are puțin peste <b>5 000 de ani</b>, iar mesajul de pe telefon e mai tânăr decât părinții multora dintre voi.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Cinci momente: semnul pictat, scrisul pe lut, tiparul, telefonul, primul SMS"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Când a fost trimis primul SMS din lume?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span>În 1972</span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span>În 1992</span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span>În 2012</span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Pe 3 decembrie 1992. Textul era <span lang="en" class="en">Merry Christmas</span>.</p></div></div>
+  </div>
+</div></section>
+
+<section id="cuvinte"><div class="wrap">
+  <h2 class="in-view">Cuvintele de care ai nevoie</h2>
+  <div id="carti"></div>
+</div></section>
+
+<section id="citeste"><div class="wrap">
+  <h2 class="in-view">From cave walls to text messages</h2>
+  <p>Citește o dată tot, apoi <b>atinge propoziția</b> care răspunde la întrebare.</p>
+  <div class="readlab">
+   <div class="read" id="text">
+    <p lang="en"><span class="s">The oldest messages have no words.</span> <span class="s">In the Altamira cave in Spain, people painted animals on the walls, and the oldest sign there is about 36,000 years old.</span> <span class="s">We don't know exactly what the artists wanted to say, but we can still enjoy their pictures.</span></p>
+    <p lang="en"><span class="s">Writing began more than 5,000 years ago in Mesopotamia, where people pressed signs into wet <span class="term" tabindex="0" data-tip="lut">clay</span>.</span> <span class="s">In Egypt, people wrote on papyrus, a material made from a plant.</span> <span class="s">Few people could read or write, so scribes wrote documents for the others.</span></p>
+    <p lang="en"><span class="s">The first paper came from China.</span> <span class="s">The oldest printed book with an exact date is also Chinese: it was printed on 11 May 868.</span> <span class="s">In Europe, most books were copied by hand until about 1450, when Johannes Gutenberg started printing with metal letters.</span></p>
+    <p lang="en"><span class="s">After that, messages became faster and faster.</span> <span class="s">In 1876, Alexander Graham Bell used his new telephone to call his assistant, who was in another room.</span> <span class="s">On 3 December 1992, an engineer sent the first text message, and it said "Merry Christmas".</span> <span class="s">Today a message can travel around the world in seconds.</span></p>
+   </div>
+   <div class="ask-box" id="dovezi"></div>
+  </div>
+</div></section>
+
+<section id="titluri"><div class="wrap">
+  <h2 class="in-view">Ce titlu are fiecare paragraf?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="ceas"><div class="wrap">
+  <h2 class="in-view">Toată istoria scrisului, într-o singură zi</h2>
+  <p>Imaginează-ți că primul scris a apărut la miezul nopții, iar acum e miezul nopții următoare. Mută glisorul: la ce oră apare fiecare invenție?</p>
+  <div class="lab" style="margin-top:18px">
+    <div class="figure"><svg id="zi" viewBox="0 0 400 260" role="img" aria-label="Un cadran de 24 de ore cu invențiile comunicării"></svg></div>
+    <div class="ctrl">
+      <label for="ev">Invenția</label><input type="range" id="ev" min="0" max="5" step="1" value="0">
+      <div class="def" id="ziTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="ordinea"><div class="wrap">
+  <h2 class="in-view">Pune-le în ordine</h2>
+  <p>De la cel mai vechi la cel mai nou.</p>
+  <div id="ordine" style="margin-top:18px"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">five thousands years</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">five thousand years</span>. După un număr, <span lang="en" class="en">thousand</span> nu primește -s.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">in 3 December</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">on 3 December</span>, dar <span lang="en" class="en">in 1992</span>.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><span lang="en" class="en">library</span> = librărie</span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">a library</span> = o bibliotecă. Librăria e <span lang="en" class="en">a bookshop</span>.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Pictură, scris, tipar, telefon, SMS.</div>
+    <div><span lang="en" class="en">in</span> + an, <span lang="en" class="en">on</span> + zi: <span lang="en" class="en">in 1876</span>, <span lang="en" class="en">on 3 December 1992</span>.</div>
+    <div><span lang="en" class="en">a scribe</span> = o persoană care scria documente.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="web-page-advice.html">Mai departe: Writing: A web page giving advice →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează planificarea manualului <a href="https://catalog.manualedigitaleart.ro/art-engleza-lm1-7-2024/v1/art-engleza-lm1-7-2024.docx">Limba modernă 1. Limba engleză, clasa a VII-a, Art Klett, 2024</a>. Textele și exercițiile sunt scrise de noi.</li><li><a href="https://en.wikipedia.org/wiki/Cave_of_Altamira">Wikipedia, Cave of Altamira</a> (datarea cu uraniu-toriu a celui mai vechi semn: A. W. G. Pike și colab., Science, 2012).</li><li><a href="https://en.wikipedia.org/wiki/Cuneiform">Wikipedia, Cuneiform</a>, <a href="https://en.wikipedia.org/wiki/Diamond_Sutra">Wikipedia, Diamond Sutra</a>, <a href="https://en.wikipedia.org/wiki/Johannes_Gutenberg">Wikipedia, Johannes Gutenberg</a>.</li><li><a href="https://en.wikipedia.org/wiki/Alexander_Graham_Bell">Wikipedia, Alexander Graham Bell</a>, <a href="https://en.wikipedia.org/wiki/Ray_Tomlinson">Wikipedia, Ray Tomlinson</a> (emailul, 1971), <a href="https://en.wikipedia.org/wiki/SMS">Wikipedia, SMS</a>.</li><li>Pe ceasul de 24 de ore, începutul scrisului e pus la 3300 î.Hr., o dată aproximativă.</li></ul></div></footer>
+<script type="module" src="../assets/js/engleza/communication-history.js"></script>
+</body>
+</html>

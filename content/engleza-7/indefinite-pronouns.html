@@ -1,0 +1,80 @@
+<!--{"gsap":true,"short":"someone, anyone","desc":"Lecție interactivă de engleză, clasa a VII-a: pronumele nehotărâte everyone, someone, no one, anyone, something, nothing, anywhere, cu laborator, joc de sortare și exerciții scrise.","nav":[["tabel","Laborator"],["reguli","Regula"],["alege","some, any, no"],["scrie","Scrie"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Care e diferența dintre „someone”, „anyone” și „no one”?</h1>
+      <p class="lead">Sunt cuvinte făcute din două piese. Prima piesă spune <b>cât</b>: <span lang="en" class="en">every-, some-, no-, any-</span>. A doua spune <b>ce</b>: <span lang="en" class="en">-one</span> e o persoană, <span lang="en" class="en">-thing</span> e un lucru, <span lang="en" class="en">-where</span> e un loc.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Patru oameni: toți, cineva, nimeni, oricare"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Cum spui „Nimeni nu știe răspunsul”?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span><i lang="en">Nobody doesn't know the answer.</i></span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span><span lang="en" class="en">Nobody knows the answer.</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span><i lang="en">Anybody knows the answer.</i></span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> În română pui două negații: „nimeni nu”. În engleză pui <b>una singură</b>: <span lang="en" class="en">nobody</span> e deja negativ.</p></div></div>
+  </div>
+</div></section>
+
+<section id="tabel"><div class="wrap">
+  <h2 class="in-view">Combină piesele</h2>
+  <p class="lead in-view">Alege începutul și sfârșitul.</p>
+  <div class="panel">
+    <div class="seg" id="inceput" role="group" aria-label="Începutul"><button data-v="0">every-</button><button data-v="1" aria-pressed="true">some-</button><button data-v="2">no-</button><button data-v="3">any-</button></div>
+    <div class="seg" id="sfarsit" role="group" aria-label="Sfârșitul" style="margin-top:14px"><button data-v="0" aria-pressed="true">-one</button><button data-v="1">-thing</button><button data-v="2">-where</button></div>
+    <div class="def" id="indTxt" aria-live="polite"></div>
+  </div>
+  <p style="margin-top:16px"><span lang="en" class="en">Someone</span> și <span lang="en" class="en">somebody</span> înseamnă același lucru. La fel: <span lang="en" class="en">everyone / everybody</span>, <span lang="en" class="en">no one / nobody</span>, <span lang="en" class="en">anyone / anybody</span>.</p>
+</div></section>
+
+<section id="reguli"><div class="wrap">
+  <h2 class="in-view">Trei reguli</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Verbul e la singular</b><span><span lang="en" class="en">Everyone <b>is</b> here.</span> Ca „toată lumea este”.</span></div>
+    <div class="case"><b>O singură negație</b><span><span lang="en" class="en">I can't see <b>anything</b></span> sau <span lang="en" class="en">I can see <b>nothing</b></span>. Niciodată amândouă.</span></div>
+    <div class="case"><b>some în oferte</b><span><span lang="en" class="en">Would you like something to drink?</span> E întrebare, dar oferi ceva.</span></div>
+  </div>
+  <p style="margin-top:18px">De obicei, <span lang="en" class="en">some-</span> stă în propoziții afirmative, iar <span lang="en" class="en">any-</span> în negații și întrebări. Într-o propoziție afirmativă, <span lang="en" class="en">any-</span> înseamnă „oricare”: <span lang="en" class="en">Anyone can learn to swim.</span></p>
+</div></section>
+
+<section id="alege"><div class="wrap">
+  <h2 class="in-view">some-, any- sau no-?</h2>
+  <p>Care început intră în spațiu?</p>
+  <div id="sort" style="margin-top:18px"></div>
+</div></section>
+
+<section id="scrie"><div class="wrap">
+  <h2 class="in-view">Acum scrii tu</h2>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">I don't know nothing.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">I don't know anything.</span> sau <span lang="en" class="en">I know nothing.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">Everyone are happy.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">Everyone is happy.</span> Verbul e la singular.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">There is anything in my shoe.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">There is something in my shoe.</span> Afirmativ: <span lang="en" class="en">some-</span>.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="en" class="en">every-</span> toți, <span lang="en" class="en">some-</span> cineva sau ceva, <span lang="en" class="en">no-</span> nimeni sau nimic, <span lang="en" class="en">any-</span> în negații și întrebări.</div>
+    <div>Verbul după ele e la <b>singular</b>.</div>
+    <div>O singură negație în propoziție.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>

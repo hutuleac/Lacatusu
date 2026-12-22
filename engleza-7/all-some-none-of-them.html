@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grammar: all / some / none / any of them · Engleză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de engleză, clasa a VII-a: all of them, some of them, none of them și any of them, cu laborator de numărat, sortare, propoziții de construit și exerciții scrise.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Engleză 7 <span class="crumb">/ all / none of them</span></a>
+  <nav aria-label="Secțiuni"><a href="#laborator">Laborator</a><a href="#regula">Regula</a><a href="#alege">Cât din grup?</a><a href="#propozitii">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Toți, unii, niciunul: cum spui asta despre un grup?</h1>
+      <p class="lead">Ai pomenit deja grupul: <span lang="en" class="en">There are six caps.</span> Acum spui ceva despre o parte din el: <span lang="en" class="en">Some <b>of them</b> are red.</span> Cuvintele <span lang="en" class="en">of them</span> înseamnă „din ele”.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Cinci cercuri: toate colorate, unele colorate, niciunul colorat"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Sunt cinci întrebări la test. Ai răspuns la zero. Cum spui?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span><span lang="en" class="en">I answered all of them.</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">B</span><span><span lang="en" class="en">I answered some of them.</span></span></button>
+      <button class="opt" data-ok="1"><span class="k">C</span><span><span lang="en" class="en">I answered none of them.</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> <span lang="en" class="en">None of them</span> = niciuna dintre ele. Verbul rămâne afirmativ: <span lang="en" class="en">answered</span>.</p></div></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Colorează șepcile</h2>
+  <p class="lead in-view">Atinge șepcile. Vezi cum se schimbă propoziția.</p>
+  <div class="panel">
+    <div class="picker" id="sepci" role="group" aria-label="Șase șepci"></div>
+    <div class="def" id="sepciTxt" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section id="regula"><div class="wrap">
+  <h2 class="in-view">Când folosești fiecare</h2>
+  <div class="scroll-x"><table class="tbl">
+    <tr><th></th><th>Înseamnă</th><th>Exemplu</th></tr>
+    <tr><td><span lang="en" class="en">all of them</span></td><td>toți, toate</td><td><span lang="en" class="en">We made ten cakes. We ate all of them.</span></td></tr>
+    <tr><td><span lang="en" class="en">some of them</span></td><td>unii, unele</td><td><span lang="en" class="en">I have many games. Some of them are old.</span></td></tr>
+    <tr><td><span lang="en" class="en">none of them</span></td><td>niciunul, niciuna</td><td><span lang="en" class="en">I tried four keys. None of them worked.</span></td></tr>
+    <tr><td><span lang="en" class="en">any of them</span></td><td>vreunul, în negații și întrebări</td><td><span lang="en" class="en">I don't know any of them.</span></td></tr>
+  </table></div>
+  <p style="margin-top:16px">Dacă verbul are deja <span lang="en" class="en">not</span>, folosești <span lang="en" class="en">any</span>: <span lang="en" class="en">I didn't answer <b>any</b> of them</span>. Înseamnă același lucru cu <span lang="en" class="en">I answered <b>none</b> of them</span>.</p>
+  <p>După <span lang="en" class="en">of</span> poate veni și un substantiv cu <span lang="en" class="en">the</span> sau <span lang="en" class="en">my</span>: <span lang="en" class="en">all of the pupils</span>, <span lang="en" class="en">some of my friends</span>.</p>
+</div></section>
+
+<section id="alege"><div class="wrap">
+  <h2 class="in-view">Cât din grup?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="propozitii"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrie"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">I didn't see none of them.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">I didn't see any of them.</span> O singură negație.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">some of they</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">some of them</span>. După <span lang="en" class="en">of</span>: <span lang="en" class="en">us, you, them</span>.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">all of pupils</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">all of the pupils</span> sau <span lang="en" class="en">all pupils</span>.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>all</b> = toți, <b>some</b> = unii, <b>none</b> = niciunul.</div>
+    <div>Cu <span lang="en" class="en">not</span>: <b>any of them</b>.</div>
+    <div>Grupul trebuie pomenit înainte: altfel nu știm cine e <span lang="en" class="en">them</span>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="messages.html">Mai departe: Reading: Messages, notes, posts and emails →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează planificarea manualului <a href="https://catalog.manualedigitaleart.ro/art-engleza-lm1-7-2024/v1/art-engleza-lm1-7-2024.docx">Limba modernă 1. Limba engleză, clasa a VII-a, Art Klett, 2024</a>. Textele și exercițiile sunt scrise de noi.</li><li>Cambridge Dictionary: <a href="https://dictionary.cambridge.org/dictionary/english/none">none</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/engleza/all-some-none-of-them.js"></script>
+</body>
+</html>

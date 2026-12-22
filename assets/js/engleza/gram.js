@@ -21,3 +21,26 @@ export const checkEmail = t => [
   ['Încheierea: *Write soon* / *Best wishes* / *Take care*', /(write (back )?soon|best wishes|take care|see you|love,|bye|all the best)/i.test(t)],
   [`Între 60 și 100 de cuvinte (acum: ${words(t)})`, words(t) >= 60 && words(t) <= 100],
 ];
+// câți din grup: k din n
+export const quant = (k, n) => (k === 0 ? 'none' : k === n ? 'all' : 'some') + ' of them';
+// pronumele nehotărât: every, some, no, any + one, thing, where
+export const indef = (a, b) => a === 'no' && b === 'one' ? 'no one' : a + b;
+// verb frazal + obiect: ordinile corecte. sep: se poate despărți; pron: obiectul e pronume
+export const phrasal = (v, p, o, sep, pron) => !sep ? [`${v} ${p} ${o}`] : pron ? [`${v} ${o} ${p}`] : [`${v} ${p} ${o}`, `${v} ${o} ${p}`];
+// anul (negativ = î.Hr.) pus pe un ceas de 24 de ore care începe la a0 și se termină la a1; anul 0 nu există
+export const dayTime = (a, a0, a1) => {
+  const y = x => x < 0 ? x + 1 : x, m = Math.min(Math.floor((y(a) - y(a0)) / (y(a1) - y(a0)) * 1440), 1440);
+  return `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+};
+// ce are și ce nu are încă o pagină cu sfaturi
+export const checkAdvice = t => {
+  const L = t.split('\n').map(x => x.trim()).filter(Boolean), n = words(t);
+  return [
+    ['Un titlu scurt, pe primul rând', L.length > 1 && words(L[0]) <= 10],
+    ['Patru puncte, fiecare pe rândul lui, cu semnul exclamării: *Be polite!*', L.slice(1).filter(x => /!$/.test(x) && words(x) <= 8).length >= 4],
+    ['Ce să nu faci: *Don\'t …* sau *Never …*', /\b(don['’]t|do not|never)\b/i.test(t)],
+    ['Un sfat cu *Make sure you …*, *You should …* sau *You had better …*', /\b(make sure|should|had better|you['’]d better|ought to)\b/i.test(t)],
+    ['Un adverb: *always*, *carefully*, *politely*…', /\b(always|carefully|politely|quickly|slowly|clearly|calmly|quietly)\b/i.test(t)],
+    [`Între 80 și 120 de cuvinte (acum: ${n})`, n >= 80 && n <= 120],
+  ];
+};

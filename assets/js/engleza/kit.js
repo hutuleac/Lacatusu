@@ -140,3 +140,28 @@ export function mountWrite(root, Q) {
     $('button', b).onclick = go; inp.onkeydown = ev => { if (ev.key === 'Enter') { ev.preventDefault(); go(); } };
   });
 }
+
+// Pune în ordine: O = texte în engleză sau [text, indiciu], în ordinea corectă
+export function mountSeq(root, O, hint, done = 'Toate sunt în ordine.') {
+  const start = () => {
+    let k = 0;
+    root.innerHTML = `<div class="opts">${shuffle(O.map((_, i) => i)).map(i => `<button class="opt" data-i="${i}"><span class="k">·</span><span lang="en">${esc([].concat(O[i])[0])}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div>`;
+    const fb = $('.fb', root);
+    $$('.opt', root).forEach(b => b.onclick = () => {
+      if (+b.dataset.i !== k) { b.classList.add('wrong'); setTimeout(() => b.classList.remove('wrong'), 700); return feed(fb, false, `Nu încă. ${T([].concat(O[k])[1] || hint)}`); }
+      k++; b.disabled = true; b.classList.add('right'); $('.k', b).textContent = k; feed(fb, true, k < O.length ? 'Da. Ce urmează?' : `${esc(done)} <button class="btn ghost">Încă o dată</button>`);
+      if (k === O.length) $('button', fb).onclick = start;
+    });
+  };
+  start();
+}
+
+// Text lung scris de copil: se salvează pe dispozitiv, iar lista check(text) = [[cerință, îndeplinită?], ...] se bifează singură
+export function mountDraft(area, list, key, check) {
+  try { area.value = localStorage.getItem(key) || ''; } catch {}
+  const draw = () => {
+    list.innerHTML = check(area.value).map(([t, ok]) => `<li class="${ok ? 'ok' : ''}"><span aria-hidden="true">${ok ? '✓' : '○'}</span> ${mark(t)}<span class="sr">${ok ? ' (gata)' : ' (lipsește)'}</span></li>`).join('');
+    try { localStorage.setItem(key, area.value); } catch {}
+  };
+  area.oninput = draw; draw();
+}

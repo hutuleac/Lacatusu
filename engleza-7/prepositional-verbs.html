@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grammar: Prepositional verbs · Engleză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de engleză, clasa a VII-a: verbe cu prepoziție, listen to, wait for, look for, look after, believe in, depend on, explain to, cu laboratorul lui look, sortare și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Engleză 7 <span class="crumb">/ Verbe cu prepoziție</span></a>
+  <nav aria-label="Secțiuni"><a href="#regula">Regula</a><a href="#verbe">Verbele</a><a href="#look">look + ?</a><a href="#alege">to, for, on</a><a href="#propozitii">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce „listen to music”, nu „listen music”?</h1>
+      <p class="lead">În română asculți muzica, direct. În engleză, <b>listen</b> are nevoie de un cuvânt de legătură: <span lang="en" class="en">listen <b>to</b> music</span>. Verbul și prepoziția se învață împreună, ca un singur cuvânt.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Verbul listen, prepoziția to și obiectul music se leagă ca trei piese"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Cum spui „Aștept autobuzul”?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span><i lang="en">I'm waiting the bus.</i></span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span><span lang="en" class="en">I'm waiting for the bus.</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span><i lang="en">I'm waiting the bus for.</i></span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> <span lang="en" class="en">wait for</span>: prepoziția stă imediat înaintea lucrului pe care îl aștepți.</p></div></div>
+  </div>
+</div></section>
+
+<section id="regula"><div class="wrap">
+  <h2 class="in-view">Verb + prepoziție + ce urmează</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Nu se despart</b><span><span lang="en" class="en">I'm looking <b>for my keys</b>.</span> Obiectul vine după prepoziție, chiar dacă e pronume: <span lang="en" class="en">looking for them</span>.</span></div>
+    <div class="case"><b>După prepoziție: -ing</b><span><span lang="en" class="en">I'm thinking <b>of joining</b> the band.</span></span></div>
+    <div class="case"><b>În întrebare</b><span>Prepoziția rămâne la sfârșit: <span lang="en" class="en">What are you looking <b>for</b>?</span></span></div>
+  </div>
+</div></section>
+
+<section id="verbe"><div class="wrap">
+  <h2 class="in-view">Zece verbe de știut</h2>
+  <div id="carti"></div>
+</div></section>
+
+<section id="look"><div class="wrap">
+  <h2 class="in-view">Un verb, trei prepoziții</h2>
+  <p class="lead in-view">Schimbă prepoziția și vezi ce face Ana.</p>
+  <div class="lab">
+    <div class="figure"><svg id="lookSvg" viewBox="0 0 400 200" role="img" aria-label="Ana și pisica: o privește, o caută sau are grijă de ea"></svg></div>
+    <div class="ctrl">
+      <div class="seg" id="lookPrep" role="group" aria-label="Prepoziția"><button data-v="0" aria-pressed="true">at</button><button data-v="1">for</button><button data-v="2">after</button></div>
+      <div class="def" id="lookTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="alege"><div class="wrap">
+  <h2 class="in-view">to, for sau on?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="propozitii"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrie"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">It depends of the weather.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">It depends on the weather.</span> În română „depinde de”, în engleză <span lang="en" class="en">on</span>.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">Explain me this word.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">Explain this word to me.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">I'm thinking of go home.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">I'm thinking of going home.</span></span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Verbul se învață cu prepoziția lui: <span lang="en" class="en">listen to, wait for, believe in</span>.</div>
+    <div>Obiectul vine <b>după</b> prepoziție.</div>
+    <div>După prepoziție, verbul are <b>-ing</b>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="phrasal-verbs.html">Mai departe: Grammar: Phrasal verbs →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează planificarea manualului <a href="https://catalog.manualedigitaleart.ro/art-engleza-lm1-7-2024/v1/art-engleza-lm1-7-2024.docx">Limba modernă 1. Limba engleză, clasa a VII-a, Art Klett, 2024</a>. Textele și exercițiile sunt scrise de noi.</li><li>Cambridge Dictionary: <a href="https://dictionary.cambridge.org/grammar/british-grammar/phrasal-verbs-and-multi-word-verbs">phrasal verbs and multi-word verbs</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/engleza/prepositional-verbs.js"></script>
+</body>
+</html>

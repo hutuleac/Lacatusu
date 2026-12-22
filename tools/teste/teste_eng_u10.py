@@ -29,7 +29,7 @@ B = [
  ("silver-lining", "*Every cloud has a silver lining* e o expresie optimistă.", True, "Și în necaz e ceva bun."),
 ]
 C = [
- ("future-continuous", "This time tomorrow I'll ___ sitting on a plane. My sister will be ___ next to me, and Mum ___ be reading, because she's staying at home.", ["be", "sleeping", "won't"], ["be", "sleeping", "won't", "being", "sleep"], "*will be* + -ing; negativ, *won't*."),
+ ("future-continuous", "This time tomorrow I'll ___ sitting on a plane. My sister will be ___ next to me, but Mum ___ be flying with us, because she's staying at home.", ["be", "sleeping", "won't"], ["be", "sleeping", "won't", "being", "sleep"], "*will be* + -ing; negativ, *won't*."),
  ("future-feelings", "Our trip is on Friday! I can't ___ to see the sea. Leo is a bit nervous ___ the boat, but he's looking ___ to the food.", ["wait", "about", "forward"], ["wait", "about", "forward", "of", "waiting"], "Trei expresii despre viitor."),
  ("cheering-up", "– What's the ___? – My cat is ill. – Oh, I'm ___ to hear that. ___ don't we make her a soft bed?", ["matter", "sorry", "Why"], ["matter", "sorry", "Why", "mind", "How"], "Întrebi, înțelegi, propui."),
  ("about-to", "I'm just about ___ leave, Mum! I'm ___ to the library, and then I'm meeting Ana. She was on the point ___ going without me!", ["to", "off", "of"], ["to", "off", "of", "at", "for"], "Trei expresii pentru plecare."),
@@ -43,7 +43,7 @@ D = [
  ("strange-laws", "Potrivește cuvântul cu sensul lui.", ["lonely", "stolen", "a guinea pig"], ["singur și trist", "furat", "un cobai"], ["furat", "un cobai", "un porc", "singur și trist"], "În engleză", "În română", "Un porc: *a pig*.", "l"),
 ]
 E_ = [
- ("w", "future-continuous", "*At ten tomorrow, I'll be … (write) a test.*", ["writing", "At ten tomorrow, I'll be writing a test."], "Fără *e*, un singur *t*."),
+ ("w", "future-continuous", "*At ten tomorrow, I'll be … (take) a test.*", ["taking", "At ten tomorrow, I'll be taking a test."], "*take* pierde *e*."),
  ("w", "future-continuous", "Completează cu un cuvânt: *Will you … using your bike this afternoon?*", ["be", "Will you be using your bike this afternoon?"], "*Will … be* + -ing."),
  ("w", "about-to", "Completează cu un cuvânt: *Hurry up! The shop is … to close.*", ["about", "going", "The shop is about to close.", "The shop is going to close."], "Gata-gata."),
  ("w", "future-feelings", "*I'm looking forward to … (meet) your family.*", ["meeting", "I'm looking forward to meeting your family."], "-ing."),

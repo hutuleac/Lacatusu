@@ -13,7 +13,7 @@ mountEvidence($('#text'), $('#dovezi'), [
 ]);
 mountSort($('#sort'), {
   bins: [['b', 'European bison'], ['c', 'California condor'], ['o', 'Arabian oryx']],
-  items: [['It is very heavy.', 'b', 'Cel mai greu animal sălbatic de uscat din Europa.'], ['Some of them live in Romania.', 'b', 'În Carpați.'], ['It can fly.', 'c', 'E o pasăre uriașă.'], ['Only 27 were left in 1987.', 'c', '27 în toată lumea.'], ['It lives in the desert.', 'o', 'O antilopă de deșert.'], ['It returned to Oman.', 'o', 'După zece ani.']],
+  items: [['It is very heavy.', 'b', 'Cel mai greu animal sălbatic de uscat din Europa.'], ['Some of them live in Romania.', 'b', 'În Carpați.'], ['It can fly.', 'c', 'E o pasăre uriașă.'], ['Only 27 were left in 1987.', 'c', '27 în toată lumea.'], ['It lives in the desert.', 'o', 'O antilopă de deșert.'], ['It returned to Oman.', 'o', 'În anii 1980.']],
 });
 mountOrder($('#ordine'), [
   { ro: 'Animalul ăsta aproape a dispărut.', w: ['This animal', 'nearly', 'disappeared'], x: ['near'], e: '*nearly* = aproape; *near* = lângă.' },

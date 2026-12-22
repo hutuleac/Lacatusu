@@ -30,7 +30,7 @@ export const U8 = {
     mcq('ul1', '*Unless* înseamnă:', ['dacă', 'dacă nu', 'până când', 'pentru că'], 1, '*if … not*'),
     men('ul2', 'Completează: *We\'ll go out unless it ….*', ["doesn't rain", 'rains', 'will rain', 'raining'], 1, 'Prezent, afirmativ.'),
     men('ul3', 'Ce înseamnă la fel cu *Unless you hurry, you\'ll miss it*?', ["If you hurry, you'll miss it.", "If you don't hurry, you'll miss it.", "When you hurry, you'll miss it.", "If you'll hurry, you miss it."], 1, '*unless* = *if … not*.'),
-    men('ul4', 'Completează: *I\'ll be happy … you come!*', ['unless', 'if', 'until', 'during'], 1, 'Dacă vii, mă bucur.'),
+    men('ul4', 'Completează: *Please come! I\'ll be very happy … you do.*', ['unless', 'if', 'so', 'during'], 1, 'Dacă vii, mă bucur.'),
     men('ul5', 'Completează: *Don\'t phone me … it\'s urgent.*', ['unless', 'if', 'because', 'so'], 0, 'Decât dacă e urgent.'),
     tf('ul6', 'După *unless* pui de obicei un verb negativ.', false, 'Negația e deja în *unless*.'),
     tf('ul7', '*I won\'t eat it unless I\'m hungry*: mănânc doar dacă mi-e foame.', true, 'Exact.'),

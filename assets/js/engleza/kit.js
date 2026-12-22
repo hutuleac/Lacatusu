@@ -13,7 +13,8 @@ export const seg = (id, on) => $$(`#${id} button`).forEach(b => b.onclick = () =
 });
 export const val = id => +$(`#${id} [aria-pressed=true]`).dataset.v;
 // casetă cu text, în SVG
-export const box = (x, y, w, t, c, h = 38, s = 16) => `<rect x="${x - w / 2}" y="${y - h / 2}" width="${w}" height="${h}" rx="12" fill="${c}"/><text x="${x}" y="${y + s * .36}" text-anchor="middle" font-size="${s}" font-weight="800" fill="#0b1020">${t}</text>`;
+const fit = (t, w, s) => Math.min(s, +((w - 12) / (t.length * .56)).toFixed(1)); // textul lung se micșorează cât să încapă
+export const box = (x, y, w, t, c, h = 38, m = 16, s = fit(t, w, m)) => `<rect x="${x - w / 2}" y="${y - h / 2}" width="${w}" height="${h}" rx="12" fill="${c}"/><text x="${x}" y="${y + s * .36}" text-anchor="middle" font-size="${s}" font-weight="800" fill="#0b1020">${t}</text>`;
 // slugs: lecțiile din care vin întrebările (la recapitulare, toată unitatea)
 export function lesson(slug, n = 7, slugs = [slug]) {
   initPage(); initSay('en');

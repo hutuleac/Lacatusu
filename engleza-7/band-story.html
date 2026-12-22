@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Writing: The story of your favourite band · Engleză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de engleză, clasa a VII-a: cum scrii povestea unei formații, începutul, problema, momentul bun și prezentul, past simple și present perfect continuous, cu model și verificare automată.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Engleză 7 <span class="crumb">/ Povestea unei formații</span></a>
+  <nav aria-label="Secțiuni"><a href="#model">Modelul</a><a href="#ordinea-povestii">Ordinea</a><a href="#timpul">Ce timp?</a><a href="#scrie">Povestea ta</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum spui povestea unei formații în două minute?</h1>
+      <p class="lead">Orice formație are aceeași poveste în patru pași: <b>cum au început</b>, <b>ce n-a mers</b>, <b>momentul lor</b> și <b>ce fac acum</b>. Numai detaliile o fac a ta.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Povestea unei formații în patru pași: începutul, problema, momentul, acum"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Formația s-a format în 2022 și cântă și azi. Cum spui?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span><span lang="en" class="en">They play together since 2022.</span></span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span><span lang="en" class="en">They have been playing together since 2022.</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span><span lang="en" class="en">They played together since 2022.</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> A început în trecut și încă ține: <span lang="en" class="en">have been playing</span>.</p></div></div>
+  </div>
+</div></section>
+
+<section id="model"><div class="wrap">
+  <h2 class="in-view">Un model</h2>
+  <div class="panel read" lang="en" id="modelText">
+    <p><b>The Wet Socks</b></p>
+    <p>The Wet Socks are a band from Galați. They have been playing together since 2022, when three friends met at a bus stop in the rain.</p>
+    <p>At first they had only one guitar and no drums, so Vlad played on a kitchen pot. The neighbours weren't happy, and the band had to find another place.</p>
+    <p>Then their luck changed. In 2024 they won a competition for young bands, and more than 300 people sang with them.</p>
+    <p>They have written twelve songs so far, and they are working on their first album. Listen to "Rain on Monday": it's my favourite!</p>
+  </div>
+  <p style="margin-top:18px"><span lang="en" class="en">Past simple</span> pentru ce s-a întâmplat, <span lang="en" class="en">present perfect</span> pentru ce ține până azi: <span lang="en" class="en">They have been playing since 2022.</span></p>
+</div></section>
+
+<section id="ordinea-povestii"><div class="wrap">
+  <h2 class="in-view">Pune povestea în ordine</h2>
+  <div id="ordine"></div>
+</div></section>
+
+<section id="timpul"><div class="wrap">
+  <h2 class="in-view">Ce timp folosești?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="scrie"><div class="wrap">
+  <h2 class="in-view">Povestea ta</h2>
+  <p>Scrie povestea unei formații, reale sau inventate, în 80–140 de cuvinte. Lista se bifează singură.</p>
+  <textarea id="draft" lang="en" rows="11" spellcheck="false" autocapitalize="sentences" aria-label="Textul tău" placeholder="… are a band from …"></textarea>
+  <ul id="lista" class="checks" aria-live="polite"></ul>
+  <p class="note">Lista verifică dacă ai toate părțile, nu și gramatica. Textul rămâne doar pe acest dispozitiv, în browserul tău.</p>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">The band has formed in 2022.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">The band formed in 2022.</span> Ai spus când.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">They are playing together since 2022.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">They have been playing together since 2022.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span>Doar liste de premii și ani</span></div><div class="b"><small>Corect</small><span>Pune un detaliu care se vede: oala de bucătărie din model.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Începutul, problema, momentul, prezentul.</div>
+    <div><span lang="en" class="en">formed in 2022</span>, dar <span lang="en" class="en">have been playing since 2022</span>.</div>
+    <div>Un detaliu concret face povestea.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="my-life-in-music.html">Mai departe: Recapitulare: My life in music →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează planificarea manualului <a href="https://catalog.manualedigitaleart.ro/art-engleza-lm1-7-2024/v1/art-engleza-lm1-7-2024.docx">Limba modernă 1. Limba engleză, clasa a VII-a, Art Klett, 2024</a>. Textele și exercițiile sunt scrise de noi.</li><li>The Wet Socks e o formație inventată.</li></ul></div></footer>
+<script type="module" src="../assets/js/engleza/band-story.js"></script>
+</body>
+</html>

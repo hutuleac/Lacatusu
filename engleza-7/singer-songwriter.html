@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading: Advice for a young songwriter · Engleză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de engleză, clasa a VII-a: interviu de citit cu o tânără cântăreață care își scrie singură piesele, cuvinte despre muzică, dovezi din text și propoziții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Engleză 7 <span class="crumb">/ Cântăreața</span></a>
+  <nav aria-label="Secțiuni"><a href="#cuvinte">Cuvinte</a><a href="#citeste">Interviul</a><a href="#afirmatii">Corect sau nu</a><a href="#fraze">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum ajunge o melodie din caiet pe scenă?</h1>
+      <p class="lead">Citești un interviu cu Mara, o adolescentă care își scrie singură piesele. Urmărești două întrebări pe care engleza le pune diferit: <b>de când</b> faci ceva și <b>ce ai terminat</b> deja.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Drumul unei melodii: caiet, chitară, cameră, scenă"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Ce face <span lang="en" class="en">a songwriter</span>?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span>Vinde discuri</span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span>Scrie melodii</span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span>Repară chitare</span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> <span lang="en" class="en">song</span> + <span lang="en" class="en">writer</span>: cineva care scrie cântece.</p></div></div>
+  </div>
+</div></section>
+
+<section id="cuvinte"><div class="wrap">
+  <h2 class="in-view">Cuvintele de care ai nevoie</h2>
+  <div id="carti"></div>
+</div></section>
+
+<section id="citeste"><div class="wrap">
+  <h2 class="in-view">Five questions for Mara</h2>
+  <p>Citește o dată tot, apoi <b>atinge propoziția</b> care răspunde la întrebare.</p>
+  <p>Mara și formația ei sunt personaje inventate.</p>
+  <div class="readlab">
+   <div class="read" id="text">
+    <p lang="en"><span class="s">How long have you been playing the guitar?</span> <span class="s">I've been playing since I was eight.</span> <span class="s">My uncle left his old guitar at our house, and I never gave it back!</span></p>
+    <p lang="en"><span class="s">How do you write a song?</span> <span class="s">I start with one line that I like, and then I look for the <span class="term" tabindex="0" data-tip="acorduri">chords</span>.</span> <span class="s">Sometimes it takes an hour, and sometimes it takes a month.</span></p>
+    <p lang="en"><span class="s">How many songs have you written?</span> <span class="s">I've written about thirty, but I've only played six of them in public.</span> <span class="s">The others are still in my notebook, and some of them are terrible.</span></p>
+    <p lang="en"><span class="s">What was your worst moment on stage?</span> <span class="s">Last spring I forgot the <span class="term" tabindex="0" data-tip="versurile">lyrics</span> in the middle of a song.</span> <span class="s">I was so embarrassed! But the audience started singing, so I sang with them.</span></p>
+    <p lang="en"><span class="s">What are you doing now?</span> <span class="s">I've been working on a new song for two weeks.</span> <span class="s">It's about my grandmother's radio, and I haven't found the last line yet.</span></p>
+   </div>
+   <div class="ask-box" id="dovezi"></div>
+  </div>
+</div></section>
+
+<section id="afirmatii"><div class="wrap">
+  <h2 class="in-view">Corect, greșit sau nu spune?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="fraze"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">I play guitar since eight years.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">I've been playing the guitar for eight years.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">She sings very good.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">She sings very well.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><span lang="en" class="en">lyric</span> / <span lang="en" class="en">lyrics</span></span></div><div class="b"><small>Corect</small><span>Versurile unui cântec: <span lang="en" class="en">the lyrics</span>, la plural.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="en" class="en">How long…?</span> întreabă de când; <span lang="en" class="en">How many…?</span> întreabă câte.</div>
+    <div><span lang="en" class="en">the lyrics</span> = versurile, <span lang="en" class="en">the tune</span> = melodia.</div>
+    <div><span lang="en" class="en">on stage</span> = pe scenă.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="perfect-continuous.html">Mai departe: Grammar: Present perfect continuous →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează planificarea manualului <a href="https://catalog.manualedigitaleart.ro/art-engleza-lm1-7-2024/v1/art-engleza-lm1-7-2024.docx">Limba modernă 1. Limba engleză, clasa a VII-a, Art Klett, 2024</a>. Textele și exercițiile sunt scrise de noi.</li><li>Interviul și Mara sunt inventate.</li></ul></div></footer>
+<script type="module" src="../assets/js/engleza/singer-songwriter.js"></script>
+</body>
+</html>

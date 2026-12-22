@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Functions: Feelings and helpful suggestions · Engleză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de engleză, clasa a VII-a: cum dai o sugestie cuiva care are o problemă, Have you tried, You could, Why don't you, What if, cu dialog, laborator și sortare.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Engleză 7 <span class="crumb">/ Sfaturi utile</span></a>
+  <nav aria-label="Secțiuni"><a href="#laborator">Laborator</a><a href="#alege">Ajută sau nu</a><a href="#dialog">Dialog</a><a href="#propozitii">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum ajuți pe cineva fără să-i ții o lecție?</h1>
+      <p class="lead">O sugestie bună lasă alegerea celuilalt. <span lang="en" class="en"><b>Have you tried</b> practis<b>ing</b> slowly? <b>You could</b> record yourself. <b>Why don't you</b> ask Mara?</span> Mai blând decât <span lang="en" class="en">You should</span>.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Patru formule de sugestie, de la blând la direct"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Completează: <span lang="en" class="en">Have you tried … it off and on again?</span></p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span><span lang="en" class="en">turn</span></span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span><span lang="en" class="en">turning</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span><span lang="en" class="en">to turning</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> <span lang="en" class="en">try</span> + -ing = a încerca o soluție, să vezi dacă merge.</p></div></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Dă o sugestie</h2>
+  <p class="lead in-view">Alege problema și formula.</p>
+  <div id="lab"></div>
+</div></section>
+
+<section id="alege"><div class="wrap">
+  <h2 class="in-view">Ajută sau nu ajută?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="dialog"><div class="wrap">
+  <h2 class="in-view">Înainte de concert</h2>
+  <p>Formația lui Radu are concert peste trei zile, și nimic nu merge.</p>
+  <div id="chat" style="margin-top:18px"></div>
+</div></section>
+
+<section id="propozitii"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">You could to ask her.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">You could ask her.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">Have you tried practise slowly?</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">Have you tried practising slowly?</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><span lang="en" class="en">It's easy! Just play it right.</span></span></div><div class="b"><small>Corect</small><span>Nu ajută. Propune un pas concret.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="en" class="en">Have you tried</span> + -ing<span lang="en" class="en">?</span></div>
+    <div><span lang="en" class="en">You could / Why don't you</span> + verb simplu.</div>
+    <div>Răspuns: <span lang="en" class="en">That's worth a try.</span></div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="music-of-ireland.html">Mai departe: Culture: The music of Ireland →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează planificarea manualului <a href="https://catalog.manualedigitaleart.ro/art-engleza-lm1-7-2024/v1/art-engleza-lm1-7-2024.docx">Limba modernă 1. Limba engleză, clasa a VII-a, Art Klett, 2024</a>. Textele și exercițiile sunt scrise de noi.</li><li>Cambridge Dictionary: <a href="https://dictionary.cambridge.org/dictionary/english/suggestion">suggestion</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/engleza/helpful-suggestions.js"></script>
+</body>
+</html>

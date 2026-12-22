@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vocabulary: Making music · Engleză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de engleză, clasa a VII-a: vocabular despre muzică, instrumente, drummer, violinist, band, tune, lyrics, record, rehearse, cu cartonașe, sortare și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Engleză 7 <span class="crumb">/ Muzică</span></a>
+  <nav aria-label="Secțiuni"><a href="#instrumente">Instrumente</a><a href="#oameni">Oameni</a><a href="#actiuni">Pe scenă</a><a href="#scrie">Scrie</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum numești omul care cântă la un instrument?</h1>
+      <p class="lead">Două terminații fac aproape toată treaba. <b>-ist</b>: <span lang="en" class="en">guitar<b>ist</b>, violin<b>ist</b>, pian<b>ist</b></span>. <b>-er</b>: <span lang="en" class="en">drumm<b>er</b>, sing<b>er</b>, trumpet<b>er</b></span>. Instrumentul primește de obicei <b>the</b>: <span lang="en" class="en">play <b>the</b> piano</span>.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Instrument și muzician: guitar și guitarist, drums și drummer"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Completează: <span lang="en" class="en">My brother plays … drums.</span></p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span><span lang="en" class="en">at the</span></span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span><span lang="en" class="en">the</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span><span lang="en" class="en">on</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> <span lang="en" class="en">play</span> + <span lang="en" class="en">the</span> + instrument, fără altă prepoziție.</p></div></div>
+  </div>
+</div></section>
+
+<section id="instrumente"><div class="wrap">
+  <h2 class="in-view">Instrumente</h2>
+  <div id="carti"></div>
+</div></section>
+
+<section id="oameni"><div class="wrap">
+  <h2 class="in-view">-ist sau -er?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="actiuni"><div class="wrap">
+  <h2 class="in-view">Cuvinte de scenă</h2>
+  <div id="carti2"></div>
+</div></section>
+
+<section id="scrie"><div class="wrap">
+  <h2 class="in-view">Acum scrii tu</h2>
+  <div id="ordine"></div>
+  <div id="scrieQ" style="margin-top:24px"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">I play at the piano.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">I play the piano.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">I play the football.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">I play football.</span> Sporturile nu primesc <span lang="en" class="en">the</span>.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">He is a good cooker of music.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">He is a good composer.</span></span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="en" class="en">play the guitar</span>, dar <span lang="en" class="en">play football</span>.</div>
+    <div><span lang="en" class="en">-ist</span> sau <span lang="en" class="en">-er</span>: <span lang="en" class="en">pianist, drummer</span>.</div>
+    <div><span lang="en" class="en">a tune</span> = o melodie, <span lang="en" class="en">the lyrics</span> = versurile.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="out-phrasal.html">Mai departe: Vocabulary: Phrasal verbs with out →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează planificarea manualului <a href="https://catalog.manualedigitaleart.ro/art-engleza-lm1-7-2024/v1/art-engleza-lm1-7-2024.docx">Limba modernă 1. Limba engleză, clasa a VII-a, Art Klett, 2024</a>. Textele și exercițiile sunt scrise de noi.</li><li>Cambridge Dictionary: <a href="https://dictionary.cambridge.org/dictionary/english/drummer">drummer</a>, <a href="https://dictionary.cambridge.org/dictionary/english/lyrics">lyrics</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/engleza/making-music.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!--{"gsap":true,"short":"Profilul","desc":"Lecție interactivă de engleză, clasa a VII-a: cum scrii un profil personal, cine ești, ce îți place, ce ai făcut și ce n-ai făcut niciodată, cu model, ordine și verificare automată.","nav":[["model","Modelul"],["ordinea-ideilor","Ordinea"],["timpul","Ce timp?"],["scrie","Profilul tău"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum te prezinți în zece rânduri?</h1>
+      <p class="lead">Un profil bun nu e o listă de date. Spui cine ești, apoi arăți ceva ce <b>ai trăit</b>. Aici te ajută present perfect: <span lang="en" class="en">I've climbed Omu Peak. I've never been on a plane.</span></p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Patru bucăți ale unui profil: cine sunt, ce îmi place, ce am trăit, ce visez"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Ce NU pui într-un profil public?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span>Ce muzică îți place</span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span>Adresa de acasă</span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span>Ce ai învățat singur</span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Adresa, telefonul și școala exactă rămân private.</p></div></div>
+  </div>
+</div></section>
+
+<section id="model"><div class="wrap">
+  <h2 class="in-view">Un model</h2>
+  <div class="panel read" lang="en" id="modelText">
+    <p>Hi! I'm Ilinca, I'm thirteen, and I live in a small town near the mountains. I'm curious and quite stubborn.</p>
+    <p>I love maps and trains. I've travelled to eleven counties with my grandfather, and we always go by train. Last summer we visited Sighișoara, and I drew a map of the old town.</p>
+    <p>I've never been on a plane, and I've never seen the ocean. One day I'd like to cross Canada by train.</p>
+    <p>What about you? Have you ever got lost in a new city?</p>
+  </div>
+  <p style="margin-top:18px">Prezent pentru cine ești, present perfect pentru experiențe, past simple când spui momentul: <span lang="en" class="en">Last summer we visited…</span></p>
+</div></section>
+
+<section id="ordinea-ideilor"><div class="wrap">
+  <h2 class="in-view">Pune profilul în ordine</h2>
+  <div id="ordine"></div>
+</div></section>
+
+<section id="timpul"><div class="wrap">
+  <h2 class="in-view">Ce timp folosești?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="scrie"><div class="wrap">
+  <h2 class="in-view">Profilul tău</h2>
+  <p>Scrie-ți profilul în 70–120 de cuvinte. Poți folosi un prenume inventat. Lista se bifează singură.</p>
+  <textarea id="draft" lang="en" rows="11" spellcheck="false" autocapitalize="sentences" aria-label="Textul tău" placeholder="Hi! I'm …"></textarea>
+  <ul id="lista" class="checks" aria-live="polite"></ul>
+  <p class="note">Lista verifică dacă ai toate părțile, nu și gramatica. Textul rămâne doar pe acest dispozitiv, în browserul tău.</p>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">I have 13 years.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">I'm 13.</span> sau <span lang="en" class="en">I'm 13 years old.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">My passion is to football.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">I love football.</span> sau <span lang="en" class="en">I'm really into football.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span>Adresa și numărul de telefon</span></div><div class="b"><small>Corect</small><span>Lasă-le afară. Un profil poate fi citit de oricine.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Cine ești, ce îți place, ce ai trăit, ce visezi.</div>
+    <div><span lang="en" class="en">I've…</span> și <span lang="en" class="en">I've never…</span> pentru experiențe.</div>
+    <div>Fără date private.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>

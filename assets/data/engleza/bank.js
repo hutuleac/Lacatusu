@@ -1,10 +1,12 @@
 // Întrebări pe lecții de engleză, clasa a VII-a. Textul dintre asteriscuri e în engleză (vezi mark() din text.js).
 // U4 și U5 sunt aici; celelalte unități stau în bank-uN.js.
 import { mcq, men, tf, wr, mt } from './bank-fn.js';
+import { U3 } from './bank-u3.js';
 import { U2 } from './bank-u2.js';
 import { U1 } from './bank-u1.js';
 
 export const BANK = {
+  ...U3,
   ...U2,
   ...U1,
   'for-since': [

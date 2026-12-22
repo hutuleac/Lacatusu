@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grammar: Present perfect vs. past simple · Engleză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de engleză, clasa a VII-a: diferența dintre present perfect și past simple, yesterday, in 2020, ever, never, already, cu sortare, laborator de întrebări și exerciții scrise.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Engleză 7 <span class="crumb">/ Perfect sau past simple?</span></a>
+  <nav aria-label="Secțiuni"><a href="#regula">Regula</a><a href="#laborator">Laborator</a><a href="#alege">Alege timpul</a><a href="#scrie">Scrie</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Când spui „I have been” și când „I went”?</h1>
+      <p class="lead">Pune-ți o singură întrebare: <b>am spus când?</b> Dacă da, <span lang="en" class="en">past simple</span>: <span lang="en" class="en">I <b>went</b> there in May.</span> Dacă nu, <span lang="en" class="en">present perfect</span>: <span lang="en" class="en">I'<b>ve been</b> there.</span></p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="O întrebare, am spus când, cu două drumuri: past simple și present perfect"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Care propoziție e corectă?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span><span lang="en" class="en">I have seen him yesterday.</span></span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span><span lang="en" class="en">I saw him yesterday.</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span><span lang="en" class="en">I have saw him yesterday.</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> <span lang="en" class="en">Yesterday</span> spune când, deci <span lang="en" class="en">past simple</span>.</p></div></div>
+  </div>
+</div></section>
+
+<section id="regula"><div class="wrap">
+  <h2 class="in-view">Întrebarea-cheie</h2>
+  <div class="scroll-x"><table class="tbl">
+    <tr><th><span lang="en" class="en">Present perfect</span></th><th><span lang="en" class="en">Past simple</span></th></tr>
+    <tr><td>nu spui când</td><td>spui când</td></tr>
+    <tr><td><span lang="en" class="en">ever, never, before, already, yet</span></td><td><span lang="en" class="en">yesterday, last week, in 2020, two days ago</span></td></tr>
+    <tr><td><span lang="en" class="en">I've lost my key.</span> (și acum n-o am)</td><td><span lang="en" class="en">I lost my key on Monday.</span></td></tr>
+    <tr><td><span lang="en" class="en">Have you ever…?</span></td><td><span lang="en" class="en">When did you…?</span></td></tr>
+  </table></div>
+  <p style="margin-top:16px">O conversație începe des cu present perfect și continuă cu past simple: <span lang="en" class="en">Have you ever been to London? – Yes, I have. I <b>went</b> there last summer.</span></p>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Adaugă momentul</h2>
+  <p class="lead in-view">Schimbă cuvântul de timp și vezi cum se schimbă verbul.</p>
+  <div id="lab"></div>
+</div></section>
+
+<section id="alege"><div class="wrap">
+  <h2 class="in-view">Ce timp cere?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="scrie"><div class="wrap">
+  <h2 class="in-view">Acum scrii tu</h2>
+  <div id="ordine"></div>
+  <div id="scrieQ" style="margin-top:24px"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">When have you arrived?</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">When did you arrive?</span> <span lang="en" class="en">When</span> cere un moment.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">I have been there last year.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">I was there last year.</span> sau <span lang="en" class="en">I went there last year.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">Did you ever eat… / Have you ever ate…</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">Have you ever eaten…?</span></span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Ai spus când? <span lang="en" class="en">Past simple.</span></div>
+    <div>N-ai spus când? <span lang="en" class="en">Present perfect.</span></div>
+    <div><span lang="en" class="en">When…?</span> se întreabă cu <span lang="en" class="en">did</span>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="transport.html">Mai departe: Vocabulary: Transport, travel and travel verbs →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează planificarea manualului <a href="https://catalog.manualedigitaleart.ro/art-engleza-lm1-7-2024/v1/art-engleza-lm1-7-2024.docx">Limba modernă 1. Limba engleză, clasa a VII-a, Art Klett, 2024</a>. Textele și exercițiile sunt scrise de noi.</li><li>Cambridge Dictionary: <a href="https://dictionary.cambridge.org/grammar/british-grammar/past-simple-or-present-perfect">past simple or present perfect</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/engleza/perfect-or-past.js"></script>
+</body>
+</html>

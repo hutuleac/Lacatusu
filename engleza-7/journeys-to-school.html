@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Culture: Hard journeys to school · Engleză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de engleză, clasa a VII-a: text de citit despre drumul spre școală pe un râu înghețat, școala prin radio din Australia și școlile-barcă din Bangladesh, cu dovezi din text și comparații.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Engleză 7 <span class="crumb">/ Drumul spre școală</span></a>
+  <nav aria-label="Secțiuni"><a href="#cuvinte">Cuvinte</a><a href="#citeste">Textul</a><a href="#cine">Unde se întâmplă</a><a href="#fraze">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ce faci când drumul până la școală e un râu înghețat?</h1>
+      <p class="lead">Tu poate mergi pe jos zece minute. În Himalaya, unii copii au mers <b>pe gheață</b>. În Australia, școala a venit <b>prin radio</b>. În Bangladesh, vine <b>cu barca</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Trei drumuri spre școală: râul înghețat, radioul, barca"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Cum ajunge școala la unii copii din Bangladesh, când satele sunt inundate?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span>Cu elicopterul</span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span>Cu barca: clasa e pe barcă</span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span>Nu ajunge deloc</span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Barca îi ia pe elevi de la mal și devine sala lor de clasă.</p></div></div>
+  </div>
+</div></section>
+
+<section id="cuvinte"><div class="wrap">
+  <h2 class="in-view">Cuvintele de care ai nevoie</h2>
+  <div id="carti"></div>
+</div></section>
+
+<section id="citeste"><div class="wrap">
+  <h2 class="in-view">Three journeys to school</h2>
+  <p>Citește o dată tot, apoi <b>atinge propoziția</b> care răspunde la întrebare.</p>
+  <div class="readlab">
+   <div class="read" id="text">
+    <p lang="en"><span class="s">How do you get to school?</span> <span class="s">For some children, the answer is a real adventure.</span></p>
+    <p lang="en"><span class="s">Zanskar is a valley in the Himalayas, in India.</span> <span class="s">In winter, snow closes the roads, so people walk on the frozen river.</span> <span class="s">Some children have travelled this way to their boarding schools, for days, with their parents.</span></p>
+    <p lang="en"><span class="s">In the Australian <span class="term" tabindex="0" data-tip="zonele izolate din interiorul Australiei">outback</span>, some families live hundreds of kilometres from the nearest school.</span> <span class="s">In 1951, teachers in Alice Springs began to give lessons by radio.</span> <span class="s">The School of the Air still exists, but now the pupils use the internet.</span></p>
+    <p lang="en"><span class="s">In parts of Bangladesh, floods cover the roads for months every year.</span> <span class="s">In 2002, an architect called Mohammed Rezwan had an idea: if children can't get to school, the school can go to them.</span> <span class="s">His boats pick up the pupils, stop by the river and become classrooms, with solar panels on the roof.</span></p>
+   </div>
+   <div class="ask-box" id="dovezi"></div>
+  </div>
+</div></section>
+
+<section id="cine"><div class="wrap">
+  <h2 class="in-view">Unde se întâmplă?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="fraze"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">I go at school.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">I go to school.</span> Dar <span lang="en" class="en">I'm at school.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">The road to school lasts ten minutes.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">It takes me ten minutes to get to school.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">hundreds of kilometre</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">hundreds of kilometres</span></span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="en" class="en">get to school</span> = a ajunge la școală.</div>
+    <div><span lang="en" class="en">It takes me ten minutes.</span> = Îmi ia zece minute.</div>
+    <div>Unde nu se poate ajunge la școală, școala vine la elevi.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="personal-profile.html">Mai departe: Writing: A personal profile →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează planificarea manualului <a href="https://catalog.manualedigitaleart.ro/art-engleza-lm1-7-2024/v1/art-engleza-lm1-7-2024.docx">Limba modernă 1. Limba engleză, clasa a VII-a, Art Klett, 2024</a>. Textele și exercițiile sunt scrise de noi.</li><li><a href="https://en.wikipedia.org/wiki/Chadar_trek">Wikipedia, Chadar trek</a>, <a href="https://en.wikipedia.org/wiki/School_of_the_Air">Wikipedia, School of the Air</a>.</li><li><a href="https://en.wikipedia.org/wiki/Floating_Schools">Wikipedia, Floating Schools</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/engleza/journeys-to-school.js"></script>
+</body>
+</html>

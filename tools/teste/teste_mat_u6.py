@@ -33,7 +33,7 @@ B = [
 ]
 
 C = [
-    ("segmente-proportionale", "Un segment de 24 cm împărțit în părți proporționale cu 1 și 3 dă părțile de ___ cm și ___ cm.", ["6", "18"], ["6", "18", "8", "16"], "4k = 24, k = 6."),
+    ("segmente-proportionale", "Un segment de 24 cm se împarte în părți proporționale cu 1 și 3. Partea mică are ___ cm, iar partea mare ___ cm.", ["6", "18"], ["6", "18", "8", "16"], "4k = 24, k = 6."),
     ("thales", "Dacă MN ∥ BC și AM/MB = 2/7, atunci AN/NC = ___ și AN/AC = ___.", ["2/7", "2/9"], ["2/7", "2/9", "7/2", "7/9"], "AC = 2k + 7k."),
     ("triunghiuri-asemenea", "Raportul de asemănare 5 dă raportul perimetrelor ___ și raportul ariilor ___.", ["5", "25"], ["5", "25", "10", "20"], "k și k²."),
     ("criterii-asemanare", "Două unghiuri congruente: criteriul ___. Trei laturi proporționale: criteriul ___.", ["UU", "LLL"], ["UU", "LLL", "LUL", "ULU"], "Vezi cele trei criterii."),

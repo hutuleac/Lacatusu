@@ -36,7 +36,7 @@ B = [
 ]
 
 C = [
-    ("proiectii", K + "Teorema înălțimii: AD² = ___ · ___.", ["BD", "DC"], ["BD", "DC", "BC", "AB"], "Produsul proiecțiilor."),
+    ("proiectii", K + "AD² = BD · ___, iar AD · BC = AB · ___.", ["DC", "AC"], ["DC", "AC", "BC", "AD"], "Teorema înălțimii și aria scrisă în două feluri."),
     ("pitagora", "Într-un triunghi dreptunghic, pătratul ___ este egal cu suma pătratelor ___.", ["ipotenuzei", "catetelor"], ["ipotenuzei", "catetelor", "înălțimii", "unghiurilor"], "Teorema lui Pitagora."),
     ("trigonometrie", "sin 30° = ___, iar tg 45° = ___.", ["1/2", "1"], ["1/2", "1", "√3/2", "√3"], "Valori din tabel."),
     ("trigonometrie", "Raportul dintre cateta opusă și ipotenuză se numește ___, iar cel dintre cateta alăturată și ipotenuză ___.", ["sinus", "cosinus"], ["sinus", "cosinus", "tangentă", "cotangentă"], "Definițiile."),

@@ -4,14 +4,14 @@ const quest = lesson('dreptunghiul');
 
 /* ---------- Hero: rama strâmbă se îndreaptă ---------- */
 {
-  const A = [100, 235], w = 200, h = 130, st = { t: 62 }, c = [200, 170];
+  const A = [100, 235], w = 200, h = 130, st = { t: 62, c: 0 }, c = [200, 170];
   const pts = () => { const r = st.t * Math.PI / 180, D = [A[0] + h * Math.cos(r), A[1] - h * Math.sin(r)];
     return [A, [A[0] + w, A[1]], [D[0] + w, D[1]], D]; };
   const draw = () => {
     const [a, b, cc, d] = pts(), O = [(a[0] + cc[0]) / 2, (a[1] + cc[1]) / 2];
     $('#hdF').innerHTML = `<polygon points="${[a, b, cc, d].map(p => p.join(',')).join(' ')}" fill="#c08a52" fill-opacity=".15" stroke="#c08a52" stroke-width="9" stroke-linejoin="round"/>
       <line x1="${a[0]}" y1="${a[1]}" x2="${cc[0]}" y2="${cc[1]}" stroke="#5ad1ff" stroke-width="3"/><line x1="${b[0]}" y1="${b[1]}" x2="${d[0]}" y2="${d[1]}" stroke="#ffd23f" stroke-width="3"/>
-      <circle id="hdCirc" cx="${O[0]}" cy="${O[1]}" r="${dist(O, a)}" fill="none" stroke="#4ade9b" stroke-width="2.5" stroke-dasharray="6 6" opacity="${st.c ?? 0}"/>
+      <circle id="hdCirc" cx="${O[0]}" cy="${O[1]}" r="${dist(O, a)}" fill="none" stroke="#4ade9b" stroke-width="2.5" stroke-dasharray="6 6" opacity="${st.c}"/>
       ${[a, b, cc, d].map((V, i) => vlabel(V, c, 'ABCD'[i], '#e8edf7', 22)).join('')}`;
     const k = 6 / w; // 200 px = 6 dm
     $('#hdR').textContent = `AC = ${fmt(dist(a, cc) * k, 1)} dm · BD = ${fmt(dist(b, d) * k, 1)} dm · ∢A = ${Math.round(st.t)}°`;

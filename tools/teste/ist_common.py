@@ -18,6 +18,9 @@ def scrie(n, titlu, L, A, B, C, D, E_, materie="istorie", pre="is"):
     if materie == "engleza":
         for v in q.values():
             if v["t"] == "fill": v["en"] = "l"
+        for i, v in enumerate(v for v in q.values() if v["t"] == "mcq"):  # răspunsul corect nu stă mereu pe aceeași literă
+            if not all(x.strip("*")[:1].isdigit() for x in v["o"]):
+                bun = v["o"].pop(v["a"]); v["a"] = (i * 3 + n) % (len(v["o"]) + 1); v["o"].insert(v["a"], bun)
     for k, v in q.items():
         if v["t"] == "match": assert len(set(v["a"])) == 3 and all(x in v["right"] for x in v["a"]), k
         if v["t"] == "fill": assert all(x in v["o"] for x in v["a"]), k

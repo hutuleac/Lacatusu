@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vocabulary: Parts of the body · Engleză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de engleză, clasa a VII-a: vocabular despre părțile corpului, elbow, wrist, ankle, knee, shoulder, cu un corp pe care atingi părțile, cartonașe, sortare și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Engleză 7 <span class="crumb">/ Părțile corpului</span></a>
+  <nav aria-label="Secțiuni"><a href="#harta">Pe corp</a><a href="#cuvinte">Cuvinte</a><a href="#alege">Ce faci cu ele</a><a href="#scrie">Scrie</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Știi să arăți unde te doare, în engleză?</h1>
+      <p class="lead"><span lang="en" class="en">Head, hand, leg</span> le știi deja. Dar la doctor ai nevoie de cele dintre ele: <b>wrist</b> (încheietura mâinii), <b>ankle</b> (glezna), <b>elbow</b> (cotul), <b>shoulder</b> (umărul).</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="O siluetă cu articulațiile marcate: shoulder, elbow, wrist, knee, ankle"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Ce parte a corpului e <span lang="en" class="en">the wrist</span>?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span>Glezna</span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span>Încheietura mâinii</span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span>Cotul</span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Acolo porți ceasul: <span lang="en" class="en">a wristwatch</span>. Glezna e <span lang="en" class="en">ankle</span>.</p></div></div>
+  </div>
+</div></section>
+
+<section id="harta"><div class="wrap">
+  <h2 class="in-view">Atinge partea cerută</h2>
+  <p>Citește cuvântul și atinge punctul potrivit.</p>
+  <div class="lab"><div class="panel"><svg id="corp" viewBox="0 0 300 420" role="group" aria-label="Corpul: puncte pe care le atingi" style="width:100%;max-width:300px;display:block;margin:auto"></svg></div><div><p id="corpQ" class="lead in-view" aria-live="polite"></p><p id="corpF" class="feedback" aria-live="polite"></p><button class="btn" id="corpR" type="button">De la capăt</button></div></div>
+</div></section>
+
+<section id="cuvinte"><div class="wrap">
+  <h2 class="in-view">Cuvinte pentru corp</h2>
+  <div id="carti"></div>
+</div></section>
+
+<section id="alege"><div class="wrap">
+  <h2 class="in-view">Cap, braț sau picior?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="scrie"><div class="wrap">
+  <h2 class="in-view">Acum scrii tu</h2>
+  <div id="ordine"></div>
+  <div id="scrieQ" style="margin-top:24px"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">I wash the hands.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">I wash <b>my</b> hands.</span> Engleza spune al cui e.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">foots, tooths</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">feet, teeth</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><span lang="en" class="en">finger</span> = deget de la picior?</span></div><div class="b"><small>Corect</small><span>Nu: la picior e <span lang="en" class="en">toe</span>.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="en" class="en">shoulder, elbow, wrist</span>: brațul de sus în jos.</div>
+    <div><span lang="en" class="en">knee, ankle, toe</span>: piciorul de sus în jos.</div>
+    <div>Cu părțile corpului: <span lang="en" class="en">my, your, his, her</span>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="do-expressions.html">Mai departe: WordWise: Expressions with do →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează planificarea manualului <a href="https://catalog.manualedigitaleart.ro/art-engleza-lm1-7-2024/v1/art-engleza-lm1-7-2024.docx">Limba modernă 1. Limba engleză, clasa a VII-a, Art Klett, 2024</a>. Textele și exercițiile sunt scrise de noi.</li><li>Cambridge Dictionary: <a href="https://dictionary.cambridge.org/dictionary/english/wrist">wrist</a>, <a href="https://dictionary.cambridge.org/dictionary/english/ankle">ankle</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/engleza/parts-of-the-body.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grammar: will / won't for predictions · Engleză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de engleză, clasa a VII-a: predicții cu will, won't, I think, probably, și going to pentru ce se vede că urmează, cu laborator, sortare și exerciții scrise.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Engleză 7 <span class="crumb">/ will și going to</span></a>
+  <nav aria-label="Secțiuni"><a href="#laborator">Laborator</a><a href="#regula">Regula</a><a href="#alege">will sau going to</a><a href="#propozitii">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum spui ce crezi că se va întâmpla?</h1>
+      <p class="lead">Dacă e <b>o părere</b>: <span lang="en" class="en">I think it <b>will</b> be fun.</span> Dacă <b>vezi deja semnele</b>: <span lang="en" class="en">Look at those clouds! It'<b>s going to</b> rain.</span></p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Părere cu will și semne care se văd cu going to"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Vezi un copil care aleargă cu un tort pe gheață. Ce spui?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span><span lang="en" class="en">He will fall, maybe in 2040.</span></span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span><span lang="en" class="en">He's going to fall!</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span><span lang="en" class="en">He falls.</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Semnele se văd acum: <span lang="en" class="en">going to</span>.</p></div></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Cât de sigur ești?</h2>
+  <p class="lead in-view">Alege predicția și cât de sigur ești de ea.</p>
+  <div id="lab"></div>
+</div></section>
+
+<section id="regula"><div class="wrap">
+  <h2 class="in-view">Două feluri de a prezice</h2>
+  <div class="scroll-x"><table class="tbl">
+    <tr><th><span lang="en" class="en">will</span></th><th><span lang="en" class="en">be going to</span></th></tr>
+    <tr><td>ce crezi tu</td><td>ce se vede că urmează</td></tr>
+    <tr><td><span lang="en" class="en">I think, I'm sure, probably, maybe</span></td><td><span lang="en" class="en">Look! Watch out!</span></td></tr>
+    <tr><td><span lang="en" class="en">She'll be a doctor one day.</span></td><td><span lang="en" class="en">She's going to sneeze!</span></td></tr>
+    <tr><td><span lang="en" class="en">It won't hurt.</span></td><td><span lang="en" class="en">It isn't going to stop.</span></td></tr>
+  </table></div>
+  <p style="margin-top:16px"><b>probably</b> stă după <span lang="en" class="en">will</span>, dar înainte de <span lang="en" class="en">won't</span>: <span lang="en" class="en">It will <b>probably</b> rain. It <b>probably</b> won't rain.</span></p>
+</div></section>
+
+<section id="alege"><div class="wrap">
+  <h2 class="in-view">Părere sau semn?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="propozitii"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">It will rains.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">It will rain.</span> Fără -s după <span lang="en" class="en">will</span>.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">I think it won't be hard.</i></span></div><div class="b"><small>Corect</small><span>Mai firesc: <span lang="en" class="en">I don't think it will be hard.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">He going to fall.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">He's going to fall.</span> Nu uita <span lang="en" class="en">be</span>.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>will</b> = cred; <b>going to</b> = văd semnele.</div>
+    <div><span lang="en" class="en">will not</span> = <span lang="en" class="en">won't</span>.</div>
+    <div><span lang="en" class="en">will probably</span>, dar <span lang="en" class="en">probably won't</span>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="first-conditional.html">Mai departe: Grammar: First conditional →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează planificarea manualului <a href="https://catalog.manualedigitaleart.ro/art-engleza-lm1-7-2024/v1/art-engleza-lm1-7-2024.docx">Limba modernă 1. Limba engleză, clasa a VII-a, Art Klett, 2024</a>. Textele și exercițiile sunt scrise de noi.</li><li>Cambridge Dictionary: <a href="https://dictionary.cambridge.org/grammar/british-grammar/future-will-and-shall">future: will and shall</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/engleza/will-predictions.js"></script>
+</body>
+</html>

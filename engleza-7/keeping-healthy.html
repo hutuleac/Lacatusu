@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Culture: Keeping healthy · Engleză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de engleză, clasa a VII-a: text de citit despre spălatul mâinilor și doctorul Semmelweis, mișcare și somn, cu dovezi din text, fapte și mituri.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Engleză 7 <span class="crumb">/ Sănătos</span></a>
+  <nav aria-label="Secțiuni"><a href="#cuvinte">Cuvinte</a><a href="#citeste">Textul</a><a href="#mituri">Fapt sau mit</a><a href="#fraze">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce râdeau unii doctori de spălatul pe mâini?</h1>
+      <p class="lead">În 1847, un doctor din Viena le-a cerut colegilor să se spele pe mâini. Mulți n-au vrut să-l creadă. Azi știm că avea dreptate. Citești ce mai ajută cu adevărat și separi <b>faptul de mit</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Trei obiceiuri: mâini curate, o oră de mișcare, somn"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Câtă mișcare pe zi recomandă Organizația Mondială a Sănătății pentru copii și adolescenți?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span>10 minute</span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span>cel puțin 60 de minute, în medie</span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span>4 ore</span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Nu trebuie să fie dintr-odată: se adună mersul pe jos, jocul și sportul.</p></div></div>
+  </div>
+</div></section>
+
+<section id="cuvinte"><div class="wrap">
+  <h2 class="in-view">Cuvintele de care ai nevoie</h2>
+  <div id="carti"></div>
+</div></section>
+
+<section id="citeste"><div class="wrap">
+  <h2 class="in-view">Small habits, big results</h2>
+  <p>Citește o dată tot, apoi <b>atinge propoziția</b> care răspunde la întrebare.</p>
+  <div class="readlab">
+   <div class="read" id="text">
+    <p lang="en"><span class="s">In 1847, a doctor called Ignaz Semmelweis worked in a hospital in Vienna.</span> <span class="s">Too many mothers were dying after they had their babies, and he wanted to know why.</span> <span class="s">He asked the doctors to wash their hands with a special solution, and far fewer mothers died.</span></p>
+    <p lang="en"><span class="s">Sadly, many doctors didn't believe him.</span> <span class="s">People didn't know about germs yet.</span> <span class="s">Today, washing your hands is still one of the easiest ways to stay healthy.</span></p>
+    <p lang="en"><span class="s">Moving is important too.</span> <span class="s">The World Health Organization says that young people need about an hour of activity every day.</span> <span class="s">It doesn't have to be sport: walking to school, dancing and playing outside all count.</span></p>
+    <p lang="en"><span class="s">Finally, sleep.</span> <span class="s">If you put your phone away before bed, you'll probably fall asleep faster.</span> <span class="s">You won't miss anything important: your messages will still be there in the morning!</span></p>
+   </div>
+   <div class="ask-box" id="dovezi"></div>
+  </div>
+</div></section>
+
+<section id="mituri"><div class="wrap">
+  <h2 class="in-view">Fapt sau mit?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="fraze"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">I wash my hands before eat.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">I wash my hands before eating.</span> sau <span lang="en" class="en">before I eat</span>.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">a healthy = sănătate</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">health</span> = sănătate, <span lang="en" class="en">healthy</span> = sănătos.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">an hour and half</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">an hour and a half</span></span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Mâini curate, o oră de mișcare, somn.</div>
+    <div><span lang="en" class="en">health</span> (substantiv), <span lang="en" class="en">healthy</span> (adjectiv).</div>
+    <div><span lang="en" class="en">before / after</span> + -ing.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="phone-message.html">Mai departe: Writing: A phone message; a story →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează planificarea manualului <a href="https://catalog.manualedigitaleart.ro/art-engleza-lm1-7-2024/v1/art-engleza-lm1-7-2024.docx">Limba modernă 1. Limba engleză, clasa a VII-a, Art Klett, 2024</a>. Textele și exercițiile sunt scrise de noi.</li><li><a href="https://en.wikipedia.org/wiki/Ignaz_Semmelweis">Wikipedia, Ignaz Semmelweis</a>.</li><li><a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity">Organizația Mondială a Sănătății, Physical activity</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/engleza/keeping-healthy.js"></script>
+</body>
+</html>

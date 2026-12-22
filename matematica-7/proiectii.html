@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proiecții ortogonale. Teorema înălțimii · Matematică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de matematică, clasa a VII-a: proiecții ortogonale pe o dreaptă, proiecțiile catetelor pe ipotenuză și teorema înălțimii. Cu două laboratoare și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Matematică 7 <span class="crumb">/ Proiecții. Înălțimea</span></a>
+  <nav aria-label="Secțiuni"><a href="#proiectia">Proiecția</a><a href="#laborator">Bățul</a><a href="#inaltimea">Teorema înălțimii</a><a href="#laborator2">Laboratorul</a><a href="#probleme">Probleme</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ce umbră lasă un băț luminat drept de sus?</h1>
+      <p class="lead">Dacă lumina cade perpendicular pe masă, umbra e exact proiecția bățului. În triunghiul dreptunghic, proiecțiile catetelor ascund o relație simplă cu înălțimea.</p>
+    </div>
+    <div class="panel figure"><svg id="heroPr" viewBox="0 0 400 320" role="img" aria-label="Un băț înclinat și proiecția lui pe o dreaptă; apoi un triunghi dreptunghic cu BD = 4, DC = 9 și înălțimea AD = 6"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Un băț de 10 cm stă perpendicular pe masă, sub o lumină care cade drept de sus. Ce umbră are?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>10 cm</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>5 cm</button>
+      <button class="opt" data-ok="1"><span class="k">C</span>Un punct</button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> Toate punctele bățului se proiectează în același loc. Umbra lui (dacă îl socotim o linie) e un punct.</p></div></div>
+  </div>
+</div></section>
+
+<section id="proiectia"><div class="wrap">
+  <h2 class="in-view">Proiecția ortogonală</h2>
+  <div class="def in-view"><b>Proiecția unui punct</b> A pe dreapta d este piciorul perpendicularei din A pe d. <b>Proiecția unui segment</b> AB este segmentul dintre proiecțiile capetelor lui.</div>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>AB ∥ d</b><span>Proiecția are aceeași lungime ca AB.</span></div>
+    <div class="case"><b>AB înclinat</b><span>Proiecția e mai scurtă decât AB.</span></div>
+    <div class="case"><b>AB ⊥ d</b><span>Proiecția e un punct.</span></div>
+  </div>
+
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: înclină bățul</h2>
+  <p class="lead in-view">Bățul are 10 cm. Schimbă unghiul lui cu masa și urmărește proiecția.</p>
+  <div class="lab">
+    <div class="figure"><svg id="prLab" viewBox="0 0 360 230" role="img" aria-label="Un segment înclinat și proiecția lui pe o dreaptă"></svg></div>
+    <div class="ctrl">
+      <label>Unghiul: <b id="prUv"></b>°<input type="range" id="prU" min="0" max="90" step="5" value="40" aria-label="Unghiul:"></label>
+      <div class="formula" style="font-size:1.1rem;margin:12px 0 4px" id="prOut" aria-live="polite"></div>
+      <p class="mute" id="prWhy"></p>
+    </div>
+  </div>
+
+</div></section>
+
+<section id="inaltimea"><div class="wrap">
+  <h2 class="in-view">Teorema înălțimii</h2>
+  <div class="def in-view">Într-un triunghi dreptunghic, pătratul înălțimii duse din unghiul drept este egal cu produsul proiecțiilor catetelor pe ipotenuză: <b>AD² = BD · DC</b>.</div>
+  <p class="note">În toată unitatea, triunghiul ABC are unghiul drept în A, iar AD ⊥ BC, cu D ∈ BC. Deci BC e ipotenuza, BD e proiecția lui AB, iar DC e proiecția lui AC.</p>
+  <div class="ask in-view">
+    <h3>De ce? Prin asemănare</h3>
+    <div data-steps><ol class="steps">
+      <li>∢B + ∢C = 90°, iar în ΔABD, ∢B + ∢BAD = 90°. Deci ∢BAD ≡ ∢C.</li>
+      <li>Triunghiurile DBA și DAC sunt dreptunghice în D și au încă un unghi congruent: ΔDBA ∼ ΔDAC (UU).</li>
+      <li>BD/AD = AD/DC, adică <b>AD² = BD · DC</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <p class="note">Aria scrisă în două feluri dă încă o relație utilă: AD · BC = AB · AC.</p>
+
+</div></section>
+
+<section id="laborator2"><div class="wrap">
+  <h2 class="in-view">Laborator: mută piciorul înălțimii</h2>
+  <p class="lead in-view">Alege proiecțiile BD și DC. Înălțimea AD iese din produsul lor.</p>
+  <div class="lab">
+    <div class="figure"><svg id="inLab" viewBox="0 0 360 230" role="img" aria-label="Triunghi dreptunghic cu înălțimea din unghiul drept"></svg></div>
+    <div class="ctrl">
+      <label>BD = <b id="inMv"></b><input type="range" id="inM" min="1" max="16" step="1" value="4" aria-label="BD ="></label>
+      <label>DC = <b id="inNv"></b><input type="range" id="inN" min="1" max="16" step="1" value="9" aria-label="DC ="></label>
+      <div class="formula" style="font-size:1.1rem;margin:12px 0 4px" id="inOut" aria-live="polite"></div>
+      <p class="mute" id="inWhy"></p>
+    </div>
+  </div>
+
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: AD = 12 cm și BD = 9 cm. Cât este BC?</h3>
+    <div data-steps><ol class="steps">
+      <li>AD² = BD · DC: 144 = 9 · DC.</li>
+      <li>DC = 144 : 9 = 16 cm.</li>
+      <li>BC = BD + DC = 9 + 16 = <b>25 cm</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: BD = 2 cm și DC = 8 cm. Cât este AD?</h3>
+    <div class="row" data-check="4" data-yes="Corect: AD² = 2 · 8 = 16, deci AD = 4 cm." data-no="Înmulțește proiecțiile, apoi scoate rădăcina."><input class="num" type="text" inputmode="decimal" aria-label="AD"><span class="mute">cm</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: catetele au 6 și 8 cm, iar ipotenuza 10 cm. Cât e înălțimea din unghiul drept?</h3>
+    <div class="row" data-check="4.8" data-yes="Corect: AD = 6 · 8 : 10 = 4,8 cm." data-no="Folosește aria: AD · BC = AB · AC."><input class="num" type="text" inputmode="decimal" aria-label="AD"><span class="mute">cm</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Proiecția unui punct:</b> piciorul perpendicularei.</div>
+    <div><b>Proiecția unui segment</b> nu e niciodată mai lungă decât el.</div>
+    <div><b>Teorema înălțimii:</b> AD² = BD · DC.</div>
+    <div><b>Din arie:</b> AD · BC = AB · AC.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent, după programa școlară. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="teorema-catetei.html">Mai departe: Teorema catetei →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li><a href="https://www.isj.sv.edu.ro/images/Docs/Discipline/mate/2017/programe_scolare_V-VIII.pdf">Programa școlară de matematică, clasele a V-a – a VIII-a</a> (anexa 2 la OMEN 3393/2017), clasa a VII-a, tema „Relații metrice în triunghiul dreptunghic”.</li></ul></div></footer>
+<script type="module" src="../assets/js/matematica/proiectii.js"></script>
+</body>
+</html>

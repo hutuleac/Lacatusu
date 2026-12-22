@@ -1,0 +1,109 @@
+<!--{"gsap":true,"short":"Trigonometrie","desc":"Lecție interactivă de matematică, clasa a VII-a: sinusul, cosinusul, tangenta și cotangenta unui unghi ascuțit, valorile pentru 30°, 45° și 60°, panta în procente. Cu laborator și exerciții.","nav":[["definitii","Definițiile"],["valori","30°, 45°, 60°"],["laborator","Laboratorul"],["probleme","Probleme"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cât de abruptă e o pantă de 10%?</h1>
+      <p class="lead">Pe indicatorul rutier, 10% înseamnă că urci 10 metri la fiecare 100 de metri pe orizontală. Acest raport are un nume: tangenta unghiului.</p>
+    </div>
+    <div class="panel figure"><svg id="heroTr" viewBox="0 0 400 320" role="img" aria-label="O pantă de 10%, desenată la scară: 100 de metri pe orizontală, 10 metri pe verticală, un unghi de aproximativ 6 grade"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Într-un triunghi 3-4-5, u e unghiul opus catetei de 3. Cât este sin u?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span>3/5</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>4/5</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>3/4</button>
+    </div>
+    <div class="reveal"><div><p><b>A.</b> sin = cateta opusă / ipotenuza = 3/5. 4/5 e cosinusul, iar 3/4 e tangenta.</p></div></div>
+  </div>
+</div></section>
+
+<section id="definitii"><div class="wrap">
+  <h2 class="in-view">Patru rapoarte</h2>
+  <div class="cases in-view" style="grid-template-columns:repeat(4,1fr)">
+    <div class="case"><b>sin u</b><span>cateta opusă / ipotenuza</span></div>
+    <div class="case"><b>cos u</b><span>cateta alăturată / ipotenuza</span></div>
+    <div class="case"><b>tg u</b><span>cateta opusă / cateta alăturată</span></div>
+    <div class="case"><b>ctg u</b><span>cateta alăturată / cateta opusă</span></div>
+  </div>
+  <div class="def in-view">Rapoartele depind <b>doar de unghi</b>, nu și de mărimea triunghiului: două triunghiuri dreptunghice cu același unghi ascuțit sunt asemenea.</div>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>sin²u + cos²u = 1</b><span>E teorema lui Pitagora, împărțită la ipotenuză la pătrat.</span></div>
+    <div class="case"><b>tg u = sin u / cos u</b><span>iar ctg u = 1 / tg u.</span></div>
+    <div class="case"><b>sin u = cos(90° − u)</b><span>Opusa unui unghi e alăturata celuilalt.</span></div>
+  </div>
+
+</div></section>
+
+<section id="valori"><div class="wrap">
+  <h2 class="in-view">Valorile de știut</h2>
+  <div class="scroll-x"><table class="tbl">
+    <thead><tr><th>u</th><th>sin u</th><th>cos u</th><th>tg u</th><th>ctg u</th></tr></thead>
+    <tbody id="trTab"></tbody>
+  </table></div>
+  <p class="note">30° și 60° vin din triunghiul echilateral tăiat în două, iar 45° din pătratul tăiat pe diagonală.</p>
+
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: schimbă unghiul</h2>
+  <p class="lead in-view">Ipotenuza are 10 cm. Vezi cum cresc și scad catetele și cele patru rapoarte.</p>
+  <div class="lab">
+    <div class="figure"><svg id="trLab" viewBox="0 0 360 250" role="img" aria-label="Triunghi dreptunghic cu ipotenuza de 10 cm și unghiul ales"></svg></div>
+    <div class="ctrl">
+      <label>u = <b id="trUv"></b>°<input type="range" id="trU" min="5" max="85" step="5" value="30" aria-label="u ="></label>
+      <div class="formula" style="font-size:1.1rem;margin:12px 0 4px" id="trOut" aria-live="polite"></div>
+      <p class="mute" id="trWhy"></p>
+    </div>
+  </div>
+
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: catetele AB = 5 și AC = 12. Calculează sin B și tg C</h3>
+    <div data-steps><ol class="steps">
+      <li>BC = √(25 + 144) = 13.</li>
+      <li>Unghiului B i se opune AC: sin B = AC/BC = <b>12/13</b>.</li>
+      <li>Unghiului C i se opune AB: tg C = AB/AC = <b>5/12</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask in-view">
+    <h3>Exemplu: BC = 12 cm și ∢C = 30°. Cât sunt catetele?</h3>
+    <div data-steps><ol class="steps">
+      <li>Opusa lui C e AB: sin 30° = AB/12, deci AB = 12 · 1/2 = <b>6 cm</b>.</li>
+      <li>Alăturata lui C e AC: cos 30° = AC/12, deci AC = 12 · √3/2 = <b>6√3 cm</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: cos u = 0,8, iar ipotenuza are 15 cm. Cât are cateta alăturată unghiului u?</h3>
+    <div class="row" data-check="12" data-yes="Corect: 0,8 · 15 = 12 cm." data-no="cos u = alăturata / ipotenuza, deci alăturata = ipotenuza · cos u."><input class="num" type="text" inputmode="decimal" aria-label="Cateta"><span class="mute">cm</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: sin u = 0,6, cu u ascuțit. Cât este cos u?</h3>
+    <div class="row" data-check="0.8" data-yes="Corect: 1 − 0,36 = 0,64, iar √0,64 = 0,8." data-no="sin²u + cos²u = 1."><input class="num" type="text" inputmode="decimal" aria-label="cos u"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>sin</b> = opusa/ipotenuza, <b>cos</b> = alăturata/ipotenuza.</div>
+    <div><b>tg</b> = opusa/alăturata, <b>ctg</b> = alăturata/opusa.</div>
+    <div><b>sin 30° = cos 60° = 1/2</b>, tg 45° = 1.</div>
+    <div><b>Panta în procente</b> = 100 · tg u.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent, după programa școlară. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>

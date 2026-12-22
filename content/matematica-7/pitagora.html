@@ -1,0 +1,128 @@
+<!--{"gsap":true,"short":"Pitagora","desc":"Lecție interactivă de matematică, clasa a VII-a: teorema lui Pitagora, demonstrația prin teorema catetei, reciproca și numerele pitagoreice. Cu sfoara cu noduri, laboratoare și exerciții.","nav":[["teorema","Teorema"],["reciproca","Reciproca"],["laborator","Laboratorul"],["verifica","Unghi drept?"],["probleme","Probleme"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum faci un unghi drept doar cu o sfoară cu noduri?</h1>
+      <p class="lead">Legi 12 intervale egale și întinzi sfoara ca triunghi cu laturile 3, 4 și 5. Unghiul drept apare singur. De ce, îți spune reciproca teoremei lui Pitagora.</p>
+    </div>
+    <div class="panel figure"><svg id="heroPi" viewBox="0 0 400 320" role="img" aria-label="O sfoară cu 12 intervale egale este întinsă în triunghi cu laturile 3, 4 și 5; pătratele laturilor au ariile 9, 16 și 25"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Un triunghi dreptunghic are catetele 6 și 8. Cât e ipotenuza?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>14</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>10</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>√14</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> 6² + 8² = 36 + 64 = 100, iar √100 = 10. Se adună pătratele, nu laturile.</p></div></div>
+  </div>
+</div></section>
+
+<section id="teorema"><div class="wrap">
+  <h2 class="in-view">Teorema lui Pitagora</h2>
+  <div class="def in-view">Într-un triunghi dreptunghic, pătratul ipotenuzei este egal cu suma pătratelor catetelor: <b>BC² = AB² + AC²</b>.</div>
+  <div class="ask in-view">
+    <h3>Demonstrația, din teorema catetei</h3>
+    <div data-steps><ol class="steps">
+      <li>AB² = BD · BC și AC² = DC · BC.</li>
+      <li>Aduni: AB² + AC² = BD · BC + DC · BC = (BD + DC) · BC.</li>
+      <li>BD + DC = BC, deci <b>AB² + AC² = BC · BC = BC²</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <p class="note">Pentru o catetă scazi: AB² = BC² − AC². Rezultatul trebuie să fie mai mic decât ipotenuza.</p>
+
+</div></section>
+
+<section id="reciproca"><div class="wrap">
+  <h2 class="in-view">Reciproca</h2>
+  <div class="def in-view">Dacă într-un triunghi pătratul unei laturi este egal cu suma pătratelor celorlalte două, triunghiul e <b>dreptunghic</b>, cu unghiul drept opus laturii celei mai mari.</div>
+  <div class="cases in-view" style="grid-template-columns:repeat(4,1fr)">
+    <div class="case"><b>3, 4, 5</b><span>9 + 16 = 25</span></div>
+    <div class="case"><b>5, 12, 13</b><span>25 + 144 = 169</span></div>
+    <div class="case"><b>8, 15, 17</b><span>64 + 225 = 289</span></div>
+    <div class="case"><b>7, 24, 25</b><span>49 + 576 = 625</span></div>
+  </div>
+  <p class="note">Acestea sunt triplete de numere pitagoreice. Înmulțite cu același număr, rămân pitagoreice: 6, 8, 10 sau 9, 12, 15. Despre geometrii egipteni se spune des că foloseau sfoara 3-4-5, dar nu există dovezi directe: e o presupunere din secolul al XIX-lea.</p>
+
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: ipotenuza exactă</h2>
+  <p class="lead in-view">Alege catetele. Caută perechile pentru care ipotenuza e număr natural.</p>
+  <div class="lab">
+    <div class="figure"><svg id="piLab" viewBox="0 0 360 250" role="img" aria-label="Triunghi dreptunghic cu catetele alese"></svg></div>
+    <div class="ctrl">
+      <label>AB = <b id="piAv"></b><input type="range" id="piA" min="1" max="12" step="1" value="5" aria-label="AB ="></label>
+      <label>AC = <b id="piBv"></b><input type="range" id="piB" min="1" max="12" step="1" value="12" aria-label="AC ="></label>
+      <div class="formula" style="font-size:1.1rem;margin:12px 0 4px" id="piOut" aria-live="polite"></div>
+      <p class="mute" id="piWhy"></p>
+    </div>
+  </div>
+
+</div></section>
+
+<section id="verifica"><div class="wrap">
+  <h2 class="in-view">Laborator: e unghi drept?</h2>
+  <p class="lead in-view">Alege trei laturi. Compară pătratul celei mai mari cu suma celorlalte două.</p>
+  <div class="lab">
+    <div class="figure"><svg id="reLab" viewBox="0 0 360 170" role="img" aria-label="Compararea pătratelor laturilor"></svg></div>
+    <div class="ctrl">
+      <label>a = <b id="reAv"></b><input type="range" id="reA" min="1" max="17" step="1" value="8" aria-label="a ="></label>
+      <label>b = <b id="reBv"></b><input type="range" id="reB" min="1" max="17" step="1" value="15" aria-label="b ="></label>
+      <label>c = <b id="reCv"></b><input type="range" id="reC" min="1" max="17" step="1" value="16" aria-label="c ="></label>
+      <div class="formula" style="font-size:1.1rem;margin:12px 0 4px" id="reOut" aria-live="polite"></div>
+      <p class="mute" id="reWhy"></p>
+    </div>
+  </div>
+
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: încape dulapul în picioare?</h3>
+    <div data-steps><ol class="steps">
+      <li>Un dulap culcat pe jos are înălțimea de 2,4 m și adâncimea de 0,7 m. Tavanul e la 2,5 m.</li>
+      <li>Când îl ridici, trece prin poziția în care diagonala e verticală: d² = 2,4² + 0,7² = 5,76 + 0,49 = 6,25.</li>
+      <li>d = √6,25 = 2,5 m, exact cât tavanul. <b>Trece la limită</b>: în practică, nu risca.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask in-view">
+    <h3>Exemplu: înălțimea triunghiului isoscel cu laturile 13, 13 și 10</h3>
+    <div data-steps><ol class="steps">
+      <li>Înălțimea pe bază cade în mijlocul ei: jumătatea bazei e 5.</li>
+      <li>h² = 13² − 5² = 169 − 25 = 144.</li>
+      <li><b>h = 12</b>. Aria: 10 · 12 : 2 = 60.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: ipotenuza are 17 cm, iar o catetă 8 cm. Cât are cealaltă catetă?</h3>
+    <div class="row" data-check="15" data-yes="Corect: 289 − 64 = 225, √225 = 15 cm." data-no="Pentru o catetă scazi pătratele: 17² − 8²."><input class="num" type="text" inputmode="decimal" aria-label="Cateta"><span class="mute">cm</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: un dreptunghi are laturile 9 și 12 cm. Cât are diagonala?</h3>
+    <div class="row" data-check="15" data-yes="Corect: 81 + 144 = 225, √225 = 15 cm." data-no="Diagonala e ipotenuza triunghiului cu catetele 9 și 12."><input class="num" type="text" inputmode="decimal" aria-label="Diagonala"><span class="mute">cm</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>BC² = AB² + AC²</b>, cu BC ipotenuza.</div>
+    <div><b>O catetă:</b> scazi pătratele.</div>
+    <div><b>Reciproca</b> demonstrează că un unghi e drept.</div>
+    <div><b>Triplete:</b> 3-4-5, 5-12-13, 8-15-17, 7-24-25 și multiplii lor.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent, după programa școlară. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>

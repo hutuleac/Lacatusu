@@ -1,0 +1,103 @@
+<!--{"gsap":true,"short":"Teorema catetei","desc":"Lecție interactivă de matematică, clasa a VII-a: teorema catetei, cu pătratul construit pe catetă și dreptunghiul de aceeași arie. Cu laborator, probleme pas cu pas și exerciții.","nav":[["teorema","Teorema"],["laborator","Laboratorul"],["probleme","Probleme"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ce legătură are o catetă cu proiecția ei?</h1>
+      <p class="lead">Construiești un pătrat pe catetă și un dreptunghi din proiecția ei și ipotenuză. Arată foarte diferit, dar au exact aceeași arie.</p>
+    </div>
+    <div class="panel figure"><svg id="heroTC" viewBox="0 0 400 320" role="img" aria-label="Triunghi dreptunghic cu BD = 9 și BC = 25; pătratul de pe cateta AB și dreptunghiul cu laturile BD și BC au ambele aria 225"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">BD = 4 și DC = 12. Cât este cateta AB?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>√48</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>8</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>16</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> AB² = BD · BC, cu ipotenuza întreagă: BC = 4 + 12 = 16. AB² = 4 · 16 = 64, deci AB = 8.</p></div></div>
+  </div>
+</div></section>
+
+<section id="teorema"><div class="wrap">
+  <h2 class="in-view">Teorema catetei</h2>
+  <div class="def in-view">Într-un triunghi dreptunghic, pătratul unei catete este egal cu produsul dintre <b>ipotenuză</b> și <b>proiecția acelei catete</b> pe ipotenuză: <b>AB² = BD · BC</b> și <b>AC² = CD · BC</b>.</div>
+  <p class="note">În toată unitatea, triunghiul ABC are unghiul drept în A, iar AD ⊥ BC, cu D ∈ BC. Deci BC e ipotenuza, BD e proiecția lui AB, iar DC e proiecția lui AC.</p>
+  <div class="ask in-view">
+    <h3>De ce? Tot prin asemănare</h3>
+    <div data-steps><ol class="steps">
+      <li>Triunghiurile ABC și DBA sunt dreptunghice și au unghiul B comun: ΔABC ∼ ΔDBA (UU).</li>
+      <li>AB/BD = BC/AB.</li>
+      <li>Înmulțești pe diagonală: <b>AB² = BD · BC</b>. La fel, din unghiul C comun, AC² = CD · BC.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="cases in-view" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>Teorema înălțimii</b><span>AD² = BD · <b>DC</b>: cele două proiecții.</span></div>
+    <div class="case"><b>Teorema catetei</b><span>AB² = BD · <b>BC</b>: o proiecție și toată ipotenuza.</span></div>
+  </div>
+
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: toate lungimile din două proiecții</h2>
+  <p class="lead in-view">Alege BD și DC. Catetele și înălțimea rezultă din ele.</p>
+  <div class="lab">
+    <div class="figure"><svg id="tcLab" viewBox="0 0 360 230" role="img" aria-label="Triunghi dreptunghic cu proiecțiile catetelor colorate"></svg></div>
+    <div class="ctrl">
+      <label>BD = <b id="tcMv"></b><input type="range" id="tcM" min="1" max="16" step="1" value="9" aria-label="BD ="></label>
+      <label>DC = <b id="tcNv"></b><input type="range" id="tcN" min="1" max="16" step="1" value="16" aria-label="DC ="></label>
+      <div class="formula" style="font-size:1.1rem;margin:12px 0 4px" id="tcOut" aria-live="polite"></div>
+      <p class="mute" id="tcWhy"></p>
+    </div>
+  </div>
+
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: AB = 6 cm și BC = 12 cm. Cât sunt BD și DC?</h3>
+    <div data-steps><ol class="steps">
+      <li>AB² = BD · BC: 36 = BD · 12.</li>
+      <li>BD = <b>3 cm</b>.</li>
+      <li>DC = 12 − 3 = <b>9 cm</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask in-view">
+    <h3>Exemplu: BD = 2 cm și DC = 6 cm. Cât sunt catetele?</h3>
+    <div data-steps><ol class="steps">
+      <li>BC = 2 + 6 = 8 cm.</li>
+      <li>AB² = 2 · 8 = 16, deci <b>AB = 4 cm</b>.</li>
+      <li>AC² = 6 · 8 = 48, deci <b>AC = 4√3 cm</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: BD = 9 cm și BC = 25 cm. Cât este AB?</h3>
+    <div class="row" data-check="15" data-yes="Corect: AB² = 9 · 25 = 225, AB = 15 cm." data-no="Proiecția ori ipotenuza, apoi rădăcina."><input class="num" type="text" inputmode="decimal" aria-label="AB"><span class="mute">cm</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: AC = 10 cm și DC = 5 cm. Cât este BC?</h3>
+    <div class="row" data-check="20" data-yes="Corect: 100 = 5 · BC, deci BC = 20 cm." data-no="AC² = DC · BC. Necunoscuta e BC."><input class="num" type="text" inputmode="decimal" aria-label="BC"><span class="mute">cm</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>AB² = BD · BC</b> și <b>AC² = CD · BC</b>.</div>
+    <div><b>Fiecare catetă</b> cu proiecția ei, nu cu a celeilalte.</div>
+    <div><b>Întâi ipotenuza:</b> BC = BD + DC.</div>
+    <div><b>Adunate</b>, cele două relații dau teorema lui Pitagora.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent, după programa școlară. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recapitulare: relații metrice · Matematică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Recapitulare de matematică, clasa a VII-a, unitatea Relații metrice în triunghiul dreptunghic: teorema înălțimii, teorema catetei, Pitagora, trigonometrie și poligoane regulate. Cu tabel, joc de sortare, problemă rezolvată și misiune.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Matematică 7 <span class="crumb">/ Recapitulare U7</span></a>
+  <nav aria-label="Secțiuni"><a href="#tabel">Tot, într-un tabel</a><a href="#sorteaza">Sortează</a><a href="#exemplu">Exemplu</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ești gata de testul despre relații metrice?</h1>
+      <p class="lead">Un singur triunghi, cu laturile 15, 20 și 25, le verifică pe toate: Pitagora, teorema catetei, teorema înălțimii și sinusul.</p>
+    </div>
+    <div class="panel figure"><svg id="heroU7" viewBox="0 0 400 320" role="img" aria-label="Triunghi dreptunghic cu laturile 15, 20, 25, înălțimea 12 și proiecțiile 9 și 16"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">În triunghiul ABC, ∢A = 90°, AD ⊥ BC. Care relație este <b>falsă</b>?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>AD² = BD · DC</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>AB² = BD · DC</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>AB² = BD · BC</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> La catetă folosești toată ipotenuza: AB² = BD · BC. Produsul proiecțiilor dă înălțimea.</p></div></div>
+  </div>
+</div></section>
+
+<section id="tabel"><div class="wrap">
+  <h2 class="in-view">Tot ce trebuie să știi, într-un tabel</h2>
+  <div class="scroll-x"><table class="tbl">
+    <thead><tr><th>Lecția</th><th>Ce trebuie să știi</th></tr></thead>
+    <tbody>
+      <tr><td><a href="proiectii.html">Proiecții. Teorema înălțimii</a></td><td>AD² = BD · DC; AD · BC = AB · AC</td></tr>
+      <tr><td><a href="teorema-catetei.html">Teorema catetei</a></td><td>AB² = BD · BC; AC² = CD · BC</td></tr>
+      <tr><td><a href="pitagora.html">Pitagora</a></td><td>BC² = AB² + AC²; reciproca dovedește unghiul drept</td></tr>
+      <tr><td><a href="trigonometrie.html">Trigonometrie</a></td><td>sin = opusa/ipotenuza, cos = alăturata/ipotenuza, tg = opusa/alăturata; valorile pentru 30°, 45°, 60°</td></tr>
+      <tr><td><a href="rezolvare-triunghi.html">Rezolvarea triunghiului</a></td><td>două elemente, măcar o latură; triunghi echilateral, pătrat, hexagon</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section id="sorteaza"><div class="wrap">
+  <h2 class="in-view">Joc: ce teoremă folosești?</h2>
+  <p class="lead in-view">Atinge un cartonaș, apoi cutia potrivită.</p>
+  <div id="sortU7"></div>
+</div></section>
+
+<section id="exemplu"><div class="wrap">
+  <h2 class="in-view">Problemă rezolvată: trapezul dreptunghic</h2>
+  <p>ABCD este un trapez cu AB ∥ CD și ∢A = ∢D = 90°. AB = 11 cm, CD = 5 cm, BC = 10 cm. Calculează aria.</p>
+  <div data-steps><ol class="steps">
+    <li>Duci CE ⊥ AB, cu E ∈ AB. AECD e dreptunghi, deci AE = CD = 5 cm și EB = 11 − 5 = 6 cm.</li>
+    <li>În ΔCEB, dreptunghic în E: CE² = 10² − 6² = 64, deci <b>CE = 8 cm</b>.</li>
+    <li>Aria: (11 + 5) · 8 : 2 = <b>64 cm²</b>.</li>
+    <li>Bonus: sin B = CE/BC = 8/10 = 0,8.</li>
+  </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Zece lacăte, cu întrebări din toată unitatea. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+  <p class="in-view" style="margin-top:24px"><a class="btn" href="teste-u7.html">Mergi la testele cu notă →</a></p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="teste-u7.html">Mai departe: Teste recapitulative, unitatea 7 →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li><a href="https://www.isj.sv.edu.ro/images/Docs/Discipline/mate/2017/programe_scolare_V-VIII.pdf">Programa școlară de matematică, clasele a V-a – a VIII-a</a> (anexa 2 la OMEN 3393/2017), clasa a VII-a, tema „Relații metrice în triunghiul dreptunghic”.</li></ul></div></footer>
+<script type="module" src="../assets/js/matematica/metrice-recap.js"></script>
+</body>
+</html>

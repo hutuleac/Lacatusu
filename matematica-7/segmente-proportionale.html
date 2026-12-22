@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Segmente proporționale. Paralele echidistante · Matematică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de matematică, clasa a VII-a: raportul a două segmente, segmente proporționale, teorema paralelelor echidistante și împărțirea unui segment în părți proporționale. Cu laborator și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Matematică 7 <span class="crumb">/ Segmente proporționale</span></a>
+  <nav aria-label="Secțiuni"><a href="#raport">Raportul</a><a href="#echidistante">Paralele echidistante</a><a href="#laborator">Laboratorul</a><a href="#probleme">Probleme</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum împarți o scândură în 7 părți egale fără riglă gradată?</h1>
+      <p class="lead">Nu trebuie să știi cât are scândura. Îți ajung un compas și drepte paralele. Animația arată construcția, pas cu pas.</p>
+    </div>
+    <div class="panel figure"><svg id="heroSP" viewBox="0 0 400 320" role="img" aria-label="Pe o semidreaptă ajutătoare se pun șapte segmente egale; paralelele duse prin capetele lor împart segmentul AB în șapte părți egale"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">AB = 12 cm și CD = 0,2 m. Cât este raportul AB/CD?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>60</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>3/5</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>6/1</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Întâi aceeași unitate: 0,2 m = 20 cm. Apoi 12/20 = 3/5.</p></div></div>
+  </div>
+</div></section>
+
+<section id="raport"><div class="wrap">
+  <h2 class="in-view">Raport și proporție</h2>
+  <div class="def in-view"><b>Raportul a două segmente</b> este raportul lungimilor lor, măsurate cu <b>aceeași unitate</b>. Segmentele a, b sunt <b>proporționale</b> cu c, d dacă a/b = c/d.</div>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Proprietatea fundamentală</b><span>a/b = c/d ⇔ a · d = b · c.</span></div>
+    <div class="case"><b>Proporții derivate</b><span>Din a/b = c/d rezultă a/(a + b) = c/(c + d).</span></div>
+    <div class="case"><b>Raportul n-are unitate</b><span>Cm împărțiți la cm: rămâne un număr.</span></div>
+  </div>
+
+</div></section>
+
+<section id="echidistante"><div class="wrap">
+  <h2 class="in-view">Teorema paralelelor echidistante</h2>
+  <div class="def in-view">Dacă mai multe drepte paralele determină pe o secantă segmente <b>congruente</b>, atunci determină segmente congruente pe <b>orice</b> altă secantă.</div>
+  <p class="note">Teorema se folosește la clasa a VII-a fără demonstrație. Ea justifică împărțirea scândurii: segmentele egale de pe semidreapta ajutătoare devin părți egale pe AB.</p>
+
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: împarte segmentul AB</h2>
+  <p class="lead in-view">Alege lungimea și raportul p : q. Pe semidreapta ajutătoare se pun p + q segmente egale, iar paralela găsește punctul M.</p>
+  <div class="lab">
+    <div class="figure"><svg id="spLab" viewBox="0 0 360 250" role="img" aria-label="Segmentul AB împărțit de punctul M în raportul ales"></svg></div>
+    <div class="ctrl">
+      <label>AB = <b id="spLv"></b> cm<input type="range" id="spL" min="6" max="30" step="1" value="20" aria-label="AB ="></label>
+      <label>p = <b id="spPv"></b><input type="range" id="spP" min="1" max="5" step="1" value="2" aria-label="p ="></label>
+      <label>q = <b id="spQv"></b><input type="range" id="spQ" min="1" max="5" step="1" value="3" aria-label="q ="></label>
+      <div class="formula" style="font-size:1.1rem;margin:12px 0 4px" id="spOut" aria-live="polite"></div>
+      <p class="mute" id="spWhy"></p>
+    </div>
+  </div>
+
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: împarte un segment de 30 cm în părți proporționale cu 2, 3 și 5</h3>
+    <div data-steps><ol class="steps">
+      <li>Notezi părțile 2k, 3k și 5k.</li>
+      <li>2k + 3k + 5k = 30, deci 10k = 30 și k = 3.</li>
+      <li>Părțile: <b>6 cm, 9 cm, 15 cm</b>. Proba: 6 + 9 + 15 = 30.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask in-view">
+    <h3>Exemplu: M ∈ (AB), AM/MB = 3/2 și AB = 25 cm. Cât sunt AM și MB?</h3>
+    <div data-steps><ol class="steps">
+      <li>Din proporția derivată: AM/(AM + MB) = 3/(3 + 2), adică AM/25 = 3/5.</li>
+      <li>AM = 25 · 3/5 = <b>15 cm</b>.</li>
+      <li>MB = 25 − 15 = <b>10 cm</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: AB/CD = 2/5 și AB = 8 cm. Cât este CD?</h3>
+    <div class="row" data-check="20" data-yes="Corect: 2 · CD = 5 · 8, deci CD = 20 cm." data-no="Scrie 8/CD = 2/5 și folosește produsul mezilor."><input class="num" type="text" inputmode="decimal" aria-label="CD"><span class="mute">cm</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: cinci drepte paralele echidistante taie pe o secantă un segment de 28 cm, între prima și ultima. Cât are fiecare parte?</h3>
+    <div class="row" data-check="7" data-yes="Corect: 5 drepte fac 4 intervale, 28 : 4 = 7 cm." data-no="Numără intervalele, nu dreptele."><input class="num" type="text" inputmode="decimal" aria-label="O parte"><span class="mute">cm</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Raportul</b> a două segmente se face în aceeași unitate.</div>
+    <div><b>a/b = c/d ⇔ ad = bc.</b></div>
+    <div><b>Paralele echidistante:</b> segmente egale pe o secantă, segmente egale pe orice secantă.</div>
+    <div><b>Părți proporționale</b> cu p și q: p · k și q · k, cu suma cunoscută.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent, după programa școlară. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="thales.html">Mai departe: Teorema lui Thales și reciproca →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li><a href="https://www.isj.sv.edu.ro/images/Docs/Discipline/mate/2017/programe_scolare_V-VIII.pdf">Programa școlară de matematică, clasele a V-a – a VIII-a</a> (anexa 2 la OMEN 3393/2017), clasa a VII-a, tema „Asemănarea triunghiurilor”.</li></ul></div></footer>
+<script type="module" src="../assets/js/matematica/segmente-proportionale.js"></script>
+</body>
+</html>

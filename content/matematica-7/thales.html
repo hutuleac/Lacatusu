@@ -1,0 +1,97 @@
+<!--{"gsap":true,"jsxgraph":true,"short":"Thales","desc":"Lecție interactivă de matematică, clasa a VII-a: teorema lui Thales, consecința ei și reciproca teoremei lui Thales. Cu triunghi pe care îl tragi cu degetul, problemă cu un lac și exerciții.","nav":[["teorema","Teorema"],["reciproca","Reciproca"],["laborator","Laboratorul"],["probleme","Probleme"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum afli lățimea unui lac fără să-l treci?</h1>
+      <p class="lead">Lacul e între M și B. Nu-l poți măsura direct, dar poți duce o paralelă și măsura pe uscat. Teorema lui Thales face restul.</p>
+    </div>
+    <div class="panel figure"><svg id="heroT" viewBox="0 0 400 320" role="img" aria-label="În triunghiul ABC, MN este paralelă cu BC; AM = 40, AN = 30, NC = 45, deci MB = 60"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">În triunghiul ABC, MN ∥ BC, AM = 2, MB = 4 și AN = 3. Cât este NC?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>5</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>6</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>1,5</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> AM/MB = 2/4 = 1/2, deci și AN/NC = 1/2: NC = 6. Rapoartele sunt egale, nu diferențele.</p></div></div>
+  </div>
+</div></section>
+
+<section id="teorema"><div class="wrap">
+  <h2 class="in-view">Teorema lui Thales</h2>
+  <div class="def in-view">O paralelă la una dintre laturile unui triunghi determină pe celelalte două laturi segmente <b>proporționale</b>: dacă MN ∥ BC, cu M ∈ AB și N ∈ AC, atunci <b>AM/MB = AN/NC</b>.</div>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Mici între ele</b><span>AM/MB = AN/NC.</span></div>
+    <div class="case"><b>Mic pe întreg</b><span>AM/AB = AN/AC.</span></div>
+    <div class="case"><b>Rest pe întreg</b><span>MB/AB = NC/AC.</span></div>
+  </div>
+  <p class="note">Atenție: MN/BC nu este egal cu AM/MB. Pentru latura paralelă folosești raportul cu întregul, AM/AB, din lecția următoare.</p>
+
+</div></section>
+
+<section id="reciproca"><div class="wrap">
+  <h2 class="in-view">Reciproca: cum verifici că două drepte sunt paralele</h2>
+  <div class="def in-view">Dacă M ∈ (AB), N ∈ (AC) și <b>AM/MB = AN/NC</b>, atunci <b>MN ∥ BC</b>.</div>
+  <div class="cases in-view" style="grid-template-columns:repeat(2,1fr)">
+    <div class="case"><b>AM = 3, MB = 5, AN = 4,5, NC = 7,5</b><span>3 · 7,5 = 22,5 și 5 · 4,5 = 22,5: rapoartele sunt egale, deci MN ∥ BC.</span></div>
+    <div class="case"><b>AM = 2, MB = 4, AN = 3, NC = 5</b><span>2 · 5 = 10, dar 4 · 3 = 12: rapoartele diferă, deci MN nu e paralelă cu BC.</span></div>
+  </div>
+
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: trage triunghiul, mută M</h2>
+  <p class="lead in-view">Trage A, B sau C. Mută punctul M cu cursorul. Lungimile se schimbă, rapoartele rămân egale.</p>
+  <div class="lab">
+    <div class="figure"><div class="jxgbox" id="thLab" data-fallback="Figura interactivă nu s-a putut încărca. Dacă MN ∥ BC și AM/MB = 2/3, atunci și AN/NC = 2/3, oricare ar fi triunghiul."></div></div>
+    <div class="ctrl">
+      <label>AM, în zecimi din AB: <b id="thKv"></b><input type="range" id="thK" min="1" max="9" step="1" value="4" aria-label="AM, în zecimi din AB:"></label>
+      <div class="formula" style="font-size:1.1rem;margin:12px 0 4px" id="thOut" aria-live="polite"></div>
+      <p class="mute" id="thWhy"></p>
+    </div>
+  </div>
+
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: MN ∥ BC, AM = 6, MB = 4 și AC = 15. Cât sunt AN și NC?</h3>
+    <div data-steps><ol class="steps">
+      <li>Se cunoaște AC, deci folosești raportul cu întregul: AB = 6 + 4 = 10.</li>
+      <li>AM/AB = AN/AC: 6/10 = AN/15, deci <b>AN = 9</b>.</li>
+      <li>NC = 15 − 9 = <b>6</b>. Proba: 6/4 = 9/6.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: MN ∥ BC, AM = 4 cm, MB = 6 cm, AN = 6 cm. Cât este NC?</h3>
+    <div class="row" data-check="9" data-yes="Corect: 4/6 = 6/NC, deci NC = 36 : 4 = 9 cm." data-no="AM/MB = AN/NC. Înmulțește pe diagonală."><input class="num" type="text" inputmode="decimal" aria-label="NC"><span class="mute">cm</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: MN ∥ BC, AM = 3, AB = 12 și AN = 2. Cât este AC?</h3>
+    <div class="row" data-check="8" data-yes="Corect: 3/12 = 2/AC, deci AC = 8." data-no="Ai AB întreg: folosește AM/AB = AN/AC."><input class="num" type="text" inputmode="decimal" aria-label="AC"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Thales:</b> MN ∥ BC ⇒ AM/MB = AN/NC.</div>
+    <div><b>Cu întregul:</b> AM/AB = AN/AC.</div>
+    <div><b>Reciproca:</b> rapoarte egale ⇒ MN ∥ BC.</div>
+    <div><b>Atenție:</b> scrii rapoartele în aceeași ordine pe ambele laturi.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent, după programa școlară. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>

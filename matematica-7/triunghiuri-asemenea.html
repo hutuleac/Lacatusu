@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Triunghiuri asemenea. Teorema fundamentală · Matematică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de matematică, clasa a VII-a: triunghiuri asemenea, raportul de asemănare, teorema fundamentală a asemănării, raportul perimetrelor și raportul ariilor. Cu laborator și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Matematică 7 <span class="crumb">/ Triunghiuri asemenea</span></a>
+  <nav aria-label="Secțiuni"><a href="#definitie">Definiția</a><a href="#fundamentala">Teorema fundamentală</a><a href="#laborator">Laboratorul</a><a href="#probleme">Probleme</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce o fotografie mărită nu se deformează?</h1>
+      <p class="lead">Toate lungimile se înmulțesc cu același număr, iar unghiurile rămân neschimbate. Figurile sunt asemenea. Dar aria? Animația îți arată surpriza.</p>
+    </div>
+    <div class="panel figure"><svg id="heroTA" viewBox="0 0 400 320" role="img" aria-label="Un triunghi mărit de două ori are laturile duble, aceleași unghiuri și aria de patru ori mai mare"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Mărești de 3 ori laturile unui triunghi. De câte ori crește aria?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>De 3 ori</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>De 6 ori</button>
+      <button class="opt" data-ok="1"><span class="k">C</span>De 9 ori</button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> Și baza, și înălțimea cresc de 3 ori: 3 · 3 = 9. Raportul ariilor este pătratul raportului laturilor.</p></div></div>
+  </div>
+</div></section>
+
+<section id="definitie"><div class="wrap">
+  <h2 class="in-view">Ce înseamnă „asemenea”</h2>
+  <div class="def in-view">ΔABC ∼ ΔMNP dacă unghiurile corespunzătoare sunt congruente (∢A ≡ ∢M, ∢B ≡ ∢N, ∢C ≡ ∢P) și laturile corespunzătoare sunt proporționale: <b>AB/MN = BC/NP = AC/MP = k</b>. Numărul k este <b>raportul de asemănare</b>.</div>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Ordinea literelor</b><span>A cu M, B cu N, C cu P. Scrii rapoartele citind literele în ordine.</span></div>
+    <div class="case"><b>Raportul perimetrelor</b><span>este tot k.</span></div>
+    <div class="case"><b>Raportul ariilor</b><span>este <b>k²</b>.</span></div>
+  </div>
+  <p class="note">Triunghiurile congruente sunt asemenea, cu k = 1.</p>
+
+</div></section>
+
+<section id="fundamentala"><div class="wrap">
+  <h2 class="in-view">Teorema fundamentală a asemănării</h2>
+  <div class="def in-view">O paralelă la una dintre laturile unui triunghi formează cu celelalte două laturi (sau cu prelungirile lor) un triunghi <b>asemenea</b> cu cel dat: MN ∥ BC ⇒ ΔAMN ∼ ΔABC, deci <b>AM/AB = AN/AC = MN/BC</b>.</div>
+  <p class="note">Față de Thales, câștigi al treilea raport: MN/BC. Îl folosești când problema cere sau dă latura paralelă.</p>
+
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: mărește triunghiul</h2>
+  <p class="lead in-view">Triunghiul albastru are laturile 3, 4 și 5. Alege raportul k și compară laturile, perimetrele și ariile.</p>
+  <div class="lab">
+    <div class="figure"><svg id="taLab" viewBox="0 0 360 300" role="img" aria-label="Triunghiul cu laturile 3, 4, 5 și triunghiul asemenea cu el"></svg></div>
+    <div class="ctrl">
+      <label>k = <b id="taKv"></b><input type="range" id="taK" min="0.5" max="3" step="0.5" value="2" aria-label="k ="></label>
+      <div class="formula" style="font-size:1.1rem;margin:12px 0 4px" id="taOut" aria-live="polite"></div>
+      <p class="mute" id="taWhy"></p>
+    </div>
+  </div>
+
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: MN ∥ BC, AM = 4, MB = 2 și MN = 6. Cât este BC?</h3>
+    <div data-steps><ol class="steps">
+      <li>AB = 4 + 2 = 6.</li>
+      <li>ΔAMN ∼ ΔABC: AM/AB = MN/BC, adică 4/6 = 6/BC.</li>
+      <li>BC = 36 : 4 = <b>9</b>.</li>
+      <li>Raportul ariilor: (4/6)² = (2/3)² = 4/9. Triunghiul AMN ocupă 4/9 din ABC.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: două triunghiuri asemenea au ariile 4 cm² și 36 cm². De câte ori sunt mai mari laturile celui mare?</h3>
+    <div class="row" data-check="3" data-yes="Corect: 36 : 4 = 9 = k², deci k = 3." data-no="Raportul ariilor e k². Scoate rădăcina pătrată."><input class="num" type="text" inputmode="decimal" aria-label="Raportul"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: un triunghi are laturile 3, 4 și 5 cm. Un triunghi asemenea are cea mai mică latură de 9 cm. Cât e perimetrul lui?</h3>
+    <div class="row" data-check="36" data-yes="Corect: k = 3, laturile 9, 12, 15, perimetrul 36 cm." data-no="Află k = 9 : 3, apoi înmulțește perimetrul 12 cu k."><input class="num" type="text" inputmode="decimal" aria-label="Perimetrul"><span class="mute">cm</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Asemenea:</b> aceleași unghiuri, laturi proporționale.</div>
+    <div><b>MN ∥ BC ⇒ ΔAMN ∼ ΔABC:</b> AM/AB = AN/AC = MN/BC.</div>
+    <div><b>Perimetrele</b> au raportul k.</div>
+    <div><b>Ariile</b> au raportul k².</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent, după programa școlară. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="criterii-asemanare.html">Mai departe: Criteriile de asemănare. Aplicații →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li><a href="https://www.isj.sv.edu.ro/images/Docs/Discipline/mate/2017/programe_scolare_V-VIII.pdf">Programa școlară de matematică, clasele a V-a – a VIII-a</a> (anexa 2 la OMEN 3393/2017), clasa a VII-a, tema „Asemănarea triunghiurilor”.</li></ul></div></footer>
+<script type="module" src="../assets/js/matematica/triunghiuri-asemenea.js"></script>
+</body>
+</html>

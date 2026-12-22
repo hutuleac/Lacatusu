@@ -1,0 +1,103 @@
+<!--{"gsap":true,"short":"Criterii","desc":"Lecție interactivă de matematică, clasa a VII-a: criteriile de asemănare a triunghiurilor (UU, LUL, LLL) și aproximarea distanțelor cu ajutorul umbrei. Cu laborator, joc de sortare și exerciții.","nav":[["criterii","Criteriile"],["laborator","Laboratorul"],["joc","Jocul"],["probleme","Probleme"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cât de înalt e un copac, dacă știi cât e umbra ta?</h1>
+      <p class="lead">Razele de soare cad practic paralel, deci tu și copacul formați cu umbrele voastre triunghiuri asemenea. Măsori trei lungimi pe jos și o afli pe a patra.</p>
+    </div>
+    <div class="panel figure"><svg id="heroCA" viewBox="0 0 400 320" role="img" aria-label="Un om de 1,6 metri are umbra de 2 metri, iar copacul are umbra de 10 metri, deci înălțimea lui este 8 metri"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Un triunghi are unghiuri de 40° și 60°, altul are unghiuri de 60° și 80°. Sunt asemenea?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span>Da</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>Nu</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Nu se poate ști</button>
+    </div>
+    <div class="reveal"><div><p><b>A.</b> Al treilea unghi al primului este 180° − 40° − 60° = 80°. Ambele au 40°, 60° și 80°: criteriul UU.</p></div></div>
+  </div>
+</div></section>
+
+<section id="criterii"><div class="wrap">
+  <h2 class="in-view">Trei criterii</h2>
+  <p class="lead in-view">Nu verifici toate unghiurile și toate laturile. Ajunge unul dintre criterii.</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>UU</b><span>Două unghiuri respectiv congruente.</span></div>
+    <div class="case"><b>LUL</b><span>Două laturi proporționale și unghiul <b>dintre ele</b> congruent.</span></div>
+    <div class="case"><b>LLL</b><span>Toate cele trei laturi proporționale.</span></div>
+  </div>
+  <p class="note">La triunghiurile dreptunghice ajunge încă un unghi ascuțit congruent: unghiul drept e deja comun.</p>
+
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: măsoară copacul</h2>
+  <p class="lead in-view">Alege înălțimea ta, umbra ta și umbra copacului, măsurate la aceeași oră.</p>
+  <div class="lab">
+    <div class="figure"><svg id="caLab" viewBox="0 0 360 250" role="img" aria-label="Omul, copacul și umbrele lor, desenate la scară"></svg></div>
+    <div class="ctrl">
+      <label>Înălțimea ta: <b id="caHv"></b> m<input type="range" id="caH" min="1.2" max="2" step="0.1" value="1.6" aria-label="Înălțimea ta:"></label>
+      <label>Umbra ta: <b id="caUv"></b> m<input type="range" id="caU" min="1" max="4" step="0.5" value="2" aria-label="Umbra ta:"></label>
+      <label>Umbra copacului: <b id="caCv"></b> m<input type="range" id="caC" min="4" max="20" step="1" value="10" aria-label="Umbra copacului:"></label>
+      <div class="formula" style="font-size:1.1rem;margin:12px 0 4px" id="caOut" aria-live="polite"></div>
+      <p class="mute" id="caWhy"></p>
+    </div>
+  </div>
+
+</div></section>
+
+<section id="joc"><div class="wrap">
+  <h2 class="in-view">Joc: ce criteriu folosești?</h2>
+  <p class="lead in-view">Atinge o pereche de triunghiuri, apoi criteriul potrivit.</p>
+  <div id="sortCA"></div>
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: piramida lui Thales</h3>
+    <div data-steps><ol class="steps">
+      <li>Se povestește că Thales a aflat înălțimea Marii Piramide din umbra ei. Să zicem că un băț de 2 m are umbra de 3 m, iar vârful umbrei piramidei e la 220 m de centrul bazei.</li>
+      <li>Razele sunt paralele, iar bățul și înălțimea piramidei sunt verticale: triunghiuri dreptunghice asemenea (UU).</li>
+      <li>h/220 = 2/3, deci h = 440 : 3 ≈ <b>147 m</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask in-view">
+    <h3>Exemplu: AB = 4, AC = 6, ∢A = 50° și MN = 6, MP = 9, ∢M = 50°</h3>
+    <div data-steps><ol class="steps">
+      <li>AB/MN = 4/6 = 2/3 și AC/MP = 6/9 = 2/3.</li>
+      <li>Unghiurile dintre aceste laturi sunt congruente: ∢A ≡ ∢M.</li>
+      <li>Din criteriul <b>LUL</b>, ΔABC ∼ ΔMNP, cu k = 2/3.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: un băț de 1 m are umbra de 0,8 m. În același moment, un turn are umbra de 20 m. Cât de înalt e turnul?</h3>
+    <div class="row" data-check="25" data-yes="Corect: h/20 = 1/0,8, deci h = 25 m." data-no="Înălțime : umbră e același raport pentru băț și pentru turn."><input class="num" type="text" inputmode="decimal" aria-label="Înălțimea"><span class="mute">m</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: laturile 4, 6, 8 sunt proporționale cu 6, 9, x. Cât este x?</h3>
+    <div class="row" data-check="12" data-yes="Corect: k = 6/4 = 1,5, deci x = 8 · 1,5 = 12." data-no="Află de câte ori cresc primele două laturi."><input class="num" type="text" inputmode="decimal" aria-label="x"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>UU:</b> două unghiuri congruente.</div>
+    <div><b>LUL:</b> două laturi proporționale și unghiul dintre ele.</div>
+    <div><b>LLL:</b> trei laturi proporționale.</div>
+    <div><b>Umbre:</b> înălțime/umbră e același raport, la aceeași oră.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent, după programa școlară. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>

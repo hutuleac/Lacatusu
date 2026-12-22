@@ -249,7 +249,7 @@ MAT_UNITS = [
     ]),
     ("Asemănarea triunghiurilor", "Unitatea 6", [
         ("segmente-proportionale", "Segmente proporționale. Paralele echidistante", "Cum împarți o scândură în 7 părți egale fără riglă gradată?", "a:b"),
-        ("thales", "Teorema lui Thales și reciproca", "Cum se povestește că a măsurat Thales piramida?", "∥"),
+        ("thales", "Teorema lui Thales și reciproca", "Cum afli lățimea unui lac fără să-l treci?", "∥"),
         ("triunghiuri-asemenea", "Triunghiuri asemenea. Teorema fundamentală", "De ce o fotografie mărită nu se deformează?", "∼"),
         ("criterii-asemanare", "Criteriile de asemănare. Aplicații", "Cât de înalt e un copac, dacă știi cât e umbra ta?", "≈"),
         ("asemanare-recap", "Recapitulare: asemănarea", "Ești gata de test?", "✓"),

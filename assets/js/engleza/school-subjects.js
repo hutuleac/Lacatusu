@@ -19,7 +19,7 @@ mountSort($('#sort'), {
 });
 mountOrder($('#ordine'), [
   { ro: 'Sunt bun la matematică.', w: ["I'm", 'good', 'at', 'Maths'], x: ['in'], e: '*good at*, nu *good in*.' },
-  { ro: 'O interesează istoria.', w: ["She's", 'interested', 'in', 'History'], ok: ['She is interested in History'], x: ['for'], e: '*interested in* + ce te interesează.' },
+  { ro: 'O interesează istoria.', w: ["She's", 'interested', 'in', 'History'], x: ['for'], e: '*interested in* + ce te interesează.' },
   { ro: 'Materia mea preferată e biologia.', w: ['My', 'favourite', 'subject', 'is', 'Biology'], ok: ['Biology is my favourite subject'], x: ['most'], e: '*favourite* nu are nevoie de *most*.' },
   { ro: 'Învăț engleza de patru ani.', w: ['I', 'have studied', 'English', 'for', 'four years'], ok: ['for four years I have studied English'], x: ['since'], e: 'Patru ani e o durată, deci *for*.' },
 ]);

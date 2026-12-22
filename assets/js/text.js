@@ -10,5 +10,7 @@ export const sameText = (s, accept) => [].concat(accept).some(a => normText(a) =
 export const isBlank = s => !normText(s);
 export const NOT_TEXT = 'Scrie întâi răspunsul în căsuță.';
 export const WRITE_ATTRS = 'type="text" lang="en" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Răspuns în engleză"';
+// punct la sfârșit doar dacă răspunsul nu are deja punctuație
+export const dot = s => /[.?!]$/.test(s) ? '' : '.';
 // *text* → text în engleză; se aplică după esc()
 export const mark = s => String(s).replace(/\*([^*]+)\*/g, '<span lang="en" class="en">$1</span>');

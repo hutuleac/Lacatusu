@@ -45,9 +45,9 @@ D = [
 E_ = [
  ("w", "for-since", "Scrie în engleză: „Locuiesc aici de doi ani.” Începe cu *I*.", ["I have lived here for two years.", "I have lived here for 2 years.", "I have been living here for two years.", "I have been living here for 2 years."], "*have lived* + *for* + durată."),
  ("w", "irregular-plurals", "Scrie în engleză: „trei șoareci”.", ["three mice", "3 mice"], "Pluralul lui *mouse* e *mice*."),
- ("w", "subject-verb", "Pune verbul *study* la forma potrivită: *Maria … English every day.*", ["studies", "Maria studies English every day."], "Consoană + *y* devine *-ies*."),
+ ("w", "subject-verb", "Pune verbul *study* la present simple: *Maria … English every day.*", ["studies", "Maria studies English every day."], "Consoană + *y* devine *-ies*."),
  ("w", "asking-permission", "Completează cu un singur cuvânt: *Can I … your pen? I'll give it back tomorrow.* (iei cu împrumut)", ["borrow", "Can I borrow your pen?"], "*borrow* = a lua cu împrumut."),
- ("w", "articles", "Scrie articolul potrivit: *Mum bought … umbrella yesterday.*", ["an", "Mum bought an umbrella yesterday."], "Începe cu un sunet de vocală."),
+ ("w", "articles", "Scrie *a* sau *an*: *Mum bought … umbrella yesterday.*", ["an", "Mum bought an umbrella yesterday."], "Începe cu un sunet de vocală."),
  ("w", "for-since", "Scrie participiul verbului *see*: *I haven't … Tom since Monday.*", ["seen", "I haven't seen Tom since Monday."], "*see, saw, seen*"),
  ("w", "school-subjects", "Completează cu un cuvânt: *Are you interested … Music?*", ["in", "Are you interested in Music?"], "*interested in*"),
  ("w", "irregular-plurals", "Corectează cuvântul greșit: *The peoples are happy.* Scrie doar cuvântul corect.", ["people", "The people are happy."], "*people* e deja la plural."),

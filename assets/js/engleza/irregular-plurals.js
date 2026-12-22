@@ -1,4 +1,4 @@
-import { $, lesson, layers, lay, tx, box, ln, mountCards, mountSort, mountWrite } from './kit.js';
+import { $, lesson, layers, lay, box, ln, mountCards, mountSort, mountWrite } from './kit.js';
 import { NEREG, plural } from './gram.js';
 const quest = lesson('irregular-plurals');
 const C = ['#ffd23f', '#5ad1ff', '#4ade80', '#c084fc'];

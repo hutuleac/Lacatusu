@@ -1,4 +1,4 @@
-import { $, lesson, layers, lay, gone, ln, box, tx, mountCards, mountEvidence, mountSort, mountOrder } from './kit.js';
+import { $, lesson, layers, lay, ln, box, tx, mountCards, mountEvidence, mountSort, mountOrder } from './kit.js';
 const quest = lesson('tinkering-school');
 const Y = '#ffd23f', B = '#5ad1ff', G = '#2a3557';
 const rows = [100, 122, 144, 178, 200, 222], line = (y, c, w = 5, x2 = 300) => ln([60, y], [x2, y], c, w);

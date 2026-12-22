@@ -1,4 +1,4 @@
-import { $, lesson, layers, lay, box, tx, mountSort, mountWrite, mountOrder } from './kit.js';
+import { $, lesson, layers, lay, box, mountSort, mountWrite, mountOrder } from './kit.js';
 const quest = lesson('the-ways-we-learn', 10, ['for-since', 'tinkering-school', 'school-subjects', 'asking-permission', 'brain-change', 'verbs-thinking', 'articles', 'irregular-plurals', 'subject-verb', 'day-in-the-life', 'school-email']);
 const C = ['#ffd23f', '#5ad1ff', '#4ade80', '#c084fc'];
 const R = [['for a year', 'since May'], ['a dog', 'the dog'], ['one mouse', 'two mice'], ['carrots taste', 'sugar tastes']];
@@ -13,12 +13,12 @@ mountSort($('#sort'), {
 });
 mountWrite($('#scrieQ'), [
   ['Corectează cuvântul greșit: *The childs are happy.* Scrie doar cuvântul corect.', ['children', 'The children are happy'], 'Pluralul lui *child*.'],
-  ['Corectează cuvântul greșit: *He have a new bike.* Scrie doar cuvântul corect.', ['has', 'He has a new bike'], '*He* cere forma cu -s.'],
+  ['Corectează cuvântul greșit: *He have a new bike.* (la prezent) Scrie doar cuvântul corect.', ['has', 'He has a new bike'], '*He* cere forma cu -s.'],
   ['Corectează cuvântul greșit: *Can I lend your ruler?* (vrei să iei rigla) Scrie doar cuvântul corect.', ['borrow', 'Can I borrow your ruler?'], 'Iei cu împrumut.'],
 ]);
 mountOrder($('#ordine'), [
   { ro: 'Studiez chimia din septembrie.', w: ['I', 'have studied', 'Chemistry', 'since', 'September'], ok: ['since September I have studied Chemistry'], x: ['for'], e: 'Septembrie e începutul.' },
   { ro: 'Mă întreb dacă îi plac șoarecii.', w: ['I', 'wonder', 'if', 'she', 'likes', 'mice'], x: ['mouses'], e: '*She likes*, iar pluralul lui *mouse* e *mice*.' },
-  { ro: 'Pot să împrumut un creion, te rog?', w: ['Can', 'I', 'borrow', 'a', 'pencil', 'please'], ok: ['Can I please borrow a pencil'], x: ['lend'], e: 'Iei cu împrumut: *borrow*.' },
+  { ro: 'Pot să împrumut un creion, te rog?', w: ['Can', 'I', 'borrow', 'a', 'pencil', 'please'], ok: ['Can I please borrow a pencil', 'please can I borrow a pencil'], x: ['lend'], e: 'Iei cu împrumut: *borrow*.' },
 ]);
 quest();

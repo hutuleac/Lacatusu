@@ -1,5 +1,5 @@
 // Teste recapitulative cu notă: 5 subiecte, punctaj parțial la completare și asociere, 1 punct din oficiu.
-import { mark, sameText, WRITE_ATTRS } from './text.js';
+import { mark, dot, sameText, WRITE_ATTRS } from './text.js';
 import { initSay } from './say.js';
 import { initPage, loadProgress, KEY, $, $$, esc, shuffle, parseNum, sameNum, dropUnit, NOT_NUM } from './common.js';
 initPage();
@@ -74,7 +74,7 @@ function finish() {
       f = sameNum(inp.value, q.a, q.tol, q.u) ? 1 : 0; note = `Răspuns: ${String(q.a).replace('.', ',')}${q.u ? ' ' + q.u : ''}.`;
     } else if (q.t === 'write') {
       const inp = $('input', el); inp.disabled = true;
-      f = sameText(inp.value, q.a) ? 1 : 0; note = `Răspuns: *${q.a[0]}*.`;
+      f = sameText(inp.value, q.a) ? 1 : 0; note = `Răspuns: *${q.a[0]}*${dot(q.a[0])}`;
     } else if (q.t === 'fill') {
       const bl = $$('.blank', el); let ok = 0;
       bl.forEach((b, k) => { const r = b.dataset.v === q.a[k]; ok += r; b.classList.add(r ? 'good' : 'bad'); b.disabled = true; });

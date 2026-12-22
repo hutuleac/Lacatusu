@@ -1,10 +1,11 @@
 // Unelte comune lecțiilor de engleză: pronunție, cartonașe, construit propoziții, dialoguri, dovezi din text, răspunsuri scrise.
 import { initPage, mountQuest, pickQuestions, shuffle, esc, $, $$ } from '../common.js';
-import { sameText, isBlank, mark, NOT_TEXT, WRITE_ATTRS } from '../text.js';
+import { sameText, isBlank, mark, dot, NOT_TEXT, WRITE_ATTRS } from '../text.js';
+import { mountSort as sortBase } from '../sort.js';
 import { initSay, say } from '../say.js';
 import { BANK } from '../../data/engleza/bank.js';
 export { $, $$, mark, say };
-export { mountSort } from '../sort.js';
+export const mountSort = (root, o) => sortBase(root, { lang: 'en', ...o });
 export * from '../layers.js';
 export const seg = (id, on) => $$(`#${id} button`).forEach(b => b.onclick = () => {
   $$(`#${id} button`).forEach(x => x.setAttribute('aria-pressed', x === b)); on?.(b);
@@ -134,7 +135,7 @@ export function mountWrite(root, Q) {
     const go = () => {
       if (isBlank(inp.value)) { fb.className = 'fb'; fb.textContent = NOT_TEXT; return; }
       const ok = sameText(inp.value, a); if (ok) say(a[0]); else miss++;
-      feed(fb, ok, ok ? `Corect: ${T(`*${a[0]}*`)}. ${T(e)}` : `Încă nu. ${T(e)}${miss > 1 ? T(` Un răspuns bun: *${a[0]}*`) : ''}`);
+      feed(fb, ok, ok ? `Corect: ${T(`*${a[0]}*`)}${dot(a[0])} ${T(e)}` : `Încă nu. ${T(e)}${miss > 1 ? T(` Un răspuns bun: *${a[0]}*`) : ''}`);
     };
     $('button', b).onclick = go; inp.onkeydown = ev => { if (ev.key === 'Enter') { ev.preventDefault(); go(); } };
   });

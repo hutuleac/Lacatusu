@@ -1,4 +1,4 @@
-import { $, lesson, layers, lay, ln, tx, box, seg, val, say, mountSort, mountOrder, mountWrite } from './kit.js';
+import { $, lesson, layers, lay, ln, tx, box, seg, val, mountSort, mountOrder, mountWrite } from './kit.js';
 import { span } from './gram.js';
 const quest = lesson('for-since');
 const Y = '#ffd23f', B = '#5ad1ff', R = '#ff6b5e', G = '#a9b4c9';

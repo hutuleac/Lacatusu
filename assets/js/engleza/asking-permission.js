@@ -1,4 +1,4 @@
-import { $, lesson, layers, lay, box, ln, tx, mountSort, mountDialog, mountWrite } from './kit.js';
+import { $, lesson, layers, lay, box, tx, mountSort, mountDialog, mountWrite } from './kit.js';
 const quest = lesson('asking-permission');
 const Y = '#ffd23f', B = '#5ad1ff', V = '#4ade80';
 const st = (i, t, who, c) => box(100 + i * 100, 214 - i * 58, 96, t, c, 40, 18) + tx(100 + i * 100, 254 - i * 58, who, '#a9b4c9', 14);
@@ -21,7 +21,7 @@ mountDialog($('#chat'), [
   { who: 'Maria', says: 'You’re welcome!' },
 ]);
 mountWrite($('#scrieQ'), [
-  ['Cere-i voie unui prieten să-i folosești telefonul. Începe cu *Can I*.', ['Can I use your phone?', 'Can I use your phone, please?', 'Can I please use your phone?', 'Can I borrow your phone?', 'Can I borrow your phone, please?', 'Can I please borrow your phone?'], '*Can I* + verb, fără *to*.'],
+  ['Cere-i voie unui prieten să-i folosești telefonul (*phone*). Începe cu *Can I*.', ['Can I use your phone?', 'Can I use your phone, please?', 'Can I please use your phone?', 'Can I borrow your phone?', 'Can I borrow your phone, please?', 'Can I please borrow your phone?'], '*Can I* + verb, fără *to*.'],
   ['Completează cu *borrow* sau *lend*: *Can you … me ten lei?*', ['lend', 'Can you lend me ten lei?'], 'Celălalt dă cu împrumut.'],
   ['Refuză politicos, în trei cuvinte: *I\'m …*', ["I'm afraid not", 'afraid not'], '*I\'m* + „mă tem” + *not*.'],
 ]);

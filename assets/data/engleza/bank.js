@@ -83,8 +83,8 @@ export const BANK = {
     men('ar5', 'Completează: *I need … for my tea.*', ['a sugar', 'some sugar', 'sugars', 'an sugar'], 1, 'Zahărul nu se numără.'),
     tf('ar6', '*Money* este nenumărabil în engleză.', true, 'Numeri *coins*, nu *money*.'),
     tf('ar7', 'Înaintea lui *university* pui *an*.', false, 'Începe cu sunetul „iu”: *a university*.'),
-    wr('ar8', 'Scrie articolul: *She is … excellent student.*', ['an', 'She is an excellent student'], '*excellent* începe cu un sunet de vocală.'),
-    wr('ar9', 'Scrie articolul: *He wears … uniform at school.*', ['a', 'He wears a uniform at school'], 'Contează sunetul: „iu”.'),
+    wr('ar8', 'Scrie *a* sau *an*: *She is … excellent student.*', ['an', 'She is an excellent student'], '*excellent* începe cu un sunet de vocală.'),
+    wr('ar9', 'Scrie *a* sau *an*: *He wears … uniform at school.*', ['a', 'He wears a uniform at school'], 'Contează sunetul: „iu”.'),
     mt('ar10', 'Potrivește exemplul cu regula.', [['a dog', 'unul oarecare'], ['the dog', 'știm care'], ['dogs', 'în general, la plural'], ['sugar', 'nenumărabil, în general']], 'Patru situații.'),
   ],
   'irregular-plurals': [
@@ -107,8 +107,8 @@ export const BANK = {
     men('sv5', 'Completează: *Everybody … a phone.*', ['have', 'has', 'are', 'haves'], 1, '*everybody* e la singular.'),
     tf('sv6', '*My brother and I am late* este corect.', false, 'Noi: *My brother and I are late.*'),
     tf('sv7', 'La *study*, forma pentru *she* este *studies*.', true, 'Consoană + *y* devine *-ies*.'),
-    wr('sv8', 'Scrie forma corectă a verbului *watch*: *Dad … the news every evening.*', ['watches', 'Dad watches the news every evening'], 'După *ch* adaugi *-es*.'),
-    wr('sv9', 'Scrie forma corectă a verbului *contain*: *This juice … sugar.*', ['contains', 'This juice contains sugar'], '*juice* = *it*.'),
+    wr('sv8', 'Pune verbul *watch* la present simple: *Dad … the news every evening.*', ['watches', 'Dad watches the news every evening'], 'După *ch* adaugi *-es*.'),
+    wr('sv9', 'Pune verbul *contain* la present simple: *This juice … sugar.*', ['contains', 'This juice contains sugar'], '*juice* = *it*.'),
     mt('sv10', 'Potrivește subiectul cu pronumele.', [['the children', 'they'], ['my cousin and I', 'we'], ['the weather', 'it'], ['Grandma', 'she']], 'Pronumele îți spune forma verbului.', 'lr'),
   ],
   'day-in-the-life': [

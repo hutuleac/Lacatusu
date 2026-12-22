@@ -1,8 +1,8 @@
 # Învață altfel · clasa a VII-a
 
-Lecții interactive de chimie, fizică, biologie, istorie și matematică pentru clasa a VII-a (12–13 ani), după programa școlară. Fiecare lecție are o animație în pași, laboratoare, jocuri, probleme pas cu pas și o misiune finală. Fiecare unitate are 10 teste recapitulative care dau notă ca la școală.
+Lecții interactive de chimie, fizică, biologie, istorie, matematică și engleză pentru clasa a VII-a (12–13 ani), după programa școlară. Fiecare lecție are o animație în pași, laboratoare, jocuri, probleme pas cu pas și o misiune finală. Fiecare unitate are 10 teste recapitulative care dau notă ca la școală.
 
-**Online:** https://hutuleac.github.io/Lacatusu/ (index comun), [Chimie 7](https://hutuleac.github.io/Lacatusu/chimie-7/), [Fizică 7](https://hutuleac.github.io/Lacatusu/fizica-7/), [Biologie 7](https://hutuleac.github.io/Lacatusu/biologie-7/), [Istorie 7](https://hutuleac.github.io/Lacatusu/istorie-7/), [Matematică 7](https://hutuleac.github.io/Lacatusu/matematica-7/)
+**Online:** https://hutuleac.github.io/Lacatusu/ (index comun), [Chimie 7](https://hutuleac.github.io/Lacatusu/chimie-7/), [Fizică 7](https://hutuleac.github.io/Lacatusu/fizica-7/), [Biologie 7](https://hutuleac.github.io/Lacatusu/biologie-7/), [Istorie 7](https://hutuleac.github.io/Lacatusu/istorie-7/), [Matematică 7](https://hutuleac.github.io/Lacatusu/matematica-7/), [Engleză 7](https://hutuleac.github.io/Lacatusu/engleza-7/)
 
 ## Chimie 7
 

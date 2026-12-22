@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Culture: Before it's too late · Engleză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de engleză, clasa a VII-a: text de citit despre animale salvate de la dispariție, zimbrul european, condorul californian și oryxul arab, cu dovezi din text și sortare.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Engleză 7 <span class="crumb">/ Înainte să fie târziu</span></a>
+  <nav aria-label="Secțiuni"><a href="#cuvinte">Cuvinte</a><a href="#citeste">Textul</a><a href="#cine">Ce animal e</a><a href="#fraze">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Se poate întoarce un animal care aproape a dispărut?</h1>
+      <p class="lead">Da. În 1927 a murit ultimul zimbru european sălbatic. Azi zimbrii trăiesc din nou liberi, <b>și în Carpații României</b>. Citești trei povești despre animale salvate în ultima clipă.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Trei animale salvate: zimbrul, condorul, oryxul"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Câți condori californieni mai erau în lume în 1987?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span><span>27</span></button>
+      <button class="opt" data-ok="0"><span class="k">B</span><span>2 700</span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span>270 000</span></button>
+    </div>
+    <div class="reveal"><div><p><b>A.</b> Doar 27, toți duși în grădini zoologice ca să aibă pui.</p></div></div>
+  </div>
+</div></section>
+
+<section id="cuvinte"><div class="wrap">
+  <h2 class="in-view">Cuvintele de care ai nevoie</h2>
+  <div id="carti"></div>
+</div></section>
+
+<section id="citeste"><div class="wrap">
+  <h2 class="in-view">Back from the edge</h2>
+  <p>Citește o dată tot, apoi <b>atinge propoziția</b> care răspunde la întrebare.</p>
+  <div class="readlab">
+   <div class="read" id="text">
+    <p lang="en"><span class="s">When an animal is in danger of disappearing, we say that it is <span class="term" tabindex="0" data-tip="în pericol de dispariție">endangered</span>.</span> <span class="s">Unless people do something, it may become extinct.</span> <span class="s">But sometimes the story has a happy ending.</span></p>
+    <p lang="en"><span class="s">The European bison is the heaviest wild land animal in Europe.</span> <span class="s">Hunters killed the last wild one in 1927, and only a few animals were left in zoos.</span> <span class="s">People bred them carefully, and today bison live free again in several countries, including Romania.</span></p>
+    <p lang="en"><span class="s">The California condor is a huge bird.</span> <span class="s">In 1987 there were only 27 condors in the world, and scientists caught all of them.</span> <span class="s">It was a risk, but it worked: the first young birds went back to the wild a few years later.</span></p>
+    <p lang="en"><span class="s">The Arabian oryx, a white antelope of the desert, disappeared from the wild in 1972.</span> <span class="s">Zoos saved it, and ten years later the first group was free in Oman.</span> <span class="s">These animals still need our help, but they show that it isn't always too late.</span></p>
+   </div>
+   <div class="ask-box" id="dovezi"></div>
+  </div>
+</div></section>
+
+<section id="cine"><div class="wrap">
+  <h2 class="in-view">Ce animal e?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="fraze"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">The condor disappeared for ever.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">It nearly disappeared.</span> <span lang="en" class="en">nearly</span> = aproape.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">in the wild nature</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">in the wild</span> = în sălbăticie.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><span lang="en" class="en">extinct</span> și <span lang="en" class="en">endangered</span></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">extinct</span> = nu mai există; <span lang="en" class="en">endangered</span> = e în pericol.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="en" class="en">endangered</span> = în pericol; <span lang="en" class="en">extinct</span> = dispărut.</div>
+    <div><span lang="en" class="en">in the wild</span> = în libertate, în natură.</div>
+    <div>Zimbrii trăiesc din nou liberi și în România.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="magazine-article.html">Mai departe: Writing: An article for the school magazine →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează planificarea manualului <a href="https://catalog.manualedigitaleart.ro/art-engleza-lm1-7-2024/v1/art-engleza-lm1-7-2024.docx">Limba modernă 1. Limba engleză, clasa a VII-a, Art Klett, 2024</a>. Textele și exercițiile sunt scrise de noi.</li><li><a href="https://en.wikipedia.org/wiki/European_bison">Wikipedia, European bison</a>, <a href="https://en.wikipedia.org/wiki/California_condor">Wikipedia, California condor</a>, <a href="https://en.wikipedia.org/wiki/Arabian_oryx">Wikipedia, Arabian oryx</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/engleza/before-its-too-late.js"></script>
+</body>
+</html>

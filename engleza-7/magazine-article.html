@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Writing: An article for the school magazine · Engleză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de engleză, clasa a VII-a: cum scrii un articol pentru revista școlii despre o problemă de mediu, titlu, întrebare, problemă, soluții, încheiere, cu model și verificare automată.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Engleză 7 <span class="crumb">/ Articolul</span></a>
+  <nav aria-label="Secțiuni"><a href="#model">Modelul</a><a href="#ordinea-partilor">Ordinea</a><a href="#primul-rand">Începutul</a><a href="#scrie">Articolul tău</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum scrii un articol care îl face pe cititor să schimbe ceva?</h1>
+      <p class="lead">Nu cu sperieturi, ci cu un drum clar: o <b>întrebare</b> care îl prinde, <b>problema</b> cu un fapt, <b>două-trei soluții</b> ușoare și un <b>îndemn</b> la sfârșit.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Un articol în patru părți: întrebarea, problema, soluțiile, îndemnul"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Care început te face să citești mai departe?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span><span lang="en" class="en">This article is about water.</span></span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span><span lang="en" class="en">How much water did you use before breakfast today?</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span><span lang="en" class="en">Water is important.</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> O întrebare directă, despre cititor.</p></div></div>
+  </div>
+</div></section>
+
+<section id="model"><div class="wrap">
+  <h2 class="in-view">Un model</h2>
+  <div class="panel read" lang="en" id="modelText">
+    <p><b>Turn it off!</b></p>
+    <p>How many lights are on in your home right now? Go and count them. I did, and the answer was seven, in a flat with only two people in it!</p>
+    <p>We use energy all day, and most of the time we don't notice it. In our school, computers are often on all night. Unless somebody turns them off, they waste energy until the morning.</p>
+    <p>So what can we do? First, turn off the lights when you leave a room. Second, unplug your charger when your phone is full. You could also choose one "energy monitor" for each class.</p>
+    <p>These things are small, but they might make a big difference. Why don't you start tonight?</p>
+  </div>
+  <p style="margin-top:18px">Observă: <span lang="en" class="en">unless</span> pentru problemă, <span lang="en" class="en">could</span> și <span lang="en" class="en">might</span> pentru soluții, o întrebare la început și una la sfârșit.</p>
+</div></section>
+
+<section id="ordinea-partilor"><div class="wrap">
+  <h2 class="in-view">Pune articolul în ordine</h2>
+  <div id="ordine"></div>
+</div></section>
+
+<section id="primul-rand"><div class="wrap">
+  <h2 class="in-view">Începe bine sau slab?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="scrie"><div class="wrap">
+  <h2 class="in-view">Articolul tău</h2>
+  <p>Alege o problemă din școala sau cartierul tău și scrie 90–150 de cuvinte. Lista se bifează singură.</p>
+  <textarea id="draft" lang="en" rows="11" spellcheck="false" autocapitalize="sentences" aria-label="Textul tău" placeholder="How many … ?"></textarea>
+  <ul id="lista" class="checks" aria-live="polite"></ul>
+  <p class="note">Lista verifică dacă ai toate părțile, nu și gramatica. Textul rămâne doar pe acest dispozitiv, în browserul tău.</p>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><span lang="en" class="en">We must save the planet!!!</span></span></div><div class="b"><small>Corect</small><span>Prea general. Spune un lucru pe care cititorul îl poate face azi.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">People waste much energies.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">People waste a lot of energy.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span>Zece soluții într-o listă</span></div><div class="b"><small>Corect</small><span>Două sau trei, explicate, conving mai mult.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Întrebare, problemă, soluții, îndemn.</div>
+    <div><span lang="en" class="en">unless</span> arată ce se întâmplă dacă nu facem nimic.</div>
+    <div><span lang="en" class="en">You could… It might…</span> convinge mai bine decât ordinele.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="making-a-difference.html">Mai departe: Recapitulare: Making a difference →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează planificarea manualului <a href="https://catalog.manualedigitaleart.ro/art-engleza-lm1-7-2024/v1/art-engleza-lm1-7-2024.docx">Limba modernă 1. Limba engleză, clasa a VII-a, Art Klett, 2024</a>. Textele și exercițiile sunt scrise de noi.</li><li>Articolul model e scris de noi.</li></ul></div></footer>
+<script type="module" src="../assets/js/engleza/magazine-article.js"></script>
+</body>
+</html>

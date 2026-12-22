@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading: The environment · Engleză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de engleză, clasa a VII-a: text de citit despre risipa de mâncare și un club școlar care o cântărește, cu cuvinte despre mediu, dovezi din text și fapte sau păreri.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Engleză 7 <span class="crumb">/ Subiect fierbinte</span></a>
+  <nav aria-label="Secțiuni"><a href="#cuvinte">Cuvinte</a><a href="#citeste">Textul</a><a href="#fapte">Fapt sau părere</a><a href="#fraze">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Câtă mâncare se aruncă de fapt acasă?</h1>
+      <p class="lead">Când te gândești la risipă, vezi magazine și restaurante. Dar cea mai mare parte a mâncării aruncate vine din <b>casele oamenilor</b>. Citești despre un club care a pus problema pe cântar.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Trei bare: case 61 la sută, restaurante 26, magazine 13"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">De unde vine cea mai mare parte a mâncării aruncate din aceste trei locuri?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span>Din magazine</span></button>
+      <button class="opt" data-ok="0"><span class="k">B</span><span>Din restaurante</span></button>
+      <button class="opt" data-ok="1"><span class="k">C</span><span>Din casele oamenilor</span></button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> Case 61%, restaurante și cantine 26%, magazine 13%.</p></div></div>
+  </div>
+</div></section>
+
+<section id="cuvinte"><div class="wrap">
+  <h2 class="in-view">Cuvintele de care ai nevoie</h2>
+  <div id="carti"></div>
+</div></section>
+
+<section id="citeste"><div class="wrap">
+  <h2 class="in-view">The club that weighs rubbish</h2>
+  <p>Citește o dată tot, apoi <b>atinge propoziția</b> care răspunde la întrebare.</p>
+  <p>Clubul și copiii sunt inventați. Cifrele din primul paragraf sunt reale.</p>
+  <div class="readlab">
+   <div class="read" id="text">
+    <p lang="en"><span class="s">Every year, people throw away about 931 million tonnes of food.</span> <span class="s">You may think that shops and restaurants are the problem, but 61 per cent of this food comes from our homes.</span></p>
+    <p lang="en"><span class="s">The Green Team at a school in Arad wanted to know more about their own <span class="term" tabindex="0" data-tip="cantină">canteen</span>.</span> <span class="s">For one week, they weighed all the food that was left on the plates: 84 kilos!</span> <span class="s">"We couldn't believe it," says Daria, 13. "Most of it was bread and salad."</span></p>
+    <p lang="en"><span class="s">They didn't shout at anybody. They made three small changes.</span> <span class="s">Now the portions are smaller, but you can ask for more.</span> <span class="s">There is a "share table" for apples and yoghurts that you don't want, and the <span class="term" tabindex="0" data-tip="coji">peelings</span> go into the school garden.</span></p>
+    <p lang="en"><span class="s">A month later, the team weighed the food again: 39 kilos.</span> <span class="s">"We might not save the planet," says Daria, "but we could teach other schools."</span></p>
+   </div>
+   <div class="ask-box" id="dovezi"></div>
+  </div>
+</div></section>
+
+<section id="fapte"><div class="wrap">
+  <h2 class="in-view">Fapt sau părere?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="fraze"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">We throw the food.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">We throw food away.</span> <span lang="en" class="en">throw</span> singur = a arunca o minge.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">much rubbishes</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">a lot of rubbish</span>. <span lang="en" class="en">Rubbish</span> e nenumărabil.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">84 kilo</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">84 kilos</span></span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Din casele oamenilor vine 61% din mâncarea aruncată.</div>
+    <div><span lang="en" class="en">throw away</span> = a arunca la gunoi, <span lang="en" class="en">waste</span> = a risipi.</div>
+    <div>Schimbările mici se pot măsura.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="may-might-could.html">Mai departe: Grammar: may, might, could for possibility →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează planificarea manualului <a href="https://catalog.manualedigitaleart.ro/art-engleza-lm1-7-2024/v1/art-engleza-lm1-7-2024.docx">Limba modernă 1. Limba engleză, clasa a VII-a, Art Klett, 2024</a>. Textele și exercițiile sunt scrise de noi.</li><li><a href="https://en.wikipedia.org/wiki/Food_waste">Wikipedia, Food waste</a>: 931 de milioane de tone pe an, din case (61%), restaurante și cantine (26%) și magazine (13%).</li><li>Clubul, școala și cântăririle din text sunt inventate.</li></ul></div></footer>
+<script type="module" src="../assets/js/engleza/hot-topic.js"></script>
+</body>
+</html>

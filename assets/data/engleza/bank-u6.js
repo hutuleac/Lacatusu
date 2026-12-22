@@ -5,7 +5,7 @@ export const U6 = {
   'singer-songwriter': [
     mcq('so1', 'De la ce pornește Mara când scrie un cântec?', ['de la un vers', 'de la un titlu', 'de la un videoclip', 'de la o tobă'], 0, '*I start with one line that I like.*'),
     men('so2', 'How many songs has Mara played in public?', ['six', 'about thirty', 'two', 'none'], 0, 'A scris vreo treizeci, dar a cântat șase.'),
-    men('so3', 'Completează: *She\'s on … now. Listen!*', ['the scene', 'stage', 'scene', 'place'], 1, '*on stage* = pe scenă.'),
+    men('so3', 'Completează: *She\'s on … now. Listen!*', ['a scene', 'stage', 'scene', 'place'], 1, '*on stage* = pe scenă.'),
     men('so4', 'Completează: *He plays the guitar very ….*', ['good', 'well', 'nice', 'goodly'], 1, 'Descrii verbul: *well*.'),
     mcq('so5', '*The audience* înseamnă:', ['publicul', 'sonorul', 'scena', 'interviul'], 0, 'Cei care ascultă.'),
     tf('so6', '*Lyrics* sunt versurile unui cântec.', true, 'Se folosește la plural.'),

@@ -15,7 +15,7 @@ export const U7 = {
     mt('cb10', 'Potrivește cuvântul cu sensul lui.', [['to grow', 'a crește'], ['a voice', 'o voce'], ['the brain', 'creierul'], ['thick', 'gros']], 'Toate apar în lecție.'),
   ],
   'will-predictions': [
-    men('wi1', 'Completează: *Look at him! He … jump!*', ['will probably', "'s going to", 'is go to', 'going to'], 1, 'Se văd semnele, iar *be* nu lipsește.'),
+    men('wi1', 'Completează: *Look at him! He … jump!*', ['will to', "'s going to", 'is go to', 'going to'], 1, 'Se văd semnele, iar *be* nu lipsește.'),
     men('wi2', 'Completează: *I think our team … .*', ['will win', 'will wins', 'is win', 'going win'], 0, 'O părere: *will* + verb simplu.'),
     men('wi3', 'Unde stă *probably*?', ["It won't probably snow.", "It probably won't snow.", "It won't snow probably not.", "Probably it won't to snow."], 1, 'Înainte de *won\'t*.'),
     men('wi4', 'Care e forma negativă corectă?', ["willn't", "won't", "wont'", "don't will"], 1, '*will not* = *won\'t*.'),
@@ -55,7 +55,7 @@ export const U7 = {
     men('pb2', 'Ce îndoi când stai pe scaun?', ['your knees', 'your chin', 'your wrists', 'your ears'], 0, 'Genunchii.'),
     men('pb3', 'Completează: *He washed … face.*', ['the', 'his', 'him', '–'], 1, 'Cu părțile corpului: al cui.'),
     mcq('pb4', '*Toes* sunt degetele de la:', ['mână', 'picior', 'ambele', 'niciuna'], 1, 'La mână: *fingers*.'),
-    men('pb5', 'Ce literă nu se aude în *knee*?', ['n', 'k', 'e', 'toate se aud'], 1, 'Ca în *know*.'),
+    mcq('pb5', 'Ce literă nu se aude în *knee*?', ['*n*', '*k*', '*ee*', 'toate se aud'], 1, 'Ca în *know*.'),
     tf('pb6', '*Ankle* înseamnă gleznă.', true, 'Iar *uncle* = unchi.'),
     tf('pb7', 'Pluralul lui *foot* este *foots*.', false, '*feet*'),
     wr('pb8', 'Scrie în engleză: „un cot”.', ['an elbow', 'elbow'], 'Între umăr și încheietură.'),

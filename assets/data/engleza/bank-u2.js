@@ -28,7 +28,7 @@ export const U2 = {
   ],
   'past-simple-continuous': [
     men('wh1', 'Completează: *I was cooking when somebody … at the door.*', ['was knocking', 'knocked', 'knocks', 'knock'], 1, 'Acțiunea scurtă: past simple.'),
-    men('wh2', 'Completează: *While we … in the park, it started to rain.*', ['walked', 'were walking', 'walk', 'was walking'], 1, '*while* + acțiunea lungă; *we were*.'),
+    men('wh2', 'Completează: *While we … in the park, it started to rain.*', ['are walking', 'were walking', 'walk', 'was walking'], 1, '*while* + acțiunea lungă; *we were*.'),
     men('wh3', 'Fapte una după alta. Ce alegi? *She got up, … her teeth and left.*', ['was brushing', 'brushed', 'brushes', 'brushing'], 1, 'Pe rând: doar past simple.'),
     mcq('wh4', 'În *I was sleeping when you called*, acțiunea scurtă este:', ['somnul', 'telefonul', 'amândouă', 'niciuna'], 1, '*you called* a întrerupt somnul.'),
     men('wh5', 'Alege propoziția corectă.', ['I was breaking my arm when I skied.', 'I broke my arm while I was skiing.', 'I broke my arm while I skiing.', 'I was break my arm when skiing.'], 1, 'Scurtă: *broke*. Lungă: *was skiing*.'),

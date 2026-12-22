@@ -17,7 +17,7 @@ export const U3 = {
   'present-perfect': [
     men('pr1', 'Completează: *Dan … his leg.*', ['have broken', 'has broken', 'has broke', 'is broken'], 1, '*has* + *broken*.'),
     men('pr2', 'Care e participiul lui *write*?', ['wrote', 'written', 'writed', 'writing'], 1, '*write, wrote, written*'),
-    men('pr3', 'Completează: *… they finished?*', ['Did', 'Have', 'Has', 'Are'], 1, '*Have they* + participiu.'),
+    men('pr3', 'Completează: *… they finished their lunch?*', ['Did', 'Have', 'Has', 'Are'], 1, '*Have they* + participiu.'),
     men('pr4', 'Mama e plecată la magazin acum. Ce spui?', ["She's been to the shop.", "She's gone to the shop.", "She's went to the shop.", 'She have gone to the shop.'], 1, '*gone* = nu s-a întors încă.'),
     mcq('pr5', 'În *He\'s won a prize*, *\'s* înseamnă:', ['is', 'has', 'was', 'his'], 1, 'Urmează un participiu: *won*.'),
     tf('pr6', '*I have saw it* este corect.', false, 'Corect: *I have seen it.*'),
@@ -52,7 +52,7 @@ export const U3 = {
   ],
   'transport': [
     men('tr1', 'Completează: *I go to school … foot.*', ['by', 'with', 'on', 'in'], 2, '*on foot*'),
-    men('tr2', 'Completează: *Quick, get … the bus!*', ['on', 'in at', 'up', 'to'], 0, '*get on a bus*'),
+    men('tr2', 'Completează: *Quick, get … the bus!*', ['on', 'in at', 'up', 'at'], 0, '*get on a bus*'),
     men('tr3', 'Am ajuns prea târziu în gară. Ce spui?', ['I lost the train.', 'I missed the train.', 'I forgot of the train.', 'I caught the train.'], 1, '*miss* = a pierde un tren.'),
     mcq('tr4', '*A return ticket* este:', ['un bilet returnat', 'un bilet dus-întors', 'un bilet pierdut', 'un bilet gratuit'], 1, 'Doar dus: *a single*.'),
     men('tr5', 'Completează: *We came … train.*', ['with the', 'by', 'by the', 'on'], 1, '*by* + vehicul, fără *the*.'),

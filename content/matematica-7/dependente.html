@@ -1,0 +1,104 @@
+<!--{"gsap":true,"short":"Dependențe","desc":"Lecție interactivă de matematică, clasa a VII-a: dependențe funcționale reprezentate prin tabele, diagrame și grafice, citirea unui grafic, proporționalitatea directă. Cu laborator de taxi și exerciții.","nav":[["reprezentari","Trei feluri"],["citire","Citește graficul"],["laborator","Laboratorul"],["probleme","Probleme"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cât costă 7 kg de mere, după grafic?</h1>
+      <p class="lead">Prețul depinde de câte kilograme iei. Aceeași dependență o poți scrie ca formulă, ca tabel sau ca grafic. Animația trece de la una la alta.</p>
+    </div>
+    <div class="panel figure"><svg id="heroG" viewBox="0 0 400 320" role="img" aria-label="Un kilogram de mere costă 4 lei; tabelul devine puncte, iar pe grafic, la 7 kg, se citesc 28 de lei"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Un grafic arată distanța parcursă în funcție de timp. Ce înseamnă o porțiune orizontală?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>Merge cu viteză constantă</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>Stă pe loc</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Se întoarce</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Timpul trece, dar distanța nu se schimbă: stă pe loc. Viteza constantă dă un segment înclinat.</p></div></div>
+  </div>
+</div></section>
+
+<section id="reprezentari"><div class="wrap">
+  <h2 class="in-view">Trei feluri de a arăta o dependență</h2>
+  <div class="def in-view">O mărime y <b>depinde</b> de o mărime x dacă fiecărei valori a lui x îi corespunde <b>o singură</b> valoare a lui y.</div>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Formula</b><span>y = 4x: prețul a x kilograme, la 4 lei kilogramul.</span></div>
+    <div class="case"><b>Tabelul</b><span>x: 1, 2, 3 și y: 4, 8, 12. Bun pentru valori exacte.</span></div>
+    <div class="case"><b>Graficul</b><span>Punctele (x, y) într-un sistem de axe. Vezi dintr-o privire cum crește sau scade.</span></div>
+  </div>
+  <p class="note">Dacă y = k · x, cu k > 0, mărimile sunt direct proporționale, iar punctele graficului sunt pe o dreaptă care trece prin origine.</p>
+
+</div></section>
+
+<section id="citire"><div class="wrap">
+  <h2 class="in-view">Citește un grafic: temperatura într-o zi</h2>
+  <p class="lead in-view">Alege ora. Graficul arată temperatura, iar tu urmărești când crește, când scade și unde e maximă.</p>
+  <div class="lab">
+    <div class="figure"><svg id="grTemp" viewBox="0 0 360 250" role="img" aria-label="Graficul temperaturii la fiecare trei ore dintr-o zi"></svg></div>
+    <div class="ctrl">
+      <label>Ora: <b id="grTv"></b><input type="range" id="grT" min="0" max="8" step="1" value="3" aria-label="Ora:"></label>
+      <div class="formula" style="font-size:1.1rem;margin:12px 0 4px" id="grOut" aria-live="polite"></div>
+      <p class="mute" id="grWhy"></p>
+    </div>
+  </div>
+
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: cât costă taxiul?</h2>
+  <p class="lead in-view">Taxiul are un preț de pornire și un preț pe kilometru. Schimbă-le și vezi cum se mișcă graficul.</p>
+  <div class="lab">
+    <div class="figure"><svg id="txLab" viewBox="0 0 360 280" role="img" aria-label="Graficul costului unei curse cu taxiul în funcție de distanță"></svg></div>
+    <div class="ctrl">
+      <label>Pornirea: <b id="txBv"></b> lei<input type="range" id="txB" min="0" max="10" step="1" value="4" aria-label="Pornirea:"></label>
+      <label>Prețul pe km: <b id="txKv"></b> lei<input type="range" id="txK" min="1" max="5" step="1" value="3" aria-label="Prețul pe km:"></label>
+      <label>Distanța: <b id="txXv"></b> km<input type="range" id="txX" min="0" max="10" step="1" value="6" aria-label="Distanța:"></label>
+      <div class="formula" style="font-size:1.1rem;margin:12px 0 4px" id="txOut" aria-live="polite"></div>
+      <p class="mute" id="txWhy"></p>
+    </div>
+  </div>
+
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: un rezervor are 10 litri și un robinet toarnă 8 litri pe minut</h3>
+    <div data-steps><ol class="steps">
+      <li>După x minute: y = 10 + 8x litri.</li>
+      <li>Tabel: x = 0, 1, 2, 3 dă y = 10, 18, 26, 34.</li>
+      <li>Când are 50 de litri? 10 + 8x = 50, deci x = <b>5 minute</b>.</li>
+      <li>Graficul nu trece prin origine: la început erau deja 10 litri. Mărimile nu sunt direct proporționale.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: la dependența y = 2x + 1, cât este y pentru x = 4?</h3>
+    <div class="row" data-check="9" data-yes="Corect: 2 · 4 + 1 = 9. Punctul (4, 9) e pe grafic." data-no="Înlocuiește x cu 4 și fă întâi înmulțirea."><input class="num" type="text" inputmode="decimal" aria-label="y"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: la aceeași dependență y = 2x + 1, pentru ce x este y = 15?</h3>
+    <div class="row" data-check="7" data-yes="Corect: 2x = 14, x = 7." data-no="Rezolvă ecuația 2x + 1 = 15."><input class="num" type="text" inputmode="decimal" aria-label="x"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Dependență:</b> fiecărui x îi corespunde un singur y.</div>
+    <div><b>Formulă, tabel, grafic:</b> aceeași informație, trei feluri.</div>
+    <div><b>Direct proporțional:</b> y = kx, puncte pe o dreaptă prin origine.</div>
+    <div><b>Pe grafic:</b> urcă = crește, coboară = scade, orizontal = constant.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent, după programa școlară. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>

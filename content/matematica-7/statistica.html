@@ -1,0 +1,95 @@
+<!--{"gsap":true,"short":"Statistica","desc":"Lecție interactivă de matematică, clasa a VII-a: date statistice, tabel de frecvențe, frecvență relativă, medie, valoarea cea mai frecventă și poligonul frecvențelor. Cu laborator în care adaugi note.","nav":[["tabel","Frecvența"],["poligon","Poligonul"],["laborator","Laboratorul"],["probleme","Probleme"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Care e cea mai frecventă notă din clasă?</h1>
+      <p class="lead">Douăzeci de note, puse la grămadă, nu spun mare lucru. Le numeri, le pui în tabel, apoi unești punctele. Animația construiește poligonul frecvențelor.</p>
+    </div>
+    <div class="panel figure"><svg id="heroF" viewBox="0 0 400 320" role="img" aria-label="Douăzeci de note sunt numărate, iar frecvențele devin puncte unite prin segmente; vârful e la nota 8"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">La un test, notele sunt 4, 4 și 10. Media e 6. Câți elevi au luat 6?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span>Niciunul</button>
+      <button class="opt" data-ok="0"><span class="k">B</span>Unul</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>Toți</button>
+    </div>
+    <div class="reveal"><div><p><b>A.</b> Media e (4 + 4 + 10) : 3 = 6, dar nimeni nu are nota 6. Media nu trebuie să fie una dintre valori.</p></div></div>
+  </div>
+</div></section>
+
+<section id="tabel"><div class="wrap">
+  <h2 class="in-view">Frecvența</h2>
+  <div class="def in-view"><b>Frecvența</b> unei valori arată de câte ori apare. Suma tuturor frecvențelor este numărul total de date.</div>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Frecvența relativă</b><span>frecvența : total. 6 note de 8 din 20 înseamnă 6 : 20 = 30%.</span></div>
+    <div class="case"><b>Valoarea cea mai frecventă</b><span>apare de cele mai multe ori. Pot fi și două la egalitate.</span></div>
+    <div class="case"><b>Media</b><span>suma dintre valoare · frecvență, împărțită la total: o medie ponderată.</span></div>
+  </div>
+
+</div></section>
+
+<section id="poligon"><div class="wrap">
+  <h2 class="in-view">Poligonul frecvențelor</h2>
+  <div class="def in-view">Pui pe axa orizontală valorile și pe cea verticală frecvențele. Unești punctele (valoare, frecvență) cu segmente: linia frântă obținută este <b>poligonul frecvențelor</b>.</div>
+  <p class="note">Segmentele doar leagă punctele, ca să vezi forma. Nu există elevi cu nota 7,5 doar pentru că linia trece pe acolo.</p>
+
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: catalogul tău</h2>
+  <p class="lead in-view">Apasă pe o notă ca s-o adaugi. Poligonul, media și valoarea cea mai frecventă se schimbă imediat.</p>
+  <div class="lab">
+    <div class="figure"><svg id="stLab" viewBox="0 0 360 250" role="img" aria-label="Poligonul frecvențelor pentru notele adăugate"></svg></div>
+    <div class="ctrl">
+      <div class="picker" id="stAdd" aria-label="Adaugă o notă"></div>
+      <div class="row" style="margin-top:12px"><button class="btn ghost" id="stUndo">Șterge ultima</button><button class="btn ghost" id="stReset">De la capăt</button></div>
+      <div class="formula" style="font-size:1.1rem;margin:12px 0 4px" id="stOut" aria-live="polite"></div>
+      <p class="mute" id="stWhy"></p>
+    </div>
+  </div>
+
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: media din tabel</h3>
+    <div data-steps><ol class="steps">
+      <li>Note și frecvențe: 6 apare de 2 ori, 7 de 4 ori, 9 de 3 ori, 10 o dată.</li>
+      <li>Total: 2 + 4 + 3 + 1 = 10 elevi.</li>
+      <li>Suma: 6 · 2 + 7 · 4 + 9 · 3 + 10 · 1 = 12 + 28 + 27 + 10 = 77.</li>
+      <li>Media: 77 : 10 = <b>7,7</b>. Cea mai frecventă notă: <b>7</b>.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: din 25 de elevi, 10 vin pe jos. Cât la sută înseamnă?</h3>
+    <div class="row" data-check="40" data-yes="Corect: 10 : 25 = 0,4 = 40%." data-no="Împarte frecvența la total, apoi înmulțește cu 100."><input class="num" type="text" inputmode="decimal" aria-label="Procentul"><span class="mute">%</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: o echipă a marcat în 5 meciuri 2, 0, 3, 1 și 4 goluri. Care e media pe meci?</h3>
+    <div class="row" data-check="2" data-yes="Corect: 10 : 5 = 2 goluri." data-no="Adună golurile, inclusiv meciul cu 0, și împarte la 5."><input class="num" type="text" inputmode="decimal" aria-label="Media"><span class="mute">goluri</span><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>Frecvența</b> = de câte ori apare o valoare. Suma lor e totalul.</div>
+    <div><b>Frecvența relativă</b> = frecvența : total, de obicei în procente.</div>
+    <div><b>Media</b> din tabel e o medie ponderată cu frecvențele.</div>
+    <div><b>Poligonul frecvențelor</b> unește punctele (valoare, frecvență).</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent, după programa școlară. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>

@@ -1,0 +1,109 @@
+<!--{"gsap":true,"jsxgraph":true,"short":"Produs cartezian","desc":"Lecție interactivă de matematică, clasa a VII-a: produsul cartezian a două mulțimi, sistemul de axe ortogonale, abscisa, ordonata și cadranele. Cu punct pe care îl tragi pe rețea, joc și exerciții.","nav":[["produs","Produsul cartezian"],["axe","Sistemul de axe"],["laborator","Laboratorul"],["probleme","Probleme"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum găsești o navă în jocul de vapoare?</h1>
+      <p class="lead">Spui două lucruri, într-o ordine stabilită: coloana, apoi rândul. O pereche ordonată fixează un singur loc. Animația trece de la perechi la sistemul de axe.</p>
+    </div>
+    <div class="panel figure"><svg id="heroC" viewBox="0 0 400 320" role="img" aria-label="Mulțimile {1, 2, 3} și {1, 2} dau șase perechi, desenate ca puncte într-un sistem de axe"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">A = {1, 2, 3} și B = {1, 2}. Câte perechi (a, b) poți forma, cu a din A și b din B?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>5</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>6</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>9</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Pentru fiecare dintre cele 3 valori ale lui a ai 2 valori ale lui b: 3 · 2 = 6 perechi.</p></div></div>
+  </div>
+</div></section>
+
+<section id="produs"><div class="wrap">
+  <h2 class="in-view">Produsul cartezian</h2>
+  <div class="def in-view"><b>A × B</b> este mulțimea tuturor perechilor ordonate (a, b) cu a ∈ A și b ∈ B. Dacă A are m elemente și B are n elemente, A × B are <b>m · n</b> elemente.</div>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Ordinea contează</b><span>(1, 2) și (2, 1) sunt perechi diferite.</span></div>
+    <div class="case"><b>A × B și B × A</b><span>De obicei sunt mulțimi diferite, dar au la fel de multe elemente.</span></div>
+    <div class="case"><b>Egalitate</b><span>(a, b) = (c, d) doar dacă a = c și b = d.</span></div>
+  </div>
+
+</div></section>
+
+<section id="axe"><div class="wrap">
+  <h2 class="in-view">Sistemul de axe ortogonale</h2>
+  <p class="lead in-view">Două axe ale numerelor, perpendiculare, cu aceeași origine O.</p>
+  <div class="cases in-view" style="grid-template-columns:repeat(4,1fr)">
+    <div class="case"><b>Axa Ox</b><span>orizontală, axa absciselor. Prima coordonată.</span></div>
+    <div class="case"><b>Axa Oy</b><span>verticală, axa ordonatelor. A doua coordonată.</span></div>
+    <div class="case"><b>M(3, 2)</b><span>mergi 3 la dreapta, apoi 2 în sus.</span></div>
+    <div class="case"><b>Cadranele</b><span>I (+, +), II (−, +), III (−, −), IV (+, −).</span></div>
+  </div>
+  <p class="note">Punctele de pe axe nu sunt în niciun cadran. Pe Ox ordonata e 0, pe Oy abscisa e 0.</p>
+
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: plimbă punctul M</h2>
+  <p class="lead in-view">Trage punctul M și urmărește coordonatele. Apoi du-l exact unde îți cere jocul.</p>
+  <div class="lab">
+    <div class="figure"><div class="jxgbox" id="pcLab" data-fallback="Figura interactivă nu s-a putut încărca. Punctul M(3, 2) se află la 3 unități la dreapta axei Oy și la 2 unități deasupra axei Ox, în cadranul I."></div></div>
+    <div class="ctrl">
+      <div class="formula" style="font-size:1.1rem;margin:12px 0 4px" id="pcOut" aria-live="polite"></div>
+      <p class="mute" id="pcWhy"></p>
+      <p id="pcTask" style="margin:14px 0 6px"></p>
+      <div class="row"><button class="btn" id="pcCheck">Verifică</button><button class="btn ghost" id="pcNew">Altă țintă</button></div>
+      <div class="fb" id="pcFb" aria-live="polite"></div>
+    </div>
+  </div>
+
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: scrie A × B pentru A = {−1, 2} și B = {0, 3}</h3>
+    <div data-steps><ol class="steps">
+      <li>Iei pe rând fiecare element din A și îl pui lângă fiecare element din B.</li>
+      <li>A × B = {(−1, 0), (−1, 3), (2, 0), (2, 3)}.</li>
+      <li>Verifici numărul: 2 · 2 = 4 perechi.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask in-view">
+    <h3>Exemplu: simetricele punctului M(3, 2)</h3>
+    <div data-steps><ol class="steps">
+      <li>Față de Ox: abscisa rămâne, ordonata își schimbă semnul: (3, −2).</li>
+      <li>Față de Oy: abscisa își schimbă semnul: (−3, 2).</li>
+      <li>Față de origine: se schimbă ambele: (−3, −2).</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: A × B are 21 de elemente, iar A are 7. Câte elemente are B?</h3>
+    <div class="row" data-check="3" data-yes="Corect: 7 · 3 = 21." data-no="Numărul de perechi e produsul: 7 · n = 21."><input class="num" type="text" inputmode="decimal" aria-label="Numărul de elemente"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: la ce distanță de axa Oy se află punctul P(−4, 7)?</h3>
+    <div class="row" data-check="4" data-yes="Corect: distanța până la Oy e |−4| = 4." data-no="Distanța până la Oy depinde de abscisă: |x|."><input class="num" type="text" inputmode="decimal" aria-label="Distanța"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>A × B</b> are m · n perechi ordonate.</div>
+    <div><b>M(x, y):</b> întâi abscisa (pe orizontală), apoi ordonata (pe verticală).</div>
+    <div><b>Pe Ox</b> y = 0. <b>Pe Oy</b> x = 0.</div>
+    <div><b>Distanțele</b> lui M până la axe: |y| până la Ox, |x| până la Oy.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent, după programa școlară. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>

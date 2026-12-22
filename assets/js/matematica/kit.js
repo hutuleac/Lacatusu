@@ -74,3 +74,19 @@ export function layers(id, svg, caps, steps, { move = {}, x = 200, y = 34 } = {}
     },
   });
 }
+// sistem de axe în SVG: X, Y transformă valorile în pixeli; draw() dă rețeaua, axele și gradațiile
+export function plot({ x0, y0, ux, uy, xs, ys, xl = '', yl = '', fx = v => v, fy = v => v }) {
+  const X = v => x0 + v * ux, Y = v => y0 - v * uy, xm = xs.at(-1), ym = ys.at(-1), xa = Math.min(0, xs[0]), ya = Math.min(0, ys[0]), g = '#25304d', m = '#a9b4c9';
+  const draw = xs.map(v => ln([X(v), Y(ya)], [X(v), Y(ym)], g, 1) + (v || !xa ? tx(X(v), Y(0) + 20, fx(v), m, 13) : '')).join('') +
+    ys.map(v => ln([X(xa), Y(v)], [X(xm), Y(v)], g, 1) + (v ? `<text x="${X(0) - 8}" y="${Y(v) + 5}" text-anchor="end" font-size="13" font-weight="700" fill="${m}">${fy(v)}</text>` : '')).join('') +
+    ln([X(xa), Y(0)], [X(xm) + 12, Y(0)], m, 2) + ln([X(0), Y(ya)], [X(0), Y(ym) - 12], m, 2) +
+    (xl ? `<text x="${X(xm) + 12}" y="${Y(0) + 38}" text-anchor="end" font-size="14" font-weight="700" fill="${m}">${xl}</text>` : '') + (yl ? `<text x="${X(0) + 10}" y="${Y(ym) - 8}" font-size="14" font-weight="700" fill="${m}">${yl}</text>` : '');
+  return { X, Y, P: (x, y) => [X(x), Y(y)], draw };
+}
+export const poly = (pts, c = '#5ad1ff', w = 3, extra = '') => `<polyline points="${pts.map(p => p.join(',')).join(' ')}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round" ${extra}/>`;
+// opțiuni pentru o tablă JSXGraph cu axe și rețea, de la −n la n
+export const axes = (n = 6) => {
+  const ax = { strokeColor: '#a9b4c9', highlight: false, ticks: { insertTicks: false, ticksDistance: 2, minorTicks: 1, majorHeight: -1, strokeColor: '#3a4870', strokeOpacity: .6, label: { fontSize: 12, strokeColor: '#a9b4c9', highlight: false } } };
+  return { boundingbox: [-n - .7, n + .7, n + .7, -n - .7], axis: true, defaultAxes: { x: ax, y: ax } };
+};
+export const SNAP = { snapToGrid: true, snapSizeX: 1, snapSizeY: 1 };

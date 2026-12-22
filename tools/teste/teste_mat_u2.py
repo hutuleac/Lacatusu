@@ -11,7 +11,7 @@ A = [
     ("ecuatii", "Mulțimea soluțiilor ecuației 2(x + 1) = 2x + 5 este:", ["{0}", "ℝ", "∅", "{3}"], 2, "2 = 5 este fals."),
     ("sisteme", "Soluția sistemului x + y = 9 și x − y = 1 este:", ["(4, 5)", "(5, 4)", "(6, 3)", "(8, 1)"], 1, "2x = 10, x = 5, y = 4."),
     ("sisteme", "Dacă y = x + 2 și 3x + y = 14, atunci x este:", ["3", "4", "5", "6"], 0, "4x + 2 = 14."),
-    ("sisteme", "Pentru a reduce x din 2x + y = 5 și 3x + 2y = 8, înmulțești ecuațiile cu:", ["2 și 3", "1 și 2", "−3 și −2", "3 și −2"], 3, "6x și −6x se reduc."),
+    ("sisteme", "Vrei ca x să dispară la adunarea ecuațiilor 2x + y = 5 și 3x + 2y = 8. Le înmulțești cu:", ["2 și 3", "1 și 2", "−3 și −2", "3 și −2"], 3, "6x și −6x se reduc."),
     ("sisteme", "Câte soluții are sistemul x − y = 2 și 2x − 2y = 7?", ["una", "două", "niciuna", "o infinitate"], 2, "2x − 2y ar trebui să fie 4."),
     ("probleme-ecuatii", "„Triplul unui număr, micșorat cu 5, este 16” se scrie:", ["3(x − 5) = 16", "3x + 5 = 16", "x/3 − 5 = 16", "3x − 5 = 16"], 3, "Triplul e 3x; micșorat cu 5: 3x − 5."),
     ("probleme-ecuatii", "Suma a două numere consecutive este 41. Numerele sunt:", ["20 și 21", "19 și 22", "21 și 22", "40 și 41"], 0, "2x + 1 = 41."),

@@ -222,7 +222,7 @@ MAT_UNITS = [
         ("produs-cartezian", "Produsul cartezian. Sistemul de axe", "Cum găsești o navă în jocul de vapoare?", "×"),
         ("distanta-puncte", "Distanța dintre două puncte în plan", "Cât de departe e școala, în linie dreaptă?", "↔"),
         ("dependente", "Dependențe funcționale: tabele și grafice", "Cât costă 7 kg de mere, după grafic?", "↗"),
-        ("statistica", "Date statistice. Poligonul frecvențelor", "Ce notă a luat cea mai mare parte a clasei?", "▥"),
+        ("statistica", "Date statistice. Poligonul frecvențelor", "Care e cea mai frecventă notă din clasă?", "▥"),
         ("date-recap", "Recapitulare: organizarea datelor", "Ești gata de test?", "✓"),
         ("teste-u3", "Teste recapitulative, unitatea 3", "10 teste cu notă, ca la sfârșitul unității", "10"),
     ]),
@@ -249,16 +249,16 @@ MAT_UNITS = [
     ]),
     ("Asemănarea triunghiurilor", "Unitatea 6", [
         ("segmente-proportionale", "Segmente proporționale. Paralele echidistante", "Cum împarți o scândură în 7 părți egale fără riglă gradată?", "a:b"),
-        ("thales", "Teorema lui Thales și reciproca", "Cum a măsurat Thales piramida după umbră?", "∥"),
+        ("thales", "Teorema lui Thales și reciproca", "Cum se povestește că a măsurat Thales piramida?", "∥"),
         ("triunghiuri-asemenea", "Triunghiuri asemenea. Teorema fundamentală", "De ce o fotografie mărită nu se deformează?", "∼"),
         ("criterii-asemanare", "Criteriile de asemănare. Aplicații", "Cât de înalt e un copac, dacă știi cât e umbra ta?", "≈"),
         ("asemanare-recap", "Recapitulare: asemănarea", "Ești gata de test?", "✓"),
         ("teste-u6", "Teste recapitulative, unitatea 6", "10 teste cu notă, ca la sfârșitul unității", "10"),
     ]),
     ("Relații metrice în triunghiul dreptunghic", "Unitatea 7", [
-        ("proiectii", "Proiecții ortogonale. Teorema înălțimii", "Ce umbră lasă un băț la amiază?", "⊥"),
+        ("proiectii", "Proiecții ortogonale. Teorema înălțimii", "Ce umbră lasă un băț luminat drept de sus?", "⊥"),
         ("teorema-catetei", "Teorema catetei", "Ce legătură are o catetă cu proiecția ei?", "c²"),
-        ("pitagora", "Teorema lui Pitagora și reciproca", "Cum făceau egiptenii un unghi drept cu o sfoară cu noduri?", "a²+b²"),
+        ("pitagora", "Teorema lui Pitagora și reciproca", "Cum faci un unghi drept doar cu o sfoară cu noduri?", "a²+b²"),
         ("trigonometrie", "Sinus, cosinus, tangentă, cotangentă", "Cât de abruptă e o pantă de 10%?", "sin"),
         ("rezolvare-triunghi", "Rezolvarea triunghiului dreptunghic", "Cât de lungă trebuie să fie scara pompierilor?", "△"),
         ("metrice-recap", "Recapitulare: relații metrice", "Ești gata de test?", "✓"),
@@ -418,9 +418,9 @@ SUBJECTS = {
         name="Matematică", short="Matematică 7", grade="clasa a VII-a", src=ROOT / "content" / "matematica-7", js="matematica/", units=MAT_UNITS,
         icons=["radical", "ecuatie", "grafic", "patrulater", "cerc", "asemanare", "pitagora"], icon="patrulater",
         lead="Șapte unități, ca în programă. Alege una sau caută direct ce te interesează.",
-        search="Caută: romb, arie, trapez, unghi…", bonus="",
+        search="Caută: ecuație, romb, Pitagora, arie…", bonus="",
         tagline="Numere reale, ecuații, patrulatere, cercul și asemănarea, cu figuri pe care le tragi cu degetul.",
-        desc="Lecții interactive gratuite de matematică pentru clasa a VII-a: rădăcina pătrată, numere reale, radicali, medii, patrulaterul convex, paralelogramul, dreptunghiul, rombul, pătratul, trapezul, perimetre și arii, cu figuri interactive, exerciții și teste."),
+        desc="Lecții interactive gratuite de matematică pentru clasa a VII-a: numere reale, ecuații și sisteme, organizarea datelor, patrulatere, cercul, asemănarea și relațiile metrice în triunghiul dreptunghic, cu figuri interactive, exerciții și teste."),
 }
 for S in SUBJECTS.values():
     built = {p.stem for p in S["src"].glob("*.html")}

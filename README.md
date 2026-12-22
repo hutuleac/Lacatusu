@@ -53,7 +53,7 @@ Toate cele patru unități, după programa din 2017 (clasa a VII-a = secolul XX)
 
 ## Matematică 7
 
-Șapte unități, după programa din 2017. **U1 (Numere reale), U2 (Ecuații și sisteme), U4 (Patrulaterul) și U5 (Cercul) sunt gata**, fiecare cu recapitulare și 10 teste. U3, U6 și U7 apar „În lucru”. Figurile pe care le tragi folosesc JSXGraph (`"jsxgraph": true`, încărcat prin `assets/js/matematica/libs.js`, cu rezervă), iar formulele pot folosi KaTeX (`"katex": true`). Toată geometria se calculează în `assets/js/matematica/geom.js`, cu teste în `tests/geom.test.mjs`; cercul, în `cerc.js` (`tests/cerc.test.mjs`). Lecțiile U4 și U5, banca de întrebări și testele U4 și U5 sunt preluate de pe site-ul vechi (lacatusu.com/invata-altfel/matematica-7/).
+Șapte unități, după programa din 2017. **U1 (Numere reale), U2 (Ecuații și sisteme), U3 (Organizarea datelor), U4 (Patrulaterul) și U5 (Cercul) sunt gata**, fiecare cu recapitulare și 10 teste. U6 și U7 apar „În lucru”. Figurile pe care le tragi folosesc JSXGraph (`"jsxgraph": true`, încărcat prin `assets/js/matematica/libs.js`, cu rezervă), iar formulele pot folosi KaTeX (`"katex": true`). Toată geometria se calculează în `assets/js/matematica/geom.js`, cu teste în `tests/geom.test.mjs`; cercul, în `cerc.js` (`tests/cerc.test.mjs`). Lecțiile U4 și U5, banca de întrebări și testele U4 și U5 sunt preluate de pe site-ul vechi (lacatusu.com/invata-altfel/matematica-7/).
 
 ## Cum lucrezi
 

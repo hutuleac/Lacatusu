@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Distanța dintre două puncte în plan · Matematică clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de matematică, clasa a VII-a: distanța dintre două puncte într-un sistem de axe ortogonale, cu teorema lui Pitagora. Cu puncte pe care le tragi pe rețea, probleme pas cu pas și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm", "jsxgraph": "https://cdn.jsdelivr.net/npm/jsxgraph@1.14.4/distrib/jsxgraphcore.mjs"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Matematică 7 <span class="crumb">/ Distanța</span></a>
+  <nav aria-label="Secțiuni"><a href="#formula">Formula</a><a href="#laborator">Laboratorul</a><a href="#probleme">Probleme</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cât de departe e școala, în linie dreaptă?</h1>
+      <p class="lead">Pe hartă, mergi 4 străzi la dreapta și 3 în sus. În linie dreaptă, drumul e mai scurt. Animația îl calculează cu teorema lui Pitagora, pe care o știi din clasa a VI-a.</p>
+    </div>
+    <div class="panel figure"><svg id="heroD" viewBox="0 0 400 320" role="img" aria-label="Punctele A(1, 1) și B(5, 4) sunt vârfurile unui triunghi dreptunghic cu catetele 4 și 3 și ipotenuza 5"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Punctele A(2, 3) și B(2, −4) sunt pe aceeași verticală. Cât e AB?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span>1</button>
+      <button class="opt" data-ok="1"><span class="k">B</span>7</button>
+      <button class="opt" data-ok="0"><span class="k">C</span>√7</button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Au aceeași abscisă, deci distanța e |3 − (−4)| = 7. Nu scădea modulele: punctele sunt de o parte și de alta a axei Ox.</p></div></div>
+  </div>
+</div></section>
+
+<section id="formula"><div class="wrap">
+  <h2 class="in-view">Formula distanței</h2>
+  <div class="def in-view">Pentru A(x₁, y₁) și B(x₂, y₂): <b>AB = √((x₂ − x₁)² + (y₂ − y₁)²)</b>.</div>
+  <div class="cases in-view" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>De unde vine</b><span>Segmentul AB e ipotenuza unui triunghi dreptunghic cu catetele |x₂ − x₁| și |y₂ − y₁|.</span></div>
+    <div class="case"><b>Pe aceeași orizontală</b><span>y₁ = y₂, deci AB = |x₂ − x₁|.</span></div>
+    <div class="case"><b>Pe aceeași verticală</b><span>x₁ = x₂, deci AB = |y₂ − y₁|.</span></div>
+  </div>
+  <p class="note">Ordinea punctelor nu contează: diferențele se ridică la pătrat, deci semnul lor dispare.</p>
+
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laborator: trage A și B</h2>
+  <p class="lead in-view">Punctele se prind de rețea. Vezi catetele și distanța exactă. Caută două puncte aflate la exact 5 unități, dar nu pe aceeași linie a rețelei.</p>
+  <div class="lab">
+    <div class="figure"><div class="jxgbox" id="diLab" data-fallback="Figura interactivă nu s-a putut încărca. Pentru A(−3, −1) și B(3, 2): AB = √(6² + 3²) = √45 = 3√5."></div></div>
+    <div class="ctrl">
+      <div class="formula" style="font-size:1.1rem;margin:12px 0 4px" id="diOut" aria-live="polite"></div>
+      <p class="mute" id="diWhy"></p>
+    </div>
+  </div>
+
+</div></section>
+
+<section id="probleme"><div class="wrap">
+  <h2 class="in-view">Probleme ca la test</h2>
+  <div class="ask in-view">
+    <h3>Exemplu: ce fel de triunghi este ABC, cu A(0, 0), B(6, 0), C(3, 4)?</h3>
+    <div data-steps><ol class="steps">
+      <li>AB = 6, pentru că A și B sunt pe Ox.</li>
+      <li>AC = √(3² + 4²) = √25 = 5.</li>
+      <li>BC = √((3 − 6)² + 4²) = √25 = 5.</li>
+      <li>AC = BC, deci triunghiul e <b>isoscel</b>, cu perimetrul 6 + 5 + 5 = 16.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask in-view">
+    <h3>Exemplu: distanța dintre M(−2, 1) și N(2, −1)</h3>
+    <div data-steps><ol class="steps">
+      <li>Diferențele: 2 − (−2) = 4 și −1 − 1 = −2.</li>
+      <li>MN = √(4² + (−2)²) = √20.</li>
+      <li>√20 = <b>2√5</b> ≈ 4,47.</li>
+    </ol><div class="row" style="margin-top:14px"><button class="btn">Pasul următor</button></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: cât e distanța dintre A(−2, −3) și B(3, 9)?</h3>
+    <div class="row" data-check="13" data-yes="Corect: √(5² + 12²) = √169 = 13." data-no="Diferențele sunt 5 și 12. Adună pătratele lor, apoi scoate rădăcina."><input class="num" type="text" inputmode="decimal" aria-label="Distanța"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+  <div class="ask try">
+    <h3>Rândul tău: cât e distanța de la origine la P(−8, 6)?</h3>
+    <div class="row" data-check="10" data-yes="Corect: √(64 + 36) = 10." data-no="Originea e O(0, 0): OP = √(8² + 6²)."><input class="num" type="text" inputmode="decimal" aria-label="Distanța"><button class="btn">Verifică</button><div class="fb" aria-live="polite" style="flex-basis:100%"></div></div>
+  </div>
+
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte. La fiecare rundă primești alte întrebări. Poți scrie cu virgulă.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>AB = √((x₂ − x₁)² + (y₂ − y₁)²)</b></div>
+    <div><b>Pe orizontală sau verticală</b> e suficient modulul diferenței.</div>
+    <div><b>Până la origine:</b> OP = √(x² + y²).</div>
+    <div><b>Simplifică</b> radicalul: √20 = 2√5.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent, după programa școlară. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="dependente.html">Mai departe: Dependențe funcționale: tabele și grafice →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li><a href="https://www.isj.sv.edu.ro/images/Docs/Discipline/mate/2017/programe_scolare_V-VIII.pdf">Programa școlară de matematică, clasele a V-a – a VIII-a</a> (anexa 2 la OMEN 3393/2017), clasa a VII-a, tema „Elemente de organizare a datelor”.</li></ul></div></footer>
+<script type="module" src="../assets/js/matematica/distanta-puncte.js"></script>
+</body>
+</html>

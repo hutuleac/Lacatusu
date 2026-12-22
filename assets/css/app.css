@@ -477,3 +477,30 @@ main .jxgbox{width:100%;aspect-ratio:1;max-height:460px;background:var(--s1);bor
 main .jxgbox.wide{aspect-ratio:4/3}
 main .jxgbox.nojxg{display:grid;place-items:center;aspect-ratio:auto;min-height:120px;padding:20px;text-align:center}
 main .jxgbox .JXGtext{font-family:var(--font);font-weight:700}
+
+/* ---------- limbi străine ---------- */
+.en{color:var(--acc);font-weight:600}
+.opt .en,.chip .en{color:inherit;font-weight:inherit}
+.has-voice .en{border-bottom:2px dotted var(--acc);cursor:pointer}
+.has-voice button .en{border-bottom:0;cursor:inherit}
+.listen{display:none;font:700 14px var(--font);min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--s2);color:var(--acc);cursor:pointer;vertical-align:middle}
+.has-voice .listen{display:inline-block}
+.num.write{width:auto;flex:1 1 240px;min-width:0;max-width:100%;font-size:18px}
+.built{display:flex;flex-wrap:wrap;gap:6px;align-items:center;min-height:64px;padding:10px;border:1px dashed var(--line);border-radius:14px;background:var(--bg)}
+.words .chip,.built .chip,[data-pool][lang] .chip{font-family:var(--font);font-size:16px;height:auto;min-height:44px;padding:8px 12px;white-space:normal}
+.readlab{display:grid;grid-template-columns:1.5fr 1fr;gap:24px;align-items:start;margin-top:22px}
+.read p{font-size:1.1rem;line-height:1.85;max-width:62ch}
+.read .s{cursor:pointer;border-radius:6px;transition:background .2s}
+.read .s:hover,.read .s:focus-visible{background:rgb(90 209 255 / .12);outline:none}
+.read .s.hit{background:#12503a}.read .s.miss{background:#55202f}
+.readlab .ask-box{position:sticky;top:76px;padding:16px 18px;border-radius:16px;background:var(--s2);border:1px solid var(--line);z-index:2}
+.chat{display:grid;gap:8px}
+.msg{margin:0;padding:10px 14px;border-radius:16px 16px 16px 4px;background:var(--s2);justify-self:start;max-width:85%}
+.msg b{display:block;font-size:13px;color:var(--mute)}
+.msg.me{justify-self:end;border-radius:16px 16px 4px 16px;background:#17405a}
+.msg .en{color:var(--tx)}
+@media (max-width:860px){.readlab{grid-template-columns:1fr}.readlab .ask-box{order:-1;top:100px;padding:12px 14px}.readlab .ask-box .qtext{margin:4px 0;font-size:1.05rem}}
+textarea{width:100%;box-sizing:border-box;font:400 17px/1.6 var(--font);padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--tx);resize:vertical}
+textarea:focus{outline:3px solid var(--pink);outline-offset:1px}
+.checks{list-style:none;padding:0;margin:14px 0;display:grid;gap:8px}
+.checks li{color:var(--mute)}.checks li.ok{color:var(--ok)}

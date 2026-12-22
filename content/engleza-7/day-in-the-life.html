@@ -1,0 +1,86 @@
+<!--{"gsap":true,"short":"O zi din viață","desc":"Lecție interactivă de engleză, clasa a VII-a: o zi din viața a doi elevi de la o școală de muzică și una de sport, ora în engleză, present simple pentru rutină, text cu dovezi și ceas interactiv.","nav":[["ceas","Ceasul"],["citeste","Textul"],["cine","Nina sau Tom"],["ziua-ta","Ziua ta"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum arată o zi la o școală de muzică sau de sport?</h1>
+      <p class="lead">Nina cântă la vioară, iar Tom înoată. Citești cum le arată ziua și înveți să spui ora și rutina în engleză: <span lang="en" class="en">I get up at half past six.</span> Nina și Tom sunt <b>personaje inventate</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Ziua Ninei, de la trezire până la culcare"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Ce oră e <span lang="en" class="en">half past six</span>?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span>5:30</span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span>6:30</span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span>7:30</span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Jumătate de oră <b>după</b> șase. Numeri de la ora trecută, nu spre cea care vine.</p></div></div>
+  </div>
+</div></section>
+
+<section id="ceas"><div class="wrap">
+  <h2 class="in-view">Ceasul care vorbește</h2>
+  <p class="lead in-view">Mută orele și minutele, apoi atinge propoziția ca s-o auzi.</p>
+  <div class="lab">
+    <div class="figure"><svg id="cadran" viewBox="0 0 240 240" role="img" aria-label="Cadran de ceas" style="max-width:280px;margin:auto"></svg></div>
+    <div class="ctrl">
+      <label>Ora <input type="range" id="ora" min="1" max="12" value="6"></label>
+      <label>Minutele <input type="range" id="minut" min="0" max="55" step="5" value="30"></label>
+      <div class="def" id="oraTxt" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+  <p style="margin-top:18px"><span lang="en" class="en">past</span> = după ora trecută, până la jumătate. <span lang="en" class="en">to</span> = până la ora următoare.</p>
+</div></section>
+
+<section id="citeste"><div class="wrap">
+  <h2 class="in-view">Two schools, two days</h2>
+  <p><b>Atinge propoziția</b> care răspunde la întrebare.</p>
+  <div class="readlab">
+   <div class="read" id="text">
+    <p lang="en"><span class="s">Nina is thirteen and she goes to a music school.</span> <span class="s">She gets up at half past six because she practises the violin before breakfast.</span> <span class="s">Her lessons start at eight and finish at one.</span> <span class="s">After lunch, she plays in the school orchestra until four o'clock.</span> <span class="s">She does her homework in the evening, and she is never in bed before ten.</span></p>
+    <p lang="en"><span class="s">Tom goes to a sports school and his sport is swimming.</span> <span class="s">His alarm clock rings at a quarter past five!</span> <span class="s">He swims for two hours, then he has a very big breakfast.</span> <span class="s">His lessons start at nine, and in the afternoon he trains again.</span> <span class="s">He is usually <span class="term" tabindex="0" data-tip="adormit">asleep</span> by nine o'clock because he is so tired.</span></p>
+    <p lang="en"><span class="s">Nina and Tom love what they do, but they miss their old friends.</span> <span class="s">On Sundays, they both sleep late.</span></p>
+   </div>
+   <div class="ask-box" id="dovezi"></div>
+  </div>
+</div></section>
+
+<section id="cine"><div class="wrap">
+  <h2 class="in-view">Nina sau Tom?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="ziua-ta"><div class="wrap">
+  <h2 class="in-view">Povestește o zi</h2>
+  <p>Pentru rutină folosești present simple. Cuvintele <span lang="en" class="en">always</span>, <span lang="en" class="en">usually</span>, <span lang="en" class="en">never</span> stau înaintea verbului, dar după <span lang="en" class="en">be</span>: <span lang="en" class="en">I usually walk</span>, <span lang="en" class="en">I am never late</span>.</p>
+  <div id="ordine" style="margin-top:18px"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">at Monday, on eight o'clock</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">on Monday, at eight o'clock</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">I go usually by bus.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">I usually go by bus.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><span lang="en" class="en">a quarter to six</span> = 6:15</span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">a quarter to six</span> = 5:45. <span lang="en" class="en">To</span> merge spre ora următoare.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="en" class="en">at</span> + oră, <span lang="en" class="en">on</span> + zi, <span lang="en" class="en">in the</span> + morning / afternoon / evening.</div>
+    <div><span lang="en" class="en">half past</span>, <span lang="en" class="en">a quarter past</span>, <span lang="en" class="en">a quarter to</span>.</div>
+    <div>Rutina: present simple, cu <span lang="en" class="en">always, usually, never</span> înaintea verbului.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>

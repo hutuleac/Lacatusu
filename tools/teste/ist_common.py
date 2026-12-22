@@ -1,4 +1,4 @@
-"""Partea comună a generatoarelor de teste (istorie, matematică): construiește 10 teste din băncile A–E și scrie assets/data/<materie>/teste-uN.js."""
+"""Partea comună a generatoarelor de teste (istorie, matematică, engleză): construiește 10 teste din băncile A–E și scrie assets/data/<materie>/teste-uN.js."""
 import json
 from pathlib import Path
 
@@ -10,10 +10,14 @@ def scrie(n, titlu, L, A, B, C, D, E_, materie="istorie", pre="is"):
     for i, (l, t, o, a, e) in enumerate(A): q[f"{p}a{i+1:02}"] = {"t": "mcq", "q": t, "o": o, "a": a, "e": e, "lectie": l}
     for i, (l, t, a, e) in enumerate(B): q[f"{p}b{i+1:02}"] = {"t": "tf", "q": t, "a": a, "e": e, "lectie": l}
     for i, (l, t, a, o, e) in enumerate(C): q[f"{p}c{i+1:02}"] = {"t": "fill", "q": t, "a": a, "o": o, "e": e, "lectie": l}
-    for i, (l, t, left, a, right, ha, hb, e) in enumerate(D): q[f"{p}d{i+1:02}"] = {"t": "match", "q": t, "left": left, "a": a, "right": right, "ha": ha, "hb": hb, "e": e, "lectie": l}
+    for i, (l, t, left, a, right, ha, hb, e, *en) in enumerate(D): q[f"{p}d{i+1:02}"] = {"t": "match", "q": t, "left": left, "a": a, "right": right, "ha": ha, "hb": hb, "e": e, "lectie": l} | ({"en": en[0]} if en else {})
     for i, x in enumerate(E_):
         if x[0] == "t": _, l, t, o, a, e = x; q[f"{p}e{i+1:02}"] = {"t": "mcq", "q": t, "o": o, "a": a, "e": e, "lectie": l}
+        elif x[0] == "w": _, l, t, a, e = x; q[f"{p}e{i+1:02}"] = {"t": "write", "q": t, "a": a, "e": e, "lectie": l}
         else: _, l, t, a, u, e = x; q[f"{p}e{i+1:02}"] = {"t": "num", "q": t, "a": round(a, 4), "u": u, "tol": 0.05 if a > 0.1 else 0.0015, "e": e, "lectie": l}
+    if materie == "engleza":
+        for v in q.values():
+            if v["t"] == "fill": v["en"] = "l"
     for k, v in q.items():
         if v["t"] == "match": assert len(set(v["a"])) == 3 and all(x in v["right"] for x in v["a"]), k
         if v["t"] == "fill": assert all(x in v["o"] for x in v["a"]), k

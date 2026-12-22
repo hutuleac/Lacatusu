@@ -42,12 +42,15 @@ const FIZ = [
   ['metacentrul|metacentru', 'Punct care trebuie să fie deasupra centrului de greutate, ca nava să revină după ce se înclină.'],
   ['densimetrul|densimetru', 'Tub care plutește în lichid; cât se scufundă îți arată densitatea lichidului.'],
 ];
-const GLOSSAR = location.pathname.includes('/fizica-') ? FIZ : CHIM;
+// „perioada” sau „grupa” au alt sens la istorie ori la engleză: fiecare materie cu glosarul ei
+const CHIMIE = location.pathname.includes('/chimie-');
+const GLOSSAR = CHIMIE || location.pathname.includes('/biologie-') ? CHIM : location.pathname.includes('/fizica-') ? FIZ : [];
 const RX = new RegExp(`(?<![\\p{L}\\p{N}])(${GLOSSAR.map(g => g[0]).join('|')})(?![\\p{L}\\p{N}])`, 'giu');
 const tipFor = w => GLOSSAR.find(([p]) => new RegExp(`^(?:${p})$`, 'iu').test(w))?.[1];
 const SKIP = 'button,a,h1,h2,h3,svg,label,input,select,code,.formula,.zread,.quest,#tests,.opts,[aria-live],.top,.next,footer,.term,.flip,.tbl th';
 
 function markTerms() {
+  if (!GLOSSAR.length) return;
   document.querySelectorAll('section, .hero').forEach(sec => {
     const used = new Set();
     const walker = document.createTreeWalker(sec, NodeFilter.SHOW_TEXT, { acceptNode: n =>
@@ -70,7 +73,7 @@ function markTerms() {
 
 // Particulele din desene, după culoare
 const PART = { '#ff6b5e': 'Proton (p⁺): sarcină +1, stă în nucleu.', '#a9b4c9': 'Neutron (n⁰): fără sarcină, stă în nucleu.', '#ffd23f': 'Electron (e⁻): sarcină −1, se mișcă pe straturi în jurul nucleului.' };
-const partTip = el => el.tagName === 'circle' && el.closest('svg') && PART[(el.getAttribute('fill') || '').toLowerCase()];
+const partTip = el => CHIMIE && el.tagName === 'circle' && el.closest('svg') && PART[(el.getAttribute('fill') || '').toLowerCase()];
 
 /* ---------- balonul cu explicația ---------- */
 let tip, cur = null, y0 = 0;

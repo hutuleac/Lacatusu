@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Writing: An email about your school routine · Engleză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de engleză, clasa a VII-a: cum scrii un email către un prieten despre școala ta, cu model, ordinea părților, expresii utile și verificare automată a emailului scris de tine.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Engleză 7 <span class="crumb">/ Emailul</span></a>
+  <nav aria-label="Secțiuni"><a href="#model">Modelul</a><a href="#ordine-parti">Ordinea</a><a href="#formule">Formule</a><a href="#scrie">Emailul tău</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Un prieten din Anglia te întreabă cum e la școală. Ce îi scrii?</h1>
+      <p class="lead">Un email bun nu e o listă de propoziții. Are cinci părți, mereu în aceeași ordine: <b>salut, început, detalii, întrebare, încheiere</b>. După ce le știi, 80 de cuvinte se scriu repede.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Cele cinci părți ale unui email: salutul, începutul, detaliile, întrebarea, încheierea"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Cum începi un email către un prieten?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span><span lang="en" class="en">Dear Sir or Madam,</span></span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span><span lang="en" class="en">Hi Alex,</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span><span lang="en" class="en">To whom it may concern,</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Celelalte două sunt pentru scrisori oficiale, către cineva pe care nu îl cunoști.</p></div></div>
+  </div>
+</div></section>
+
+<section id="model"><div class="wrap">
+  <h2 class="in-view">Un model</h2>
+  <div class="panel read" lang="en">
+    <p>Hi Alex,</p>
+    <p>Thanks for your email! It was great to hear about your new school.</p>
+    <p>My school is big and quite noisy. Lessons start at eight o'clock and we usually have six lessons a day. My favourite subject is Biology because we do a lot of experiments. After school, I play basketball on Tuesdays and Thursdays. This year we are preparing a play in English, and I am learning my part at the moment.</p>
+    <p>What about you? Do you have any school clubs?</p>
+    <p>Write soon,<br>Mara</p>
+  </div>
+  <p style="margin-top:18px">Mara folosește două timpuri. <b>Present simple</b> pentru ce se repetă: <span lang="en" class="en">we have six lessons a day</span>. <b>Present continuous</b> pentru ce se întâmplă în perioada asta: <span lang="en" class="en">we are preparing a play</span>.</p>
+</div></section>
+
+<section id="ordine-parti"><div class="wrap">
+  <h2 class="in-view">Pune emailul în ordine</h2>
+  <p>Atinge părțile, de la prima la ultima.</p>
+  <div id="ordine" style="margin-top:18px"></div>
+</div></section>
+
+<section id="formule"><div class="wrap">
+  <h2 class="in-view">Prietenos sau oficial?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="scrie"><div class="wrap">
+  <h2 class="in-view">Emailul tău</h2>
+  <p>Scrie-i lui Alex despre școala ta, în 60–100 de cuvinte. Lista de sub căsuță se bifează singură. Ea verifică dacă ai toate părțile, nu și gramatica.</p>
+  <textarea id="mail" lang="en" rows="10" spellcheck="false" autocapitalize="sentences" aria-label="Emailul tău" placeholder="Hi Alex,"></textarea>
+  <ul id="lista" class="checks" aria-live="polite"></ul>
+  <p class="note">Textul rămâne doar pe acest dispozitiv, în browserul tău.</p>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">I am going to school every day at eight.</i> (rutină)</span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">I go to school every day at eight.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">Write me soon back.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">Write back soon.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">In my class are 25 pupils.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">There are 25 pupils in my class.</span></span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Salut, început, detalii, întrebare, încheiere.</div>
+    <div>Rutină: <span lang="en" class="en">I have</span>. Perioada asta: <span lang="en" class="en">I am preparing</span>.</div>
+    <div>La final: <span lang="en" class="en">Write soon</span>, <span lang="en" class="en">Best wishes</span> sau <span lang="en" class="en">Take care</span>, apoi numele.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="the-ways-we-learn.html">Mai departe: Recapitulare: The ways we learn →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează planificarea manualului <a href="https://catalog.manualedigitaleart.ro/art-engleza-lm1-7-2024/v1/art-engleza-lm1-7-2024.docx">Limba modernă 1. Limba engleză, clasa a VII-a, Art Klett, 2024</a>. Textele și exercițiile sunt scrise de noi.</li><li>Emailurile sunt scrise de noi, ca exemplu.</li></ul></div></footer>
+<script type="module" src="../assets/js/engleza/school-email.js"></script>
+</body>
+</html>

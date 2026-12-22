@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grammar: Countable and uncountable nouns; a, an, the · Engleză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de engleză, clasa a VII-a: substantive numărabile și nenumărabile, a, an, the sau fără articol, some, cu laborator de articole, sortare și exerciții scrise.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Engleză 7 <span class="crumb">/ a, an, the</span></a>
+  <nav aria-label="Secțiuni"><a href="#numeri">Se numără?</a><a href="#laborator">Alege articolul</a><a href="#sunet">a sau an</a><a href="#scrie">Scrie</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De ce zici „an apple”, dar „sugar” fără nimic?</h1>
+      <p class="lead">Mărul se poate număra: <span lang="en" class="en">an apple, two apples</span>. Zahărul nu: <span lang="en" class="en">sugar</span>. De aici pornește alegerea articolului. Mai contează un singur lucru: <b>știm despre care e vorba?</b></p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Un câine necunoscut devine câinele știut: a dog, apoi the dog, apoi dogs în general"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead"><span lang="en" class="en">I saw … dog. … dog was black.</span> Ce pui în cele două locuri?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span><span lang="en" class="en">the</span>, apoi <span lang="en" class="en">a</span></span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span><span lang="en" class="en">a</span>, apoi <span lang="en" class="en">the</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span><span lang="en" class="en">a</span>, apoi <span lang="en" class="en">a</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Prima dată e un câine oarecare: <span lang="en" class="en">a dog</span>. A doua oară știm deja care: <span lang="en" class="en">the dog</span>.</p></div></div>
+  </div>
+</div></section>
+
+<section id="numeri"><div class="wrap">
+  <h2 class="in-view">Se numără sau nu?</h2>
+  <p>Dacă poți spune „doi, trei…”, e <b>countable</b>. Dacă ai nevoie de un pahar, un kilogram sau o bucată, e <b>uncountable</b> și nu are plural.</p>
+  <div id="sort" style="margin-top:18px"></div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Laboratorul de articole</h2>
+  <p class="lead in-view">Alege un substantiv și ce vrei să spui despre el.</p>
+  <div class="panel">
+    <div class="picker words" id="subst" role="group" aria-label="Substantivul"></div>
+    <div class="seg" id="ctx" role="group" aria-label="Situația" style="margin-top:14px"><button data-v="0" aria-pressed="true">Îl pomenesc prima dată</button><button data-v="1">Știm care</button><button data-v="2">În general</button></div>
+    <div class="def" id="artTxt" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section id="sunet"><div class="wrap">
+  <h2 class="in-view">a sau an? Ascultă, nu citi</h2>
+  <p>Contează <b>sunetul</b> cu care începe cuvântul următor. <span lang="en" class="en">An hour</span>, pentru că <span lang="en" class="en">h</span> nu se aude. <span lang="en" class="en">A university</span>, pentru că începe cu sunetul „iu”.</p>
+  <div id="sort2" style="margin-top:18px"></div>
+</div></section>
+
+<section id="scrie"><div class="wrap">
+  <h2 class="in-view">Acum scrii tu</h2>
+  <p>Scrie <span lang="en" class="en">a</span>, <span lang="en" class="en">an</span>, <span lang="en" class="en">the</span> sau o liniuță (-) dacă nu e nevoie de articol.</p>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">I like the dogs.</i> (câinii, în general)</span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">I like dogs.</span> În general, la plural: fără articol.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">an useful book</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">a useful book</span>: <span lang="en" class="en">useful</span> începe cu sunetul „iu”.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">an advice, two informations</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">some advice</span>, <span lang="en" class="en">some information</span>: nu se numără.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Prima dată: <span lang="en" class="en">a / an</span>. Știm care: <span lang="en" class="en">the</span>.</div>
+    <div>În general: pluralul sau nenumărabilul, <b>fără articol</b>.</div>
+    <div><span lang="en" class="en">an</span> vine înaintea unui <b>sunet</b> de vocală.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="irregular-plurals.html">Mai departe: Grammar: Irregular plurals →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează planificarea manualului <a href="https://catalog.manualedigitaleart.ro/art-engleza-lm1-7-2024/v1/art-engleza-lm1-7-2024.docx">Limba modernă 1. Limba engleză, clasa a VII-a, Art Klett, 2024</a>. Textele și exercițiile sunt scrise de noi.</li><li>Cambridge Dictionary: <a href="https://dictionary.cambridge.org/grammar/british-grammar/a-an-and-the">a/an and the</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/engleza/articles.js"></script>
+</body>
+</html>

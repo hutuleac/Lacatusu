@@ -328,6 +328,138 @@ def lesson_page(S, slug, short, meta, body):
 """)
 
 
+ENG_UNITS = [
+    ("The easy life", "Unitatea 1", [
+        ("inventions", "Reading: Inventions for lazy days", "Ce ai inventa ca să scapi de treburile plictisitoare?", "✎"),
+        ("have-to", "Grammar: have to / don't have to", "„Nu trebuie” înseamnă „nu e nevoie” sau „e interzis”?", "!"),
+        ("should-must", "Grammar: should, must, mustn't", "Care e diferența dintre un sfat și o regulă?", "§"),
+        ("gadgets", "Vocabulary: Gadgets and housework", "Cum se numesc în engleză aparatele și treburile din casă?", "⌂"),
+        ("like-expressions", "WordWise: Expressions with like", "Ce înseamnă „What's it like?” și de ce nu e despre plăcut?", "≈"),
+        ("asking-clarification", "Functions: Asking for repetition and clarification", "Ce spui când n-ai înțeles, fără să te blochezi?", "?"),
+        ("inventions-culture", "Culture: Inventions that changed the world", "Ce invenție folosești zilnic fără să te gândești la ea?", "✦"),
+        ("housework-paragraph", "Writing: A paragraph about housework", "Cum scrii un paragraf care se leagă, nu o listă de propoziții?", "@"),
+        ("the-easy-life", "Recapitulare: The easy life", "Ești gata de test?", "✓"),
+        ("teste-u1", "Teste recapitulative, unitatea 1", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+    ("Sporting moments", "Unitatea 2", [
+        ("never-give-up", "Reading: Never give up", "Ce face un sportiv în ziua în care pierde?", "✎"),
+        ("past-continuous", "Grammar: Past continuous", "Ce făceai ieri la ora cinci?", "~"),
+        ("past-simple-continuous", "Grammar: Past continuous vs. past simple; when, while", "Cum povestești ceva care a întrerupt altceva?", "⏸"),
+        ("sports", "Vocabulary: Sports and sports verbs", "De ce zici „play tennis”, dar „go swimming” și „do karate”?", "⚽"),
+        ("sequence-adverbs", "Vocabulary: Adverbs of sequence", "Cum legi întâmplările, ca povestea să curgă?", "1·2·3"),
+        ("talking-about-feelings", "Functions: Talking about feelings", "Cum întrebi pe cineva ce simte și ce răspunzi?", "♥"),
+        ("olympic-games", "Culture: The Olympic Games", "Ce au și ce n-au reușit Jocurile Olimpice?", "◯"),
+        ("sports-article", "Writing: An article about a sporting event", "Cum scrii despre un meci pentru cineva care nu l-a văzut?", "@"),
+        ("sporting-moments", "Recapitulare: Sporting moments", "Ești gata de test?", "✓"),
+        ("teste-u2", "Teste recapitulative, unitatea 2", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+    ("Travellers' tales", "Unitatea 3", [
+        ("non-stop-traveller", "Reading: A traveller's blog", "Poți călători ani la rând fără să te oprești?", "✎"),
+        ("present-perfect", "Grammar: Present perfect simple", "Cum spui că ai făcut ceva, fără să spui când?", "✔"),
+        ("ever-never", "Grammar: Present perfect with ever / never", "Ai mâncat vreodată ceva ciudat?", "?"),
+        ("perfect-or-past", "Grammar: Present perfect vs. past simple", "De ce „I have seen it yesterday” e greșit?", "⇄"),
+        ("transport", "Vocabulary: Transport, travel and travel verbs", "Prinzi, pierzi sau iei autobuzul, în engleză?", "→"),
+        ("look-phrasal", "WordWise: Phrasal verbs with look", "Cum se schimbă „look” cu un singur cuvințel după el?", "◉"),
+        ("suggestions", "Functions: Making suggestions", "Cum propui ceva fără să pari șef?", "…"),
+        ("journeys-to-school", "Culture: Hard journeys to school", "Cât de greu poate fi drumul până la școală?", "⛰"),
+        ("personal-profile", "Writing: A personal profile", "Cum te prezinți în câteva rânduri?", "@"),
+        ("travellers-tales", "Recapitulare: Travellers' tales", "Ești gata de test?", "✓"),
+        ("teste-u3", "Teste recapitulative, unitatea 3", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+    ("The ways we learn", "Unitatea 4", [
+        ("tinkering-school", "Reading: A school with real tools", "Ai lăsa niște copii să construiască un montagne russe cu unelte adevărate?", "✎"),
+        ("for-since", "Grammar: Present perfect with for and since", "„Locuiesc aici de trei ani”: cum spui asta fără „I live”?", "⟼"),
+        ("school-subjects", "Vocabulary: School subjects", "Cum se numesc în engleză orele din orarul tău?", "Aa"),
+        ("asking-permission", "Functions: Asking, giving and refusing permission", "Cum ceri bicicleta cuiva fără să sune a ordin?", "?"),
+        ("brain-change", "Reading: Learning is brain change", "Creierul tău e ca un hard disk sau ca o grădină?", "✎"),
+        ("verbs-thinking", "Vocabulary: Verbs about thinking", "Cum spui „mă întreb”, „îmi dau seama” și „bănuiesc”?", "…"),
+        ("articles", "Grammar: Countable and uncountable nouns; a, an, the", "De ce zici „an apple”, dar „sugar” fără nimic?", "a·an"),
+        ("irregular-plurals", "Grammar: Irregular plurals", "Un șoarece, doi… „mouses”?", "×2"),
+        ("subject-verb", "Grammar: Subject–verb agreement", "De ce „sugar tastes”, dar „carrots taste”?", "-s"),
+        ("day-in-the-life", "Culture: A day in the life of…", "Cum arată o zi la o școală de muzică sau de sport?", "24h"),
+        ("school-email", "Writing: An email about your school routine", "Un prieten din Anglia te întreabă cum e la școală. Ce îi scrii?", "@"),
+        ("the-ways-we-learn", "Recapitulare: The ways we learn", "Ești gata de test?", "✓"),
+        ("teste-u4", "Teste recapitulative, unitatea 4", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+    ("Social networking", "Unitatea 5", [
+        ("online-behaviour", "Reading: Think before you act online", "Ce se poate întâmpla cu o postare scrisă în zece secunde?", "✎"),
+        ("indefinite-pronouns", "Grammar: Indefinite pronouns", "Care e diferența dintre „someone”, „anyone” și „no one”?", "∃"),
+        ("it-terms", "Vocabulary: IT terms, modern technology", "Cum spui că ți s-a blocat calculatorul?", "⌨"),
+        ("all-some-none-of-them", "Grammar: all / some / none / any of them", "Toți, unii, niciunul: cum spui asta despre un grup?", "∀"),
+        ("messages", "Reading: Messages, notes, posts and emails", "Cum recunoști un mesaj, un anunț, o postare și un email?", "✉"),
+        ("prepositional-verbs", "Grammar: Prepositional verbs", "De ce „listen to music”, nu „listen music”?", "to"),
+        ("phrasal-verbs", "Grammar: Phrasal verbs", "De ce merge „turn it off”, dar nu „turn off it”?", "⏻"),
+        ("phrases-for-fluency", "Speaking: Phrases for fluency; just", "Cum suni mai natural când vorbești?", "“”"),
+        ("offering-encouragement", "Functions: Offering encouragement", "Ce spui unui prieten căruia îi e frică să încerce?", "♥"),
+        ("communication-history", "Culture: Communication through history", "Cum s-a ajuns de la pictura din peșteră la mesajul de azi?", "⌛"),
+        ("web-page-advice", "Writing: A web page giving advice", "Cum scrii sfaturi pe care le înțelege oricine?", "@"),
+        ("social-networking", "Recapitulare: Social networking", "Ești gata de test?", "✓"),
+        ("teste-u5", "Teste recapitulative, unitatea 5", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+    ("My life in music", "Unitatea 6", [
+        ("singer-songwriter", "Reading: Advice for a young songwriter", "Ce sfat i-ai da cuiva care vrea să cânte pe scenă?", "✎"),
+        ("perfect-continuous", "Grammar: Present perfect continuous", "Cum spui că exersezi de două ore și încă n-ai terminat?", "…"),
+        ("perfect-simple-continuous", "Grammar: Present perfect simple vs. continuous", "Contează rezultatul sau cât a durat?", "⇄"),
+        ("making-music", "Vocabulary: Making music", "Cum se numesc instrumentele și oamenii din trupă?", "♫"),
+        ("out-phrasal", "Vocabulary: Phrasal verbs with out", "Ce au în comun „find out” și „run out”?", "out"),
+        ("helpful-suggestions", "Functions: Feelings and helpful suggestions", "Cum ajuți pe cineva care e supărat?", "♥"),
+        ("music-of-ireland", "Culture: The music of Ireland", "De ce are Irlanda o harpă pe monede?", "☘"),
+        ("band-story", "Writing: The story of your favourite band", "Cum spui povestea unei trupe în ordine?", "@"),
+        ("my-life-in-music", "Recapitulare: My life in music", "Ești gata de test?", "✓"),
+        ("teste-u6", "Teste recapitulative, unitatea 6", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+    ("Future bodies", "Unitatea 7", [
+        ("changing-bodies", "Reading: Changing bodies", "Cum ar putea arăta oamenii peste mii de ani?", "✎"),
+        ("will-predictions", "Grammar: will / won't for predictions", "Cum spui ce crezi că se va întâmpla?", "will"),
+        ("first-conditional", "Grammar: First conditional", "Dacă plouă, ce faci? De ce nu spui „if it will rain”?", "if"),
+        ("time-clauses", "Grammar: Time clauses with when / as soon as", "De ce „when I get home”, nu „when I will get home”?", "⌚"),
+        ("parts-of-the-body", "Vocabulary: Parts of the body", "Cum îi spui medicului unde te doare?", "Aa"),
+        ("do-expressions", "WordWise: Expressions with do", "Ce „faci” cu „do” și ce „faci” cu „make”?", "do"),
+        ("health-problem", "Functions: A health problem; sympathising", "Ce spui când te doare și ce spui când îl doare pe altul?", "+"),
+        ("keeping-healthy", "Culture: Keeping healthy", "Ce făceau oamenii ca să fie sănătoși, înainte de medicina de azi?", "♥"),
+        ("phone-message", "Writing: A phone message; a story", "Ce trebuie să conțină un mesaj scurt?", "@"),
+        ("future-bodies", "Recapitulare: Future bodies", "Ești gata de test?", "✓"),
+        ("teste-u7", "Teste recapitulative, unitatea 7", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+    ("Making a difference", "Unitatea 8", [
+        ("hot-topic", "Reading: The environment", "Ce poate schimba o clasă de elevi?", "✎"),
+        ("may-might-could", "Grammar: may, might, could for possibility", "Cum spui „poate” cu verbe diferite?", "%"),
+        ("unless", "Grammar: unless in first conditional", "Cum spui „dacă nu” cu un singur cuvânt?", "≠"),
+        ("environment", "Vocabulary: The environment", "Cum vorbești despre poluare și reciclare?", "♻"),
+        ("energy-verbs", "Vocabulary: Verbs to talk about energy", "Lași lumina aprinsă sau o stingi, în engleză?", "⚡"),
+        ("surprise-enthusiasm", "Functions: Expressing surprise and enthusiasm", "Cum arăți că te bucuri, nu doar „OK”?", "!"),
+        ("before-its-too-late", "Culture: Before it's too late", "Ce specii au fost salvate la limită?", "✦"),
+        ("magazine-article", "Writing: An article for the school magazine", "Cum convingi pe cineva în 100 de cuvinte?", "@"),
+        ("making-a-difference", "Recapitulare: Making a difference", "Ești gata de test?", "✓"),
+        ("teste-u8", "Teste recapitulative, unitatea 8", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+    ("News from the future", "Unitatea 9", [
+        ("world-today", "Reading: News from the future", "Cum ar suna un ziar din viitor?", "✎"),
+        ("future-forms", "Grammar: Future forms", "will, going to sau present continuous?", "→"),
+        ("question-tags", "Grammar: Question tags", "Cum spui „nu-i așa?” în engleză?", "?"),
+        ("so-neither", "Grammar: So / Neither / Nor", "Cum spui „și eu” și „nici eu”?", "="),
+        ("future-time", "Vocabulary: Future time expressions", "Poimâine, peste o lună, în curând: cum le spui?", "⌛"),
+        ("arranging-a-party", "Vocabulary: Arranging a party; about", "Ce ai de făcut ca să iasă o petrecere?", "✦"),
+        ("checking-information", "Functions: Checking information, agreeing", "Cum verifici că ai înțeles bine?", "✔"),
+        ("life-in-the-future", "Culture: Life 100 years from today", "Ce preziceri despre viitor s-au împlinit?", "24"),
+        ("invitation", "Writing: An invitation", "Ce trebuie să afle invitatul din invitație?", "@"),
+        ("news-from-the-future", "Recapitulare: News from the future", "Ești gata de test?", "✓"),
+        ("teste-u9", "Teste recapitulative, unitatea 9", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+    ("Always look on the bright side", "Unitatea 10", [
+        ("my-take-on-the-world", "Reading: A blog about worries", "Ce faci cu o grijă care nu-ți dă pace?", "✎"),
+        ("future-continuous", "Grammar: Future continuous", "Ce vei face mâine la ora asta?", "~"),
+        ("about-to", "Vocabulary: about to, off to, on the point of", "Cum spui că ești gata-gata să faci ceva?", "→"),
+        ("future-feelings", "Vocabulary: Feelings about future events", "Abia aștepți sau te îngrijorezi?", "♥"),
+        ("cheering-up", "Functions: Cheering someone up", "Ce spui ca să înveselești pe cineva?", "☀"),
+        ("strange-laws", "Culture: Strange laws around the world", "Care legi ciudate sunt adevărate și care sunt inventate?", "§"),
+        ("silver-lining", "Writing: A short story ending", "Cum închei o poveste cu speranță?", "@"),
+        ("bright-side", "Recapitulare: Always look on the bright side", "Ești gata de test?", "✓"),
+        ("teste-u10", "Teste recapitulative, unitatea 10", "10 teste cu notă, ca la sfârșitul unității", "10"),
+    ]),
+]
+
+
 ICONS = {
     "eprubeta": '<path d="M24 6h16M28 6v30l-12 20a4 4 0 0 0 3 6h26a4 4 0 0 0 3-6L36 36V6"/><path d="M20 48h24" opacity=".5"/><circle cx="30" cy="54" r="2" fill="currentColor"/><circle cx="37" cy="50" r="1.6" fill="currentColor"/>',
     "natura": '<path d="M14 26a8 8 0 0 1 2-15 11 11 0 0 1 21 3 7 7 0 0 1 1 12z"/><path d="M22 34c-4 6-5 9-5 11a5 5 0 0 0 10 0c0-2-1-5-5-11z"/><path d="M30 58l12-20 8 12 4-5 8 13z"/>',
@@ -374,6 +506,16 @@ ICONS = {
     "cerc": '<circle cx="32" cy="32" r="24"/><path d="M32 32l17-17M14 48l36-2" /><circle cx="32" cy="32" r="2" fill="currentColor"/>',
     "asemanare": '<path d="M4 54l14-24 14 24z"/><path d="M28 54l14-44 18 44z" opacity=".7"/>',
     "pitagora": '<path d="M12 52V16l36 36z"/><path d="M12 44h8v8"/>',
+    "bula": '<path d="M8 10h48v32H30L18 54V42H8z"/><path d="M18 22h28M18 31h18"/>',
+    "trofeu": '<path d="M20 8h24v16a12 12 0 0 1-24 0zM20 12H9c0 9 4 14 11 14M44 12h11c0 9-4 14-11 14M32 36v12M20 54h24"/>',
+    "valiza": '<rect x="8" y="20" width="48" height="34" rx="5"/><path d="M24 20v-8h16v8M22 20v34M42 20v34"/>',
+    "carte": '<path d="M32 16c-7-5-16-6-24-5v38c8-1 17 0 24 5 7-5 16-6 24-5V11c-8-1-17 0-24 5zM32 16v38"/>',
+    "retea": '<circle cx="32" cy="12" r="6"/><circle cx="12" cy="48" r="6"/><circle cx="52" cy="48" r="6"/><path d="M29 18L15 42M35 18l14 24M18 48h28"/>',
+    "nota": '<path d="M22 48V12l28-5v35"/><circle cx="15" cy="48" r="7"/><circle cx="43" cy="42" r="7"/>',
+    "bec": '<path d="M22 40a18 18 0 1 1 20 0v6H22zM25 54h14"/>',
+    "frunza": '<path d="M54 8C24 8 8 22 10 46c26 4 44-10 44-38zM10 56c4-16 14-26 28-32"/>',
+    "ziar": '<path d="M8 10h38v44H14a6 6 0 0 1-6-6zM46 24h10v24a6 6 0 0 1-6 6M16 20h22M16 30h22M16 40h14"/>',
+    "soare": '<circle cx="32" cy="32" r="12"/><path d="M32 4v8M32 52v8M4 32h8M52 32h8M12 12l6 6M46 46l6 6M52 12l-6 6M18 46l-6 6"/>',
     "fluid": '<path d="M12 10l4 46h32l4-46"/><path d="M14 30c6-3 12 3 18 0s12-3 18 0"/><rect x="24" y="22" width="16" height="14" rx="2"/><path d="M32 44v8M28 48l4 4 4-4"/>',
 }
 COLORS = ["var(--e)", "var(--acc)", "var(--p)", "var(--ok)", "var(--e)", "var(--acc)", "var(--p)"]
@@ -421,6 +563,13 @@ SUBJECTS = {
         search="Caută: ecuație, romb, Pitagora, arie…", bonus="",
         tagline="Numere reale, ecuații, patrulatere, cercul și asemănarea, cu figuri pe care le tragi cu degetul.",
         desc="Lecții interactive gratuite de matematică pentru clasa a VII-a: numere reale, ecuații și sisteme, organizarea datelor, patrulatere, cercul, asemănarea și relațiile metrice în triunghiul dreptunghic, cu figuri interactive, exerciții și teste."),
+    "engleza-7": dict(
+        name="Engleză", short="Engleză 7", grade="clasa a VII-a", src=ROOT / "content" / "engleza-7", js="engleza/", units=ENG_UNITS,
+        icons=["bec", "trofeu", "valiza", "carte", "retea", "nota", "corp", "frunza", "ziar", "soare"], icon="bula",
+        lead="Zece unități, în ordinea manualului Art Klett. Explicațiile sunt în română, exemplele în engleză, iar pronunția o auzi atingând textul.",
+        search="Caută: for, since, plural, permission…", bonus="",
+        tagline="Citești, construiești propoziții și asculți pronunția: gramatică, vocabular și dialoguri în engleză.",
+        desc="Lecții interactive gratuite de limba engleză pentru clasa a VII-a: present perfect cu for și since, articolul, pluralul neregulat, vocabular, dialoguri, texte de citit și teste cu notă, cu pronunție."),
 }
 for S in SUBJECTS.values():
     built = {p.stem for p in S["src"].glob("*.html")}
@@ -437,7 +586,7 @@ def index_page(S):
     built = {s for s, *_ in S["order"]}
     tiles, sections = [], []
     for i, (name, label, lessons) in enumerate(S["units"]):
-        n, ic, col = i + 1, S["icons"][i], COLORS[i]
+        n, ic, col = i + 1, S["icons"][i], COLORS[i % len(COLORS)]
         les = [l for l in lessons if not l[0].startswith("teste")]
         topics = "".join(f"<li>{t.split('.')[0]}</li>" for _, t, _, _ in les)
         tiles.append(
@@ -496,7 +645,7 @@ def home_page():
         f'<span class="st">{lessons(S)}</span></a></li>\n'
         for d, S in SUBJECTS.items())
     return (head("Învață altfel: lecții interactive pentru gimnaziu",
-                 "Lecții interactive gratuite pentru gimnaziu, după manual: chimie, fizică, biologie, istorie și matematică pentru clasa a VII-a, cu laboratoare, animații și teste.")
+                 "Lecții interactive gratuite pentru gimnaziu, după manual: chimie, fizică, biologie, istorie, matematică și engleză pentru clasa a VII-a, cu laboratoare, animații și teste.")
             .replace('href="../assets', 'href="assets') +
             f"""<header class="top"><div class="wrap"><a href="index.html">Învață altfel</a></div></header>
 <main><div class="wrap">

@@ -1,0 +1,79 @@
+<!--{"gsap":true,"short":"O școală cu unelte","desc":"Lecție interactivă de engleză, clasa a VII-a: text de citit despre Tinkering School, o școală de vară unde copiii construiesc cu unelte adevărate, cu cuvinte noi și întrebări la care găsești dovada în text.","nav":[["cuvinte","Cuvinte"],["citeste","Textul"],["adevarat","Înțelegere"],["parere","Părerea ta"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ai lăsa niște copii să construiască un montagne russe cu unelte adevărate?</h1>
+      <p class="lead">În California există o școală de vară unde exact asta se întâmplă. Citești un text scurt în engleză despre ea și înveți cum se răspunde la un text: nu din memorie, ci <b>cu dovada din text</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Patru pași: citești titlul, citești repede, citești întrebarea, găsești dovada"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Ce faci întâi când primești un text în engleză la test?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span>Traduc fiecare cuvânt</span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span>Citesc o dată tot, repede, ca să aflu despre ce e vorba</span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span>Răspund direct la întrebări</span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Întâi afli ideea. Un cuvânt necunoscut se ghicește de multe ori din restul propoziției.</p></div></div>
+  </div>
+</div></section>
+
+<section id="cuvinte"><div class="wrap">
+  <h2 class="in-view">Cuvintele de care ai nevoie</h2>
+  <div id="carti"></div>
+</div></section>
+
+<section id="citeste"><div class="wrap">
+  <h2 class="in-view">A school with real tools</h2>
+  <p>Citește textul o dată. Apoi, pentru fiecare întrebare, <b>atinge propoziția</b> care răspunde. Cuvintele cu puncte dedesubt au traducere.</p>
+  <div class="readlab">
+   <div class="read" id="text">
+    <p lang="en"><span class="s">What would you build if someone gave you a hammer, a saw and a <span class="term" tabindex="0" data-tip="grămadă">pile</span> of wood?</span> <span class="s">At Tinkering School, children answer this question with their hands.</span> <span class="s">Gever Tulley, a computer scientist, started this summer programme in California in 2005.</span></p>
+    <p lang="en"><span class="s">For a week, the children work together on big projects.</span> <span class="s">They have built a roller coaster that really works, a bridge made of plastic bags and a tree house with three floors.</span> <span class="s">Things often go wrong, and that is part of the lesson.</span></p>
+    <p lang="en"><span class="s">Are real tools dangerous?</span> <span class="s">They can be, so the children have to learn how to use them.</span> <span class="s">Adults help and answer questions, but the children do the building.</span></p>
+    <p lang="en"><span class="s">In 2011, Tulley opened a school in San Francisco called Brightworks.</span> <span class="s">Its pupils also learn through big projects, and there are no tests or <span class="term" tabindex="0" data-tip="note">grades</span>.</span> <span class="s">Would you like a school like that?</span></p>
+   </div>
+   <div class="ask-box" id="dovezi"></div>
+  </div>
+</div></section>
+
+<section id="adevarat"><div class="wrap">
+  <h2 class="in-view">Adevărat, fals sau nu scrie?</h2>
+  <p>Dacă textul nu spune nimic despre o afirmație, răspunsul e <b lang="en">doesn't say</b>, chiar dacă ție ți se pare adevărată.</p>
+  <div id="sort" style="margin-top:18px"></div>
+</div></section>
+
+<section id="parere"><div class="wrap">
+  <h2 class="in-view">Spune ce crezi</h2>
+  <p>O părere are două părți: ce crezi și de ce. Leagă-le cu <span lang="en" class="en">because</span>.</p>
+  <div id="ordine" style="margin-top:18px"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span>Nu știu un cuvânt, deci nu pot răspunde.</span></div><div class="b"><small>Corect</small><span>Citește propoziția de dinainte și pe cea de după. De obicei ajunge.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span>„Mi se pare adevărat, deci scriu <span lang="en" class="en">True</span>.”</span></div><div class="b"><small>Corect</small><span>Contează ce scrie în text. Dacă nu scrie, e <span lang="en" class="en">Doesn't say</span>.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">They have build a bridge.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">They have built a bridge.</span> Participiul lui <span lang="en" class="en">build</span> e <span lang="en" class="en">built</span>.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Citești întâi tot textul, repede, apoi întrebările.</div>
+    <div>Fiecare răspuns are o <b>dovadă</b> în text.</div>
+    <div>Părere + motiv: <span lang="en" class="en">I would like this school because I love building things.</span></div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>

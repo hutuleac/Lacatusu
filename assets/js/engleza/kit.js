@@ -6,6 +6,7 @@ import { initSay, say } from '../say.js';
 import { BANK } from '../../data/engleza/bank.js';
 export { $, $$, mark, say };
 export const mountSort = (root, o) => sortBase(root, { lang: 'en', ...o });
+import { layers, lay } from '../layers.js';
 export * from '../layers.js';
 export const seg = (id, on) => $$(`#${id} button`).forEach(b => b.onclick = () => {
   $$(`#${id} button`).forEach(x => x.setAttribute('aria-pressed', x === b)); on?.(b);
@@ -164,4 +165,23 @@ export function mountDraft(area, list, key, check) {
     try { localStorage.setItem(key, area.value); } catch {}
   };
   area.oninput = draw; draw();
+}
+
+// Laborator de propoziții: G = [[nume, [variante], alesul], ...]; f(i, j, …) = { t: corect (text sau listă), x: greșit, ro, e }
+export function mountLab(root, G, f) {
+  const sel = G.map(g => g[2] || 0);
+  root.innerHTML = `<div class="panel">${G.map(([n, o], g) => `<div class="${o.length > 4 ? 'picker words' : 'seg'}" role="group" aria-label="${esc(n)}" style="margin-top:${g ? 14 : 0}px">${o.map((t, i) => `<button class="${o.length > 4 ? 'chip' : ''}" data-g="${g}" data-i="${i}">${T(t)}</button>`).join('')}</div>`).join('')}<div class="def" aria-live="polite"></div></div>`;
+  const draw = spoken => {
+    const r = f(...sel), ok = [].concat(r.t);
+    $$('[data-g]', root).forEach(b => b.setAttribute('aria-pressed', sel[+b.dataset.g] === +b.dataset.i));
+    $('.def', root).innerHTML = ok.map(t => `<b lang="en" class="en">${esc(t)}</b>`).join('<br>') + (r.x ? `<br><span class="mute">Nu: <i lang="en">${esc(r.x)}</i></span>` : '') + (r.ro ? `<br>${esc(r.ro)}` : '') + (r.e ? `<br><span class="mute">${T(r.e)}</span>` : '');
+    if (spoken) say(ok[0]);
+  };
+  $$('[data-g]', root).forEach(b => b.onclick = () => { sel[+b.dataset.g] = +b.dataset.i; draw(true); }); draw();
+}
+
+// Animație din rânduri de casete: R = [[stânga, dreapta, culoare, titlul de sus, numele pasului, explicația], ...]
+export function heroRows(R) {
+  const n = R.length, g = Math.min(64, 208 / (n - 1)), y0 = 176 - g * (n - 1) / 2, h = Math.min(42, g - 8);
+  return layers('hero', R.map(([a, b, c], i) => lay(i, (b ? box(108, y0 + i * g, 172, a, c, h, 17) + box(292, y0 + i * g, 172, b, c, h, 17) : box(200, y0 + i * g, 320, a, c, h, 18)))).join(''), R.map(r => [r[3], r[2]]), R.map(r => [r[4], r[5]]));
 }

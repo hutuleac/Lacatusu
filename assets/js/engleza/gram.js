@@ -44,3 +44,10 @@ export const checkAdvice = t => {
     [`Între 80 și 120 de cuvinte (acum: ${n})`, n >= 80 && n <= 120],
   ];
 };
+// listă generică pentru textele scrise: R = [[cerință, regex], ...], plus numărul de cuvinte
+export const checkText = (t, R, lo, hi) => [...R.map(([c, r]) => [c, r.test(t)]), [`Între ${lo} și ${hi} de cuvinte (acum: ${words(t)})`, words(t) >= lo && words(t) <= hi]];
+// have to: s = subiectul, f = 0 afirmativ, 1 negativ, 2 întrebare
+export const haveTo = (s, f, rest) => {
+  const he = /^(he|she|it|my \w+[^s])$/i.test(s), S = s[0].toUpperCase() + s.slice(1), low = s === 'I' ? s : s[0].toLowerCase() + s.slice(1);
+  return f === 0 ? `${S} ${he ? 'has' : 'have'} to ${rest}.` : f === 1 ? `${S} ${he ? "doesn't" : "don't"} have to ${rest}.` : `${he ? 'Does' : 'Do'} ${low} have to ${rest}?`;
+};

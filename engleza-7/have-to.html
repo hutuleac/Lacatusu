@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grammar: have to / don't have to · Engleză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de engleză, clasa a VII-a: have to și don't have to, obligație și lipsa obligației, has to, does she have to, cu laborator de propoziții, sortare și exerciții scrise.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Engleză 7 <span class="crumb">/ have to</span></a>
+  <nav aria-label="Secțiuni"><a href="#laborator">Laborator</a><a href="#regula">Regula</a><a href="#alege">E nevoie?</a><a href="#propozitii">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>„Nu trebuie” înseamnă „nu e nevoie” sau „e interzis”?</h1>
+      <p class="lead">În română, „nu trebuie” poate însemna amândouă. În engleză sunt două lucruri diferite. <span lang="en" class="en">You don't have to come</span> = <b>nu e nevoie</b> să vii, dar poți. <span lang="en" class="en">You mustn't come</span> = <b>n-ai voie</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Trei situații: trebuie, nu e nevoie, e interzis"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Mâine e sâmbătă. Cum spui „Nu trebuie să mă trezesc devreme”?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span><span lang="en" class="en">I mustn't get up early.</span></span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span><span lang="en" class="en">I don't have to get up early.</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span><i lang="en">I haven't to get up early.</i></span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Nu e interzis să te trezești devreme. Doar nu e nevoie: <span lang="en" class="en">don't have to</span>.</p></div></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Construiește cu have to</h2>
+  <p class="lead in-view">Alege cine și ce fel de propoziție.</p>
+  <div id="lab"></div>
+</div></section>
+
+<section id="regula"><div class="wrap">
+  <h2 class="in-view">Cum se folosește</h2>
+  <div class="scroll-x"><table class="tbl">
+    <tr><th></th><th>I / you / we / they</th><th>he / she / it</th></tr>
+    <tr><td>E nevoie</td><td><span lang="en" class="en">I have to go.</span></td><td><span lang="en" class="en">She has to go.</span></td></tr>
+    <tr><td>Nu e nevoie</td><td><span lang="en" class="en">I don't have to go.</span></td><td><span lang="en" class="en">She doesn't have to go.</span></td></tr>
+    <tr><td>Întrebare</td><td><span lang="en" class="en">Do you have to go?</span></td><td><span lang="en" class="en">Does she have to go?</span></td></tr>
+    <tr><td>La trecut</td><td><span lang="en" class="en">I had to go.</span></td><td><span lang="en" class="en">She had to go.</span></td></tr>
+  </table></div>
+  <p style="margin-top:16px">După <span lang="en" class="en">have to</span> vine verbul simplu. <span lang="en" class="en">Have</span> se poartă ca un verb obișnuit: întrebarea și negația au nevoie de <span lang="en" class="en">do / does</span>.</p>
+</div></section>
+
+<section id="alege"><div class="wrap">
+  <h2 class="in-view">E nevoie sau nu?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="propozitii"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">She have to help.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">She has to help.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">Have you to work today?</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">Do you have to work today?</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">He doesn't has to cook.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">He doesn't have to cook.</span> -s e deja la <span lang="en" class="en">doesn't</span>.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><b>have to</b> = trebuie. <b>don't have to</b> = nu e nevoie.</div>
+    <div><span lang="en" class="en">he / she / it</span> → <span lang="en" class="en">has to</span>, <span lang="en" class="en">doesn't have to</span>.</div>
+    <div>„E interzis” se spune cu <span lang="en" class="en">mustn't</span>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="should-must.html">Mai departe: Grammar: should, must, mustn't →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează planificarea manualului <a href="https://catalog.manualedigitaleart.ro/art-engleza-lm1-7-2024/v1/art-engleza-lm1-7-2024.docx">Limba modernă 1. Limba engleză, clasa a VII-a, Art Klett, 2024</a>. Textele și exercițiile sunt scrise de noi.</li><li>Cambridge Dictionary: <a href="https://dictionary.cambridge.org/dictionary/english/have-to">have to</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/engleza/have-to.js"></script>
+</body>
+</html>

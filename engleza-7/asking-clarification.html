@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Functions: Asking for repetition and clarification · Engleză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de engleză, clasa a VII-a: cum ceri să ți se repete sau să ți se explice, Sorry, could you repeat that, What do you mean, How do you spell it, cu dialog la telefon și sortare.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Engleză 7 <span class="crumb">/ Când n-ai înțeles</span></a>
+  <nav aria-label="Secțiuni"><a href="#expresii">Expresii</a><a href="#alege">Ce ceri</a><a href="#dialog">La telefon</a><a href="#propozitii">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ce spui când n-ai înțeles, fără să te blochezi?</h1>
+      <p class="lead">Și vorbitorii nativi cer să li se repete. Diferența e că au fraza pregătită. Înveți trei feluri de cereri: <b>repetă</b>, <b>mai rar</b>, <b>explică</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Trei cereri: repetă, vorbește mai rar, explică"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Cineva vorbește prea repede la telefon. Ce spui?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span><span lang="en" class="en">What?!</span></span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span><span lang="en" class="en">Sorry, could you speak more slowly, please?</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span><span lang="en" class="en">Goodbye.</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> <span lang="en" class="en">Sorry</span> + <span lang="en" class="en">could you</span> + <span lang="en" class="en">please</span>: politicos și clar.</p></div></div>
+  </div>
+</div></section>
+
+<section id="expresii"><div class="wrap">
+  <h2 class="in-view">Fraze gata făcute</h2>
+  <div class="cases" style="grid-template-columns:repeat(3,1fr)">
+    <div class="case"><b>Să repete</b><span><span lang="en" class="en">Sorry, could you repeat that?</span> <span lang="en" class="en">Can you say that again, please?</span></span></div>
+    <div class="case"><b>Să vorbească altfel</b><span><span lang="en" class="en">Could you speak more slowly?</span> <span lang="en" class="en">Could you speak up? I can't hear you.</span></span></div>
+    <div class="case"><b>Să explice</b><span><span lang="en" class="en">What do you mean?</span> <span lang="en" class="en">What does "rack" mean?</span> <span lang="en" class="en">How do you spell that?</span></span></div>
+  </div>
+  <p style="margin-top:18px">Verifici că ai înțeles repetând tu: <span lang="en" class="en">So, I have to come at six. Is that right?</span></p>
+  <div id="carti" style="margin-top:18px"></div>
+</div></section>
+
+<section id="alege"><div class="wrap">
+  <h2 class="in-view">Ce ceri cu fiecare frază?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="dialog"><div class="wrap">
+  <h2 class="in-view">La telefon</h2>
+  <p>Suni la un club de robotică. Doamna de la telefon vorbește repede.</p>
+  <div id="chat" style="margin-top:18px"></div>
+</div></section>
+
+<section id="propozitii"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">What means "rack"?</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">What does "rack" mean?</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">Can you repeat again?</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">Can you repeat that?</span> sau <span lang="en" class="en">Can you say that again?</span> <span lang="en" class="en">Repeat</span> înseamnă deja „din nou”.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">I don't understand you nothing.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">I don't understand anything.</span></span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="en" class="en">Sorry</span> + <span lang="en" class="en">could you…?</span> + <span lang="en" class="en">please</span>.</div>
+    <div><span lang="en" class="en">What does … mean?</span> = Ce înseamnă…?</div>
+    <div>Repetă tu, ca să verifici: <span lang="en" class="en">Is that right?</span></div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="inventions-culture.html">Mai departe: Culture: Inventions that changed the world →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează planificarea manualului <a href="https://catalog.manualedigitaleart.ro/art-engleza-lm1-7-2024/v1/art-engleza-lm1-7-2024.docx">Limba modernă 1. Limba engleză, clasa a VII-a, Art Klett, 2024</a>. Textele și exercițiile sunt scrise de noi.</li><li>Cambridge Dictionary: <a href="https://dictionary.cambridge.org/dictionary/english/repeat">repeat</a>, <a href="https://dictionary.cambridge.org/dictionary/english/spell">spell</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/engleza/asking-clarification.js"></script>
+</body>
+</html>

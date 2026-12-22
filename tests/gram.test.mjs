@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { an, plural, third, clock, span, words, checkEmail, quant, indef, phrasal, dayTime, checkAdvice } from '../assets/js/engleza/gram.js';
+import { an, plural, third, clock, span, words, checkEmail, quant, indef, phrasal, dayTime, checkAdvice, checkText, haveTo } from '../assets/js/engleza/gram.js';
 
 test('a/an după sunet', () => {
   for (const w of ['apple', 'egg', 'hour', 'umbrella', 'orange', 'uncle', 'idea', 'honest man']) assert.equal(an(w), 'an ' + w);
@@ -45,4 +45,9 @@ test('istoria scrisului pe un ceas de 24 de ore', () => {
 test('pagina cu sfaturi', () => {
   const t = 'Group chats: four tips\nThis page is for you.\nBe polite!\nAlways write politely. ' + 'Nice words help. '.repeat(18) + '\nAsk first!\nDon’t add people.\nTake breaks!\nYou should rest.\nGet help!\nTalk to an adult.';
   assert.ok(checkAdvice(t).every(x => x[1]), JSON.stringify(checkAdvice(t))); assert.ok(checkAdvice('').every(x => !x[1]));
+});
+test('have to și lista generică', () => {
+  assert.equal(haveTo('I', 0, 'go'), 'I have to go.'); assert.equal(haveTo('she', 0, 'go'), 'She has to go.'); assert.equal(haveTo('my sister', 1, 'cook'), "My sister doesn't have to cook.");
+  assert.equal(haveTo('my parents', 0, 'work'), 'My parents have to work.'); assert.equal(haveTo('My brother', 2, 'help'), 'Does my brother have to help?');
+  assert.deepEqual(checkText('one two', [['x', /two/]], 2, 3).map(x => x[1]), [true, true]); assert.deepEqual(checkText('', [['x', /two/]], 2, 3).map(x => x[1]), [false, false]);
 });

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Culture: Strange laws around the world · Engleză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de engleză, clasa a VII-a: text de citit despre legi ciudate din Singapore, Elveția, Danemarca și Marea Britanie, ce e adevărat și ce e mit, cu dovezi din text.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Engleză 7 <span class="crumb">/ Legi ciudate</span></a>
+  <nav aria-label="Secțiuni"><a href="#cuvinte">Cuvinte</a><a href="#citeste">Textul</a><a href="#adevar">Adevărat sau mit</a><a href="#fraze">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Care legi ciudate sunt adevărate și care sunt inventate?</h1>
+      <p class="lead">Internetul e plin de „legi ciudate”. Unele sunt reale și au un motiv bun. Altele sunt povești pe care <b>nimeni nu le-a verificat</b>. Citești patru legi și un mit.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Patru legi reale și un mit"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">În Elveția e interzis să ții un singur… ce?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span><span>cobai</span></button>
+      <button class="opt" data-ok="0"><span class="k">B</span><span>creion</span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span>pahar</span></button>
+    </div>
+    <div class="reveal"><div><p><b>A.</b> Cobaii trăiesc în grup. Singuri, suferă, așa că legea cere să aibă companie.</p></div></div>
+  </div>
+</div></section>
+
+<section id="cuvinte"><div class="wrap">
+  <h2 class="in-view">Cuvintele de care ai nevoie</h2>
+  <div id="carti"></div>
+</div></section>
+
+<section id="citeste"><div class="wrap">
+  <h2 class="in-view">Strange, but is it true?</h2>
+  <p>Citește o dată tot, apoi <b>atinge propoziția</b> care răspunde la întrebare.</p>
+  <div class="readlab">
+   <div class="read" id="text">
+    <p lang="en"><span class="s">In Singapore, shops can't sell normal chewing gum.</span> <span class="s">The rule started in 1992.</span> <span class="s">Since 2004, you can buy special gum for your health, but only from a doctor or a pharmacist.</span></p>
+    <p lang="en"><span class="s">In Switzerland, you mustn't keep only one guinea pig.</span> <span class="s">These animals need friends, and a lonely guinea pig is an unhappy one.</span></p>
+    <p lang="en"><span class="s">In Denmark, parents usually choose a baby's name from an official list.</span> <span class="s">Don't worry, it isn't a short one: in 2016 it had about 33,000 names!</span></p>
+    <p lang="en"><span class="s">In the UK, it is against the law to handle salmon "in suspicious circumstances".</span> <span class="s">It sounds like a joke, but the law wants to stop people who sell stolen fish.</span></p>
+    <p lang="en"><span class="s">And what about the famous law that says you mustn't die in the British Parliament?</span> <span class="s">It's a myth. There is no such law.</span> <span class="s">So the next time you read about a strange law, ask one question: who says so?</span></p>
+   </div>
+   <div class="ask-box" id="dovezi"></div>
+  </div>
+</div></section>
+
+<section id="adevar"><div class="wrap">
+  <h2 class="in-view">Adevărat sau nu?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="fraze"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">It's forbidden to sell gums.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">It's forbidden to sell gum.</span> <span lang="en" class="en">Chewing gum</span> e nenumărabil.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">You don't have to do it. = E interzis.</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">You mustn't do it.</span> = e interzis. <span lang="en" class="en">Don't have to</span> = nu e nevoie.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="en">against law</i></span></div><div class="b"><small>Corect</small><span><span lang="en" class="en">against the law</span></span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="en" class="en">against the law</span> = ilegal.</div>
+    <div><span lang="en" class="en">mustn't</span> = e interzis.</div>
+    <div>La o „lege ciudată”, întreabă: cine spune asta?</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="silver-lining.html">Mai departe: Writing: A short story ending →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează planificarea manualului <a href="https://catalog.manualedigitaleart.ro/art-engleza-lm1-7-2024/v1/art-engleza-lm1-7-2024.docx">Limba modernă 1. Limba engleză, clasa a VII-a, Art Klett, 2024</a>. Textele și exercițiile sunt scrise de noi.</li><li><a href="https://en.wikipedia.org/wiki/Chewing_gum_sales_ban_in_Singapore">Wikipedia, Chewing gum sales ban in Singapore</a>, <a href="https://en.wikipedia.org/wiki/Guinea_pig">Wikipedia, Guinea pig</a>, <a href="https://en.wikipedia.org/wiki/Naming_law">Wikipedia, Naming law</a>, <a href="https://en.wikipedia.org/wiki/Salmon_Act_1986">Wikipedia, Salmon Act 1986</a>.</li><li>Mitul despre Parlament: <a href="https://en.wikipedia.org/wiki/Prohibition_of_death">Wikipedia, Prohibition of death</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/engleza/strange-laws.js"></script>
+</body>
+</html>

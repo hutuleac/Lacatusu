@@ -105,7 +105,14 @@ Progresul elevului (scoruri, note) se salvează doar în browser (`localStorage`
 
 ## Licențe și surse
 
-**Codul și lecțiile proiectului** nu au încă o licență. Fără una, toate drepturile rămân la autor: refolosirea cere acordul lui. Materialele de mai jos își păstrează licențele proprii.
+© 2026 Peter. Proiectul are două licențe:
+
+| Ce | Licență | Pe scurt |
+|---|---|---|
+| **Codul**: `tools/`, `tests/`, `assets/js/`, `assets/css/` | [MIT](LICENSE) | orice folosire, inclusiv comercială, cu păstrarea notei de copyright |
+| **Lecțiile**: textele din `content/` și din paginile generate, întrebările și testele din `assets/data/`, explicațiile și desenele (și cele scrise în fișierele de cod) | [CC BY-NC-SA 4.0](LICENSE-CONTENT) | le poți copia și adapta cu menționarea autorului și a linkului spre proiect, necomercial, iar adaptările păstrează aceeași licență |
+
+Materialele altor autori de mai jos nu intră în aceste două licențe și le păstrează pe ale lor.
 
 ### Biblioteci (de pe jsDelivr)
 
@@ -126,7 +133,7 @@ GSAP nu este open source. Licența lui e gratuită, inclusiv pentru proiecte com
 |---|---|---|
 | Atkinson Hyperlegible | © 2020 Braille Institute of America | [SIL OFL 1.1](assets/fonts/OFL-atkinson-hyperlegible.txt) |
 | Bricolage Grotesque | © 2022 The Bricolage Grotesque Project Authors | [SIL OFL 1.1](assets/fonts/OFL-bricolage-grotesque.txt) |
-| `paralel.woff` (semnul ∥) | creat pentru acest proiect | ca restul proiectului |
+| `paralel.woff` (semnul ∥) | creat pentru acest proiect | MIT, ca restul codului |
 
 OFL permite folosirea și redistribuirea gratuită, cu condiția ca textul licenței să însoțească fonturile și ca ele să nu fie vândute separat.
 

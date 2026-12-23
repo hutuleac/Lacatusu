@@ -21,7 +21,7 @@ B = [
  ("agresiunea", "Japonia a ocupat Manciuria în 1931.", True, "Și a ieșit din Liga Națiunilor."),
  ("al-doilea-razboi", "Franța a rezistat atacului german până în 1944.", False, "A fost cucerită în șase săptămâni, în 1940."),
  ("al-doilea-razboi", "Japonia a capitulat pe 2 septembrie 1945.", True, "După bombele atomice."),
- ("al-doilea-razboi", "La Potsdam, Germania a fost împărțită în patru zone de ocupație.", True, "Iulie–august 1945."),
+ ("al-doilea-razboi", "După război, Germania a fost împărțită în patru zone de ocupație.", True, "Confirmate la Potsdam: americană, britanică, franceză și sovietică."),
  ("romania-al-doilea", "România a luptat la Stalingrad alături de Germania.", True, "Iarna 1942–1943."),
  ("romania-al-doilea", "Prin Tratatul de la Paris (1947), România a recuperat Basarabia.", False, "Doar nordul Transilvaniei."),
  ("romania-al-doilea", "Armistițiul cu Aliații a fost semnat la Moscova pe 12 septembrie 1944.", True, "Țara rămânea ocupată de armata sovietică."),

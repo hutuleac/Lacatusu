@@ -23,7 +23,7 @@ B = [
  ("primul-razboi", "„Război total” înseamnă că și economia și civilii erau implicați în efortul de război.", True, "Fabrici, cartele, femei în locul bărbaților."),
  ("romania-razboi", "Bucureștiul a fost ocupat în decembrie 1916.", True, "Capitala s-a mutat la Iași."),
  ("romania-razboi", "Regele Ferdinand a ratificat Pacea de la București din 1918.", False, "Nu a ratificat-o."),
- ("romania-razboi", "Ecaterina Teodoroiu a murit în luptele de la Mărășești.", True, "August 1917."),
+ ("romania-razboi", "Ecaterina Teodoroiu a murit în luptele de la Mărășești.", True, "La Muncelu, pe 22 august / 3 septembrie 1917."),
  ("tratatele", "Tratatul de la Versailles a limitat armata Germaniei la cel mult 100 000 de oameni.", True, "Și a cerut despăgubiri."),
  ("tratatele", "Polonia a reapărut ca stat independent după Primul Război Mondial.", True, "În 1918."),
 ]

@@ -12,7 +12,7 @@ A = [
  ("uniunea-europeana", "Tratatul de la Roma (1957) a creat:", ["Comunitatea Economică Europeană", "NATO", "ONU", "Pactul de la Varșovia"], 0, "Piața comună."),
  ("uniunea-europeana", "Monedele și bancnotele euro au intrat în circulație în:", ["1992", "2002", "2007", "2020"], 1, "Peste 300 de milioane de oameni."),
  ("uniunea-europeana", "Statul care a ieșit din Uniunea Europeană în 2020 este:", ["Marea Britanie", "Franța", "Grecia", "Danemarca"], 0, "Brexit."),
- ("lumea-azi", "Primul joc video de mare succes, Pong, a apărut în:", ["1952", "1972", "1992", "2007"], 1, "Anii 1970."),
+ ("lumea-azi", "Omul care fuge din țara lui din cauza războiului sau a persecuțiilor se numește:", ["turist", "refugiat", "ambasador", "navetist"], 1, "Protejat de o convenție internațională din 1951."),
  ("lumea-azi", "Gruparea teroristă responsabilă de atentatele din 11 septembrie 2001 a fost:", ["Al-Qaida", "Gestapo", "Securitatea", "Mișcarea Legionară"], 0, "Patru avioane deturnate."),
 ]
 B = [

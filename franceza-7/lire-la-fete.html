@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Je lis et je comprends : trois invitations · Franceză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de franceză, clasa a VII-a: text de citit în franceză, o invitație, o felicitare și un anunț, cum le recunoști, dovezi din text și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Franceză 7 <span class="crumb">/ Citim: trei mesaje</span></a>
+  <nav aria-label="Secțiuni"><a href="#cuvinte">Cuvinte</a><a href="#citeste">Textele</a><a href="#care">Ce fel de text?</a><a href="#propozitii">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum recunoști o invitație, o felicitare și un anunț?</h1>
+      <p class="lead">După <b>ce vrea textul de la tine</b>: invitația cere un răspuns, felicitarea transmite o urare, anunțul informează pe toată lumea.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Trei texte: une invitation, une carte de vœux, une annonce"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Un text se termină cu <span lang="fr" class="en">Réponds-moi avant jeudi !</span> Ce e?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span>o felicitare</span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span>o invitație</span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span>o rețetă</span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> <span lang="fr" class="en">Réponds-moi</span> = răspunde-mi. Cine invită vrea să știe câți vin.</p></div></div>
+  </div>
+</div></section>
+
+<section id="cuvinte"><div class="wrap">
+  <h2 class="in-view">Cuvintele de care ai nevoie</h2>
+  <div id="carti"></div>
+</div></section>
+
+<section id="citeste"><div class="wrap">
+  <h2 class="in-view">Trois messages</h2>
+  <p>Citește o dată tot, apoi <b>atinge propoziția</b> care răspunde la întrebare.</p>
+  <div class="readlab">
+   <div class="read" id="text">
+    <p lang="fr"><span class="s">Salut Zoé !</span> <span class="s">J'ai treize ans samedi et je t'invite à ma fête.</span> <span class="s">Rendez-vous à quinze heures, chez moi, 72 rue des Lilas.</span> <span class="s">Apporte ton maillot de bain, il y a une piscine !</span> <span class="s">Réponds-moi avant jeudi. Malik</span></p>
+    <p lang="fr"><span class="s">Chers grands-parents, nous vous souhaitons une bonne année et une bonne santé.</span> <span class="s">Merci pour les livres, je les adore !</span> <span class="s">On vous embrasse très fort. Emma et Lucas</span></p>
+    <p lang="fr"><span class="s">La fête du quartier a lieu le dimanche 14 juin, au parc.</span> <span class="s">Au programme : musique, jeux et grand <span class="term" tabindex="0" data-tip="picnic">pique-nique</span>.</span> <span class="s">Chaque famille apporte un plat.</span> <span class="s">L'entrée est <span class="term" tabindex="0" data-tip="gratuită">gratuite</span>.</span></p>
+   </div>
+   <div class="ask-box" id="dovezi"></div>
+  </div>
+</div></section>
+
+<section id="care"><div class="wrap">
+  <h2 class="in-view">Ce fel de text e?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="propozitii"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">Je t'invite dans ma fête.</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">Je t'invite <b>à</b> ma fête.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><span lang="fr" class="en">une invitation</span> = un invitat</span></div><div class="b"><small>Corect</small><span>Invitatul: <span lang="fr" class="en">un invité</span>.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">Nous vous souhaitons bonne année</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">Nous vous souhaitons <b>une</b> bonne année.</span></span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Invitația: <span lang="fr" class="en">je t'invite, réponds-moi</span>.</div>
+    <div>Felicitarea: <span lang="fr" class="en">nous vous souhaitons</span>.</div>
+    <div>Anunțul: <span lang="fr" class="en">a lieu, l'entrée est gratuite</span>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="repas-de-noel.html">Mai departe: Je m'informe : le repas de Noël →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează cuprinsul manualului <a href="https://booklet.ro/carti/mn44/">Limba modernă 2. Limba franceză, clasa a VII-a, Booklet, 2024</a> (Gina Belabed, Claudia Dobre, Diana Ionescu). Textele și exercițiile sunt scrise de noi.</li><li>Mesajele și personajele sunt inventate pentru această lecție.</li></ul></div></footer>
+<script type="module" src="../assets/js/franceza/lire-la-fete.js"></script>
+</body>
+</html>

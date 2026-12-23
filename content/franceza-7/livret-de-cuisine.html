@@ -1,0 +1,77 @@
+<!--{"gsap":true,"short":"Proiect: caietul de rețete","desc":"Lecție interactivă de franceză, clasa a VII-a: cum scrii o rețetă în franceză, ingrédients, préparation, imperativul mélangez, ajoutez, model, ordine și verificare automată.","nav":[["model","Modelul"],["ingredient-pas","Ingredient sau pas?"],["ordinea-textului","Ordinea"],["scrie","Rețeta ta"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum scrii o rețetă pe care o poate urma oricine?</h1>
+      <p class="lead">O rețetă are două părți: <b>ingredientele</b>, cu cantități exacte, și <b>pașii</b>, câte o comandă scurtă: <span lang="fr" class="en">mélangez, ajoutez, faites cuire</span>.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Pașii unei rețete: mélanger, ajouter, verser, faire cuire"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Cum începe un pas de rețetă?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span><span lang="fr" class="en">Je mélange toujours…</span></span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span><span lang="fr" class="en">Mélangez la farine et le sucre.</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span><span lang="fr" class="en">Il faut que mélanger…</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Imperativul la <span lang="fr" class="en">vous</span>: verbul fără <span lang="fr" class="en">vous</span>.</p></div></div>
+  </div>
+</div></section>
+
+<section id="model"><div class="wrap">
+  <h2 class="in-view">Un model</h2>
+  <div class="panel read" lang="fr" id="modelText">
+    <p>Mousse au chocolat (pour quatre personnes)</p>
+    <p>Ingrédients : deux cents grammes de chocolat noir, six œufs, une pincée de sel.</p>
+    <p>Préparation : faites fondre le chocolat. Séparez les blancs et les jaunes d'œufs. Ajoutez les jaunes au chocolat et mélangez bien.</p>
+    <p>Battez les blancs en neige avec le sel, puis ajoutez-les doucement au chocolat.</p>
+    <p>Mettez la mousse au réfrigérateur pendant quatre heures. Bon appétit !</p>
+  </div>
+</div></section>
+
+<section id="ingredient-pas"><div class="wrap">
+  <h2 class="in-view">Ingredient sau pas?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="ordinea-textului"><div class="wrap">
+  <h2 class="in-view">Pune rețeta de clătite în ordine</h2>
+  <div id="ordine"></div>
+</div></section>
+
+<section id="scrie"><div class="wrap">
+  <h2 class="in-view">Rețeta ta</h2>
+  <p>Scrie o rețetă simplă în 40–90 de cuvinte. Lista se bifează singură. La cuptor și la foc, cere ajutorul unui adult.</p>
+  <textarea id="draft" lang="fr" rows="11" spellcheck="false" autocapitalize="sentences" aria-label="Textul tău" placeholder="Pour quatre personnes. Ingrédients : …"></textarea>
+  <ul id="lista" class="checks" aria-live="polite"></ul>
+  <p class="note">Lista verifică dacă ai toate părțile, nu și gramatica. Textul rămâne doar pe acest dispozitiv, în browserul tău.</p>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">Mélangez-vous la farine.</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">Mélangez la farine.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">200 grammes du sucre</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">200 grammes <b>de</b> sucre</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">cuire le gâteau</i> ca pas de rețetă</span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en"><b>faites</b> cuire le gâteau</span></span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Ingrediente cu cantități: <span lang="fr" class="en">200 g de…</span></div>
+    <div>Pași la imperativ: <span lang="fr" class="en">mélangez, ajoutez, versez</span>.</div>
+    <div><span lang="fr" class="en">puis, ensuite, enfin</span> pentru ordine.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p>
+</div></section>

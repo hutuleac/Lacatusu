@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projet : ma région en diaporama · Franceză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de franceză, clasa a VII-a: cum îți prezinți regiunea în franceză în cinci imagini, se trouver, on peut visiter, model, ordine și verificare automată.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Franceză 7 <span class="crumb">/ Proiect: regiunea mea</span></a>
+  <nav aria-label="Secțiuni"><a href="#model">Modelul</a><a href="#imagini">Ce imagine se potrivește?</a><a href="#ordinea-textului">Ordinea</a><a href="#scrie">Prezentarea ta</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum arăți frumusețea locului tău în cinci imagini?</h1>
+      <p class="lead">O imagine, o idee, <b>o propoziție sau două</b>. Dacă citești un paragraf de pe ecran, nimeni nu se mai uită la poză.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Cinci imagini: la carte, le paysage, le monument, le plat, un souvenir"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Cum spui „Regiunea mea se află în nordul României”?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span><span lang="fr" class="en">Ma région se trouve au nord en Roumanie.</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">B</span><span><span lang="fr" class="en">Ma région trouve le nord de Roumanie.</span></span></button>
+      <button class="opt" data-ok="1"><span class="k">C</span><span><span lang="fr" class="en">Ma région se trouve dans le nord de la Roumanie.</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> <span lang="fr" class="en">se trouver</span> = a se afla. <span lang="fr" class="en">dans le nord de la Roumanie</span>.</p></div></div>
+  </div>
+</div></section>
+
+<section id="model"><div class="wrap">
+  <h2 class="in-view">Un model</h2>
+  <div class="panel read" lang="fr" id="modelText">
+    <p>Diapositive 1. Voici la Bucovine, ma région. Elle se trouve dans le nord-est de la Roumanie.</p>
+    <p>Diapositive 2. Il y a des collines vertes et de grandes forêts. En automne, tout devient orange.</p>
+    <p>Diapositive 3. On peut visiter le monastère de Voroneț. Ses murs peints sont célèbres dans le monde entier.</p>
+    <p>Diapositive 4. Chez nous, on mange des champignons à la crème. C'est délicieux !</p>
+    <p>Diapositive 5. L'été dernier, j'ai fait du vélo ici avec mon père. J'ai adoré. Et vous, quelle région préférez-vous ?</p>
+  </div>
+</div></section>
+
+<section id="imagini"><div class="wrap">
+  <h2 class="in-view">Pe ce imagine o pui?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="ordinea-textului"><div class="wrap">
+  <h2 class="in-view">Pune prezentarea în ordine</h2>
+  <div id="ordine"></div>
+</div></section>
+
+<section id="scrie"><div class="wrap">
+  <h2 class="in-view">Prezentarea ta</h2>
+  <p>Scrie textul pentru cinci imagini, 50–110 cuvinte în total. Lista se bifează singură. Folosește poze făcute de tine sau cu licență liberă.</p>
+  <textarea id="draft" lang="fr" rows="11" spellcheck="false" autocapitalize="sentences" aria-label="Textul tău" placeholder="Voici ma région : …"></textarea>
+  <ul id="lista" class="checks" aria-live="polite"></ul>
+  <p class="note">Lista verifică dacă ai toate părțile, nu și gramatica. Textul rămâne doar pe acest dispozitiv, în browserul tău.</p>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">dans le nord du Roumanie</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">dans le nord <b>de la</b> Roumanie</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">On peut visite un château.</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">On peut visit<b>er</b> un château.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">une photo que j'ai pris</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">une photo que j'ai <b>prise</b></span>. O regulă pe care o înveți mai târziu.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="fr" class="en">se trouver dans le nord / le sud de</span>.</div>
+    <div><span lang="fr" class="en">on peut</span> + infinitiv.</div>
+    <div>O imagine = una-două propoziții.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="mes-vacances-a-la-campagne.html">Mai departe: Recapitulare : Mes vacances à la campagne →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează cuprinsul manualului <a href="https://booklet.ro/carti/mn44/">Limba modernă 2. Limba franceză, clasa a VII-a, Booklet, 2024</a> (Gina Belabed, Claudia Dobre, Diana Ionescu). Textele și exercițiile sunt scrise de noi.</li><li>Modelul e scris pentru această lecție.</li></ul></div></footer>
+<script type="module" src="../assets/js/franceza/diaporama-region.js"></script>
+</body>
+</html>

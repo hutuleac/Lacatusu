@@ -42,7 +42,7 @@ const R = '#ff6b5e', B = '#5ad1ff', Y = '#ffd23f';
     [59.94, 30.31, 'Sankt Petersburg', 'Imperiul Rus, capitala de atunci: cea mai mare populație, protector al slavilor din Balcani.', B, 1],
     [51.51, -0.13, 'Londra', 'Marea Britanie: cel mai mare imperiu colonial și cea mai mare flotă.', B, 2],
     [44.79, 20.45, 'Belgrad', 'Serbia: sprijinită de Rusia, rivală a Austro-Ungariei.', B, 3],
-    [44.43, 26.10, 'București', 'România: aliată în secret cu Tripla Alianță din 1883, dar în 1914 hotărăște neutralitatea.', Y, 3],
+    [44.43, 26.10, 'București', 'România: aliată în secret cu Austro-Ungaria și Germania din 1883, dar în 1914 hotărăște neutralitatea.', Y, 3],
     [41.01, 28.98, 'Constantinopol', 'Imperiul Otoman: în noiembrie 1914 intră în război alături de Germania.', Y, 3],
   ];
   const txt = $('#aTxt');

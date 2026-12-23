@@ -114,4 +114,4 @@ Toate lecțiile sunt construite, la toate cele șapte materii. Rămân:
 
 ### Istoria, comparată cu programa oficială (23 decembrie 2026)
 
-Lecțiile au fost comparate cu [anexa 2 la OMENCS 3393/2017](https://edumedia-depot.gei.de/handle/11163/4741), clasa a VII-a. Cele patru domenii și toate conținuturile sunt acoperite. Lipsea studiul de caz „Migrații în lumea contemporană”, adăugat în `lumea-azi`; au fost completate victimele noului armament și cultura interbelică. Faptele corectate au sursele instituționale în `content/istorie-7/surse.json`; pentru restul, multe surse sunt încă articole Wikipedia.
+Lecțiile au fost comparate cu [anexa 2 la OMENCS 3393/2017](https://edumedia-depot.gei.de/handle/11163/4741), clasa a VII-a. Cele patru domenii și toate conținuturile sunt acoperite. Lipsea studiul de caz „Migrații în lumea contemporană”, adăugat în `lumea-azi`; au fost completate victimele noului armament și cultura interbelică. Faptele corectate au sursele instituționale în `content/istorie-7/surse.json`. Trimiterile la Wikipedia au fost înlocuite cu documente, instituții publice, muzee și universități (AGERPRES și Radio România unde nu există altceva deschis).

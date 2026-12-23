@@ -9,7 +9,7 @@ export const BANK = {
     mcq('al3', 'Franța voia să recupereze de la Germania:', ['Belgia', 'Alsacia și Lorena', 'Bosnia', 'Transilvania'], 1, 'Pierdute în 1871.'),
     mcq('al4', 'Regiunea numită „butoiul cu pulbere al Europei” era:', ['Scandinavia', 'Balcanii', 'Peninsula Iberică', 'Insulele Britanice'], 1, 'Austro-Ungaria și Rusia își disputau influența acolo.'),
     mcq('al5', 'Statul protejat de Rusia în Balcani era:', ['Serbia', 'Austria', 'Italia', 'Belgia'], 0, 'De aceea Rusia a intervenit în 1914.'),
-    tf('al6', 'România a aderat în 1883, în secret, la Tripla Alianță.', true, 'În 1914 a rămas totuși neutră.'),
+    tf('al6', 'România a semnat în 1883, în secret, o alianță cu Austro-Ungaria, susținută și de Germania.', true, 'În 1914 a rămas totuși neutră.'),
     tf('al7', 'Italia a luptat în Primul Război Mondial de partea Germaniei.', false, 'A intrat în 1915 de partea Antantei.'),
   ],
   'primul-razboi': [

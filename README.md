@@ -71,7 +71,7 @@ python3 -m http.server 8765     # apoi http://localhost:8765/
 node --test tests/              # formulele, gramatica și structura întrebărilor, la toate materiile
 ```
 
-Site static: HTML, JavaScript fără framework, Three.js și GSAP de pe CDN (Matter.js doar la Arhimede). Generatorul rulează doar pe calculatorul tău; GitHub Pages servește fișierele direct din `main`.
+Site static: HTML și JavaScript fără framework. Bibliotecile vin de pe CDN și se încarcă doar pe paginile care le cer (vezi [Licențe](#licențe-și-surse)). Generatorul rulează doar pe calculatorul tău; GitHub Pages servește fișierele direct din `main`.
 
 ## Structură
 
@@ -84,13 +84,14 @@ Site static: HTML, JavaScript fără framework, Three.js și GSAP de pe CDN (Mat
 - `assets/data/fizica/`: `bank.js` + `bank-noi.js` (misiunile), `teste-u1.js` … `teste-u6.js`.
 - `assets/js/biologie/`, `assets/data/biologie/`: lecțiile, modelele 3D (`assets/models/*.glb`), misiunile și testele U1–U7.
 - `assets/js/istorie/`, `assets/data/istorie/`: lecțiile, `harta.js`, `recap.js`, misiunile, testele U1–U4 și contururile hărților.
-- `content/matematica-7/`, `assets/js/matematica/`, `assets/data/matematica/`: lecțiile de matematică, kitul, `geom.js`, banca și testele.
+- `content/matematica-7/`, `assets/js/matematica/`, `assets/data/matematica/`: lecțiile de matematică, kitul, calculele testate (`reale.js`, `alg.js`, `date.js`, `geom.js`, `cerc.js`, `asem.js`, `metric.js`), banca și testele.
 - `assets/js/engleza/`, `assets/js/franceza/`, `assets/data/engleza/`, `assets/data/franceza/`: lecțiile, întrebările și testele de limbi; uneltele comune sunt în `assets/js/limba.js`.
 - `tools/teste/`: generatoarele testelor cu notă de biologie, istorie, matematică, engleză și franceză.
 - `assets/js/<lecție>.js`: interacțiunile fiecărei lecții.
 - `assets/js/` module comune: `common.js` (pași, predicții, verificări, carduri, misiunea), `fx.js` (indicii proactive, confetti, animații de intrare, efect la apăsare), `explain.js` (explicații pentru termeni și particule, text SVG lizibil pe mobil), `steps.js` (`mountSteps`: animații în pași cu GSAP, cu butoane pe pași, glisor și stare de rezervă; în compușii ionici, metale, nemetale, învelișul de electroni, valență și formule), `elements.js` (date și calcule chimice), `draw.js` (SVG), `atom3d.js`, `crystal3d.js`, `molecule3d.js`, `ptable.js`, `ionlab.js`, `teste.js`.
 - `assets/data/`: `bank.js` (întrebările misiunilor; unitățile 1–2 în `bank-u12.js`), `teste-u1.js` … `teste-u4.js`, `tips.js` (explicațiile desenelor și graficelor, pe lecții).
 - `assets/css/app.css`: sistemul de design. `PRODUCT.md`: publicul și principiile.
+- `assets/fonts/`, `assets/img/`: fonturile găzduite local (cu textele licențelor) și fotografiile de la fizică.
 - Pagina salvată a site-ului vechi e păstrată doar ca referință.
 
 ## Pe telefon
@@ -101,6 +102,64 @@ Site static: HTML, JavaScript fără framework, Three.js și GSAP de pe CDN (Mat
 - Textul din desene nu coboară sub 12 px.
 
 Progresul elevului (scoruri, note) se salvează doar în browser (`localStorage`), separat pe materie: `ia-chimie7`, `ia-fizica7`, `ia-biologie7`, `ia-istorie7`, `ia-matematica7`, `ia-engleza7`, `ia-franceza7`.
+
+## Licențe și surse
+
+**Codul și lecțiile proiectului** nu au încă o licență. Fără una, toate drepturile rămân la autor: refolosirea cere acordul lui. Materialele de mai jos își păstrează licențele proprii.
+
+### Biblioteci (de pe jsDelivr)
+
+| Bibliotecă | Versiune | La ce o folosim | Licență |
+|---|---|---|---|
+| [Three.js](https://threejs.org/) | 0.170.0 | modele și desene 3D | [MIT](https://cdn.jsdelivr.net/npm/three@0.170.0/LICENSE) |
+| [GSAP](https://gsap.com/) | 3.13.0 | animații în pași | [Standard „no charge”](https://gsap.com/standard-license) |
+| [Matter.js](https://brm.io/matter-js/) | 0.20.0 | bazinul de la legea lui Arhimede | [MIT](https://cdn.jsdelivr.net/npm/matter-js@0.20.0/LICENSE) |
+| [JSXGraph](https://jsxgraph.org/) | 1.14.4 | geometrie trasă cu degetul | [MIT](https://cdn.jsdelivr.net/npm/jsxgraph@1.14.4/LICENSE.MIT) sau LGPL-3.0-or-later |
+| [KaTeX](https://katex.org/) | 0.19.1 | formule matematice | [MIT](https://cdn.jsdelivr.net/npm/katex@0.19.1/LICENSE) |
+| [Leaflet](https://leafletjs.com/) | 1.9.4 | hărțile de istorie | [BSD-2-Clause](https://cdn.jsdelivr.net/npm/leaflet@1.9.4/LICENSE) |
+
+GSAP nu este open source. Licența lui e gratuită, inclusiv pentru proiecte comerciale, dar interzice folosirea în unelte de animație fără cod care concurează cu Webflow.
+
+### Fonturi (găzduite în `assets/fonts/`)
+
+| Font | Autor | Licență |
+|---|---|---|
+| Atkinson Hyperlegible | © 2020 Braille Institute of America | [SIL OFL 1.1](assets/fonts/OFL-atkinson-hyperlegible.txt) |
+| Bricolage Grotesque | © 2022 The Bricolage Grotesque Project Authors | [SIL OFL 1.1](assets/fonts/OFL-bricolage-grotesque.txt) |
+| `paralel.woff` (semnul ∥) | creat pentru acest proiect | ca restul proiectului |
+
+OFL permite folosirea și redistribuirea gratuită, cu condiția ca textul licenței să însoțească fonturile și ca ele să nu fie vândute separat.
+
+### Modele 3D (`assets/models/*.glb`)
+
+BodyParts3D, © The Database Center for Life Science, [CC BY 4.0](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html).
+
+Modificări față de original (`tools/obj2glb.py`): pornesc de la arhiva cu poligoane reduse (`partof_BP3D_4.0_obj_99.zip`), sunt convertite din OBJ în GLB, centrate și scalate. Scheletul e grupat pe regiuni și creierul pe lobi (fără substanța albă internă și ventricule), ambele simplificate suplimentar.
+
+### Fotografii și gravuri (`assets/img/fizica/`)
+
+Toate vin din Wikimedia Commons și sunt convertite în WebP, cele mari fiind micșorate. Cele cu CC BY sau CC BY-SA cer menționarea autorului; la CC BY-SA, și variantele modificate păstrează aceeași licență.
+
+| Fișier | Sursă | Autor | Licență |
+|---|---|---|---|
+| `linia-plutire.webp` | [Linia de plutire pe „Alexander Grin”](https://commons.wikimedia.org/wiki/File:International_Load_Line_on_%22Alexander_Grin%22_-_geograph.org.uk_-_1759965.jpg) | David Wright | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
+| `lacul-ursu.webp` | [Lacul Ursu, Sovata](https://commons.wikimedia.org/wiki/File:Lacul_Ursu_resort,_seen_through_foliage_from_across_the_lake,_Sovata,_2017.jpg) | DimiTalen | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `baraj-vidraru.webp` | [Barajul Vidraru](https://commons.wikimedia.org/wiki/File:Vidraru_Dam.jpg) | Andrei Stroe | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5) |
+| `falkirk-wheel.webp` | [Falkirk Wheel](https://commons.wikimedia.org/wiki/File:FalkirkWheelSide_2004_SeanMcClean.jpg) | Sean Mack | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) |
+| `fantana-cumpana.webp` | [Fântână cu cumpănă](https://commons.wikimedia.org/wiki/File:Fantana_cu_cumpana.jpg) | Superbe777 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `butoiul-pascal.webp` | [Butoiul lui Pascal](https://commons.wikimedia.org/wiki/File:Pascal%27s_Barrel.png) | Amédée Guillemin | domeniu public |
+| `tom-tit-farfuria.webp` | [Farfuria pe un ac (Tom Tit)](https://commons.wikimedia.org/wiki/File:La_Science_Amusante_L%27assiette_sur_une_aiguille_Tom_Tit.png) | Arthur Good / Louis Poyet | domeniu public |
+| `emisferele-magdeburg.webp` | [Emisferele de la Magdeburg](https://commons.wikimedia.org/wiki/File:Magdeburger-Halbkugeln.jpg) | Gaspar Schott | domeniu public |
+| `perier-puy-de-dome.webp` | [Périer pe Puy de Dôme](https://commons.wikimedia.org/wiki/File:Florin_P%C3%A9rier_measuring_the_mercury_level_in_a_Torricelli_barometer_near_the_top_of_the_Puy_de_D%C3%B4me.jpg) | gravură de Yan Dargent | domeniu public |
+
+### Hărți și date
+
+- Contururile țărilor (`assets/data/istorie/`): [Natural Earth](https://www.naturalearthdata.com/), domeniu public.
+- Sursele faptelor din lecții sunt în `content/<materie>/surse.json` și apar pe pagini.
+
+### Pagina salvată a site-ului vechi
+
+Folderul `Chimie clasa a VII-a … _files` conține și `count.js` de la [GoatCounter](https://www.goatcounter.com/), sub licență ISC. E păstrat doar ca referință.
 
 ## Backlog
 

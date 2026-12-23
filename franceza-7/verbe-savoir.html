@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le présent du verbe savoir. Le h muet · Franceză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de franceză, clasa a VII-a: prezentul verbului savoir, je sais, nous savons, savoir sau pouvoir, h mut și h aspirat în franceză, cu laborator, sortare și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Franceză 7 <span class="crumb">/ Verbul savoir și h mut</span></a>
+  <nav aria-label="Secțiuni"><a href="#laborator">Laborator</a><a href="#tabel">Tabelul</a><a href="#h-mut">H-ul care desparte</a><a href="#propozitii">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Știi să înoți sau poți să înoți?</h1>
+      <p class="lead"><span lang="fr" class="en">Je <b>sais</b> nager</span> = am învățat. <span lang="fr" class="en">Je <b>peux</b> nager</span> = am voie sau am unde. Franceza nu le amestecă niciodată.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Conjugarea verbului savoir: sais, sais, sait, savons, savez, savent"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Bunica nu a învățat să conducă. Cum spui?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span><span><span lang="fr" class="en">Elle ne sait pas conduire.</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">B</span><span><span lang="fr" class="en">Elle ne peut pas conduire.</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span><span lang="fr" class="en">Elle ne connaît pas conduire.</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>A.</b> Abilitate învățată: <span lang="fr" class="en">savoir</span> + infinitiv.</p></div></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Cine ce știe?</h2>
+  <p class="lead in-view">Schimbă persoana, forma și abilitatea.</p>
+  <div id="lab"></div>
+</div></section>
+
+<section id="tabel"><div class="wrap">
+  <h2 class="in-view">Tabelul</h2>
+  <div class="scroll-x"><table class="tbl">
+    <tr><th>Singular</th><th>Plural</th></tr>
+    <tr><td><span lang="fr" class="en">je sais</span></td><td><span lang="fr" class="en">nous savons</span></td></tr>
+    <tr><td><span lang="fr" class="en">tu sais</span></td><td><span lang="fr" class="en">vous savez</span></td></tr>
+    <tr><td><span lang="fr" class="en">il / elle / on sait</span></td><td><span lang="fr" class="en">ils / elles savent</span></td></tr>
+  </table></div>
+  <p style="margin-top:18px">Pentru oameni și locuri: <span lang="fr" class="en">connaître</span>. <span lang="fr" class="en">Je <b>connais</b> Paul, je <b>sais</b> où il habite.</span></p>
+</div></section>
+
+<section id="h-mut"><div class="wrap">
+  <h2 class="in-view"><span lang="fr" class="en">L'homme</span>, dar <span lang="fr" class="en">le hibou</span></h2>
+  <p><span lang="fr" class="en">H</span> nu se aude niciodată. Dar la unele cuvinte, numite „cu <span lang="fr" class="en">h</span> aspirat”, <b>împiedică</b> apostroful: <span lang="fr" class="en">le hibou</span>, nu <i lang="fr">l'hibou</i>.</p>
+  <div id="sort" style="margin-top:18px"></div>
+</div></section>
+
+<section id="propozitii"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">Je sais Paul.</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">Je <b>connais</b> Paul.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">Je sais de nager.</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">Je sais nager.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">l'hérisson</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en"><b>le</b> hérisson</span> (ariciul)</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="fr" class="en">sais, sais, sait, savons, savez, savent</span>.</div>
+    <div><span lang="fr" class="en">savoir</span> + infinitiv = a ști să.</div>
+    <div><span lang="fr" class="en">l'homme, l'hiver</span>, dar <span lang="fr" class="en">le hibou, le héros</span>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="lire-les-animaux.html">Mai departe: Je lis et je comprends : le loup et le lynx →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează cuprinsul manualului <a href="https://booklet.ro/carti/mn44/">Limba modernă 2. Limba franceză, clasa a VII-a, Booklet, 2024</a> (Gina Belabed, Claudia Dobre, Diana Ionescu). Textele și exercițiile sunt scrise de noi.</li><li>Larousse: <a href="https://www.larousse.fr/dictionnaires/francais/savoir">savoir</a>, <a href="https://www.larousse.fr/dictionnaires/francais/hibou">hibou</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/franceza/verbe-savoir.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projet : un dépliant pour un zoo · Franceză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de franceză, clasa a VII-a: cum scrii un pliant pentru un zoo în franceză, venez, découvrez, horaires, tarifs, model, sortare și verificare automată.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Franceză 7 <span class="crumb">/ Proiect: pliantul unui zoo</span></a>
+  <nav aria-label="Secțiuni"><a href="#model">Modelul</a><a href="#fapt-reclama">Informație sau reclamă?</a><a href="#ordinea-textului">Ordinea</a><a href="#scrie">Pliantul tău</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum convingi pe cineva să vină, pe o singură foaie?</h1>
+      <p class="lead">Un pliant are două feluri de propoziții: unele <b>informează</b> (<span lang="fr" class="en">ouvert de 9 h à 18 h</span>), altele <b>îndeamnă</b> (<span lang="fr" class="en">Venez rencontrer nos loups !</span>). Ai nevoie de ambele.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Un pliant: le titre, les animaux, les informations, l'invitation"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Care propoziție îndeamnă?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span><span><span lang="fr" class="en">Venez découvrir nos animaux !</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">B</span><span><span lang="fr" class="en">Le parc est ouvert le lundi.</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span><span lang="fr" class="en">Entrée : 10 euros.</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>A.</b> Imperativul la <span lang="fr" class="en">vous</span>: <span lang="fr" class="en">venez, découvrez, observez</span>.</p></div></div>
+  </div>
+</div></section>
+
+<section id="model"><div class="wrap">
+  <h2 class="in-view">Un model</h2>
+  <div class="panel read" lang="fr" id="modelText">
+    <p>Bienvenue au Parc des Trois Rivières !</p>
+    <p>Venez rencontrer plus de cent animaux : des ours, des loups, des cerfs et des hiboux. Ici, ils vivent dans de grands espaces, au milieu de la forêt.</p>
+    <p>À onze heures, regardez les soigneurs nourrir les loutres. L'après-midi, participez à un jeu de piste en famille.</p>
+    <p>Informations pratiques : le parc est ouvert tous les jours, de neuf heures à dix-huit heures. L'entrée coûte huit euros pour les enfants.</p>
+    <p>Ne donnez rien à manger aux animaux, s'il vous plaît. À bientôt !</p>
+  </div>
+</div></section>
+
+<section id="fapt-reclama"><div class="wrap">
+  <h2 class="in-view">Informează sau îndeamnă?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="ordinea-textului"><div class="wrap">
+  <h2 class="in-view">Pune pliantul în ordine</h2>
+  <div id="ordine"></div>
+</div></section>
+
+<section id="scrie"><div class="wrap">
+  <h2 class="in-view">Pliantul tău</h2>
+  <p>Prezintă un zoo sau o rezervație din zona ta în 50–100 de cuvinte. Lista se bifează singură.</p>
+  <textarea id="draft" lang="fr" rows="11" spellcheck="false" autocapitalize="sentences" aria-label="Textul tău" placeholder="Bienvenue au parc … !"></textarea>
+  <ul id="lista" class="checks" aria-live="polite"></ul>
+  <p class="note">Lista verifică dacă ai toate părțile, nu și gramatica. Textul rămâne doar pe acest dispozitiv, în browserul tău.</p>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">Venez découvrir de nos animaux !</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">Venez découvrir <b>nos</b> animaux !</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">ouvert de 9 h en 18 h</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">de 9 h <b>à</b> 18 h</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">L'entrée est 8 euros.</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">L'entrée <b>coûte</b> 8 euros.</span></span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Îndemn: <span lang="fr" class="en">venez, découvrez, participez</span>.</div>
+    <div>Informație: <span lang="fr" class="en">ouvert de… à…, l'entrée coûte…</span></div>
+    <div>Un titlu scurt, o invitație la final.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="nos-amis-les-animaux.html">Mai departe: Recapitulare : Nos amis, les animaux →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează cuprinsul manualului <a href="https://booklet.ro/carti/mn44/">Limba modernă 2. Limba franceză, clasa a VII-a, Booklet, 2024</a> (Gina Belabed, Claudia Dobre, Diana Ionescu). Textele și exercițiile sunt scrise de noi.</li><li>Parcul din model e inventat pentru această lecție.</li></ul></div></footer>
+<script type="module" src="../assets/js/franceza/depliant-zoo.js"></script>
+</body>
+</html>

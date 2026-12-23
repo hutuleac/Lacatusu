@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le pronom interrogatif quoi · Franceză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de franceză, clasa a VII-a: pronumele interogativ quoi în franceză, à quoi, de quoi, avec quoi, diferența dintre que și quoi, cu laborator, sortare și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Franceză 7 <span class="crumb">/ Quoi, cu prepoziție</span></a>
+  <nav aria-label="Secțiuni"><a href="#laborator">Laborator</a><a href="#regula">Que sau quoi</a><a href="#prepozitia">Ce prepoziție?</a><a href="#propozitii">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>La ce te gândești? De ce ai nevoie? Când e <span lang="fr" class="en">que</span> și când e <span lang="fr" class="en">quoi</span>?</h1>
+      <p class="lead">Singur, în fața verbului, „ce” e <span lang="fr" class="en"><b>que</b></span>: <span lang="fr" class="en">Que fais-tu ?</span> După o <b>prepoziție</b> devine <span lang="fr" class="en"><b>quoi</b></span>: <span lang="fr" class="en">À <b>quoi</b> penses-tu ?</span></p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Prepoziție plus quoi: à quoi, de quoi, avec quoi, sur quoi"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Cum întrebi „De ce ai nevoie?” (ce îți trebuie)</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span><span lang="fr" class="en">De que as-tu besoin ?</span></span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span><span lang="fr" class="en">De quoi as-tu besoin ?</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span><span lang="fr" class="en">Quoi as-tu besoin ?</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> <span lang="fr" class="en">avoir besoin <b>de</b></span> + <span lang="fr" class="en">quoi</span>. Atenție: nu e „pentru ce motiv”, adică <span lang="fr" class="en">pourquoi</span>.</p></div></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">De la verb la întrebare</h2>
+  <p class="lead in-view">Alege verbul. Prepoziția lui trece în fața întrebării.</p>
+  <div id="lab"></div>
+</div></section>
+
+<section id="regula"><div class="wrap">
+  <h2 class="in-view"><span lang="fr" class="en">Que</span> sau <span lang="fr" class="en">quoi</span>?</h2>
+  <div class="scroll-x"><table class="tbl">
+    <tr><th>Unde stă</th><th>Forma</th><th>Exemplu</th></tr>
+    <tr><td>înaintea verbului</td><td><span lang="fr" class="en">que / qu'</span></td><td><span lang="fr" class="en">Que manges-tu ?</span></td></tr>
+    <tr><td>după prepoziție</td><td><span lang="fr" class="en">quoi</span></td><td><span lang="fr" class="en">Avec quoi manges-tu ?</span></td></tr>
+    <tr><td>la sfârșit, în vorbire</td><td><span lang="fr" class="en">quoi</span></td><td><span lang="fr" class="en">Tu manges quoi ?</span></td></tr>
+    <tr><td>despre persoane</td><td><span lang="fr" class="en">qui</span></td><td><span lang="fr" class="en">À qui penses-tu ?</span></td></tr>
+  </table></div>
+</div></section>
+
+<section id="prepozitia"><div class="wrap">
+  <h2 class="in-view">Ce prepoziție cere verbul?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="propozitii"><div class="wrap">
+  <h2 class="in-view">Construiește întrebarea</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">À que penses-tu ?</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">À <b>quoi</b> penses-tu ?</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">À quoi parles-tu ?</i> despre o persoană</span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">À <b>qui</b> parles-tu ?</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">Quoi fais-tu ?</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en"><b>Que</b> fais-tu ?</span> sau <span lang="fr" class="en">Tu fais quoi ?</span></span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Prepoziție + <span lang="fr" class="en">quoi</span>.</div>
+    <div><span lang="fr" class="en">que</span> înaintea verbului.</div>
+    <div>Persoană: <span lang="fr" class="en">qui</span>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="verbe-savoir.html">Mai departe: Le présent du verbe savoir. Le h muet →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează cuprinsul manualului <a href="https://booklet.ro/carti/mn44/">Limba modernă 2. Limba franceză, clasa a VII-a, Booklet, 2024</a> (Gina Belabed, Claudia Dobre, Diana Ionescu). Textele și exercițiile sunt scrise de noi.</li><li>Larousse: <a href="https://www.larousse.fr/dictionnaires/francais/quoi">quoi</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/franceza/pronom-quoi.js"></script>
+</body>
+</html>

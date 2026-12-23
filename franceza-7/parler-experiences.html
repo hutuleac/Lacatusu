@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Donner des informations, dire ce qu'on est en train de faire · Franceză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de franceză, clasa a VII-a: être en train de plus infinitiv, cum spui ce faci chiar acum în franceză, depuis, întrebări despre o experiență, cu laborator și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Franceză 7 <span class="crumb">/ Ce faci chiar acum</span></a>
+  <nav aria-label="Secțiuni"><a href="#laborator">Laborator</a><a href="#regula">Regula</a><a href="#acum">Acum sau de obicei?</a><a href="#propozitii">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum spui „tocmai fac asta, nu mă deranja”?</h1>
+      <p class="lead">Prezentul spune și „fac de obicei”, și „fac acum”. Ca să fie clar că e <b>chiar acum</b>, folosești <span lang="fr" class="en"><b>être en train de</b></span> + infinitiv.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Prezent obișnuit și acțiune în desfășurare: je mange, je suis en train de manger"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead"><span lang="fr" class="en">Le lion est en train de dormir.</span> Ce face leul?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span><span>Doarme chiar acum.</span></button>
+      <button class="opt" data-ok="0"><span class="k">B</span><span>Merge cu trenul.</span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span>S-a trezit.</span></button>
+    </div>
+    <div class="reveal"><div><p><b>A.</b> Nu e niciun tren: <span lang="fr" class="en">être en train de</span> = a fi pe cale de a face ceva.</p></div></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Surprinde momentul</h2>
+  <p class="lead in-view">Alege cine și ce face în clipa asta.</p>
+  <div id="lab"></div>
+</div></section>
+
+<section id="regula"><div class="wrap">
+  <h2 class="in-view">Trei timpi ai aceleiași acțiuni</h2>
+  <div class="scroll-x"><table class="tbl">
+    <tr><th>Când</th><th>Structura</th><th>Exemplu</th></tr>
+    <tr><td>peste puțin timp</td><td><span lang="fr" class="en">aller</span> + infinitiv</td><td><span lang="fr" class="en">Je <b>vais</b> nourrir les singes.</span></td></tr>
+    <tr><td>chiar acum</td><td><span lang="fr" class="en">être en train de</span> + infinitiv</td><td><span lang="fr" class="en">Je <b>suis en train de</b> nourrir les singes.</span></td></tr>
+    <tr><td>de ceva vreme</td><td>prezent + <span lang="fr" class="en">depuis</span></td><td><span lang="fr" class="en">Je travaille ici <b>depuis</b> deux ans.</span></td></tr>
+  </table></div>
+</div></section>
+
+<section id="acum"><div class="wrap">
+  <h2 class="in-view">Chiar acum sau de obicei?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="propozitii"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">Je suis en train manger.</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">Je suis en train <b>de</b> manger.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">Je travaille ici pour deux ans</i> (de doi ani)</span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">Je travaille ici <b>depuis</b> deux ans.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">Je suis en le train de lire.</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">en train de</span>: fără articol.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="fr" class="en">être en train de</span> + infinitiv = chiar acum.</div>
+    <div><span lang="fr" class="en">depuis</span> + prezent = de … (încoace).</div>
+    <div><span lang="fr" class="en">aller</span> + infinitiv = peste puțin.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="animaux-sauvages.html">Mai departe: Les animaux sauvages →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează cuprinsul manualului <a href="https://booklet.ro/carti/mn44/">Limba modernă 2. Limba franceză, clasa a VII-a, Booklet, 2024</a> (Gina Belabed, Claudia Dobre, Diana Ionescu). Textele și exercițiile sunt scrise de noi.</li><li>Larousse: <a href="https://www.larousse.fr/dictionnaires/francais/train">train</a>, <a href="https://www.larousse.fr/dictionnaires/francais/depuis">depuis</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/franceza/parler-experiences.js"></script>
+</body>
+</html>

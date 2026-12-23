@@ -1,5 +1,5 @@
 // Întrebările lecțiilor din unitatea 3
-import { mcq, men, tf, wr, mt } from './bank-fn.js';
+import { mcq, men, tf, wr, mt } from '../bank-fn.js';
 
 export const U3 = {
   'non-stop-traveller': [

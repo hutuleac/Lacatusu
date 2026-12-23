@@ -1,7 +1,7 @@
 // Comun tuturor lecțiilor: bara de progres, secțiunea activă, intrări la scroll,
 // predicții, pași, carduri, misiunea finală și scorurile salvate local.
 import { initFx } from './fx.js';
-import { mark, sameText, isBlank, NOT_TEXT, WRITE_ATTRS } from './text.js';
+import { mark, sameText, isBlank, NOT_TEXT, WRITE_ATTRS, lang, accentOnly, ACCENT_MSG, accentKeys } from './text.js';
 import { parseNum, sameNum, dropUnit, NOT_NUM } from './num.js';
 export { parseNum, sameNum, dropUnit, NOT_NUM };
 // progres separat pe materie: chimie-7 → ia-chimie7, fizica-7 → ia-fizica7
@@ -92,12 +92,12 @@ export function mountQuest(el, lesson, getQuestions) {
       const o = c.t === 'tf' ? ['Adevărat', 'Fals'] : c.o;
       body = `<div class="opts">${o.map((x, j) => `<button class="opt" data-j="${j}"><span class="k">${'ABCDE'[j]}</span><span>${mark(esc(x))}</span></button>`).join('')}</div>`;
     } else if (c.t === 'num') {
-      body = `<div class="row" style="margin-top:14px"><input class="num" type="text" inputmode="decimal" autocomplete="off" aria-label="Răspuns">${c.u ? `<span class="mute">${esc(c.u)}</span>` : ''}<button class="btn" data-go>Verifică</button></div>`;
+      body = `<div class="row" style="margin-top:14px"><input class="num" type="text" inputmode="decimal" autocomplete="off" aria-label="Răspuns">${c.u ? `<span class="mute">${esc(c.u)}</span>` : ''}<button class="btn" data-go>Verifică</button></div>${accentKeys()}`;
     } else if (c.t === 'write') {
-      body = `<div class="row" style="margin-top:14px"><input class="num write" ${WRITE_ATTRS}><button class="btn" data-go>Verifică</button></div>`;
+      body = `<div class="row" style="margin-top:14px"><input class="num write" ${WRITE_ATTRS}><button class="btn" data-go>Verifică</button></div>${accentKeys()}`;
     } else {
       const R = shuffle(c.pairs.map(p => p[1]));
-      body = `<p class="mute" style="margin:0">Apasă un element din stânga, apoi perechea lui din dreapta.</p><div class="match">${c.pairs.map((p, i) => `<button class="tile${c.en || p[0].length > 8 ? '' : ' sym'}" data-l="${i}"${c.en?.includes('l') ? ' lang="en"' : ''}>${esc(p[0])}</button><button class="tile" data-r="${esc(R[i])}"${c.en?.includes('r') ? ' lang="en"' : ''}>${esc(R[i])}</button>`).join('')}</div>`;
+      body = `<p class="mute" style="margin:0">Apasă un element din stânga, apoi perechea lui din dreapta.</p><div class="match">${c.pairs.map((p, i) => `<button class="tile${c.en || p[0].length > 8 ? '' : ' sym'}" data-l="${i}"${c.en?.includes('l') ? ` lang="${lang()}"` : ''}>${esc(p[0])}</button><button class="tile" data-r="${esc(R[i])}"${c.en?.includes('r') ? ` lang="${lang()}"` : ''}>${esc(R[i])}</button>`).join('')}</div>`;
     }
     el.innerHTML = `${locks}<p class="mute" style="margin:0">Lacătul ${qi + 1} din ${Q.length}</p><div class="qtext">${mark(esc(c.q))}</div>${body}<div class="fb" aria-live="polite"></div><button class="btn" data-next hidden style="margin-top:12px">${qi === Q.length - 1 ? 'Vezi rezultatul' : 'Lacătul următor →'}</button>`;
     const fb = $('.fb', el), nx = $('[data-next]', el);
@@ -121,9 +121,10 @@ export function mountQuest(el, lesson, getQuestions) {
       };
       go.onclick = check; inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); check(); } };
     } else if (c.t === 'write') {
-      const inp = $('input', el), go = $('[data-go]', el);
+      const inp = $('input', el), go = $('[data-go]', el); let hint = false;
       const check = () => {
         if (isBlank(inp.value)) { fb.className = 'fb'; fb.textContent = NOT_TEXT; return; }
+        if (!hint && accentOnly(inp.value, c.a)) { hint = true; fb.className = 'fb'; fb.textContent = ACCENT_MSG + ' Mai ai o încercare.'; return; }
         inp.disabled = go.disabled = true; const ok = sameText(inp.value, c.a); done(ok);
         if (!ok) fb.insertAdjacentHTML('beforeend', mark(` Răspuns: *${esc(c.a[0])}*`));
       };

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Je m'informe : le chic à la française · Franceză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de franceză, clasa a VII-a: text de citit despre marile magazine din Paris, Printemps și Galeries Lafayette, Chanel, Dior, Saint Laurent, cu ordine cronologică și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Franceză 7 <span class="crumb">/ Marile magazine</span></a>
+  <nav aria-label="Secțiuni"><a href="#cuvinte">Cuvinte</a><a href="#citeste">Textul</a><a href="#cronologie">Cronologia</a><a href="#propozitii">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Un magazin cu cupolă ca de catedrală: ce sunt „les grands magasins” din Paris?</h1>
+      <p class="lead">Pe același bulevard din Paris stau, unul lângă altul, două magazine de peste o sută de ani. Oamenii intră acolo și fără să cumpere nimic. Citește de ce.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Cronologie: Printemps 1865, Galeries Lafayette 1893, cupola 1912"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Ce atrage în decembrie mulțimi de copii în fața marilor magazine din Paris?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span><span>vitrinele animate</span></button>
+      <button class="opt" data-ok="0"><span class="k">B</span><span>reducerile de 90%</span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span>un concert pe acoperiș</span></button>
+    </div>
+    <div class="reveal"><div><p><b>A.</b> <span lang="fr" class="en">Les vitrines animées</span>: păpuși și automate care se mișcă în spatele geamului.</p></div></div>
+  </div>
+</div></section>
+
+<section id="cuvinte"><div class="wrap">
+  <h2 class="in-view">Cuvintele de care ai nevoie</h2>
+  <div id="carti"></div>
+</div></section>
+
+<section id="citeste"><div class="wrap">
+  <h2 class="in-view">Deux magasins, un boulevard</h2>
+  <p>Citește o dată tot, apoi <b>atinge propoziția</b> care răspunde la întrebare.</p>
+  <div class="readlab">
+   <div class="read" id="text">
+    <p lang="fr"><span class="s">À Paris, sur le boulevard Haussmann, il y a deux grands magasins très célèbres.</span> <span class="s">Le Printemps est le plus ancien : il ouvre en 1865.</span> <span class="s">Les Galeries Lafayette commencent en 1893, dans une petite <span class="term" tabindex="0" data-tip="magazin de ață, nasturi și panglici">mercerie</span>.</span></p>
+    <p lang="fr"><span class="s">Aujourd'hui, les Galeries Lafayette sont immenses.</span> <span class="s">Les touristes lèvent les yeux pour admirer la <span class="term" tabindex="0" data-tip="cupolă">coupole</span> de verre, qui date de 1912.</span></p>
+    <p lang="fr"><span class="s">En décembre, les vitrines sont animées.</span> <span class="s">Des <span class="term" tabindex="0" data-tip="păpuși">poupées</span> et des automates racontent de petites histoires, et les enfants collent leur nez à la vitre.</span></p>
+    <p lang="fr"><span class="s">Paris est aussi la ville des grands <span class="term" tabindex="0" data-tip="creatori de modă">couturiers</span>.</span> <span class="s">En 1926, Coco Chanel présente sa petite robe noire.</span> <span class="s">En 1947, Christian Dior crée le New Look : une taille fine et une jupe très large.</span> <span class="s">En 1966, Yves Saint Laurent dessine un <span class="term" tabindex="0" data-tip="costum de seară">smoking</span> pour les femmes.</span></p>
+   </div>
+   <div class="ask-box" id="dovezi"></div>
+  </div>
+</div></section>
+
+<section id="cronologie"><div class="wrap">
+  <h2 class="in-view">Pune în ordine</h2>
+  <p>De la cel mai vechi la cel mai nou.</p>
+  <div id="ordine2" style="margin-top:18px"></div>
+</div></section>
+
+<section id="propozitii"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">en 1926, Chanel a présente</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">Chanel présente</span>: în textele de istorie, franceza folosește des prezentul.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><span lang="fr" class="en">un magasin</span> = o magazie</span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">un magasin</span> = un magazin. Revista e <span lang="fr" class="en">un magazine</span>.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">le plus vieux que</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">le plus ancien <b>de</b></span>: superlativul cere <span lang="fr" class="en">de</span>.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="fr" class="en">Le Printemps</span>: 1865. <span lang="fr" class="en">Les Galeries Lafayette</span>: 1893.</div>
+    <div>Cupola din 1912, vitrinele animate din decembrie.</div>
+    <div>Chanel 1926, Dior 1947, Saint Laurent 1966.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="defile-de-mode.html">Mai departe: Projet : le défilé de mode →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează cuprinsul manualului <a href="https://booklet.ro/carti/mn44/">Limba modernă 2. Limba franceză, clasa a VII-a, Booklet, 2024</a> (Gina Belabed, Claudia Dobre, Diana Ionescu). Textele și exercițiile sunt scrise de noi.</li><li><a href="https://haussmann.galerieslafayette.com/en/culture-and-heritage/">Galeries Lafayette Haussmann, istoria magazinului</a>.</li><li><a href="https://groupe-printemps.com/en/160-years-history">Grupul Printemps, 160 de ani de istorie</a>.</li><li><a href="https://www.dior.com/en_sg/one/the-new-look">Dior, The New Look</a>.</li><li>Wikipedia: <a href="https://fr.wikipedia.org/wiki/Petite_robe_noire">Petite robe noire</a>, <a href="https://fr.wikipedia.org/wiki/Le_Smoking">Le Smoking</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/franceza/grands-magasins.js"></script>
+</body>
+</html>

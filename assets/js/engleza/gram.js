@@ -1,4 +1,6 @@
 // Reguli de gramatică și ore, calculate: a/an, pluralul, persoana a III-a, ora în cuvinte, verificarea emailului.
+import { words, checkText } from '../text.js';
+export { words, checkText };
 // a/an ține de sunet, nu de literă
 const VOC = /^(hour|honest|honour|heir|[aeio]|u(?!ni(?!m|n)|s[eu]|k))/i;
 export const an = w => (VOC.test(w) && !/^(one|once|eu)/i.test(w) ? 'an ' : 'a ') + w;
@@ -12,7 +14,6 @@ const M = { 5: 'five', 10: 'ten', 15: 'a quarter', 20: 'twenty', 25: 'twenty-fiv
 export const clock = (h, m) => m === 0 ? `${N[h % 12]} o'clock` : m <= 30 ? `${M[m]} past ${N[h % 12]}` : `${M[60 - m]} to ${N[(h + 1) % 12]}`;
 // perioada dintre luna de început și acum
 export const span = n => n === 1 ? 'for a month' : `for ${N[n]} months`;
-export const words = t => (t.match(/[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu) || []).length;
 // ce are și ce nu are încă un email către un prieten: [cerință, îndeplinită?]
 export const checkEmail = t => [
   ['Salutul: *Hi …* / *Hello …* / *Dear …*', /^\s*(hi|hello|hey|dear)\b/i.test(t)],
@@ -44,8 +45,6 @@ export const checkAdvice = t => {
     [`Între 80 și 120 de cuvinte (acum: ${n})`, n >= 80 && n <= 120],
   ];
 };
-// listă generică pentru textele scrise: R = [[cerință, regex], ...], plus numărul de cuvinte
-export const checkText = (t, R, lo, hi) => [...R.map(([c, r]) => [c, r.test(t)]), [`Între ${lo} și ${hi} de cuvinte (acum: ${words(t)})`, words(t) >= lo && words(t) <= hi]];
 // have to: s = subiectul, f = 0 afirmativ, 1 negativ, 2 întrebare
 export const haveTo = (s, f, rest) => {
   const he = /^(he|she|it|my \w+[^s])$/i.test(s), S = s[0].toUpperCase() + s.slice(1), low = s === 'I' ? s : s[0].toLowerCase() + s.slice(1);

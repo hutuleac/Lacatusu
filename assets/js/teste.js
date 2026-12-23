@@ -1,10 +1,10 @@
 // Teste recapitulative cu notă: 5 subiecte, punctaj parțial la completare și asociere, 1 punct din oficiu.
-import { mark, dot, sameText, WRITE_ATTRS } from './text.js';
+import { mark, dot, sameText, WRITE_ATTRS, lang, setLang, accentOnly, accentKeys } from './text.js';
 import { initSay } from './say.js';
 import { initPage, loadProgress, KEY, $, $$, esc, shuffle, parseNum, sameNum, dropUnit, NOT_NUM } from './common.js';
 initPage();
 const root = $('#tests'), U = root.dataset.u;
-if (root.dataset.say) initSay(root.dataset.say);
+if (root.dataset.say) { setLang(root.dataset.say); initSay(root.dataset.say); }
 const { TESTE } = await import(`../data/${root.dataset.dir || ''}teste-${U}.js`);
 const slug = `teste-${U}`;
 const LESSON = { laboratorul: 'Laboratorul', substante: 'Substanțe', fenomene: 'Fenomene', amestecuri: 'Amestecuri', separare: 'Separarea', aerul: 'Aerul', apa: 'Apa', solul: 'Solul', solutii: 'Soluții', concentratia: 'Concentrația', atomul: 'Atomul', izotopi: 'Izotopi', invelisul: 'Învelișul de electroni', tabelul: 'Tabelul periodic', metalele: 'Metale', nemetalele: 'Nemetale', 'compusii-ionici': 'Compuși ionici', moleculele: 'Molecule', valenta: 'Valența', formulele: 'Formule', 'masa-molara': 'Masa molară', calcule: 'Calcule', 'ioni-molecule': 'Recapitulare' };
@@ -25,8 +25,8 @@ function body(q, id) {
   if (q.t === 'mcq') return `<div class="opts">${q.o.map((o, j) => `<button class="opt" data-j="${j}"><span class="k">${'abcd'[j]}</span><span>${mark(esc(o))}</span></button>`).join('')}</div>`;
   if (q.t === 'tf') return `<div class="row"><button class="opt" data-j="0" style="flex:1"><span class="k">A</span>adevărat</button><button class="opt" data-j="1" style="flex:1"><span class="k">F</span>fals</button></div>`;
   if (q.t === 'num') return `<div class="row"><input class="num" type="text" inputmode="decimal" autocomplete="off" aria-label="Răspuns">${q.u ? `<span class="mute">${esc(q.u)}</span>` : ''}</div>`;
-  if (q.t === 'write') return `<div class="row"><input class="num write" ${WRITE_ATTRS}></div>`;
-  const en = k => q.en?.includes(k) ? ' lang="en"' : '';
+  if (q.t === 'write') return `<div class="row"><input class="num write" ${WRITE_ATTRS}></div>${accentKeys()}`;
+  const en = k => q.en?.includes(k) ? ` lang="${lang()}"` : '';
   if (q.t === 'fill') {
     let k = 0; const txt = mark(esc(q.q)).replace(/___/g, () => `<button class="blank" data-b="${k++}" aria-label="Spațiul ${k}">…</button>`);
     return `<p class="qtext" style="font-weight:400"${en('l')}>${txt}</p><p class="mute" style="font-size:15px;margin:0 0 6px">Apasă un spațiu, apoi cuvântul potrivit.</p><div class="picker">${shuffle(q.o).map(o => `<button class="chip"${en('l')} data-w="${esc(o)}">${esc(o)}</button>`).join('')}</div>`;
@@ -74,7 +74,7 @@ function finish() {
       f = sameNum(inp.value, q.a, q.tol, q.u) ? 1 : 0; note = `Răspuns: ${String(q.a).replace('.', ',')}${q.u ? ' ' + q.u : ''}.`;
     } else if (q.t === 'write') {
       const inp = $('input', el); inp.disabled = true;
-      f = sameText(inp.value, q.a) ? 1 : 0; note = `Răspuns: *${q.a[0]}*${dot(q.a[0])}`;
+      f = sameText(inp.value, q.a) ? 1 : accentOnly(inp.value, q.a) ? .5 : 0; note = `${f === .5 ? 'Verifică accentele. ' : ''}Răspuns: *${q.a[0]}*${dot(q.a[0])}`;
     } else if (q.t === 'fill') {
       const bl = $$('.blank', el); let ok = 0;
       bl.forEach((b, k) => { const r = b.dataset.v === q.a[k]; ok += r; b.classList.add(r ? 'good' : 'bad'); b.disabled = true; });

@@ -1,5 +1,5 @@
 // Întrebările lecțiilor din unitatea 7
-import { mcq, men, tf, wr, mt } from './bank-fn.js';
+import { mcq, men, tf, wr, mt } from '../bank-fn.js';
 
 export const U7 = {
   'changing-bodies': [

@@ -1,4 +1,4 @@
-"""Partea comună a generatoarelor de teste (istorie, matematică, engleză): construiește 10 teste din băncile A–E și scrie assets/data/<materie>/teste-uN.js."""
+"""Partea comună a generatoarelor de teste (istorie, matematică, engleză, franceză): construiește 10 teste din băncile A–E și scrie assets/data/<materie>/teste-uN.js."""
 import json
 from pathlib import Path
 
@@ -15,7 +15,7 @@ def scrie(n, titlu, L, A, B, C, D, E_, materie="istorie", pre="is"):
         if x[0] == "t": _, l, t, o, a, e = x; q[f"{p}e{i+1:02}"] = {"t": "mcq", "q": t, "o": o, "a": a, "e": e, "lectie": l}
         elif x[0] == "w": _, l, t, a, e = x; q[f"{p}e{i+1:02}"] = {"t": "write", "q": t, "a": a, "e": e, "lectie": l}
         else: _, l, t, a, u, e = x; q[f"{p}e{i+1:02}"] = {"t": "num", "q": t, "a": round(a, 4), "u": u, "tol": 0.05 if a > 0.1 else 0.0015, "e": e, "lectie": l}
-    if materie == "engleza":
+    if materie in ("engleza", "franceza"):
         for v in q.values():
             if v["t"] == "fill": v["en"] = "l"
         for i, v in enumerate(v for v in q.values() if v["t"] == "mcq"):  # răspunsul corect nu stă mereu pe aceeași literă

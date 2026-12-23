@@ -1,8 +1,8 @@
 # Învață altfel · clasa a VII-a
 
-Lecții interactive de chimie, fizică, biologie, istorie, matematică și engleză pentru clasa a VII-a (12–13 ani), după programa școlară. Fiecare lecție are o animație în pași, laboratoare, jocuri, probleme pas cu pas și o misiune finală. Fiecare unitate are 10 teste recapitulative care dau notă ca la școală.
+Lecții interactive de chimie, fizică, biologie, istorie, matematică, engleză și franceză pentru clasa a VII-a (12–13 ani), după programa școlară. Fiecare lecție are o animație în pași, laboratoare, jocuri, probleme pas cu pas și o misiune finală. Fiecare unitate are 10 teste recapitulative care dau notă ca la școală.
 
-**Online:** https://hutuleac.github.io/Lacatusu/ (index comun), [Chimie 7](https://hutuleac.github.io/Lacatusu/chimie-7/), [Fizică 7](https://hutuleac.github.io/Lacatusu/fizica-7/), [Biologie 7](https://hutuleac.github.io/Lacatusu/biologie-7/), [Istorie 7](https://hutuleac.github.io/Lacatusu/istorie-7/), [Matematică 7](https://hutuleac.github.io/Lacatusu/matematica-7/), [Engleză 7](https://hutuleac.github.io/Lacatusu/engleza-7/)
+**Online:** https://hutuleac.github.io/Lacatusu/ (index comun), [Chimie 7](https://hutuleac.github.io/Lacatusu/chimie-7/), [Fizică 7](https://hutuleac.github.io/Lacatusu/fizica-7/), [Biologie 7](https://hutuleac.github.io/Lacatusu/biologie-7/), [Istorie 7](https://hutuleac.github.io/Lacatusu/istorie-7/), [Matematică 7](https://hutuleac.github.io/Lacatusu/matematica-7/), [Engleză 7](https://hutuleac.github.io/Lacatusu/engleza-7/), [Franceză 7](https://hutuleac.github.io/Lacatusu/franceza-7/)
 
 ## Chimie 7
 
@@ -54,6 +54,10 @@ Toate cele patru unități, după programa din 2017 (clasa a VII-a = secolul XX)
 ## Matematică 7
 
 Șapte unități, după programa din 2017. Toate sunt gata: U1 Numere reale, U2 Ecuații și sisteme, U3 Organizarea datelor, U4 Patrulaterul, U5 Cercul, U6 Asemănarea, U7 Relații metrice, fiecare cu recapitulare și 10 teste. Figurile pe care le tragi folosesc JSXGraph (`"jsxgraph": true`, încărcat prin `assets/js/matematica/libs.js`, cu rezervă), iar formulele pot folosi KaTeX (`"katex": true`). Toată geometria se calculează în `assets/js/matematica/geom.js`, cu teste în `tests/geom.test.mjs`; cercul, în `cerc.js`; ecuațiile, în `alg.js`; datele, în `date.js`; asemănarea, în `asem.js`; relațiile metrice, în `metric.js`, toate cu teste în `tests/`. Lecțiile U4 și U5, banca de întrebări și testele U4 și U5 sunt preluate de pe site-ul vechi (lacatusu.com/invata-altfel/matematica-7/).
+
+## Franceză 7
+
+Opt unități, în ordinea manualului Booklet 2024 (limba modernă 2). Uneltele comune cu engleza sunt în `assets/js/limba.js`, iar gramatica se calculează în `assets/js/franceza/gram.js`, cu teste în `tests/franceza.test.mjs`. Testele cu notă se generează cu `tools/teste/teste_fr_uN.py`.
 
 ## Cum lucrezi
 

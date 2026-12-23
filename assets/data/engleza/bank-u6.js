@@ -1,5 +1,5 @@
 // Întrebările lecțiilor din unitatea 6
-import { mcq, men, tf, wr, mt } from './bank-fn.js';
+import { mcq, men, tf, wr, mt } from '../bank-fn.js';
 
 export const U6 = {
   'singer-songwriter': [

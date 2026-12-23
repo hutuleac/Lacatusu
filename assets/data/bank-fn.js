@@ -1,4 +1,4 @@
-// Constructorii de întrebări, comuni băncilor de engleză
+// Constructorii de întrebări, comuni băncilor de limbi străine
 // Răspunsul corect se mută pe un loc dat de numărul din id, ca să nu stea mereu pe B; șirurile de numere rămân în ordine
 export const mcq = (id, q, o, a, e) => {
   if (o.every(x => /^\W*\d/.test(x))) return { id, t: 'mcq', q, o, a, e };

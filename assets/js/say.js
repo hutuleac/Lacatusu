@@ -2,9 +2,10 @@
 // Fără voce în limba cerută, body nu primește clasa „has-voice” și textul rămâne doar de citit.
 const synth = window.speechSynthesis;
 let voice = null, LG = 'en';
+const TARA = { en: /^en[-_]gb/i, fr: /^fr[-_]fr/i }, GLUME = /^(eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley)\b/i; // accentul preferat; vocile de joacă din macOS
 const pick = () => {
-  const v = synth.getVoices().filter(x => x.lang.toLowerCase().startsWith(LG));
-  return v.find(x => /^en[-_]gb/i.test(x.lang) && /google|natural|premium|enhanced/i.test(x.name)) || v.find(x => /^en[-_]gb/i.test(x.lang)) || v[0] || null;
+  const all = synth.getVoices().filter(x => x.lang.toLowerCase().startsWith(LG)), bune = all.filter(x => !GLUME.test(x.name)), v = bune.length ? bune : all, tara = x => TARA[LG].test(x.lang);
+  return v.find(x => tara(x) && /google|natural|premium|enhanced/i.test(x.name)) || v.find(tara) || v[0] || null;
 };
 export const hasVoice = () => !!voice;
 export function say(t) {

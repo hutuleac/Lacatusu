@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 const ROOT = new URL('../', import.meta.url);
-const SUBJ = { '': 'chimie-7', 'fizica/': 'fizica-7', 'biologie/': 'biologie-7', 'istorie/': 'istorie-7', 'matematica/': 'matematica-7', 'engleza/': 'engleza-7' };
+const SUBJ = { '': 'chimie-7', 'fizica/': 'fizica-7', 'biologie/': 'biologie-7', 'istorie/': 'istorie-7', 'matematica/': 'matematica-7', 'engleza/': 'engleza-7', 'franceza/': 'franceza-7' };
 const dup = a => new Set(a).size !== a.length;
 // ce e greșit la o întrebare; listă goală = totul e bine
 function faults(q, inTest) {

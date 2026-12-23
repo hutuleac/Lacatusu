@@ -11,7 +11,7 @@ mountSort($('#sort'), {
   items: [['le cinéma', 'm', 'au cinéma'], ['le marché', 'm', 'au marché'], ['la poste', 'f', 'à la poste'], ['la plage', 'f', 'à la plage'], ["l'hôpital", 'l', "à l'hôpital"], ["l'aéroport", 'l', "à l'aéroport"], ['les Galeries', 'p', 'aux Galeries'], ['les enfants', 'p', 'aux enfants']],
 });
 mountOrder($('#ordine'), [
-  { ro: 'Merg la muzeu cu clasa.', w: ['Je vais', 'au', 'musée', 'avec ma classe'], x: ['à le'], e: '*à + le = au*' },
+  { ro: 'Merg la muzeu cu clasa.', w: ['Je vais', 'au', 'musée', 'avec ma classe'], ok: ['je vais avec ma classe au musée'], x: ['à le'], e: '*à + le = au*' },
   { ro: 'Hotelul e lângă pod.', w: ["L'hôtel", 'est', 'près', 'du pont'], x: ['de le pont'], e: '*de + le = du*' },
 ]);
 mountWrite($('#scrieQ'), [

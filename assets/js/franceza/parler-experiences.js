@@ -16,7 +16,7 @@ mountOrder($('#ordine'), [
 ]);
 mountWrite($('#scrieQ'), [
   ['Completează cu un cuvânt: *Je suis en … de lire.*', ['train', 'Je suis en train de lire'], 'Fără nicio gară.'],
-  ['Completează cu un cuvânt: *Elle habite ici … 2020.*', ['depuis', 'Elle habite ici depuis 2020'], '„Din 2020 încoace”.'],
+  ['Completează cu un cuvânt: *Elle habite ici … 2020.* („din 2020 încoace”)', ['depuis', 'Elle habite ici depuis 2020'], '„Din 2020 încoace”.'],
   ['*Nous … (être) en train de jouer.*', ['sommes', 'Nous sommes en train de jouer'], '*nous sommes*'],
 ]);
 quest();

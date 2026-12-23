@@ -29,11 +29,11 @@ B = [
  ("milieux-naturels", "*La forêt* este pădurea.", True, "Cu accent circumflex."),
 ]
 C = [
- ("pronoms-indefinis", "Il y a ___ à la porte ? Non, il n'y a ___. Et dans la boîte ? Elle est vide : il n'y a ___.", ["quelqu'un", "personne", "rien"], ["quelqu'un", "personne", "rien", "quelque chose", "pas"], "Persoană, nimeni, nimic."),
+ ("pronoms-indefinis", "Il y a ___ à la porte ? Non, il n'y a ___. Et dans la boîte ? Elle est vide : il n'y a ___.", ["quelqu'un", "personne", "rien"], ["quelqu'un", "personne", "rien", "aucun", "pas"], "Persoană, nimeni, nimic."),
  ("verbe-savoir", "Je ___ nager, mes frères ___ skier et nous ___ tous faire du vélo.", ["sais", "savent", "savons"], ["sais", "savent", "savons", "sait", "savez"], "*je, ils, nous*"),
- ("milieux-naturels", "Le lion vit dans la ___, la baleine dans l'___ et l'ours blanc sur la ___.", ["savane", "océan", "banquise"], ["savane", "océan", "banquise", "forêt", "rivière"], "Fiecare la casa lui."),
+ ("milieux-naturels", "Le lion vit dans la ___, la baleine dans l'___ et l'ours blanc sur la ___.", ["savane", "océan", "banquise"], ["savane", "océan", "banquise", "désert", "rivière"], "Fiecare la casa lui."),
  ("pronom-quoi", "À ___ joues-tu ? — Aux échecs. Avec ___ ? — Avec ma sœur. ___ gagnes-tu ? — Un livre !", ["quoi", "qui", "Que"], ["quoi", "qui", "Que", "où", "quel"], "Lucru, persoană, înaintea verbului."),
- ("parler-experiences", "Chut ! Le lion est en ___ de dormir. Il est là ___ dix ans. Ce soir, il ___ manger.", ["train", "depuis", "va"], ["train", "depuis", "va", "pour", "aller"], "Acum, de când, în curând."),
+ ("parler-experiences", "Chut ! Le lion est en ___ de dormir. Il est là ___ dix ans. Ce soir, il ___ manger.", ["train", "depuis", "va"], ["train", "depuis", "va", "sur", "aller"], "Acum, de când, în curând."),
 ]
 D = [
  ("animaux-sauvages", "Potrivește animalul cu traducerea.", ["l'écureuil", "le singe", "le hibou"], ["veverița", "maimuța", "bufnița"], ["maimuța", "bufnița", "veverița", "ursul"], "În franceză", "În română", "Ursul: *l'ours*.", "l"),

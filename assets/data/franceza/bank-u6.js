@@ -15,7 +15,7 @@ export const U6 = {
   'parler-experiences': [
     mcq('ex1', '*Elle est en train de lire* înseamnă:', ['Citește în tren.', 'Tocmai citește.', 'A citit.', 'Citește des.'], 1, 'Chiar acum.'),
     men('ex2', 'Completează: *Ils sont en train … dormir.*', ['à', 'de', 'en', 'pour'], 1, '*en train de*'),
-    men('ex3', 'Completează: *J\'habite ici … cinq ans.*', ['pour', 'depuis', 'pendant que', 'en'], 1, 'Și acum locuiești acolo.'),
+    men('ex3', 'Completează: *J\'habite ici … cinq ans.* („de cinci ani”)', ['pour', 'depuis', 'pendant que', 'en'], 1, 'Și acum locuiești acolo.'),
     men('ex4', 'Care arată o acțiune viitoare?', ['Je mange.', 'Je suis en train de manger.', 'Je vais manger.', 'Je mange souvent.'], 2, '*aller* + infinitiv'),
     men('ex5', 'Completează: *Tu … en train de jouer ?*', ['as', 'es', 'vas', 'fais'], 1, '*être en train de*'),
     tf('ex6', '*Je suis en train d\'écrire* este corect.', true, '*de* → *d\'* înaintea vocalei.'),

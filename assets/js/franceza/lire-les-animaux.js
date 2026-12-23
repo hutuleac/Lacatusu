@@ -14,7 +14,7 @@ mountSort($('#sort'), {
   items: [['Les loups viennent d\'Italie.', 'v', "ils viennent d'Italie, à pied"], ['On a apporté les loups en camion.', 'f', 'Personne ne les a apportés.'], ['Le nombre de loups augmente.', 'v', 'leur nombre augmente'], ['Les bergers sont contents.', 'f', 'inquiets pour leurs moutons'], ['Le lynx chasse le jour.', 'f', 'chasse la nuit'], ['Le lynx a des oreilles pointues.', 'v', 'des oreilles pointues'], ['Un lynx pèse vingt kilos.', 'n', 'Greutatea nu apare.']],
 });
 mountOrder($('#ordine'), [
-  { ro: 'Sunt aproximativ o sută de lupi.', w: ['Il y a', 'environ', 'cent', 'loups'], x: ['de'], e: '*environ* + număr, fără *de*.' },
+  { ro: 'Sunt aproximativ o sută de lupi.', w: ['Il y a', 'environ', 'cent', 'loups'], ok: ['il y a cent loups environ'], x: ['de'], e: '*environ* + număr, fără *de*.' },
   { ro: 'Râsul vânează noaptea.', w: ['Le lynx', 'chasse', 'la nuit'], x: ['dans'], e: '*la nuit*, fără prepoziție.' },
 ]);
 mountWrite($('#scrieQ'), [

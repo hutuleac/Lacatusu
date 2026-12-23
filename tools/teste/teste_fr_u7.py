@@ -29,10 +29,10 @@ B = [
  ("chez-mes-grands-parents", "Se spune *aider à quelqu'un*.", False, "*aider quelqu'un*, fără *à*."),
 ]
 C = [
- ("passe-compose", "Hier, j'ai ___ une glace, tu as ___ un film et il a ___ ses devoirs.", ["mangé", "vu", "fait"], ["mangé", "vu", "fait", "manger", "voir"], "*manger, voir, faire*"),
+ ("passe-compose", "Hier, j'ai ___ dix heures, tu as ___ un jus et il a ___ ses devoirs.", ["dormi", "bu", "fait"], ["dormi", "bu", "fait", "dormir", "boire"], "*dormir, boire, faire*"),
  ("verbe-dire", "Je ___ bonjour, vous ___ merci et ils ___ au revoir.", ["dis", "dites", "disent"], ["dis", "dites", "disent", "dit", "disez"], "*je, vous, ils*"),
- ("raconter-au-passe", "___, j'ai joué dehors. ___, il pleut et je reste ici. ___, je jouerai encore.", ["Hier", "Aujourd'hui", "Demain"], ["Hier", "Aujourd'hui", "Demain", "Il y a", "Puis"], "Trecut, prezent, viitor."),
- ("animaux-ferme", "La ___ donne du lait, la ___ pond des œufs et le ___ garde la maison.", ["vache", "poule", "chien"], ["vache", "poule", "chien", "mouton", "jument"], "Fiecare cu treaba lui."),
+ ("raconter-au-passe", "___, j'ai joué dehors. ___, il pleut et je reste ici. ___, je jouerai encore.", ["Hier", "Aujourd'hui", "Demain"], ["Hier", "Aujourd'hui", "Demain", "Il y a", "Dans"], "Trecut, prezent, viitor."),
+ ("animaux-ferme", "La ___ donne du lait, la ___ pond des œufs et le ___ garde la maison.", ["vache", "poule", "chien"], ["vache", "poule", "chien", "mouton", "coq"], "Fiecare cu treaba lui."),
  ("passe-compose", "Nous ___ attendu le bus, mais il n'___ pas roulé. Alors, j'___ appelé papa.", ["avons", "a", "ai"], ["avons", "a", "ai", "ont", "est"], "*avoir* conjugat."),
 ]
 D = [

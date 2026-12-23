@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projet : une vidéo sur mon appli préférée · Franceză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de franceză, clasa a VII-a: cum prezinți o aplicație în franceză, elle sert à, elle permet de, avantaj și dezavantaj, cu model, ordine, sortare și verificare automată.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Franceză 7 <span class="crumb">/ Proiect: aplicația mea</span></a>
+  <nav aria-label="Secțiuni"><a href="#model">Modelul</a><a href="#argumente">Plus și minus</a><a href="#ordinea-textului">Ordinea</a><a href="#scrie">Prezentarea ta</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Un telefon și aplicația ta preferată: poți face un clip în franceză?</h1>
+      <p class="lead">Un clip bun răspunde la patru întrebări: <b>ce e, la ce folosește, de ce îți place, ce nu e grozav</b>. Un minut, două ajung.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Prezentarea unei aplicații: le nom, elle sert à, j'aime parce que, un défaut"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Cum spui „Aplicația servește la învățarea limbilor”?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span><span><span lang="fr" class="en">Elle sert à apprendre des langues.</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">B</span><span><span lang="fr" class="en">Elle sert de apprendre des langues.</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span><span lang="fr" class="en">Elle sert pour à langues.</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>A.</b> <span lang="fr" class="en">servir <b>à</b></span> + infinitiv. La fel de util: <span lang="fr" class="en">elle permet <b>de</b></span> + infinitiv.</p></div></div>
+  </div>
+</div></section>
+
+<section id="model"><div class="wrap">
+  <h2 class="in-view">Un model</h2>
+  <div class="panel read" lang="fr" id="modelText">
+    <p>Salut à tous ! Aujourd'hui, je vais vous présenter mon appli préférée : une appli pour reconnaître les plantes.</p>
+    <p>Elle sert à trouver le nom d'une fleur ou d'un arbre. Tu prends une photo et l'appli te donne la réponse.</p>
+    <p>Je l'aime parce qu'elle est gratuite et très facile à utiliser. Elle permet aussi de garder une collection de photos.</p>
+    <p>Il y a un petit défaut : elle ne marche pas sans Internet.</p>
+    <p>Et vous, quelle est votre appli préférée ? À bientôt !</p>
+  </div>
+</div></section>
+
+<section id="argumente"><div class="wrap">
+  <h2 class="in-view">Un avantage sau un défaut?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="ordinea-textului"><div class="wrap">
+  <h2 class="in-view">Pune prezentarea în ordine</h2>
+  <div id="ordine"></div>
+</div></section>
+
+<section id="scrie"><div class="wrap">
+  <h2 class="in-view">Prezentarea ta</h2>
+  <p>Prezintă o aplicație în 50–100 de cuvinte. Dacă filmezi, nu arăta date personale. Lista se bifează singură.</p>
+  <textarea id="draft" lang="fr" rows="11" spellcheck="false" autocapitalize="sentences" aria-label="Textul tău" placeholder="Salut à tous ! …"></textarea>
+  <ul id="lista" class="checks" aria-live="polite"></ul>
+  <p class="note">Lista verifică dacă ai toate părțile, nu și gramatica. Textul rămâne doar pe acest dispozitiv, în browserul tău.</p>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">Elle permet à écouter.</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">Elle permet <b>d'</b>écouter.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">une application facile de utiliser</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">facile <b>à</b> utiliser</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><span lang="fr" class="en">gratuit</span> la feminin: <i lang="fr">gratuit</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">gratui<b>te</b></span>: <span lang="fr" class="en">une appli gratuite</span></span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="fr" class="en">Elle sert à… Elle permet de…</span></div>
+    <div><span lang="fr" class="en">Je l'aime parce qu'elle est…</span></div>
+    <div>Un clip cinstit spune și un <span lang="fr" class="en">défaut</span>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="accro-a-mon-portable.html">Mai departe: Recapitulare : Accro à mon portable →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează cuprinsul manualului <a href="https://booklet.ro/carti/mn44/">Limba modernă 2. Limba franceză, clasa a VII-a, Booklet, 2024</a> (Gina Belabed, Claudia Dobre, Diana Ionescu). Textele și exercițiile sunt scrise de noi.</li><li>Modelul e scris pentru această lecție.</li></ul></div></footer>
+<script type="module" src="../assets/js/franceza/mon-appli-video.js"></script>
+</body>
+</html>

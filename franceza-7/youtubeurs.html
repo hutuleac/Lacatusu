@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Je m'informe : les youtubeurs des ados · Franceză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de franceză, clasa a VII-a: text de citit despre cum se informează adolescenții francezi, un sondaj din 2022, YouTube, sfaturi pentru verificarea informației, cu procente și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Franceză 7 <span class="crumb">/ Youtuberii preferați</span></a>
+  <nav aria-label="Secțiuni"><a href="#cuvinte">Cuvinte</a><a href="#citeste">Textul</a><a href="#procente">Procente</a><a href="#propozitii">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>De unde află știrile un adolescent francez?</h1>
+      <p class="lead">Un sondaj din 2022 a întrebat o mie de adolescenți francezi. Răspunsul: mai des dintr-un <b>videoclip</b> decât de la televizor. Citește cifrele, apoi întreabă-te de unde știi tu ce știi.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Sondajul CSA 2022: 84% preferă videoclipurile, 22% Squeezie, 17% Michou, 9% Cyprien"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Câți dintre adolescenții francezi întrebați în 2022 preferă videoclipurile ca să se informeze?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span>24%</span></button>
+      <button class="opt" data-ok="0"><span class="k">B</span><span>54%</span></button>
+      <button class="opt" data-ok="1"><span class="k">C</span><span>84%</span></button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> Sondajul institutului CSA, pe 1003 adolescenți de 13–17 ani, în octombrie 2022.</p></div></div>
+  </div>
+</div></section>
+
+<section id="cuvinte"><div class="wrap">
+  <h2 class="in-view">Cuvintele de care ai nevoie</h2>
+  <div id="carti"></div>
+</div></section>
+
+<section id="citeste"><div class="wrap">
+  <h2 class="in-view">S'informer en vidéo</h2>
+  <p>Citește o dată tot, apoi <b>atinge propoziția</b> care răspunde la întrebare.</p>
+  <div class="readlab">
+   <div class="read" id="text">
+    <p lang="fr"><span class="s">En octobre 2022, un institut français pose des questions à 1 003 adolescents de 13 à 17 ans.</span> <span class="s">Comment est-ce qu'ils s'informent ?</span> <span class="s">Pour 84 % d'entre eux, la vidéo est le format préféré.</span></p>
+    <p lang="fr"><span class="s">Certains citent même des <span class="term" tabindex="0" data-tip="creatori de clipuri pe YouTube">youtubeurs</span> comme source d'information.</span> <span class="s">Squeezie arrive en tête avec 22 %, devant Michou et Cyprien.</span> <span class="s">Pourtant, ces créateurs font surtout des vidéos d'humour et de jeux.</span></p>
+    <p lang="fr"><span class="s">Une vidéo est rapide et amusante.</span> <span class="s">Mais elle peut aussi être fausse, et l'<span class="term" tabindex="0" data-tip="programul care alege ce vezi">algorithme</span> te montre surtout ce que tu aimes déjà.</span></p>
+    <p lang="fr"><span class="s">Alors, avant de partager, pose trois questions.</span> <span class="s">Qui parle ?</span> <span class="s">D'où vient l'information ?</span> <span class="s">Est-ce qu'une autre source dit la même chose ?</span></p>
+   </div>
+   <div class="ask-box" id="dovezi"></div>
+  </div>
+</div></section>
+
+<section id="procente"><div class="wrap">
+  <h2 class="in-view">Citește procentele</h2>
+  <p class="lead in-view">Alege o cifră din sondaj și află cum o spui.</p>
+  <div id="lab"></div>
+</div></section>
+
+<section id="propozitii"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">84 % d'eux</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">84 % d'<b>entre</b> eux</span> = 84% dintre ei.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><span lang="fr" class="en">actuellement</span> = de fapt</span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">actuellement</span> = în prezent. De fapt = <span lang="fr" class="en">en fait</span>.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">une information vraie parce que populaire</i></span></div><div class="b"><small>Corect</small><span>Popular nu înseamnă adevărat. Caută a doua sursă.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="fr" class="en">s'informer</span> = a se informa.</div>
+    <div><span lang="fr" class="en">84 % d'entre eux</span> = 84% dintre ei.</div>
+    <div>Qui parle ? D'où ça vient ? Une autre source ?</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="mon-appli-video.html">Mai departe: Projet : une vidéo sur mon appli préférée →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează cuprinsul manualului <a href="https://booklet.ro/carti/mn44/">Limba modernă 2. Limba franceză, clasa a VII-a, Booklet, 2024</a> (Gina Belabed, Claudia Dobre, Diana Ionescu). Textele și exercițiile sunt scrise de noi.</li><li><a href="https://csa.eu/wp-content/uploads/2022/11/2200079-CSA-Etude-Adolescents.pdf">Institutul CSA, studiul despre adolescenți și informare, octombrie 2022</a> (1003 adolescenți de 13–17 ani). Procentele sunt din 2022 și se pot schimba.</li></ul></div></footer>
+<script type="module" src="../assets/js/franceza/youtubeurs.js"></script>
+</body>
+</html>

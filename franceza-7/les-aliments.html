@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les aliments · Franceză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de franceză, clasa a VII-a: alimentele în franceză, les fruits, les légumes, les produits laitiers, cartonașe cu pronunție, sortare, ghicitori și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Franceză 7 <span class="crumb">/ Alimentele</span></a>
+  <nav aria-label="Secțiuni"><a href="#cuvinte">Cuvinte</a><a href="#raft">Pe ce raft?</a><a href="#ghicitori">Ghicitori</a><a href="#propozitii">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Pomme de terre: ce legătură are un măr cu un cartof?</h1>
+      <p class="lead">Cartoful e, pentru francezi, „mărul din pământ”: <span lang="fr" class="en">la pomme de terre</span>. Învață fiecare aliment cu <b>articolul</b> lui: îți trebuie imediat, la <span lang="fr" class="en">du</span> și <span lang="fr" class="en">de la</span>.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Patru rafturi: les fruits, les légumes, les produits laitiers, la viande"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Ce este <span lang="fr" class="en">la pastèque</span>?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span><span>pepenele verde</span></button>
+      <button class="opt" data-ok="0"><span class="k">B</span><span>piersica</span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span>pasta</span></button>
+    </div>
+    <div class="reveal"><div><p><b>A.</b> Pepenele galben e <span lang="fr" class="en">le melon</span>, iar piersica e <span lang="fr" class="en">la pêche</span>.</p></div></div>
+  </div>
+</div></section>
+
+<section id="cuvinte"><div class="wrap">
+  <h2 class="in-view">Ce punem în coș</h2>
+  <div id="carti"></div>
+</div></section>
+
+<section id="raft"><div class="wrap">
+  <h2 class="in-view">Pe ce raft le pui?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="ghicitori"><div class="wrap">
+  <h2 class="in-view">Cine sunt?</h2>
+  <div id="ghici"></div>
+</div></section>
+
+<section id="propozitii"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><span lang="fr" class="en">le raisin</span> = stafida</span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">le raisin</span> = strugurii (la singular!). Stafidele: <span lang="fr" class="en">les raisins secs</span>.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">les œufs</i> citit „lez öf”</span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">un œuf</span> se citește cu f, <span lang="fr" class="en">des œufs</span> fără f.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">la fromage</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en"><b>le</b> fromage</span>, deși în română brânza e feminin.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Aliment + articol, mereu împreună.</div>
+    <div><span lang="fr" class="en">le raisin</span> = strugurii.</div>
+    <div><span lang="fr" class="en">un œuf, des œufs</span>: la plural, f-ul tace.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="article-partitif.html">Mai departe: L'article partitif →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează cuprinsul manualului <a href="https://booklet.ro/carti/mn44/">Limba modernă 2. Limba franceză, clasa a VII-a, Booklet, 2024</a> (Gina Belabed, Claudia Dobre, Diana Ionescu). Textele și exercițiile sunt scrise de noi.</li><li>Larousse: <a href="https://www.larousse.fr/dictionnaires/francais/raisin">raisin</a>, <a href="https://www.larousse.fr/dictionnaires/francais/pastèque">pastèque</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/franceza/les-aliments.js"></script>
+</body>
+</html>

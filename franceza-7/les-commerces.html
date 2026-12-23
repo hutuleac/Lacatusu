@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les commerces · Franceză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de franceză, clasa a VII-a: magazinele în franceză, la boulangerie, la boucherie, l'épicerie, chez le boulanger sau à la boulangerie, cartonașe, sortare și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Franceză 7 <span class="crumb">/ Magazinele</span></a>
+  <nav aria-label="Secțiuni"><a href="#cuvinte">Magazine</a><a href="#unde">De unde cumperi?</a><a href="#regula">À sau chez</a><a href="#propozitii">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Pâinea e la <span lang="fr" class="en">boulangerie</span>. Dar șunca, brânza și peștele?</h1>
+      <p class="lead">Magazinul se termină adesea în <span lang="fr" class="en"><b>-erie</b></span>: <span lang="fr" class="en">boulang<b>erie</b>, bouch<b>erie</b></span>. Omul care vinde, în <span lang="fr" class="en"><b>-er</b></span>: <span lang="fr" class="en">le boulang<b>er</b>, le bouch<b>er</b></span>.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Patru magazine: boulangerie, boucherie, poissonnerie, épicerie"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">De unde cumperi carne de vită?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span><span lang="fr" class="en">à la boulangerie</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">B</span><span><span lang="fr" class="en">à la crémerie</span></span></button>
+      <button class="opt" data-ok="1"><span class="k">C</span><span><span lang="fr" class="en">à la boucherie</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> <span lang="fr" class="en">La boucherie</span> vinde carne proaspătă. Mezelurile le găsești la <span lang="fr" class="en">la charcuterie</span>.</p></div></div>
+  </div>
+</div></section>
+
+<section id="cuvinte"><div class="wrap">
+  <h2 class="in-view">Magazine și vânzători</h2>
+  <div id="carti"></div>
+</div></section>
+
+<section id="unde"><div class="wrap">
+  <h2 class="in-view">De unde cumperi?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="regula"><div class="wrap">
+  <h2 class="in-view"><span lang="fr" class="en">À la</span> boulangerie, <span lang="fr" class="en">chez le</span> boulanger</h2>
+  <div class="scroll-x"><table class="tbl">
+    <tr><th>La magazin: <span lang="fr" class="en">à</span></th><th>La persoană: <span lang="fr" class="en">chez</span></th></tr>
+    <tr><td><span lang="fr" class="en">Je vais <b>à la</b> boulangerie.</span></td><td><span lang="fr" class="en">Je vais <b>chez le</b> boulanger.</span></td></tr>
+    <tr><td><span lang="fr" class="en">Je vais <b>à l'</b>épicerie.</span></td><td><span lang="fr" class="en">Je vais <b>chez l'</b>épicier.</span></td></tr>
+    <tr><td><span lang="fr" class="en">Je vais <b>au</b> supermarché.</span></td><td><span lang="fr" class="en">Je vais <b>chez</b> ma grand-mère.</span></td></tr>
+  </table></div>
+</div></section>
+
+<section id="propozitii"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">Je vais au boulanger.</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">Je vais <b>chez le</b> boulanger.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">Je vais à le supermarché.</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">Je vais <b>au</b> supermarché.</span> <span lang="fr" class="en">à + le = au</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><span lang="fr" class="en">la librairie</span> = biblioteca</span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">la librairie</span> = librăria. Biblioteca: <span lang="fr" class="en">la bibliothèque</span>.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="fr" class="en">à</span> + magazin, <span lang="fr" class="en">chez</span> + persoană.</div>
+    <div><span lang="fr" class="en">-erie</span> = magazinul, <span lang="fr" class="en">-er</span> = omul.</div>
+    <div><span lang="fr" class="en">à + le = au</span>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="les-aliments.html">Mai departe: Les aliments →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează cuprinsul manualului <a href="https://booklet.ro/carti/mn44/">Limba modernă 2. Limba franceză, clasa a VII-a, Booklet, 2024</a> (Gina Belabed, Claudia Dobre, Diana Ionescu). Textele și exercițiile sunt scrise de noi.</li><li>Larousse: <a href="https://www.larousse.fr/dictionnaires/francais/charcuterie">charcuterie</a>, <a href="https://www.larousse.fr/dictionnaires/francais/librairie">librairie</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/franceza/les-commerces.js"></script>
+</body>
+</html>

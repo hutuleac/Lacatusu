@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projet : l'histoire d'une spécialité · Franceză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de franceză, clasa a VII-a: cum prezinți o specialitate culinară în franceză, origine, ingrediente, când se mănâncă, model, ordine și verificare automată.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Franceză 7 <span class="crumb">/ Proiect: povestea unei specialități</span></a>
+  <nav aria-label="Secțiuni"><a href="#model">Modelul</a><a href="#rol">Ce rol are?</a><a href="#ordinea-textului">Ordinea</a><a href="#scrie">Prezentarea ta</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum convingi un francez să guste cozonac?</h1>
+      <p class="lead">Răspunzi la patru întrebări: <b>ce e, de unde vine, ce conține, când se mănâncă</b>. Apoi spui de ce îți place.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Planul prezentării: c'est quoi, d'où ça vient, les ingrédients, quand"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Cum spui „Se face cu nuci”?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span><span><span lang="fr" class="en">On le fait avec des noix.</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">B</span><span><span lang="fr" class="en">Il fait avec noix.</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span><span lang="fr" class="en">On fait lui des noix.</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>A.</b> <span lang="fr" class="en">On</span> e subiectul potrivit pentru „se face”. <span lang="fr" class="en">Le</span> ține locul cozonacului.</p></div></div>
+  </div>
+</div></section>
+
+<section id="model"><div class="wrap">
+  <h2 class="in-view">Un model</h2>
+  <div class="panel read" lang="fr" id="modelText">
+    <p>Je vous présente le cozonac, un gâteau traditionnel de Roumanie.</p>
+    <p>C'est une brioche longue et moelleuse. On la prépare avec de la farine, des œufs, du lait, du beurre et du sucre. À l'intérieur, il y a souvent des noix et du cacao.</p>
+    <p>On mange le cozonac surtout à Noël et à Pâques. Dans ma famille, c'est ma grand-mère qui le fait.</p>
+    <p>Je l'adore parce que toute la maison sent bon. Avec un verre de lait, c'est parfait !</p>
+  </div>
+</div></section>
+
+<section id="rol"><div class="wrap">
+  <h2 class="in-view">Ce rol are propoziția?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="ordinea-textului"><div class="wrap">
+  <h2 class="in-view">Pune prezentarea în ordine</h2>
+  <div id="ordine"></div>
+</div></section>
+
+<section id="scrie"><div class="wrap">
+  <h2 class="in-view">Prezentarea ta</h2>
+  <p>Alege un fel de mâncare din zona ta și scrie 50–100 de cuvinte. Lista se bifează singură.</p>
+  <textarea id="draft" lang="fr" rows="11" spellcheck="false" autocapitalize="sentences" aria-label="Textul tău" placeholder="Je vous présente…"></textarea>
+  <ul id="lista" class="checks" aria-live="polite"></ul>
+  <p class="note">Lista verifică dacă ai toate părțile, nu și gramatica. Textul rămâne doar pe acest dispozitiv, în browserul tău.</p>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">une spécialité du Roumanie</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">une spécialité <b>de</b> Roumanie</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">avec farine et œufs</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">avec <b>de la</b> farine et <b>des</b> œufs</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">On mange à le Noël.</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">On le mange <b>à Noël</b>.</span></span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="fr" class="en">C'est un plat / un gâteau de…</span></div>
+    <div><span lang="fr" class="en">On le prépare avec du, de la, des…</span></div>
+    <div><span lang="fr" class="en">On le mange à Noël.</span></div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="on-fait-les-courses.html">Mai departe: Recapitulare : On fait les courses ! →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează cuprinsul manualului <a href="https://booklet.ro/carti/mn44/">Limba modernă 2. Limba franceză, clasa a VII-a, Booklet, 2024</a> (Gina Belabed, Claudia Dobre, Diana Ionescu). Textele și exercițiile sunt scrise de noi.</li><li>Modelul e scris pentru această lecție.</li></ul></div></footer>
+<script type="module" src="../assets/js/franceza/une-specialite.js"></script>
+</body>
+</html>

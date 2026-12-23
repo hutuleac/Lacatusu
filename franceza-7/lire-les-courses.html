@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Je lis et je comprends : la liste oubliée · Franceză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de franceză, clasa a VII-a: text de citit în franceză despre o listă de cumpărături uitată acasă, dovezi din text, vrai ou faux și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Franceză 7 <span class="crumb">/ Citim: lista uitată</span></a>
+  <nav aria-label="Secțiuni"><a href="#cuvinte">Cuvinte</a><a href="#citeste">Textul</a><a href="#vrai">Vrai ou faux</a><a href="#propozitii">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ajungi la magazin și lista e pe masa din bucătărie. Ce faci?</h1>
+      <p class="lead">Hugo are o idee: își <b>imaginează frigiderul</b>. Citește ce își amintește, ce uită și ce spune bunica la sfârșit.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Coșul lui Hugo: six œufs, du lait, trois tomates, le fromage oublié"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Ce înseamnă <span lang="fr" class="en">J'ai oublié ma liste</span>?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span>Mi-am scris lista.</span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span>Mi-am uitat lista.</span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span>Mi-am pierdut lista.</span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> <span lang="fr" class="en">oublier</span> = a uita. A pierde: <span lang="fr" class="en">perdre</span>.</p></div></div>
+  </div>
+</div></section>
+
+<section id="cuvinte"><div class="wrap">
+  <h2 class="in-view">Cuvintele de care ai nevoie</h2>
+  <div id="carti"></div>
+</div></section>
+
+<section id="citeste"><div class="wrap">
+  <h2 class="in-view">La liste oubliée</h2>
+  <p>Citește o dată tot, apoi <b>atinge propoziția</b> care răspunde la întrebare.</p>
+  <div class="readlab">
+   <div class="read" id="text">
+    <p lang="fr"><span class="s">Samedi matin, Hugo va au supermarché pour sa grand-mère.</span> <span class="s">Devant la porte, il cherche dans ses poches : la liste est restée sur la table de la cuisine !</span></p>
+    <p lang="fr"><span class="s">Hugo ferme les yeux et imagine le frigo de sa grand-mère.</span> <span class="s">Dans la porte, il n'y a plus de lait.</span> <span class="s">En bas, il manque des tomates.</span> <span class="s">Et mamie veut faire une omelette : elle doit avoir des œufs.</span></p>
+    <p lang="fr"><span class="s">Il met dans son <span class="term" tabindex="0" data-tip="coș">panier</span> un litre de lait, six œufs et trois tomates.</span> <span class="s">À la <span class="term" tabindex="0" data-tip="casa de marcat">caisse</span>, il paie huit euros vingt.</span></p>
+    <p lang="fr"><span class="s">Mamie regarde le panier et sourit.</span> <span class="s">« Bravo, tu as une bonne mémoire ! Mais où est le fromage ? »</span> <span class="s">La prochaine fois, Hugo prendra la liste en photo.</span></p>
+   </div>
+   <div class="ask-box" id="dovezi"></div>
+  </div>
+</div></section>
+
+<section id="vrai"><div class="wrap">
+  <h2 class="in-view">Vrai, faux ou on ne sait pas ?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="propozitii"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">Il n'y a plus du lait.</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">Il n'y a plus <b>de</b> lait.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">il paie pour les tomates</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">il paie les tomates</span>: fără prepoziție.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><span lang="fr" class="en">la cuisine</span> = doar bucătăria</span></div><div class="b"><small>Corect</small><span>Și bucătăria ca artă: <span lang="fr" class="en">la cuisine française</span>.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="fr" class="en">ne … plus de</span> = nu mai … deloc.</div>
+    <div><span lang="fr" class="en">il manque</span> = lipsește.</div>
+    <div>Dovada e mereu o propoziție din text.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="gouts-de-france.html">Mai departe: Je m'informe : goûts de France →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează cuprinsul manualului <a href="https://booklet.ro/carti/mn44/">Limba modernă 2. Limba franceză, clasa a VII-a, Booklet, 2024</a> (Gina Belabed, Claudia Dobre, Diana Ionescu). Textele și exercițiile sunt scrise de noi.</li><li>Textul e scris pentru această lecție.</li></ul></div></footer>
+<script type="module" src="../assets/js/franceza/lire-les-courses.js"></script>
+</body>
+</html>

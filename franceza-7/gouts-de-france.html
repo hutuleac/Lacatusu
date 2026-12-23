@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Je m'informe : goûts de France · Franceză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de franceză, clasa a VII-a: text de citit despre baghetă, brânzeturi și croissant, patrimoniul UNESCO, vrai ou faux și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Franceză 7 <span class="crumb">/ Gusturi din Franța</span></a>
+  <nav aria-label="Secțiuni"><a href="#cuvinte">Cuvinte</a><a href="#citeste">Textul</a><a href="#harta-gust">Vrai ou faux</a><a href="#propozitii">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Patru ingrediente și un loc pe lista UNESCO: ce are bagheta special?</h1>
+      <p class="lead">UNESCO nu protejează doar clădiri. Pe listă sunt și <b>obiceiuri</b>: din 2010 masa festivă a francezilor, din 2022 felul în care se face și se cumpără bagheta.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Baghetă: farine, eau, sel, levure"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Ce a intrat pe lista UNESCO în 2022?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span>rețeta de croissant</span></button>
+      <button class="opt" data-ok="0"><span class="k">B</span><span>turnul din pâine de la Paris</span></button>
+      <button class="opt" data-ok="1"><span class="k">C</span><span>meșteșugul și cultura baghetei</span></button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> <span lang="fr" class="en">Les savoir-faire artisanaux et la culture de la baguette de pain</span>: felul de a o face, nu bagheta ca obiect.</p></div></div>
+  </div>
+</div></section>
+
+<section id="cuvinte"><div class="wrap">
+  <h2 class="in-view">Cuvintele de care ai nevoie</h2>
+  <div id="carti"></div>
+</div></section>
+
+<section id="citeste"><div class="wrap">
+  <h2 class="in-view">La France à table</h2>
+  <p>Citește o dată tot, apoi <b>atinge propoziția</b> care răspunde la întrebare.</p>
+  <div class="readlab">
+   <div class="read" id="text">
+    <p lang="fr"><span class="s">La baguette est un symbole de la France.</span> <span class="s">Pour la faire, le boulanger mélange quatre ingrédients : de la farine, de l'eau, du sel et de la <span class="term" tabindex="0" data-tip="drojdie">levure</span>.</span> <span class="s">En 2022, l'UNESCO a inscrit ce <span class="term" tabindex="0" data-tip="meșteșug">savoir-faire</span> au patrimoine immatériel de l'humanité.</span></p>
+    <p lang="fr"><span class="s">La France est aussi le pays des fromages.</span> <span class="s">Le camembert vient de Normandie et on le fait avec du lait de vache.</span> <span class="s">Le roquefort, lui, est un fromage bleu au lait de brebis.</span></p>
+    <p lang="fr"><span class="s">Et le croissant ?</span> <span class="s">Surprise : son ancêtre vient d'Autriche !</span> <span class="s">Les boulangers français l'ont ensuite préparé avec une pâte <span class="term" tabindex="0" data-tip="foietată, în foi">feuilletée</span>, pleine de beurre.</span></p>
+   </div>
+   <div class="ask-box" id="dovezi"></div>
+  </div>
+</div></section>
+
+<section id="harta-gust"><div class="wrap">
+  <h2 class="in-view">Vrai, faux ou on ne sait pas ?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="propozitii"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">la baguette magique</i> = o pâine magică</span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">une baguette</span> înseamnă și „baghetă magică”, și „bețișor chinezesc”.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">Le camembert vient de la Normandie.</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">vient <b>de</b> Normandie</span>: la regiuni feminine, <span lang="fr" class="en">de</span> fără articol.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">fromage de lait de vache</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">fromage <b>au</b> lait de vache</span></span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div>Bagheta: <span lang="fr" class="en">farine, eau, sel, levure</span>.</div>
+    <div><span lang="fr" class="en">venir de</span> + regiune.</div>
+    <div><span lang="fr" class="en">au lait de vache / de brebis / de chèvre</span>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="une-specialite.html">Mai departe: Projet : l'histoire d'une spécialité →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează cuprinsul manualului <a href="https://booklet.ro/carti/mn44/">Limba modernă 2. Limba franceză, clasa a VII-a, Booklet, 2024</a> (Gina Belabed, Claudia Dobre, Diana Ionescu). Textele și exercițiile sunt scrise de noi.</li><li><a href="https://ich.unesco.org/fr/RL/les-savoir-faire-artisanaux-et-la-culture-de-la-baguette-de-pain-01883">UNESCO, meșteșugul și cultura baghetei, 2022</a>.</li><li><a href="https://ich.unesco.org/fr/RL/le-repas-gastronomique-des-francais-00437">UNESCO, masa gastronomică a francezilor, 2010</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/franceza/gouts-de-france.js"></script>
+</body>
+</html>

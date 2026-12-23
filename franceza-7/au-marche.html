@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Je repère : au marché · Franceză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de franceză, clasa a VII-a: cum cumperi la piață în franceză, je voudrais, combien ça coûte, dialog cu vânzătorul, cartonașe, sortare și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Franceză 7 <span class="crumb">/ La piață</span></a>
+  <nav aria-label="Secțiuni"><a href="#cuvinte">Expresii</a><a href="#cine">Cine vorbește?</a><a href="#dialog">Dialogul</a><a href="#propozitii">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Un kilogram de mere, vă rog: cum te descurci la o piață din Franța?</h1>
+      <p class="lead">Ai nevoie de trei replici: saluți, spui ce vrei cu <span lang="fr" class="en"><b>je voudrais</b></span> și întrebi prețul cu <span lang="fr" class="en"><b>ça fait combien ?</b></span> Începutul <span lang="fr" class="en">Bonjour madame</span> sau <span lang="fr" class="en">Bonjour monsieur</span> nu lipsește niciodată.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="O cumpărătură în patru pași: saluer, demander, payer, remercier"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Vânzătorul te întreabă: <span lang="fr" class="en">Et avec ceci ?</span> Ce vrea să afle?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span>cu ce plătești</span></button>
+      <button class="opt" data-ok="1"><span class="k">B</span><span>dacă mai vrei ceva</span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span>cu cine ai venit</span></button>
+    </div>
+    <div class="reveal"><div><p><b>B.</b> Literal, „și cu asta?”. Dacă ai terminat, spui: <span lang="fr" class="en">C'est tout, merci.</span></p></div></div>
+  </div>
+</div></section>
+
+<section id="cuvinte"><div class="wrap">
+  <h2 class="in-view">Replicile de la piață</h2>
+  <div id="carti"></div>
+</div></section>
+
+<section id="cine"><div class="wrap">
+  <h2 class="in-view">Vânzătorul sau clientul?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="dialog"><div class="wrap">
+  <h2 class="in-view">La tarabă</h2>
+  <p>Ai cinci euro și o listă scurtă: mere și căpșuni.</p>
+  <div id="chat" style="margin-top:18px"></div>
+</div></section>
+
+<section id="propozitii"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">Je veux des pommes !</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">Je <b>voudrais</b> des pommes, s'il vous plaît.</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">Combien coûte les pommes ?</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">Combien coût<b>ent</b> les pommes ?</span> Merele sunt la plural.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">Merci, s'il te plaît</i> către un vânzător</span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">s'il <b>vous</b> plaît</span>: unui adult necunoscut îi spui <span lang="fr" class="en">vous</span>.</span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="fr" class="en">Je voudrais…, s'il vous plaît.</span></div>
+    <div><span lang="fr" class="en">Ça fait combien ? Ça fait cinq euros.</span></div>
+    <div><span lang="fr" class="en">Et avec ceci ? C'est tout, merci.</span></div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="exprimer-quantite.html">Mai departe: Exprimer la quantité →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează cuprinsul manualului <a href="https://booklet.ro/carti/mn44/">Limba modernă 2. Limba franceză, clasa a VII-a, Booklet, 2024</a> (Gina Belabed, Claudia Dobre, Diana Ionescu). Textele și exercițiile sunt scrise de noi.</li><li>Larousse: <a href="https://www.larousse.fr/dictionnaires/francais/kilo">kilo</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/franceza/au-marche.js"></script>
+</body>
+</html>

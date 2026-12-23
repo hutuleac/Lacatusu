@@ -1,0 +1,78 @@
+<!--{"gsap":true,"short":"Proiect: un meniu francez","desc":"Lecție interactivă de franceză, clasa a VII-a: cum compui un meniu francez, comme entrée, comme plat, comme dessert, laborator de meniuri, model și verificare automată.","nav":[["laborator","Alcătuiește meniul"],["model","Modelul"],["ordinea-textului","Ordinea"],["scrie","Meniul tău"],["misiune","Misiunea"]]}-->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum compui un meniu cu entrée, plat și dessert?</h1>
+      <p class="lead">Un meniu bun e <b>echilibrat</b>: ceva proaspăt, ceva consistent, ceva dulce. Iar când îl prezinți, fiecare fel începe cu <span lang="fr" class="en"><b>comme</b></span>: <span lang="fr" class="en">Comme entrée, il y a…</span></p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Un meniu: entrée, plat, dessert, boisson"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Cum spui „Ca desert, este mousse de ciocolată”?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span><span><span lang="fr" class="en">Comme dessert, il y a une mousse au chocolat.</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">B</span><span><span lang="fr" class="en">Le dessert comme est mousse.</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span><span lang="fr" class="en">Pour dessert est du chocolat mousse.</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>A.</b> <span lang="fr" class="en">comme</span> + fel, fără articol. Merge și <span lang="fr" class="en">en dessert</span>.</p></div></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Alcătuiește meniul</h2>
+  <p class="lead in-view">Combină trei feluri și ascultă meniul întreg.</p>
+  <div id="lab"></div>
+</div></section>
+
+<section id="model"><div class="wrap">
+  <h2 class="in-view">Un model</h2>
+  <div class="panel read" lang="fr" id="modelText">
+    <p>Bienvenue au restaurant de la classe ! Voici notre menu du jour.</p>
+    <p>Comme entrée, nous vous proposons une salade de tomates avec de la mozzarella.</p>
+    <p>Comme plat, il y a du poulet rôti avec des haricots verts et des pommes de terre.</p>
+    <p>Comme dessert, vous pouvez choisir une tarte aux pommes ou une salade de fruits. Pour boire, il y a de l'eau et du jus d'orange.</p>
+    <p>Notre menu est simple, frais et de saison. Bon appétit !</p>
+  </div>
+</div></section>
+
+<section id="ordinea-textului"><div class="wrap">
+  <h2 class="in-view">La restaurant, în ordine</h2>
+  <div id="ordine"></div>
+</div></section>
+
+<section id="scrie"><div class="wrap">
+  <h2 class="in-view">Meniul tău</h2>
+  <p>Prezintă un meniu în 40–90 de cuvinte. Lista se bifează singură.</p>
+  <textarea id="draft" lang="fr" rows="11" spellcheck="false" autocapitalize="sentences" aria-label="Textul tău" placeholder="Bienvenue ! Voici notre menu…"></textarea>
+  <ul id="lista" class="checks" aria-live="polite"></ul>
+  <p class="note">Lista verifică dacă ai toate părțile, nu și gramatica. Textul rămâne doar pe acest dispozitiv, în browserul tău.</p>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">une tarte de pommes</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">une tarte <b>aux</b> pommes</span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">Bonne appétit !</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en"><b>Bon</b> appétit !</span> <span lang="fr" class="en">Appétit</span> e masculin.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">une salade des fruits</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">une salade <b>de</b> fruits</span></span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="fr" class="en">Comme entrée… Comme plat… Comme dessert…</span></div>
+    <div><span lang="fr" class="en">au chocolat, aux pommes</span>: gustul.</div>
+    <div><span lang="fr" class="en">Bon appétit !</span></div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p>
+</div></section>

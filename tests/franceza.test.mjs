@@ -30,3 +30,8 @@ test('răspunsurile în franceză: accentele contează, dar mesajul e altul', ()
   assert.equal(mark('*la mer*'), '<span lang="fr" class="en">la mer</span>'); assert.match(WRITE_ATTRS, /lang="fr".*franceză/); assert.match(accentKeys(), /data-acc="é"/);
   setLang('en'); assert.equal(accentKeys(), ''); assert.match(WRITE_ATTRS, /lang="en".*engleză/);
 });
+
+test('ora', async () => {
+  const { heure } = await import('../assets/js/franceza/gram.js');
+  for (const [h, m, t] of [[1, 0, 'une heure'], [7, 30, 'sept heures et demie'], [7, 45, 'huit heures moins le quart'], [12, 30, 'midi et demi'], [12, 50, 'une heure moins dix'], [11, 45, 'midi moins le quart'], [3, 15, 'trois heures et quart'], [6, 20, 'six heures vingt']]) assert.equal(heure(h, m), t);
+});

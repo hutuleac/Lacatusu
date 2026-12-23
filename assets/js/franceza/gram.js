@@ -60,3 +60,9 @@ const FEM = { beau: 'belle', nouveau: 'nouvelle', vieux: 'vieille', blanc: 'blan
 export const feminin = a => FEM[a] || (a.endsWith('e') ? a : /(on|en|el)$/.test(a) ? a + a.at(-1) + 'e' : a.endsWith('eux') ? a.slice(0, -1) + 'se' : a.endsWith('f') ? a.slice(0, -1) + 've' : a.endsWith('er') ? a.slice(0, -2) + 'ère' : a + 'e');
 const PLU = { œil: 'yeux', travail: 'travaux', pneu: 'pneus', bijou: 'bijoux', genou: 'genoux', chou: 'choux', caillou: 'cailloux', hibou: 'hiboux', festival: 'festivals', bal: 'bals', carnaval: 'carnavals' };
 export const pluriel = n => PLU[n] || (/[sxz]$/.test(n) ? n : /(au|eu)$/.test(n) ? n + 'x' : n.endsWith('al') ? n.slice(0, -2) + 'aux' : n + 's');
+// ora pe douăsprezece ore: heure(7, 45) → huit heures moins le quart; 12 e midi
+export function heure(h, m) {
+  const H = m > 30 ? h % 12 + 1 : h, o = H === 12 ? 'midi' : H === 1 ? 'une heure' : `${nombre(H)} heures`;
+  const r = m > 30 ? 60 - m : m;
+  return o + (r === 0 ? '' : r === 30 ? (H === 12 ? ' et demi' : ' et demie') : m > 30 ? (r === 15 ? ' moins le quart' : ` moins ${nombre(r)}`) : r === 15 ? ' et quart' : ` ${nombre(r)}`);
+}

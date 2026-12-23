@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Situer dans le temps · Franceză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de franceză, clasa a VII-a: cum spui ora în franceză, et quart, et demie, moins le quart, le matin, l'après-midi, le soir, cu laborator, sortare și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Franceză 7 <span class="crumb">/ Ora și momentele zilei</span></a>
+  <nav aria-label="Secțiuni"><a href="#laborator">Ceasul</a><a href="#regula">Regula</a><a href="#momente">Momentele zilei</a><a href="#propozitii">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>E șapte și jumătate sau opt fără un sfert: cum spui ora în franceză?</h1>
+      <p class="lead">Până la jumătate <b>aduni</b> minutele: <span lang="fr" class="en">sept heures <b>et quart</b></span>. După jumătate <b>scazi</b> din ora următoare: <span lang="fr" class="en">huit heures <b>moins le quart</b></span>. Exact ca în română.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Un ceas în patru poziții: sept heures, sept heures et quart, sept heures et demie, huit heures moins le quart"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead"><span lang="fr" class="en">Il est neuf heures moins dix.</span> Ce arată ceasul?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="1"><span class="k">A</span><span>8:50</span></button>
+      <button class="opt" data-ok="0"><span class="k">B</span><span>9:10</span></button>
+      <button class="opt" data-ok="0"><span class="k">C</span><span>9:50</span></button>
+    </div>
+    <div class="reveal"><div><p><b>A.</b> Nouă <b>fără</b> zece.</p></div></div>
+  </div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Dă ceasul înainte</h2>
+  <p class="lead in-view">Alege ora și minutele. Urmărește când se schimbă ora din propoziție.</p>
+  <div id="lab"></div>
+</div></section>
+
+<section id="regula"><div class="wrap">
+  <h2 class="in-view">Ora, pe scurt</h2>
+  <div class="scroll-x"><table class="tbl">
+    <tr><th>Ceasul</th><th>În franceză</th></tr>
+    <tr><td>7:00</td><td><span lang="fr" class="en">Il est sept heures.</span></td></tr>
+    <tr><td>7:15</td><td><span lang="fr" class="en">Il est sept heures et quart.</span></td></tr>
+    <tr><td>7:30</td><td><span lang="fr" class="en">Il est sept heures et demie.</span></td></tr>
+    <tr><td>7:45</td><td><span lang="fr" class="en">Il est huit heures moins le quart.</span></td></tr>
+    <tr><td>12:00 / 0:00</td><td><span lang="fr" class="en">Il est midi. / Il est minuit.</span></td></tr>
+  </table></div>
+  <p style="margin-top:18px">La gară și la televizor vei auzi ora de pe ecran: <span lang="fr" class="en">dix-neuf heures trente</span> (19:30).</p>
+</div></section>
+
+<section id="momente"><div class="wrap">
+  <h2 class="in-view">Când se întâmplă?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="propozitii"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">Il est sept heure.</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">Il est sept heure<b>s</b>.</span> Doar <span lang="fr" class="en">une heure</span> e la singular.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">Je me lève dans le matin.</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">Je me lève <b>le matin</b>.</span> Fără prepoziție.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">C'est huit heures</i> pentru „E ora opt”</span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en"><b>Il est</b> huit heures.</span></span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="fr" class="en">Il est… heures</span>.</div>
+    <div><span lang="fr" class="en">et quart, et demie, moins le quart</span>.</div>
+    <div><span lang="fr" class="en">le matin, l'après-midi, le soir, la nuit</span>.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="activites-quotidiennes.html">Mai departe: Les activités quotidiennes →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează cuprinsul manualului <a href="https://booklet.ro/carti/mn44/">Limba modernă 2. Limba franceză, clasa a VII-a, Booklet, 2024</a> (Gina Belabed, Claudia Dobre, Diana Ionescu). Textele și exercițiile sunt scrise de noi.</li><li>Larousse: <a href="https://www.larousse.fr/dictionnaires/francais/heure">heure</a>, <a href="https://www.larousse.fr/dictionnaires/francais/midi">midi</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/franceza/situer-dans-le-temps.js"></script>
+</body>
+</html>

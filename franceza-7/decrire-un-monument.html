@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Décrire un monument · Franceză clasa a VII-a · Învață altfel</title>
+<meta name="description" content="Lecție interactivă de franceză, clasa a VII-a: cum descrii un monument în franceză, haut de, construit en, se trouver, la Tour Eiffel, cu laborator, sortare și exerciții.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%230b1020%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23ff6b5e%22/%3E%3Ccircle cx=%2227%22 cy=%2216%22 r=%223%22 fill=%22%23ffd23f%22/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="importmap">{"imports": {"gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/+esm"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html">Franceză 7 <span class="crumb">/ Descrie un monument</span></a>
+  <nav aria-label="Secțiuni"><a href="#cuvinte">Cuvinte</a><a href="#laborator">Laborator</a><a href="#fapt-parere">Fapt sau părere?</a><a href="#propozitii">Propoziții</a><a href="#misiune">Misiunea</a></nav>
+  <div class="bar" id="bar"></div>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Cum descrii Turnul Eiffel în patru propoziții?</h1>
+      <p class="lead">Unde se află, când a fost construit, cât de înalt e, ce crezi despre el. Primele trei sunt <b>fapte</b>, ultima e <b>părerea ta</b>.</p>
+    </div>
+    <div class="panel figure"><svg id="hero" viewBox="0 0 400 300" role="img" aria-label="Patru informații despre la tour Eiffel: Paris, 1889, 330 mètres, impressionnante"></svg></div>
+  </div>
+</div>
+
+<section id="intro"><div class="wrap">
+  <div class="ask in-view">
+    <h2>Tu ce crezi?</h2>
+    <p class="lead">Cum spui „Turnul are 330 de metri înălțime”?</p>
+    <div class="opts" data-predict>
+      <button class="opt" data-ok="0"><span class="k">A</span><span><span lang="fr" class="en">La tour est haute à 330 mètres.</span></span></button>
+      <button class="opt" data-ok="0"><span class="k">B</span><span><span lang="fr" class="en">La tour a haut 330 mètres.</span></span></button>
+      <button class="opt" data-ok="1"><span class="k">C</span><span><span lang="fr" class="en">La tour mesure 330 mètres.</span></span></button>
+    </div>
+    <div class="reveal"><div><p><b>C.</b> <span lang="fr" class="en">mesurer</span> sau <span lang="fr" class="en">faire</span>: <span lang="fr" class="en">Elle fait 330 mètres de haut.</span></p></div></div>
+  </div>
+</div></section>
+
+<section id="cuvinte"><div class="wrap">
+  <h2 class="in-view">Cuvinte pentru clădiri</h2>
+  <div id="carti"></div>
+</div></section>
+
+<section id="laborator"><div class="wrap">
+  <h2 class="in-view">Fișa unui monument</h2>
+  <p class="lead in-view">Alege monumentul și informația.</p>
+  <div id="lab"></div>
+</div></section>
+
+<section id="fapt-parere"><div class="wrap">
+  <h2 class="in-view">Fapt sau părere?</h2>
+  <div id="sort"></div>
+</div></section>
+
+<section id="propozitii"><div class="wrap">
+  <h2 class="in-view">Construiește propoziția</h2>
+  <div id="ordine"></div>
+  <h3 style="margin-top:36px">Acum scrii tu</h3>
+  <div id="scrieQ"></div>
+</div></section>
+
+<section id="capcane"><div class="wrap">
+  <h2 class="in-view">Capcane de test</h2>
+  <div class="flips">
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><span lang="fr" class="en">la tour</span> = turul</span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en"><b>la</b> tour</span> = turnul, <span lang="fr" class="en"><b>le</b> tour</span> = turul: <span lang="fr" class="en">le Tour de France</span>.</span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">une tour haut</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">une tour haut<b>e</b></span></span></div></div></button>
+    <button class="flip"><div class="in"><div class="f"><small>Greșit</small><span><i lang="fr">construit dans 1889</i></span></div><div class="b"><small>Corect</small><span><span lang="fr" class="en">construit <b>en</b> 1889</span></span></div></div></button>
+  </div>
+</div></section>
+
+<section id="misiune"><div class="wrap">
+  <h2 class="in-view">Misiunea finală: deschide seiful</h2>
+  <p class="lead in-view">Șapte lacăte.</p>
+  <div class="quest" id="quest"></div>
+</div></section>
+
+<section id="pescurt" style="border:0"><div class="wrap">
+  <h2>Pe scurt</h2>
+  <div class="recap">
+    <div><span lang="fr" class="en">se trouver, dater de, mesurer</span>.</div>
+    <div><span lang="fr" class="en">construit(e) en</span> + an.</div>
+    <div><span lang="fr" class="en">la tour</span> = turnul, <span lang="fr" class="en">le tour</span> = turul.</div>
+  </div>
+  <p class="note" style="margin-top:18px">Lecție alternativă, scrisă independent după programa școlară de clasa a VII-a. Nu e un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p>
+</div></section>
+<section class="next"><div class="wrap row"><a class="btn" href="en-ville.html">Mai departe: En ville →</a><a class="btn ghost" href="index.html">Toate lecțiile</a></div></section>
+</main>
+<footer><div class="wrap"><h3>Surse</h3><ul><li>Structura unității urmează cuprinsul manualului <a href="https://booklet.ro/carti/mn44/">Limba modernă 2. Limba franceză, clasa a VII-a, Booklet, 2024</a> (Gina Belabed, Claudia Dobre, Diana Ionescu). Textele și exercițiile sunt scrise de noi.</li><li>[Turnul Eiffel, site oficial](https://www.toureiffel.paris/fr): 330 m, cu antena din 2022.</li><li><a href="https://www.paris.fr/pages/on-a-teste-l-ascension-des-tours-de-notre-dame-de-paris-32425">Orașul Paris, turnurile catedralei Notre-Dame</a>.</li></ul></div></footer>
+<script type="module" src="../assets/js/franceza/decrire-un-monument.js"></script>
+</body>
+</html>

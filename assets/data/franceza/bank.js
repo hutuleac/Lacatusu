@@ -6,5 +6,6 @@ import { U4 } from './bank-u4.js';
 import { U5 } from './bank-u5.js';
 import { U6 } from './bank-u6.js';
 import { U7 } from './bank-u7.js';
+import { U8 } from './bank-u8.js';
 
-export const BANK = { ...U1, ...U2, ...U3, ...U4, ...U5, ...U6, ...U7 };
+export const BANK = { ...U1, ...U2, ...U3, ...U4, ...U5, ...U6, ...U7, ...U8 };
